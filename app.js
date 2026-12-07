@@ -79,6 +79,7 @@ function viewHome() {
     <div class="muted">${next ? `${next.min - state.points} pts avant <b>${esc(next.name)}</b>` : 'Rang maximal atteint'}</div>
     <button class="btn secondary" onclick="go('#/collection')">Ma collection</button></div>`;
   for (const ch of content.chapters) {
+    if (!ch.themes.length) continue; // section sans pack pour l'instant
     h += `<h2>${esc(ch.title)}</h2>`;
     for (const th of ch.themes) {
       const n = th.lessons.filter(l => lessonPassed(l.id)).length;

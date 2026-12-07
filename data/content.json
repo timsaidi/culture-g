@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "settings": {
   "passRatio": 0.8,
   "retryDelayMinutes": 1
@@ -667,8 +667,666 @@
        ]
       }
      ]
+    },
+    {
+     "id": "napoleon",
+     "title": "Napoléon et l'Empire",
+     "emoji": "🦅",
+     "bonus": 20,
+     "description": "De la Corse à Sainte-Hélène : l'ascension et la chute de Napoléon Bonaparte.",
+     "lessons": [
+      {
+       "id": "nap-1",
+       "title": "Bonaparte, de la Corse au pouvoir (1769-1799)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Napoléon Bonaparte</b> naît le <b>15 août 1769</b> à <b>Ajaccio</b>, en Corse, île devenue française l'année précédente. Formé dans les écoles militaires, il devient officier d'artillerie.<p>La Révolution accélère sa carrière. En <b>1793</b>, il se distingue au <b>siège de Toulon</b>, repris aux Britanniques, et devient général à 24 ans. En 1795, il écrase une insurrection royaliste à Paris. En 1796, il épouse <b>Joséphine de Beauharnais</b>.</p><p>Il prend la tête de l'armée d'Italie et enchaîne les victoires contre l'Autriche (1796-1797), dont le <b>pont d'Arcole</b>. Puis il part pour l'<b>expédition d'Égypte</b> (1798-1799) : il gagne la bataille des Pyramides, mais sa flotte est détruite à Aboukir par l'amiral britannique <b>Nelson</b>.</p><p>Rentré en France, il renverse le Directoire par le <b>coup d'État du 18 brumaire</b> (9 novembre 1799).</p><p class=\"key\">Ajaccio 1769, Toulon 1793, campagne d'Italie, expédition d'Égypte, puis prise du pouvoir le 18 brumaire 1799.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Napoléon Ier",
+         "url": "https://fr.wikipedia.org/wiki/Napoléon_Ier"
+        },
+        {
+         "label": "Wikipédia : Coup d'État du 18 Brumaire",
+         "url": "https://fr.wikipedia.org/wiki/Coup_d'État_du_18_Brumaire"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année naît Napoléon Bonaparte ?",
+         "answer": 1769,
+         "tolerance": 0,
+         "explain": "Le 15 août 1769, à Ajaccio.",
+         "source": {
+          "label": "Wikipédia : Napoléon Ier",
+          "url": "https://fr.wikipedia.org/wiki/Napoléon_Ier"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Dans quelle ville naît Napoléon ?",
+         "answers": [
+          "Ajaccio"
+         ],
+         "explain": "En Corse, rattachée à la France en 1768.",
+         "source": {
+          "label": "Wikipédia : Napoléon Ier",
+          "url": "https://fr.wikipedia.org/wiki/Napoléon_Ier"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel siège révèle Bonaparte en 1793 ?",
+         "choices": [
+          "Le siège de Toulon",
+          "Le siège de Paris",
+          "Le siège de Lyon",
+          "Le siège d'Orléans"
+         ],
+         "answer": 0,
+         "explain": "Il y commande l'artillerie et devient général.",
+         "source": {
+          "label": "Wikipédia : Siège de Toulon (1793)",
+          "url": "https://fr.wikipedia.org/wiki/Siège_de_Toulon_(1793)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui Bonaparte épouse-t-il en 1796 ?",
+         "choices": [
+          "Joséphine de Beauharnais",
+          "Marie-Louise d'Autriche",
+          "Marie Walewska",
+          "Désirée Clary"
+         ],
+         "answer": 0,
+         "explain": "Il épousera Marie-Louise d'Autriche en 1810, après leur divorce.",
+         "source": {
+          "label": "Wikipédia : Joséphine de Beauharnais",
+          "url": "https://fr.wikipedia.org/wiki/Joséphine_de_Beauharnais"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Contre quel pays mène-t-il surtout la campagne d'Italie (1796-1797) ?",
+         "choices": [
+          "L'Autriche",
+          "L'Espagne",
+          "La Russie",
+          "La Prusse"
+         ],
+         "answer": 0,
+         "explain": "Elle aboutit au traité de Campo-Formio en 1797.",
+         "source": {
+          "label": "Wikipédia : Campagne d'Italie (1796-1797)",
+          "url": "https://fr.wikipedia.org/wiki/Campagne_d'Italie_(1796-1797)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui détruit la flotte française à Aboukir en 1798 ?",
+         "choices": [
+          "L'amiral Nelson",
+          "Le duc de Wellington",
+          "Le général Koutouzov",
+          "Le maréchal Blücher"
+         ],
+         "answer": 0,
+         "explain": "Horatio Nelson, amiral britannique.",
+         "source": {
+          "label": "Wikipédia : Bataille d'Aboukir (1798)",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_d'Aboukir_(1798)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on le coup d'État de Bonaparte en 1799 ?",
+         "choices": [
+          "Le 18 brumaire",
+          "Le 9 thermidor",
+          "Le 10 août",
+          "Le 2 décembre"
+         ],
+         "answer": 0,
+         "explain": "Le 18 brumaire an VIII, soit le 9 novembre 1799.",
+         "source": {
+          "label": "Wikipédia : Coup d'État du 18 Brumaire",
+          "url": "https://fr.wikipedia.org/wiki/Coup_d'État_du_18_Brumaire"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces étapes dans l'ordre.",
+         "items": [
+          "Siège de Toulon",
+          "Campagne d'Italie",
+          "Expédition d'Égypte",
+          "Coup d'État du 18 brumaire"
+         ],
+         "explain": "1793, 1796-1797, 1798-1799, novembre 1799.",
+         "source": {
+          "label": "Wikipédia : Napoléon Ier",
+          "url": "https://fr.wikipedia.org/wiki/Napoléon_Ier"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine-Jean_Gros_-_Bonaparte_au_pont_d%27Arcole.jpg?width=960",
+         "caption": "Bonaparte au pont d'Arcole, Antoine-Jean Gros, 1796.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Antoine-Jean_Gros_-_Bonaparte_au_pont_d%27Arcole.jpg"
+        }
+       ]
+      },
+      {
+       "id": "nap-2",
+       "title": "Le Consulat : réorganiser la France (1799-1804)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Après le 18 brumaire, Bonaparte devient <b>Premier consul</b>. Il concentre l'essentiel du pouvoir, puis se fait nommer <b>consul à vie</b> en 1802.</p><p>Il réorganise profondément le pays, et beaucoup de ses créations existent encore : la <b>Banque de France</b> (1800), les <b>préfets</b> à la tête des départements (1800), les <b>lycées</b> (1802), la <b>Légion d'honneur</b> (1802) et le <b>franc germinal</b> (1803).</p><p>Il fait la paix avec l'Église par le <b>Concordat</b> de 1801, signé avec le pape Pie VII. En <b>1804</b>, il promulgue le <b>Code civil</b>, qui fixe les règles du droit des personnes, de la famille et de la propriété.</p><p>Le Consulat a aussi sa face sombre : en <b>1802</b>, Bonaparte <b>rétablit l'esclavage</b> dans les colonies. En 1803, il vend la <b>Louisiane</b> aux États-Unis.</p><p class=\"key\">Premier consul : Banque de France, préfets, Concordat, lycées, Légion d'honneur, Code civil (1804), mais aussi rétablissement de l'esclavage (1802).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Consulat (histoire de France)",
+         "url": "https://fr.wikipedia.org/wiki/Consulat_(histoire_de_France)"
+        },
+        {
+         "label": "Wikipédia : Code civil des Français",
+         "url": "https://fr.wikipedia.org/wiki/Code_civil_des_Français"
+        },
+        {
+         "label": "Wikipédia : Légion d'honneur",
+         "url": "https://fr.wikipedia.org/wiki/Légion_d'honneur"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel titre prend Bonaparte après le 18 brumaire ?",
+         "choices": [
+          "Premier consul",
+          "Empereur",
+          "Roi",
+          "Directeur"
+         ],
+         "answer": 0,
+         "explain": "Il devient Premier consul, puis consul à vie en 1802.",
+         "source": {
+          "label": "Wikipédia : Consulat (histoire de France)",
+          "url": "https://fr.wikipedia.org/wiki/Consulat_(histoire_de_France)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année le Code civil est-il promulgué ?",
+         "answer": 1804,
+         "tolerance": 0,
+         "explain": "Le 21 mars 1804.",
+         "source": {
+          "label": "Wikipédia : Code civil des Français",
+          "url": "https://fr.wikipedia.org/wiki/Code_civil_des_Français"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle décoration Bonaparte crée-t-il en 1802 ?",
+         "choices": [
+          "La Légion d'honneur",
+          "La croix de guerre",
+          "L'ordre du Saint-Esprit",
+          "La médaille militaire"
+         ],
+         "answer": 0,
+         "explain": "Elle récompense les mérites militaires et civils.",
+         "source": {
+          "label": "Wikipédia : Légion d'honneur",
+          "url": "https://fr.wikipedia.org/wiki/Légion_d'honneur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec qui le Concordat de 1801 est-il signé ?",
+         "choices": [
+          "Le pape",
+          "Le roi d'Angleterre",
+          "Le tsar",
+          "L'empereur d'Autriche"
+         ],
+         "answer": 0,
+         "explain": "Avec le pape Pie VII.",
+         "source": {
+          "label": "Wikipédia : Concordat de 1801",
+          "url": "https://fr.wikipedia.org/wiki/Concordat_de_1801"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel territoire Bonaparte vend-il aux États-Unis en 1803 ?",
+         "choices": [
+          "La Louisiane",
+          "Le Québec",
+          "La Floride",
+          "L'Alaska"
+         ],
+         "answer": 0,
+         "explain": "Un immense territoire, bien plus grand que l'État actuel de Louisiane.",
+         "source": {
+          "label": "Wikipédia : Vente de la Louisiane",
+          "url": "https://fr.wikipedia.org/wiki/Vente_de_la_Louisiane"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que fait Bonaparte en 1802 dans les colonies ?",
+         "choices": [
+          "Il rétablit l'esclavage",
+          "Il abolit l'esclavage",
+          "Il donne l'indépendance à Haïti",
+          "Il interdit le commerce du sucre"
+         ],
+         "answer": 0,
+         "explain": "L'esclavage avait été aboli en 1794 ; il est rétabli en 1802.",
+         "source": {
+          "label": "Wikipédia : Loi du 20 mai 1802",
+          "url": "https://fr.wikipedia.org/wiki/Loi_du_20_mai_1802"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui dirige un département depuis 1800 ?",
+         "choices": [
+          "Le préfet",
+          "Le maire",
+          "Le consul",
+          "Le gouverneur"
+         ],
+         "answer": 0,
+         "explain": "Les préfets sont créés par la loi du 17 février 1800.",
+         "source": {
+          "label": "Wikipédia : Préfet (France)",
+          "url": "https://fr.wikipedia.org/wiki/Préfet_(France)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Laquelle de ces institutions n'a PAS été créée sous le Consulat ?",
+         "choices": [
+          "L'Assemblée nationale",
+          "La Banque de France",
+          "Les lycées",
+          "La Légion d'honneur"
+         ],
+         "answer": 0,
+         "explain": "L'Assemblée nationale date de 1789.",
+         "source": {
+          "label": "Wikipédia : Consulat (histoire de France)",
+          "url": "https://fr.wikipedia.org/wiki/Consulat_(histoire_de_France)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg?width=960",
+         "caption": "Bonaparte franchissant le Grand-Saint-Bernard, Jacques-Louis David, 1801.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg"
+        }
+       ]
+      },
+      {
+       "id": "nap-3",
+       "title": "L'Empire et la Grande Armée (1804-1811)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>2 décembre 1804</b>, à <b>Notre-Dame de Paris</b>, Napoléon est sacré empereur des Français en présence du pape Pie VII. Il pose lui-même la couronne sur sa tête. <b>David</b> immortalise la scène dans <i>Le Sacre de Napoléon</i>.</p><p>Sur mer, la flotte franco-espagnole est écrasée à <b>Trafalgar</b> (21 octobre 1805) par Nelson, qui y trouve la mort : le Royaume-Uni garde la maîtrise des mers. Sur terre, Napoléon triomphe à <b>Austerlitz</b> le 2 décembre 1805, contre l'Autriche et la Russie. On l'appelle la <b>bataille des Trois Empereurs</b>.</p><p>Pour ruiner le Royaume-Uni, il impose en 1806 le <b>Blocus continental</b>, qui interdit le commerce avec les Britanniques. À partir de 1808, la guerre d'<b>Espagne</b> s'enlise.</p><p>En 1810, faute d'héritier, il divorce de Joséphine et épouse <b>Marie-Louise d'Autriche</b>. Leur fils, né en 1811, reçoit le titre de <b>roi de Rome</b>. L'Empire est alors à son apogée.</p><p class=\"key\">Sacre le 2 décembre 1804, défaite navale de Trafalgar et victoire d'Austerlitz en 1805, Blocus continental en 1806.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Premier Empire",
+         "url": "https://fr.wikipedia.org/wiki/Premier_Empire"
+        },
+        {
+         "label": "Wikipédia : Sacre de Napoléon Ier",
+         "url": "https://fr.wikipedia.org/wiki/Sacre_de_Napoléon_Ier"
+        },
+        {
+         "label": "Wikipédia : Bataille d'Austerlitz",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_d'Austerlitz"
+        },
+        {
+         "label": "Wikipédia : Bataille de Trafalgar",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_de_Trafalgar"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année Napoléon est-il sacré empereur ?",
+         "answer": 1804,
+         "tolerance": 0,
+         "explain": "Le 2 décembre 1804 à Notre-Dame.",
+         "source": {
+          "label": "Wikipédia : Sacre de Napoléon Ier",
+          "url": "https://fr.wikipedia.org/wiki/Sacre_de_Napoléon_Ier"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où se déroule le sacre de Napoléon ?",
+         "choices": [
+          "À Notre-Dame de Paris",
+          "À la cathédrale de Reims",
+          "À Versailles",
+          "À Saint-Pierre de Rome"
+         ],
+         "answer": 0,
+         "explain": "Les rois de France étaient sacrés à Reims ; Napoléon choisit Notre-Dame.",
+         "source": {
+          "label": "Wikipédia : Sacre de Napoléon Ier",
+          "url": "https://fr.wikipedia.org/wiki/Sacre_de_Napoléon_Ier"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel peintre a réalisé Le Sacre de Napoléon ?",
+         "answers": [
+          "David",
+          "Jacques-Louis David"
+         ],
+         "explain": "Jacques-Louis David, peintre officiel de l'Empereur.",
+         "source": {
+          "label": "Wikipédia : Le Sacre de Napoléon",
+          "url": "https://fr.wikipedia.org/wiki/Le_Sacre_de_Napoléon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle bataille est surnommée « la bataille des Trois Empereurs » ?",
+         "choices": [
+          "Austerlitz",
+          "Waterloo",
+          "Iéna",
+          "Wagram"
+         ],
+         "answer": 0,
+         "explain": "Napoléon y affronte François Ier d'Autriche et Alexandre Ier de Russie.",
+         "source": {
+          "label": "Wikipédia : Bataille d'Austerlitz",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_d'Austerlitz"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle bataille navale de 1805 assure au Royaume-Uni la maîtrise des mers ?",
+         "choices": [
+          "Trafalgar",
+          "Aboukir",
+          "Lépante",
+          "Actium"
+         ],
+         "answer": 0,
+         "explain": "L'amiral Nelson y est tué mais remporte la victoire.",
+         "source": {
+          "label": "Wikipédia : Bataille de Trafalgar",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Trafalgar"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le but du Blocus continental (1806) ?",
+         "choices": [
+          "Ruiner le commerce britannique",
+          "Bloquer l'armée russe",
+          "Protéger les côtes françaises",
+          "Isoler l'Espagne"
+         ],
+         "answer": 0,
+         "explain": "Il interdit le commerce avec le Royaume-Uni dans l'Europe dominée par Napoléon.",
+         "source": {
+          "label": "Wikipédia : Blocus continental",
+          "url": "https://fr.wikipedia.org/wiki/Blocus_continental"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la seconde épouse de Napoléon ?",
+         "choices": [
+          "Marie-Louise d'Autriche",
+          "Joséphine de Beauharnais",
+          "Marie-Antoinette",
+          "Hortense de Beauharnais"
+         ],
+         "answer": 0,
+         "explain": "Il l'épouse en 1810.",
+         "source": {
+          "label": "Wikipédia : Marie-Louise d'Autriche",
+          "url": "https://fr.wikipedia.org/wiki/Marie-Louise_d'Autriche"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel titre reçoit le fils de Napoléon à sa naissance en 1811 ?",
+         "choices": [
+          "Roi de Rome",
+          "Dauphin de France",
+          "Prince de Galles",
+          "Duc d'Orléans"
+         ],
+         "answer": 0,
+         "explain": "Napoléon François Joseph Charles Bonaparte, dit « l'Aiglon ».",
+         "source": {
+          "label": "Wikipédia : Napoléon II",
+          "url": "https://fr.wikipedia.org/wiki/Napoléon_II"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets dans l'ordre.",
+         "items": [
+          "Sacre de Napoléon",
+          "Trafalgar",
+          "Austerlitz",
+          "Blocus continental",
+          "Mariage avec Marie-Louise"
+         ],
+         "explain": "Décembre 1804, octobre 1805, décembre 1805, 1806, 1810.",
+         "source": {
+          "label": "Wikipédia : Premier Empire",
+          "url": "https://fr.wikipedia.org/wiki/Premier_Empire"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg?width=960",
+         "caption": "Le Sacre de Napoléon, Jacques-Louis David, 1805-1807.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29.jpg?width=960",
+         "caption": "La Bataille d'Austerlitz, François Gérard, 1810.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29.jpg"
+        }
+       ]
+      },
+      {
+       "id": "nap-4",
+       "title": "De la Russie à Sainte-Hélène (1812-1821)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1812</b>, Napoléon envahit la <b>Russie</b> avec une armée gigantesque. Il entre dans <b>Moscou</b>, que les Russes incendient. La retraite, dans le froid de l'hiver, tourne au désastre ; le passage de la <b>Bérézina</b> en novembre reste synonyme de catastrophe.</p><p>En 1813, les pays européens coalisés le battent à <b>Leipzig</b>, la « bataille des Nations ». En avril 1814, Napoléon <b>abdique</b> à Fontainebleau et il est exilé sur l'<b>île d'Elbe</b>, en Méditerranée. Louis XVIII, frère de Louis XVI, monte sur le trône.</p><p>En mars 1815, Napoléon s'échappe et reprend le pouvoir : ce sont les <b>Cent-Jours</b>. Ils s'achèvent le <b>18 juin 1815</b> à <b>Waterloo</b> (en Belgique actuelle), face aux Britanniques de <b>Wellington</b> et aux Prussiens de <b>Blücher</b>.</p><p>Les Britanniques l'exilent sur l'île de <b>Sainte-Hélène</b>, au milieu de l'Atlantique Sud. Il y meurt le <b>5 mai 1821</b>. Ses cendres sont ramenées en France en 1840 et reposent aux <b>Invalides</b>.</p><p class=\"key\">Russie et Bérézina (1812), Leipzig (1813), île d'Elbe (1814), Waterloo (18 juin 1815), mort à Sainte-Hélène (1821).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Campagne de Russie",
+         "url": "https://fr.wikipedia.org/wiki/Campagne_de_Russie"
+        },
+        {
+         "label": "Wikipédia : Cent-Jours",
+         "url": "https://fr.wikipedia.org/wiki/Cent-Jours"
+        },
+        {
+         "label": "Wikipédia : Bataille de Waterloo",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_de_Waterloo"
+        },
+        {
+         "label": "Wikipédia : Napoléon Ier",
+         "url": "https://fr.wikipedia.org/wiki/Napoléon_Ier"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel pays Napoléon envahit-il en 1812 ?",
+         "choices": [
+          "La Russie",
+          "L'Angleterre",
+          "La Suède",
+          "L'Espagne"
+         ],
+         "answer": 0,
+         "explain": "La campagne de Russie tourne au désastre.",
+         "source": {
+          "label": "Wikipédia : Campagne de Russie",
+          "url": "https://fr.wikipedia.org/wiki/Campagne_de_Russie"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle rivière, franchie en novembre 1812, est devenue synonyme de désastre ?",
+         "answers": [
+          "Bérézina",
+          "Berezina"
+         ],
+         "explain": "On dit encore « c'est la Bérézina ».",
+         "source": {
+          "label": "Wikipédia : Bataille de la Bérézina",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Bérézina"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quelle île Napoléon est-il exilé en 1814 ?",
+         "choices": [
+          "L'île d'Elbe",
+          "Sainte-Hélène",
+          "La Corse",
+          "Malte"
+         ],
+         "answer": 0,
+         "explain": "En Méditerranée, entre la Corse et l'Italie.",
+         "source": {
+          "label": "Wikipédia : Île d'Elbe",
+          "url": "https://fr.wikipedia.org/wiki/Île_d'Elbe"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on le retour au pouvoir de Napoléon en 1815 ?",
+         "choices": [
+          "Les Cent-Jours",
+          "La Restauration",
+          "Les Trois Glorieuses",
+          "La Fronde"
+         ],
+         "answer": 0,
+         "explain": "De mars à juin 1815.",
+         "source": {
+          "label": "Wikipédia : Cent-Jours",
+          "url": "https://fr.wikipedia.org/wiki/Cent-Jours"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année a lieu la bataille de Waterloo ?",
+         "answer": 1815,
+         "tolerance": 0,
+         "explain": "Le 18 juin 1815.",
+         "source": {
+          "label": "Wikipédia : Bataille de Waterloo",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Waterloo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel pays actuel se trouve Waterloo ?",
+         "choices": [
+          "En Belgique",
+          "Aux Pays-Bas",
+          "En France",
+          "En Allemagne"
+         ],
+         "answer": 0,
+         "explain": "Au sud de Bruxelles.",
+         "source": {
+          "label": "Wikipédia : Bataille de Waterloo",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Waterloo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel général britannique bat Napoléon à Waterloo ?",
+         "choices": [
+          "Wellington",
+          "Nelson",
+          "Blücher",
+          "Churchill"
+         ],
+         "answer": 0,
+         "explain": "Avec l'appui décisif des Prussiens de Blücher.",
+         "source": {
+          "label": "Wikipédia : Bataille de Waterloo",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Waterloo"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Sur quelle île Napoléon meurt-il en 1821 ?",
+         "answers": [
+          "Sainte-Hélène",
+          "Sainte Helene"
+         ],
+         "explain": "Une île britannique de l'Atlantique Sud.",
+         "source": {
+          "label": "Wikipédia : Sainte-Hélène (île)",
+          "url": "https://fr.wikipedia.org/wiki/Sainte-Hélène_(île)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où reposent aujourd'hui les cendres de Napoléon ?",
+         "choices": [
+          "Aux Invalides, à Paris",
+          "Au Panthéon",
+          "À Ajaccio",
+          "À la basilique de Saint-Denis"
+         ],
+         "answer": 0,
+         "explain": "Ramenées en 1840 lors du « retour des cendres ».",
+         "source": {
+          "label": "Wikipédia : Retour des cendres",
+          "url": "https://fr.wikipedia.org/wiki/Retour_des_cendres"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Battle_of_Waterloo_%28by_William_Sadler_II%29.jpg?width=960",
+         "caption": "La Bataille de Waterloo, William Sadler II, vers 1815.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Waterloo_%28by_William_Sadler_II%29.jpg"
+        }
+       ]
+      }
+     ]
     }
    ]
+  },
+  {
+   "id": "geopolitique",
+   "title": "Géopolitique",
+   "themes": []
   },
   {
    "id": "sciences",
@@ -825,6 +1483,14 @@
           "url": "https://fr.wikipedia.org/wiki/Soleil"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?width=960",
+         "caption": "Le Soleil vu en ultraviolet par l'observatoire SDO de la NASA, 2010.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg"
+        }
        ]
       },
       {
@@ -980,6 +1646,20 @@
           "label": "Wikipédia : Vénus (planète)",
           "url": "https://fr.wikipedia.org/wiki/Vénus_(planète)"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Venus-real_color.jpg?width=960",
+         "caption": "Vénus et son épaisse couche de nuages, photographiée par la sonde Mariner 10 (NASA), 1974.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Venus-real_color.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/OSIRIS_Mars_in_true_color.png?width=960",
+         "caption": "Mars en couleurs réelles, photographiée par la sonde Rosetta, 2007.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:OSIRIS_Mars_in_true_color.png"
         }
        ]
       },
@@ -1141,6 +1821,20 @@
          },
          "hint": "De la plus proche du Soleil (en haut) à la plus éloignée (en bas)."
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubble_Images_Jupiter_in_Support_of_the_New_Horizons_Flyby_%282007-11-2071%29.jpg?width=960",
+         "caption": "Jupiter et sa Grande Tache rouge, vue par le télescope Hubble, 2007.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Hubble_Images_Jupiter_in_Support_of_the_New_Horizons_Flyby_%282007-11-2071%29.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Saturn_during_Equinox.jpg?width=960",
+         "caption": "Saturne et ses anneaux, photographiée par la sonde Cassini (NASA), 2008.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg"
+        }
        ]
       },
       {
@@ -1300,6 +1994,20 @@
           "url": "https://fr.wikipedia.org/wiki/Io_(lune)"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aldrin_Apollo_11.jpg?width=960",
+         "caption": "Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lspn_comet_halley.jpg?width=960",
+         "caption": "La comète de Halley lors de son passage de 1986.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg"
+        }
        ]
       }
      ]
@@ -1307,8 +2015,1338 @@
    ]
   },
   {
-   "id": "arts",
-   "title": "Arts",
+   "id": "geographie",
+   "title": "Géographie",
+   "themes": [
+    {
+     "id": "capitales-europe",
+     "title": "Pays et capitales d'Europe",
+     "emoji": "🗺️",
+     "bonus": 20,
+     "description": "Quatre tours d'Europe pour ne plus confondre Riga et Vilnius, ni Slovénie et Slovaquie.",
+     "lessons": [
+      {
+       "id": "geo-1",
+       "title": "Europe de l'Ouest",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>L'Europe de l'Ouest regroupe des pays fondateurs de la construction européenne. <b>Paris</b> (France), traversée par la <b>Seine</b>, <b>Berlin</b> (Allemagne), sur la Spree, et <b>Londres</b> (Royaume-Uni), sur la <b>Tamise</b>, en sont les plus grandes capitales.</p><p>Le Benelux réunit la <b>Belgique</b> (capitale <b>Bruxelles</b>, qui accueille aussi les principales institutions de l'Union européenne), les <b>Pays-Bas</b> (<b>Amsterdam</b> est la capitale, mais le gouvernement siège à La Haye) et le <b>Luxembourg</b> (capitale <b>Luxembourg</b>).</p><p>Au cœur des Alpes, la <b>Suisse</b> n'a pas officiellement de capitale, mais <b>Berne</b> est sa « ville fédérale » : ce n'est ni Genève ni Zurich. L'<b>Autriche</b> a pour capitale <b>Vienne</b>, sur le <b>Danube</b>. L'<b>Irlande</b> a pour capitale <b>Dublin</b>.</p><p>Côté drapeaux : celui de la Belgique a trois bandes verticales noire, jaune et rouge ; celui de l'Allemagne trois bandes horizontales noire, rouge et or ; celui de l'Irlande trois bandes verticales verte, blanche et orange.</p><p class=\"key\">Bruxelles, Amsterdam, Luxembourg, Berlin, Berne (pas Genève !), Vienne, Londres, Dublin.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Europe",
+         "url": "https://fr.wikipedia.org/wiki/Europe"
+        },
+        {
+         "label": "Wikipédia : Liste des capitales du monde",
+         "url": "https://fr.wikipedia.org/wiki/Liste_des_capitales_du_monde"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Belgique ?",
+         "answers": [
+          "Bruxelles"
+         ],
+         "explain": "Bruxelles est la capitale de la Belgique.",
+         "source": {
+          "label": "Wikipédia : Bruxelles",
+          "url": "https://fr.wikipedia.org/wiki/Bruxelles"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de l'Allemagne ?",
+         "answers": [
+          "Berlin"
+         ],
+         "explain": "Berlin est la capitale de l'Allemagne.",
+         "source": {
+          "label": "Wikipédia : Berlin",
+          "url": "https://fr.wikipedia.org/wiki/Berlin"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Suisse (sa « ville fédérale ») ?",
+         "answers": [
+          "Berne",
+          "Bern"
+         ],
+         "explain": "Ni Genève ni Zurich, les deux plus grandes villes.",
+         "source": {
+          "label": "Wikipédia : Berne",
+          "url": "https://fr.wikipedia.org/wiki/Berne"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de l'Autriche ?",
+         "answers": [
+          "Vienne",
+          "Wien"
+         ],
+         "explain": "Vienne est la capitale de l'Autriche.",
+         "source": {
+          "label": "Wikipédia : Vienne",
+          "url": "https://fr.wikipedia.org/wiki/Vienne"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de l'Irlande ?",
+         "answers": [
+          "Dublin"
+         ],
+         "explain": "Dublin est la capitale de l'Irlande.",
+         "source": {
+          "label": "Wikipédia : Dublin",
+          "url": "https://fr.wikipedia.org/wiki/Dublin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale des Pays-Bas ?",
+         "choices": [
+          "Amsterdam",
+          "La Haye",
+          "Rotterdam",
+          "Utrecht"
+         ],
+         "answer": 0,
+         "explain": "Amsterdam est la capitale ; le gouvernement et le Parlement siègent à La Haye.",
+         "source": {
+          "label": "Wikipédia : Amsterdam",
+          "url": "https://fr.wikipedia.org/wiki/Amsterdam"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel fleuve traverse Londres ?",
+         "choices": [
+          "La Tamise",
+          "La Seine",
+          "Le Rhin",
+          "La Meuse"
+         ],
+         "answer": 0,
+         "explain": "The Thames en anglais.",
+         "source": {
+          "label": "Wikipédia : Tamise",
+          "url": "https://fr.wikipedia.org/wiki/Tamise"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pays a un drapeau à trois bandes verticales noire, jaune et rouge ?",
+         "choices": [
+          "La Belgique",
+          "L'Allemagne",
+          "L'Espagne",
+          "La Roumanie"
+         ],
+         "answer": 0,
+         "explain": "L'Allemagne a les mêmes couleurs, mais en bandes horizontales (noir, rouge, or).",
+         "source": {
+          "label": "Wikipédia : Drapeau de la Belgique",
+          "url": "https://fr.wikipedia.org/wiki/Drapeau_de_la_Belgique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ville accueille les principales institutions de l'Union européenne ?",
+         "choices": [
+          "Bruxelles",
+          "Strasbourg",
+          "Luxembourg",
+          "Paris"
+         ],
+         "answer": 0,
+         "explain": "Strasbourg accueille les sessions plénières du Parlement européen, Luxembourg la Cour de justice.",
+         "source": {
+          "label": "Wikipédia : Bruxelles",
+          "url": "https://fr.wikipedia.org/wiki/Bruxelles"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Blank_political_map_Europe_in_2006_WF.svg?width=960",
+         "caption": "Carte politique de l'Europe.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Blank_political_map_Europe_in_2006_WF.svg"
+        }
+       ]
+      },
+      {
+       "id": "geo-2",
+       "title": "Europe du Nord",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Les pays nordiques ont presque tous des capitales au bord de la mer. La <b>Norvège</b> a pour capitale <b>Oslo</b>, la <b>Suède</b> <b>Stockholm</b>, la <b>Finlande</b> <b>Helsinki</b> et le <b>Danemark</b> <b>Copenhague</b>.</p><p>L'<b>Islande</b>, au milieu de l'Atlantique Nord, a pour capitale <b>Reykjavik</b> : c'est la capitale d'État la plus au nord du monde.</p><p>Au bord de la mer Baltique, les trois <b>pays baltes</b>, indépendants depuis 1991, sont souvent confondus. Du nord au sud : l'<b>Estonie</b> (<b>Tallinn</b>), la <b>Lettonie</b> (<b>Riga</b>) et la <b>Lituanie</b> (<b>Vilnius</b>).</p><p>Les drapeaux nordiques portent tous une <b>croix scandinave</b>, décalée vers la gauche. Le plus ancien est celui du Danemark : une croix blanche sur fond rouge.</p><p class=\"key\">Oslo, Stockholm, Helsinki, Copenhague, Reykjavik ; pays baltes du nord au sud : Tallinn, Riga, Vilnius.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Europe",
+         "url": "https://fr.wikipedia.org/wiki/Europe"
+        },
+        {
+         "label": "Wikipédia : Pays baltes",
+         "url": "https://fr.wikipedia.org/wiki/Pays_baltes"
+        },
+        {
+         "label": "Wikipédia : Croix scandinave",
+         "url": "https://fr.wikipedia.org/wiki/Croix_scandinave"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Norvège ?",
+         "answers": [
+          "Oslo"
+         ],
+         "explain": "Oslo est la capitale de la Norvège.",
+         "source": {
+          "label": "Wikipédia : Oslo",
+          "url": "https://fr.wikipedia.org/wiki/Oslo"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Suède ?",
+         "answers": [
+          "Stockholm"
+         ],
+         "explain": "Stockholm est la capitale de la Suède.",
+         "source": {
+          "label": "Wikipédia : Stockholm",
+          "url": "https://fr.wikipedia.org/wiki/Stockholm"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Finlande ?",
+         "answers": [
+          "Helsinki"
+         ],
+         "explain": "Helsinki est la capitale de la Finlande.",
+         "source": {
+          "label": "Wikipédia : Helsinki",
+          "url": "https://fr.wikipedia.org/wiki/Helsinki"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de le Danemark ?",
+         "answers": [
+          "Copenhague",
+          "Copenhagen",
+          "København"
+         ],
+         "explain": "Copenhague est la capitale de le Danemark.",
+         "source": {
+          "label": "Wikipédia : Copenhague",
+          "url": "https://fr.wikipedia.org/wiki/Copenhague"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de l'Islande ?",
+         "answers": [
+          "Reykjavik",
+          "Reykjavík"
+         ],
+         "explain": "Reykjavik est la capitale de l'Islande.",
+         "source": {
+          "label": "Wikipédia : Reykjavik",
+          "url": "https://fr.wikipedia.org/wiki/Reykjavik"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Lettonie ?",
+         "answers": [
+          "Riga"
+         ],
+         "explain": "Riga est la capitale de la Lettonie.",
+         "source": {
+          "label": "Wikipédia : Riga",
+          "url": "https://fr.wikipedia.org/wiki/Riga"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de l'Estonie ?",
+         "choices": [
+          "Tallinn",
+          "Riga",
+          "Vilnius",
+          "Helsinki"
+         ],
+         "answer": 0,
+         "explain": "Riga est en Lettonie, Vilnius en Lituanie.",
+         "source": {
+          "label": "Wikipédia : Tallinn",
+          "url": "https://fr.wikipedia.org/wiki/Tallinn"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de la Lituanie ?",
+         "choices": [
+          "Vilnius",
+          "Kaunas",
+          "Riga",
+          "Tallinn"
+         ],
+         "answer": 0,
+         "explain": "Kaunas a été capitale provisoire entre les deux guerres mondiales.",
+         "source": {
+          "label": "Wikipédia : Vilnius",
+          "url": "https://fr.wikipedia.org/wiki/Vilnius"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Range ces pays baltes du nord au sud.",
+         "items": [
+          "Estonie",
+          "Lettonie",
+          "Lituanie"
+         ],
+         "explain": "Estonie, Lettonie, Lituanie.",
+         "source": {
+          "label": "Wikipédia : Pays baltes",
+          "url": "https://fr.wikipedia.org/wiki/Pays_baltes"
+         },
+         "hint": "Du plus au nord (en haut) au plus au sud (en bas)."
+        },
+        {
+         "type": "qcm",
+         "q": "Quel drapeau est une croix blanche sur fond rouge, décalée vers la gauche ?",
+         "choices": [
+          "Celui du Danemark",
+          "Celui de la Suisse",
+          "Celui de la Norvège",
+          "Celui de la Finlande"
+         ],
+         "answer": 0,
+         "explain": "Le drapeau suisse a une croix centrée et il est carré.",
+         "source": {
+          "label": "Wikipédia : Drapeau du Danemark",
+          "url": "https://fr.wikipedia.org/wiki/Drapeau_du_Danemark"
+         }
+        }
+       ]
+      },
+      {
+       "id": "geo-3",
+       "title": "Europe centrale et de l'Est",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Au centre du continent, la <b>Pologne</b> a pour capitale <b>Varsovie</b>, sur la Vistule. La <b>Tchéquie</b> a <b>Prague</b>, sur la Vltava, et la <b>Slovaquie</b> <b>Bratislava</b>. Ces deux pays formaient la Tchécoslovaquie jusqu'en 1993.</p><p>Le <b>Danube</b>, deuxième plus long fleuve d'Europe, traverse <b>quatre capitales</b> : <b>Vienne</b>, <b>Bratislava</b>, <b>Budapest</b> (Hongrie) et <b>Belgrade</b> (Serbie).</p><p>Plus à l'est, la <b>Roumanie</b> a pour capitale <b>Bucarest</b> et la <b>Bulgarie</b> <b>Sofia</b>. L'<b>Ukraine</b> a pour capitale <b>Kyiv</b> (Kiev), sur le Dniepr, la <b>Moldavie</b> <b>Chișinău</b> et la <b>Biélorussie</b> <b>Minsk</b>.</p><p>La <b>Russie</b>, dont la capitale est <b>Moscou</b>, s'étend sur l'Europe et l'Asie. C'est le plus grand pays du monde.</p><p class=\"key\">Varsovie, Prague, Bratislava, Budapest, Bucarest, Sofia, Kyiv, Minsk, Moscou. Le Danube : Vienne, Bratislava, Budapest, Belgrade.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Europe",
+         "url": "https://fr.wikipedia.org/wiki/Europe"
+        },
+        {
+         "label": "Wikipédia : Danube",
+         "url": "https://fr.wikipedia.org/wiki/Danube"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Pologne ?",
+         "answers": [
+          "Varsovie",
+          "Warszawa"
+         ],
+         "explain": "Varsovie est la capitale de la Pologne.",
+         "source": {
+          "label": "Wikipédia : Varsovie",
+          "url": "https://fr.wikipedia.org/wiki/Varsovie"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Tchéquie ?",
+         "answers": [
+          "Prague",
+          "Praha"
+         ],
+         "explain": "Prague est la capitale de la Tchéquie.",
+         "source": {
+          "label": "Wikipédia : Prague",
+          "url": "https://fr.wikipedia.org/wiki/Prague"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Hongrie ?",
+         "answers": [
+          "Budapest"
+         ],
+         "explain": "Budapest est la capitale de la Hongrie.",
+         "source": {
+          "label": "Wikipédia : Budapest",
+          "url": "https://fr.wikipedia.org/wiki/Budapest"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Roumanie ?",
+         "answers": [
+          "Bucarest",
+          "Bucuresti"
+         ],
+         "explain": "Bucarest est la capitale de la Roumanie.",
+         "source": {
+          "label": "Wikipédia : Bucarest",
+          "url": "https://fr.wikipedia.org/wiki/Bucarest"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de l'Ukraine ?",
+         "answers": [
+          "Kyiv",
+          "Kiev",
+          "Kiyv",
+          "Kyïv"
+         ],
+         "explain": "Kyiv est la capitale de l'Ukraine.",
+         "source": {
+          "label": "Wikipédia : Kyiv",
+          "url": "https://fr.wikipedia.org/wiki/Kyiv"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de la Bulgarie ?",
+         "choices": [
+          "Sofia",
+          "Bucarest",
+          "Belgrade",
+          "Skopje"
+         ],
+         "answer": 0,
+         "explain": "Bucarest est en Roumanie, Belgrade en Serbie.",
+         "source": {
+          "label": "Wikipédia : Sofia",
+          "url": "https://fr.wikipedia.org/wiki/Sofia"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de la Slovaquie ?",
+         "choices": [
+          "Bratislava",
+          "Ljubljana",
+          "Prague",
+          "Zagreb"
+         ],
+         "answer": 0,
+         "explain": "Ljubljana est en Slovénie, Zagreb en Croatie.",
+         "source": {
+          "label": "Wikipédia : Bratislava",
+          "url": "https://fr.wikipedia.org/wiki/Bratislava"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de capitales le Danube traverse-t-il ?",
+         "answer": 4,
+         "tolerance": 0,
+         "explain": "Vienne, Bratislava, Budapest et Belgrade.",
+         "source": {
+          "label": "Wikipédia : Danube",
+          "url": "https://fr.wikipedia.org/wiki/Danube"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pays a été séparé en deux en 1993 ?",
+         "choices": [
+          "La Tchécoslovaquie",
+          "La Yougoslavie",
+          "L'Allemagne",
+          "La Pologne"
+         ],
+         "answer": 0,
+         "explain": "Il donne naissance à la Tchéquie et à la Slovaquie.",
+         "source": {
+          "label": "Wikipédia : Tchécoslovaquie",
+          "url": "https://fr.wikipedia.org/wiki/Tchécoslovaquie"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Biélorussie ?",
+         "answers": [
+          "Minsk"
+         ],
+         "explain": "Minsk est la capitale de la Biélorussie.",
+         "source": {
+          "label": "Wikipédia : Minsk",
+          "url": "https://fr.wikipedia.org/wiki/Minsk"
+         }
+        }
+       ]
+      },
+      {
+       "id": "geo-4",
+       "title": "Europe du Sud",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans la péninsule Ibérique, l'<b>Espagne</b> a pour capitale <b>Madrid</b>, en plein centre du pays, et le <b>Portugal</b> <b>Lisbonne</b>, à l'embouchure du <b>Tage</b>.</p><p>L'<b>Italie</b> a pour capitale <b>Rome</b>, traversée par le <b>Tibre</b>. Rome entoure le <b>Vatican</b>, le plus petit État du monde. La <b>Grèce</b> a pour capitale <b>Athènes</b> et <b>Malte</b> <b>La Valette</b>.</p><p>Dans les Balkans, l'ex-Yougoslavie a donné naissance à plusieurs pays : <b>Slovénie</b> (<b>Ljubljana</b>), <b>Croatie</b> (<b>Zagreb</b>), <b>Bosnie-Herzégovine</b> (<b>Sarajevo</b>), <b>Serbie</b> (<b>Belgrade</b>), <b>Monténégro</b> (<b>Podgorica</b>) et <b>Macédoine du Nord</b> (<b>Skopje</b>). L'<b>Albanie</b> a pour capitale <b>Tirana</b>.</p><p>On trouve aussi des micro-États : <b>Andorre</b>, <b>Monaco</b> et <b>Saint-Marin</b>.</p><p class=\"key\">Madrid, Lisbonne, Rome, Athènes, La Valette ; dans les Balkans : Ljubljana, Zagreb, Sarajevo, Belgrade, Podgorica, Skopje, Tirana.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Europe",
+         "url": "https://fr.wikipedia.org/wiki/Europe"
+        },
+        {
+         "label": "Wikipédia : Balkans",
+         "url": "https://fr.wikipedia.org/wiki/Balkans"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de l'Espagne ?",
+         "answers": [
+          "Madrid"
+         ],
+         "explain": "Madrid est la capitale de l'Espagne.",
+         "source": {
+          "label": "Wikipédia : Madrid",
+          "url": "https://fr.wikipedia.org/wiki/Madrid"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de le Portugal ?",
+         "answers": [
+          "Lisbonne",
+          "Lisboa"
+         ],
+         "explain": "Lisbonne est la capitale de le Portugal.",
+         "source": {
+          "label": "Wikipédia : Lisbonne",
+          "url": "https://fr.wikipedia.org/wiki/Lisbonne"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Grèce ?",
+         "answers": [
+          "Athènes",
+          "Athenes"
+         ],
+         "explain": "Athènes est la capitale de la Grèce.",
+         "source": {
+          "label": "Wikipédia : Athènes",
+          "url": "https://fr.wikipedia.org/wiki/Athènes"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Croatie ?",
+         "answers": [
+          "Zagreb"
+         ],
+         "explain": "Zagreb est la capitale de la Croatie.",
+         "source": {
+          "label": "Wikipédia : Zagreb",
+          "url": "https://fr.wikipedia.org/wiki/Zagreb"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Serbie ?",
+         "answers": [
+          "Belgrade",
+          "Beograd"
+         ],
+         "explain": "Belgrade est la capitale de la Serbie.",
+         "source": {
+          "label": "Wikipédia : Belgrade",
+          "url": "https://fr.wikipedia.org/wiki/Belgrade"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel fleuve traverse Rome ?",
+         "choices": [
+          "Le Tibre",
+          "Le Pô",
+          "L'Arno",
+          "Le Tage"
+         ],
+         "answer": 0,
+         "explain": "L'Arno traverse Florence, le Pô la plaine du Nord.",
+         "source": {
+          "label": "Wikipédia : Tibre",
+          "url": "https://fr.wikipedia.org/wiki/Tibre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le plus petit État du monde ?",
+         "choices": [
+          "Le Vatican",
+          "Monaco",
+          "Saint-Marin",
+          "Malte"
+         ],
+         "answer": 0,
+         "explain": "Moins d'un demi-kilomètre carré, enclavé dans Rome.",
+         "source": {
+          "label": "Wikipédia : Vatican",
+          "url": "https://fr.wikipedia.org/wiki/Vatican"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de la Slovénie ?",
+         "choices": [
+          "Ljubljana",
+          "Bratislava",
+          "Zagreb",
+          "Sarajevo"
+         ],
+         "answer": 0,
+         "explain": "Bratislava est en Slovaquie : ne pas confondre Slovénie et Slovaquie !",
+         "source": {
+          "label": "Wikipédia : Ljubljana",
+          "url": "https://fr.wikipedia.org/wiki/Ljubljana"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de l'Albanie ?",
+         "choices": [
+          "Tirana",
+          "Skopje",
+          "Podgorica",
+          "Pristina"
+         ],
+         "answer": 0,
+         "explain": "Skopje est en Macédoine du Nord, Podgorica au Monténégro.",
+         "source": {
+          "label": "Wikipédia : Tirana",
+          "url": "https://fr.wikipedia.org/wiki/Tirana"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de Malte ?",
+         "choices": [
+          "La Valette",
+          "Mdina",
+          "Nicosie",
+          "Palerme"
+         ],
+         "answer": 0,
+         "explain": "Nicosie est la capitale de Chypre.",
+         "source": {
+          "label": "Wikipédia : La Valette",
+          "url": "https://fr.wikipedia.org/wiki/La_Valette"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "title": "Littérature",
+   "themes": [
+    {
+     "id": "mythologie",
+     "title": "La mythologie grecque",
+     "emoji": "🏛️",
+     "bonus": 20,
+     "description": "Dieux, héros et épopées d'Homère : les histoires qui irriguent encore notre langue.",
+     "lessons": [
+      {
+       "id": "myth-1",
+       "title": "Les dieux de l'Olympe",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Avant les dieux régnaient les <b>Titans</b>. Leur chef, <b>Cronos</b>, dévorait ses enfants par peur d'être renversé. Sauvé par sa mère, <b>Zeus</b> finit par vaincre son père et s'installe avec ses frères et sœurs sur le mont <b>Olympe</b>.</p><b>Zeus</b>, roi des dieux, manie la <b>foudre</b>. Son épouse <b>Héra</b> protège le mariage. Ses frères se partagent le monde : <b>Poséidon</b> règne sur la mer avec son <b>trident</b>, <b>Hadès</b> sur les Enfers.<p>Autour d'eux : <b>Athéna</b>, déesse de la sagesse, née tout armée de la tête de Zeus et protectrice d'Athènes ; les jumeaux <b>Apollon</b> (arts, lumière) et <b>Artémis</b> (chasse) ; <b>Aphrodite</b>, déesse de l'amour, née de l'écume de la mer ; <b>Arès</b>, dieu de la guerre ; <b>Héphaïstos</b>, le forgeron ; <b>Hermès</b>, le messager ; <b>Dionysos</b>, dieu du vin.</p><p>Les Romains ont repris ces dieux sous d'autres noms : Zeus devient <b>Jupiter</b>, Aphrodite <b>Vénus</b>, Arès <b>Mars</b>, Hermès <b>Mercure</b>, Poséidon <b>Neptune</b>. Ce sont aussi les noms de nos planètes.</p><p class=\"key\">Zeus (foudre), Poséidon (trident, mer), Hadès (Enfers), Athéna (sagesse), Aphrodite (amour). Noms romains : Jupiter, Neptune, Vénus, Mars, Mercure.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Mythologie grecque",
+         "url": "https://fr.wikipedia.org/wiki/Mythologie_grecque"
+        },
+        {
+         "label": "Wikipédia : Dieux olympiens",
+         "url": "https://fr.wikipedia.org/wiki/Dieux_olympiens"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Qui est le roi des dieux de l'Olympe ?",
+         "answers": [
+          "Zeus"
+         ],
+         "explain": "Il règne depuis le mont Olympe et manie la foudre.",
+         "source": {
+          "label": "Wikipédia : Zeus",
+          "url": "https://fr.wikipedia.org/wiki/Zeus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est l'attribut de Poséidon ?",
+         "choices": [
+          "Le trident",
+          "La foudre",
+          "L'arc",
+          "Le caducée"
+         ],
+         "answer": 0,
+         "explain": "Dieu de la mer, il provoque aussi les tremblements de terre.",
+         "source": {
+          "label": "Wikipédia : Poséidon",
+          "url": "https://fr.wikipedia.org/wiki/Poséidon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel dieu règne sur les Enfers ?",
+         "choices": [
+          "Hadès",
+          "Arès",
+          "Hermès",
+          "Apollon"
+         ],
+         "answer": 0,
+         "explain": "Frère de Zeus et de Poséidon.",
+         "source": {
+          "label": "Wikipédia : Hadès",
+          "url": "https://fr.wikipedia.org/wiki/Hadès"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quelle façon naît Athéna ?",
+         "choices": [
+          "Tout armée, de la tête de Zeus",
+          "De l'écume de la mer",
+          "D'un œuf",
+          "D'un arbre sacré"
+         ],
+         "answer": 0,
+         "explain": "Elle est la déesse de la sagesse et de la stratégie.",
+         "source": {
+          "label": "Wikipédia : Athéna",
+          "url": "https://fr.wikipedia.org/wiki/Athéna"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel Titan dévorait ses enfants ?",
+         "choices": [
+          "Cronos",
+          "Atlas",
+          "Prométhée",
+          "Hypérion"
+         ],
+         "answer": 0,
+         "explain": "Zeus, caché par sa mère Rhéa, lui échappe.",
+         "source": {
+          "label": "Wikipédia : Cronos",
+          "url": "https://fr.wikipedia.org/wiki/Cronos"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le nom romain d'Aphrodite ?",
+         "choices": [
+          "Vénus",
+          "Junon",
+          "Minerve",
+          "Diane"
+         ],
+         "answer": 0,
+         "explain": "Junon correspond à Héra, Minerve à Athéna, Diane à Artémis.",
+         "source": {
+          "label": "Wikipédia : Aphrodite",
+          "url": "https://fr.wikipedia.org/wiki/Aphrodite"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le nom romain de Zeus ?",
+         "answers": [
+          "Jupiter"
+         ],
+         "explain": "D'où le nom de la plus grande planète.",
+         "source": {
+          "label": "Wikipédia : Zeus",
+          "url": "https://fr.wikipedia.org/wiki/Zeus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est le messager des dieux ?",
+         "choices": [
+          "Hermès",
+          "Héphaïstos",
+          "Dionysos",
+          "Apollon"
+         ],
+         "answer": 0,
+         "explain": "Il porte des sandales ailées ; les Romains l'appellent Mercure.",
+         "source": {
+          "label": "Wikipédia : Hermès",
+          "url": "https://fr.wikipedia.org/wiki/Hermès"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle déesse est la jumelle d'Apollon ?",
+         "choices": [
+          "Artémis",
+          "Athéna",
+          "Héra",
+          "Déméter"
+         ],
+         "answer": 0,
+         "explain": "Déesse de la chasse, appelée Diane par les Romains.",
+         "source": {
+          "label": "Wikipédia : Artémis",
+          "url": "https://fr.wikipedia.org/wiki/Artémis"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/La_nascita_di_Venere_%28Botticelli%29.jpg?width=960",
+         "caption": "La Naissance de Vénus, Sandro Botticelli, vers 1485. Aphrodite (Vénus) naît de l'écume.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:La_nascita_di_Venere_%28Botticelli%29.jpg"
+        }
+       ]
+      },
+      {
+       "id": "myth-2",
+       "title": "Les héros grecs",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Héraclès</b> (Hercule chez les Romains), fils de Zeus, est le plus fort des héros. Pour expier un crime, il accomplit les <b>douze travaux</b> : il étouffe le <b>lion de Némée</b>, tue l'<b>hydre de Lerne</b> dont les têtes repoussent, nettoie les écuries d'Augias…<b>Persée</b> tranche la tête de <b>Méduse</b>, une Gorgone dont le regard change en pierre. Pour ne pas la regarder en face, il se sert d'un bouclier poli comme un miroir.<b>Thésée</b>, prince d'Athènes, se rend en Crète et tue le <b>Minotaure</b>, mi-homme mi-taureau, enfermé dans le <b>labyrinthe</b> construit par Dédale. Il retrouve la sortie grâce au <b>fil</b> que lui a donné <b>Ariane</b>, la fille du roi Minos.<b>Jason</b>, à bord du navire <i>Argo</i> avec les Argonautes, part conquérir la <b>Toison d'or</b>. <b>Œdipe</b>, lui, résout l'énigme du <b>Sphinx</b> : quel être marche à quatre pattes le matin, à deux le midi et à trois le soir ? L'homme.<p class=\"key\">Héraclès : douze travaux. Persée : Méduse. Thésée : Minotaure et fil d'Ariane. Jason : Toison d'or. Œdipe : énigme du Sphinx.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Héraclès",
+         "url": "https://fr.wikipedia.org/wiki/Héraclès"
+        },
+        {
+         "label": "Wikipédia : Persée",
+         "url": "https://fr.wikipedia.org/wiki/Persée"
+        },
+        {
+         "label": "Wikipédia : Thésée",
+         "url": "https://fr.wikipedia.org/wiki/Thésée"
+        },
+        {
+         "label": "Wikipédia : Jason (mythologie)",
+         "url": "https://fr.wikipedia.org/wiki/Jason_(mythologie)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "Combien de travaux Héraclès doit-il accomplir ?",
+         "answer": 12,
+         "tolerance": 0,
+         "explain": "Les douze travaux d'Héraclès.",
+         "source": {
+          "label": "Wikipédia : Travaux d'Héraclès",
+          "url": "https://fr.wikipedia.org/wiki/Travaux_d'Héraclès"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel monstre aux têtes qui repoussent Héraclès affronte-t-il ?",
+         "choices": [
+          "L'hydre de Lerne",
+          "Le Minotaure",
+          "La Chimère",
+          "Cerbère"
+         ],
+         "answer": 0,
+         "explain": "Son neveu Iolaos brûle les cous coupés pour empêcher la repousse.",
+         "source": {
+          "label": "Wikipédia : Hydre de Lerne",
+          "url": "https://fr.wikipedia.org/wiki/Hydre_de_Lerne"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle Gorgone Persée tue-t-il ?",
+         "answers": [
+          "Méduse",
+          "Meduse"
+         ],
+         "explain": "Son regard changeait en pierre ceux qui la voyaient.",
+         "source": {
+          "label": "Wikipédia : Persée",
+          "url": "https://fr.wikipedia.org/wiki/Persée"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel héros tue le Minotaure ?",
+         "choices": [
+          "Thésée",
+          "Persée",
+          "Achille",
+          "Jason"
+         ],
+         "answer": 0,
+         "explain": "Dans le labyrinthe de Crète.",
+         "source": {
+          "label": "Wikipédia : Thésée",
+          "url": "https://fr.wikipedia.org/wiki/Thésée"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui donne à Thésée le fil pour sortir du labyrinthe ?",
+         "answers": [
+          "Ariane"
+         ],
+         "explain": "D'où l'expression « fil d'Ariane ».",
+         "source": {
+          "label": "Wikipédia : Ariane (mythologie)",
+          "url": "https://fr.wikipedia.org/wiki/Ariane_(mythologie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a construit le labyrinthe du Minotaure ?",
+         "choices": [
+          "Dédale",
+          "Icare",
+          "Minos",
+          "Héphaïstos"
+         ],
+         "answer": 0,
+         "explain": "Dédale, l'architecte, père d'Icare.",
+         "source": {
+          "label": "Wikipédia : Dédale",
+          "url": "https://fr.wikipedia.org/wiki/Dédale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que recherchent Jason et les Argonautes ?",
+         "choices": [
+          "La Toison d'or",
+          "La pomme d'or",
+          "Le Graal",
+          "L'anneau de Gygès"
+         ],
+         "answer": 0,
+         "explain": "La toison d'un bélier ailé, gardée en Colchide.",
+         "source": {
+          "label": "Wikipédia : Toison d'or",
+          "url": "https://fr.wikipedia.org/wiki/Toison_d'or"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la réponse à l'énigme du Sphinx ?",
+         "answers": [
+          "L'homme",
+          "homme",
+          "l'être humain"
+         ],
+         "explain": "Bébé à quatre pattes, adulte debout, vieillard avec une canne.",
+         "source": {
+          "label": "Wikipédia : Œdipe",
+          "url": "https://fr.wikipedia.org/wiki/Œdipe"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le nom romain d'Héraclès ?",
+         "choices": [
+          "Hercule",
+          "Hermès",
+          "Hector",
+          "Horace"
+         ],
+         "answer": 0,
+         "explain": "D'où l'adjectif « herculéen ».",
+         "source": {
+          "label": "Wikipédia : Héraclès",
+          "url": "https://fr.wikipedia.org/wiki/Héraclès"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/H%C3%A9rcules_lucha_con_la_hidra_de_Lerna%2C_por_Zurbar%C3%A1n.jpg?width=960",
+         "caption": "Hercule combattant l'hydre de Lerne, Francisco de Zurbarán, 1634.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:H%C3%A9rcules_lucha_con_la_hidra_de_Lerna%2C_por_Zurbar%C3%A1n.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Oedipus_and_the_Sphinx_MET_DT2132.jpg?width=960",
+         "caption": "Œdipe et le Sphinx, Gustave Moreau, 1864 (Metropolitan Museum of Art).",
+         "credit": "CC0, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Oedipus_and_the_Sphinx_MET_DT2132.jpg"
+        }
+       ]
+      },
+      {
+       "id": "myth-3",
+       "title": "L'Iliade et l'Odyssée",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Deux épopées fondatrices de la littérature européenne sont attribuées à <b>Homère</b>, poète grec du VIIIᵉ siècle av. J.-C. dont on ne sait presque rien.</p><p>Tout commence par une <b>pomme d'or</b> « pour la plus belle ». Le Troyen <b>Pâris</b> l'offre à Aphrodite, qui lui donne en échange l'amour d'<b>Hélène</b>, épouse du roi de Sparte <b>Ménélas</b>. Pâris l'enlève : c'est la <b>guerre de Troie</b>, qui dure dix ans.</p><p>L'<b>Iliade</b> raconte quelques semaines de cette guerre, autour de la colère d'<b>Achille</b>. Il finit par tuer <b>Hector</b>, le champion troyen. La ville tombe plus tard grâce à la ruse d'<b>Ulysse</b> : le <b>cheval de Troie</b>, rempli de soldats grecs.</p><p>L'<b>Odyssée</b> raconte le retour d'Ulysse vers son île d'<b>Ithaque</b>, qui lui prend encore dix ans. Il aveugle le cyclope <b>Polyphème</b> en se faisant appeler « Personne », résiste au chant des <b>sirènes</b> attaché au mât de son navire et échappe à la magicienne <b>Circé</b>. Pendant ce temps, sa femme <b>Pénélope</b> fait patienter ses prétendants en défaisant chaque nuit la toile qu'elle tisse le jour.</p><p class=\"key\">Homère. Iliade : guerre de Troie, Achille contre Hector. Odyssée : retour d'Ulysse à Ithaque, Polyphème, sirènes, Pénélope.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Iliade",
+         "url": "https://fr.wikipedia.org/wiki/Iliade"
+        },
+        {
+         "label": "Wikipédia : Odyssée",
+         "url": "https://fr.wikipedia.org/wiki/Odyssée"
+        },
+        {
+         "label": "Wikipédia : Guerre de Troie",
+         "url": "https://fr.wikipedia.org/wiki/Guerre_de_Troie"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "À quel poète attribue-t-on l'Iliade et l'Odyssée ?",
+         "answers": [
+          "Homère",
+          "Homere"
+         ],
+         "explain": "Son existence même est discutée.",
+         "source": {
+          "label": "Wikipédia : Homère",
+          "url": "https://fr.wikipedia.org/wiki/Homère"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel héros grec est au centre de l'Iliade ?",
+         "choices": [
+          "Achille",
+          "Ulysse",
+          "Thésée",
+          "Persée"
+         ],
+         "answer": 0,
+         "explain": "L'Iliade s'ouvre sur « la colère d'Achille ».",
+         "source": {
+          "label": "Wikipédia : Iliade",
+          "url": "https://fr.wikipedia.org/wiki/Iliade"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui enlève Hélène, déclenchant la guerre de Troie ?",
+         "choices": [
+          "Pâris",
+          "Hector",
+          "Achille",
+          "Agamemnon"
+         ],
+         "answer": 0,
+         "explain": "Pâris, prince troyen.",
+         "source": {
+          "label": "Wikipédia : Guerre de Troie",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_de_Troie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui Achille tue-t-il pour venger son ami Patrocle ?",
+         "choices": [
+          "Hector",
+          "Pâris",
+          "Priam",
+          "Énée"
+         ],
+         "answer": 0,
+         "explain": "Hector, fils du roi Priam.",
+         "source": {
+          "label": "Wikipédia : Hector",
+          "url": "https://fr.wikipedia.org/wiki/Hector"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ruse permet aux Grecs de prendre Troie ?",
+         "choices": [
+          "Le cheval de Troie",
+          "Un tunnel sous les remparts",
+          "Un traître troyen",
+          "Un siège de vingt ans"
+         ],
+         "answer": 0,
+         "explain": "Une idée d'Ulysse.",
+         "source": {
+          "label": "Wikipédia : Cheval de Troie",
+          "url": "https://fr.wikipedia.org/wiki/Cheval_de_Troie"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Sur quelle île Ulysse veut-il rentrer ?",
+         "answers": [
+          "Ithaque",
+          "Ithaca"
+         ],
+         "explain": "Il en est le roi.",
+         "source": {
+          "label": "Wikipédia : Ulysse",
+          "url": "https://fr.wikipedia.org/wiki/Ulysse"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel nom Ulysse donne-t-il au cyclope Polyphème ?",
+         "choices": [
+          "Personne",
+          "Odysseus",
+          "Nemo le Grec",
+          "Aucun"
+         ],
+         "answer": 0,
+         "explain": "Quand Polyphème appelle à l'aide, il crie que « Personne » l'attaque.",
+         "source": {
+          "label": "Wikipédia : Polyphème",
+          "url": "https://fr.wikipedia.org/wiki/Polyphème"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui est l'épouse fidèle d'Ulysse ?",
+         "answers": [
+          "Pénélope",
+          "Penelope"
+         ],
+         "explain": "Elle défait la nuit la toile tissée le jour.",
+         "source": {
+          "label": "Wikipédia : Pénélope",
+          "url": "https://fr.wikipedia.org/wiki/Pénélope"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien d'années dure le retour d'Ulysse ?",
+         "answer": 10,
+         "tolerance": 0,
+         "explain": "Dix ans, après dix ans de guerre.",
+         "source": {
+          "label": "Wikipédia : Odyssée",
+          "url": "https://fr.wikipedia.org/wiki/Odyssée"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg?width=960",
+         "caption": "La Procession du cheval de Troie dans Troie, Giovanni Domenico Tiepolo, vers 1760.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John_William_Waterhouse_-_Ulysses_and_the_Sirens_%281891%29.jpg?width=960",
+         "caption": "Ulysse et les Sirènes, John William Waterhouse, 1891.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Ulysses_and_the_Sirens_%281891%29.jpg"
+        }
+       ]
+      },
+      {
+       "id": "myth-4",
+       "title": "Les expressions héritées des mythes",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Beaucoup d'expressions françaises viennent de la mythologie grecque.</p><p>Le <b>talon d'Achille</b> désigne un point faible. Sa mère l'avait plongé dans le Styx pour le rendre invulnérable, en le tenant par le talon. Ouvrir la <b>boîte de Pandore</b>, c'est déclencher des malheurs en chaîne : Pandore avait ouvert le récipient qui contenait tous les maux du monde.</p><p>Un <b>travail de Sisyphe</b> est une tâche sans fin : Sisyphe pousse éternellement un rocher qui retombe. Le <b>supplice de Tantale</b> consiste à voir ce qu'on désire sans pouvoir l'atteindre. Le <b>tonneau des Danaïdes</b> est un tonneau percé qu'on ne remplit jamais.</p><p>Certains mots viennent de personnages. Un <b>mentor</b> est un guide, du nom de l'ami d'Ulysse. La <b>panique</b> vient du dieu <b>Pan</b>, qui semait la peur. Un <b>dédale</b> est un labyrinthe, une <b>odyssée</b> un long voyage, et le <b>narcissisme</b> vient de <b>Narcisse</b>, amoureux de son reflet.</p><p class=\"key\">Talon d'Achille, boîte de Pandore, travail de Sisyphe, supplice de Tantale, tonneau des Danaïdes, mentor, panique, dédale, odyssée.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Mythologie grecque",
+         "url": "https://fr.wikipedia.org/wiki/Mythologie_grecque"
+        },
+        {
+         "label": "Wikipédia : Liste d'expressions issues de la mythologie grecque",
+         "url": "https://fr.wikipedia.org/wiki/Liste_d'expressions_issues_de_la_mythologie_grecque"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Que désigne « le talon d'Achille » ?",
+         "choices": [
+          "Un point faible",
+          "Une grande rapidité",
+          "Une ruse",
+          "Un courage sans limite"
+         ],
+         "answer": 0,
+         "explain": "Achille n'était vulnérable qu'au talon.",
+         "source": {
+          "label": "Wikipédia : Talon d'Achille",
+          "url": "https://fr.wikipedia.org/wiki/Talon_d'Achille"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui pousse éternellement un rocher qui retombe ?",
+         "answers": [
+          "Sisyphe"
+         ],
+         "explain": "D'où le « travail de Sisyphe ».",
+         "source": {
+          "label": "Wikipédia : Sisyphe",
+          "url": "https://fr.wikipedia.org/wiki/Sisyphe"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que signifie « ouvrir la boîte de Pandore » ?",
+         "choices": [
+          "Déclencher une série de malheurs",
+          "Faire une découverte heureuse",
+          "Révéler un secret amoureux",
+          "Commencer un long voyage"
+         ],
+         "answer": 0,
+         "explain": "Pandore libère tous les maux du monde.",
+         "source": {
+          "label": "Wikipédia : Pandore",
+          "url": "https://fr.wikipedia.org/wiki/Pandore"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel dieu vient le mot « panique » ?",
+         "choices": [
+          "Pan",
+          "Poséidon",
+          "Phobos",
+          "Pluton"
+         ],
+         "answer": 0,
+         "explain": "Pan effrayait les voyageurs.",
+         "source": {
+          "label": "Wikipédia : Pan (mythologie)",
+          "url": "https://fr.wikipedia.org/wiki/Pan_(mythologie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "D'où vient le mot « mentor » ?",
+         "choices": [
+          "D'un ami d'Ulysse",
+          "D'un Titan",
+          "D'un fleuve des Enfers",
+          "D'un roi de Crète"
+         ],
+         "answer": 0,
+         "explain": "Athéna prend l'apparence de Mentor pour guider Télémaque.",
+         "source": {
+          "label": "Wikipédia : Mentor (mythologie)",
+          "url": "https://fr.wikipedia.org/wiki/Mentor_(mythologie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel personnage, amoureux de son reflet, a donné le mot « narcissisme » ?",
+         "choices": [
+          "Narcisse",
+          "Écho",
+          "Adonis",
+          "Hyacinthe"
+         ],
+         "answer": 0,
+         "explain": "Il se noie en contemplant son image.",
+         "source": {
+          "label": "Wikipédia : Narcisse (mythologie)",
+          "url": "https://fr.wikipedia.org/wiki/Narcisse_(mythologie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que représente le « supplice de Tantale » ?",
+         "choices": [
+          "Désirer ce qu'on ne peut atteindre",
+          "Faire un travail inutile",
+          "Être trahi par un ami",
+          "Perdre la mémoire"
+         ],
+         "answer": 0,
+         "explain": "L'eau et les fruits se dérobent quand il veut les saisir.",
+         "source": {
+          "label": "Wikipédia : Tantale",
+          "url": "https://fr.wikipedia.org/wiki/Tantale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que désigne « le tonneau des Danaïdes » ?",
+         "choices": [
+          "Une tâche sans fin, un gouffre",
+          "Une réserve inépuisable",
+          "Une prison",
+          "Un piège"
+         ],
+         "answer": 0,
+         "explain": "Les Danaïdes doivent remplir un tonneau percé.",
+         "source": {
+          "label": "Wikipédia : Danaïdes",
+          "url": "https://fr.wikipedia.org/wiki/Danaïdes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel mot désigne un lieu où l'on se perd, du nom d'un architecte ?",
+         "choices": [
+          "Un dédale",
+          "Une odyssée",
+          "Une chimère",
+          "Un mentor"
+         ],
+         "answer": 0,
+         "explain": "Dédale a conçu le labyrinthe du Minotaure.",
+         "source": {
+          "label": "Wikipédia : Dédale",
+          "url": "https://fr.wikipedia.org/wiki/Dédale"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John_William_Waterhouse_-_Pandora%2C_1896.jpg?width=960",
+         "caption": "Pandore, John William Waterhouse, 1896.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Pandora%2C_1896.jpg"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beaux-arts",
+   "title": "Beaux-arts",
    "themes": [
     {
      "id": "impressionnisme",
@@ -1976,6 +4014,11 @@
      ]
     }
    ]
+  },
+  {
+   "id": "cinema",
+   "title": "Cinéma",
+   "themes": []
   }
  ]
 }

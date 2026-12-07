@@ -1,19 +1,8 @@
 import json, sys
-W = lambda t: {"label": "Wikipédia : " + t, "url": "https://fr.wikipedia.org/wiki/" + t.replace(" ", "_")}
-def Q(q, choices, answer, explain, src): return {"type":"qcm","q":q,"choices":choices,"answer":answer,"explain":explain,"source":src}
-def N(q, answer, explain, src, tol=0, unit=None):
-    d={"type":"number","q":q,"answer":answer,"tolerance":tol,"explain":explain,"source":src}
-    if unit: d["unit"]=unit
-    return d
-def T(q, answers, explain, src): return {"type":"text","q":q,"answers":answers,"explain":explain,"source":src}
-def O(q, items, explain, src, hint=None):
-    d={"type":"order","q":q,"items":items,"explain":explain,"source":src}
-    if hint: d["hint"]=hint
-    return d
-def P(*paras): return "".join(p if p.startswith("<") else f"<p>{p}</p>" for p in paras)
-def K(t): return f'<p class="key">{t}</p>'
-def L(id, title, html, sources, questions, points=20, pick=5):
-    return {"id":id,"title":title,"points":points,"pick":pick,"html":html,"sources":sources,"questions":questions}
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gen_helpers import *
+from packs_lot2 import nap, myth, geo, NAP_IMG, MYTH_IMG, GEO_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
 sRev = W("Révolution française"); sEG = W("États généraux de 1789"); sAR=W("Ancien Régime")
@@ -248,12 +237,6 @@ L("imp-4","Héritage : post-impressionnisme et au-delà", P(
  ]),
 ]
 
-# ---------- illustrations (Wikimedia Commons, domaine public ou CC0) ----------
-from urllib.parse import quote
-def IMG(file, caption, licence="Domaine public"):
-    f=file.replace(" ","_")
-    return {"src":"https://commons.wikimedia.org/wiki/Special:FilePath/"+quote(f)+"?width=960",
-            "caption":caption,"credit":licence+", Wikimedia Commons","page":"https://commons.wikimedia.org/wiki/File:"+quote(f)}
 IMAGES = {
  "rev-1":[IMG("Révolution française. Ancien Régime. Caricature sur les Trois-Ordres Le Tiers-Etat portant sur son dos le Clergé et la, G.23830.jpg","Caricature de 1789 : le tiers état porte sur son dos le clergé et la noblesse. Gravure anonyme, musée Carnavalet.","CC0")],
  "rev-2":[IMG("Le Serment du Jeu de paume.jpg","Le Serment du Jeu de paume, Jacques-Louis David, 1791 (dessin)."),
@@ -266,19 +249,36 @@ IMAGES = {
  "imp-3":[IMG("Claude Monet - The Saint-Lazare Station - Google Art Project.jpg","La Gare Saint-Lazare, Claude Monet, 1877 : fumée, vapeur et lumière.")],
  "imp-4":[IMG("VanGogh-starry night ballance1.jpg","La Nuit étoilée, Vincent van Gogh, 1889.")],
 }
-for le in rev+imp:
+IMAGES.update({
+ "sol-1":[IMG("The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg","Le Soleil vu en ultraviolet par l'observatoire SDO de la NASA, 2010.")],
+ "sol-2":[IMG("Venus-real color.jpg","Vénus et son épaisse couche de nuages, photographiée par la sonde Mariner 10 (NASA), 1974."),
+          IMG("OSIRIS Mars in true color.png","Mars en couleurs réelles, photographiée par la sonde Rosetta, 2007.")],
+ "sol-3":[IMG("Hubble Images Jupiter in Support of the New Horizons Flyby (2007-11-2071).jpg","Jupiter et sa Grande Tache rouge, vue par le télescope Hubble, 2007."),
+          IMG("Saturn during Equinox.jpg","Saturne et ses anneaux, photographiée par la sonde Cassini (NASA), 2008.")],
+ "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
+          IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
+})
+IMAGES.update(NAP_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 content = {
- "version": 2,
+ "version": 3,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
-  {"id":"histoire","title":"Histoire","themes":[{"id":"revolution","title":"La Révolution française","emoji":"⚔️","bonus":20,
-    "description":"De la crise de 1788 à la chute de Robespierre : comment la France passe de la monarchie absolue à la République.","lessons":rev}]},
-  {"id":"sciences","title":"Sciences","themes":[{"id":"systeme-solaire","title":"Le Système solaire","emoji":"🪐","bonus":20,
-    "description":"Le Soleil, les huit planètes et tout ce qui gravite autour.","lessons":sol}]},
-  {"id":"arts","title":"Arts","themes":[{"id":"impressionnisme","title":"L'impressionnisme","emoji":"🎨","bonus":20,
-    "description":"Le mouvement qui a fait sortir la peinture de l'atelier pour capter la lumière.","lessons":imp}]},
+  {"id":"histoire","title":"Histoire","themes":[
+    {"id":"revolution","title":"La Révolution française","emoji":"⚔️","bonus":20,"description":"De la crise de 1788 à la chute de Robespierre : comment la France passe de la monarchie absolue à la République.","lessons":rev},
+    {"id":"napoleon","title":"Napoléon et l'Empire","emoji":"🦅","bonus":20,"description":"De la Corse à Sainte-Hélène : l'ascension et la chute de Napoléon Bonaparte.","lessons":nap}]},
+  {"id":"geopolitique","title":"Géopolitique","themes":[]},
+  {"id":"sciences","title":"Sciences","themes":[
+    {"id":"systeme-solaire","title":"Le Système solaire","emoji":"🪐","bonus":20,"description":"Le Soleil, les huit planètes et tout ce qui gravite autour.","lessons":sol}]},
+  {"id":"geographie","title":"Géographie","themes":[
+    {"id":"capitales-europe","title":"Pays et capitales d'Europe","emoji":"🗺️","bonus":20,"description":"Quatre tours d'Europe pour ne plus confondre Riga et Vilnius, ni Slovénie et Slovaquie.","lessons":geo}]},
+  {"id":"litterature","title":"Littérature","themes":[
+    {"id":"mythologie","title":"La mythologie grecque","emoji":"🏛️","bonus":20,"description":"Dieux, héros et épopées d'Homère : les histoires qui irriguent encore notre langue.","lessons":myth}]},
+  {"id":"beaux-arts","title":"Beaux-arts","themes":[
+    {"id":"impressionnisme","title":"L'impressionnisme","emoji":"🎨","bonus":20,"description":"Le mouvement qui a fait sortir la peinture de l'atelier pour capter la lumière.","lessons":imp}]},
+  {"id":"cinema","title":"Cinéma","themes":[]},
  ]
 }
 # contrôles
