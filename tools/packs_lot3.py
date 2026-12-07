@@ -177,13 +177,15 @@ L("hb-1","Squelette et muscles", P(
   Q("Où sont fabriquées les cellules du sang ?",["Dans la moelle osseuse","Dans le cœur","Dans le foie","Dans les muscles"],0,"Surtout dans les os plats et le bassin chez l'adulte.",W("Moelle osseuse")),
  ]),
 L("hb-2","Le cœur et le sang", P(
- "Le <b>cœur</b> est un muscle de la taille d'un poing, qui pompe le sang dans tout le corps. Il compte <b>quatre cavités</b> : deux <b>oreillettes</b> en haut et deux <b>ventricules</b> en bas. Au repos, il bat environ <b>60 à 100 fois par minute</b>.",
+ "Le <b>cœur</b> est un muscle de la taille d'un poing, qui pompe le sang dans tout le corps. Il compte <b>quatre cavités</b> : deux <b>oreillettes</b> en haut et deux <b>ventricules</b> en bas. Au repos, il bat environ <b>60 à 100 fois par minute</b>. Le cœur <b>droit</b> envoie le sang vers les <b>poumons</b> pour qu'il se charge en oxygène ; le cœur <b>gauche</b>, plus musclé, l'envoie dans <b>tout le corps</b>. Des <b>valves</b> empêchent le sang de refluer.",
  "Les <b>artères</b> transportent le sang du cœur vers les organes ; les <b>veines</b> le ramènent au cœur. La plus grosse artère est l'<b>aorte</b>. C'est le médecin anglais <b>William Harvey</b> qui démontre en <b>1628</b> que le sang circule en boucle.",
  "Un adulte a environ <b>5 litres</b> de sang. Les <b>globules rouges</b> transportent l'oxygène grâce à l'<b>hémoglobine</b>, qui contient du fer et donne au sang sa couleur. Les <b>globules blancs</b> défendent le corps contre les microbes, et les <b>plaquettes</b> font coaguler le sang en cas de blessure.",
  "En 1900, <b>Karl Landsteiner</b> découvre les <b>groupes sanguins</b> A, B, AB et O, ce qui rend les transfusions sûres. Le groupe <b>O négatif</b> est le « donneur universel ».",
  K("4 cavités, 60 à 100 battements par minute, environ 5 litres de sang. Globules rouges (oxygène), blancs (défense), plaquettes (coagulation). O négatif : donneur universel.")),
  [sCoeur, sSang, W("Groupe sanguin")],
  [N("Combien de cavités compte le cœur humain ?",4,"Deux oreillettes et deux ventricules.",sCoeur),
+  Q("Vers où le ventricule droit envoie-t-il le sang ?",["Vers les poumons","Vers le cerveau","Vers tout le corps","Vers le foie"],0,"C'est le ventricule gauche qui l'envoie dans tout le corps.",sCoeur),
+  Q("Quelles cavités se trouvent dans la partie haute du cœur ?",["Les oreillettes","Les ventricules","Les valves","Les alvéoles"],0,"Les ventricules sont en bas.",sCoeur),
   N("Combien de litres de sang a environ un adulte ?",5,"Entre 4,5 et 6 litres selon la corpulence.",sSang,tol=1,unit="litres"),
   Q("Quel vaisseau ramène le sang vers le cœur ?",["Une veine","Une artère","Un ventricule","Un nerf"],0,"Les artères partent du cœur.",W("Veine")),
   T("Quelle est la plus grosse artère du corps ?",["Aorte","l'aorte"],"Elle part du ventricule gauche.",W("Aorte")),
@@ -194,7 +196,7 @@ L("hb-2","Le cœur et le sang", P(
   Q("Combien de fois le cœur bat-il environ par minute au repos ?",["60 à 100 fois","10 à 20 fois","200 à 300 fois","1 000 fois"],0,"Il bat plus vite pendant un effort.",sCoeur),
  ]),
 L("hb-3","Le cerveau et les sens", P(
- "Le <b>cerveau</b> d'un adulte pèse environ <b>1,3 kg</b> et contient environ <b>86 milliards de neurones</b>. Il est divisé en deux <b>hémisphères</b> qui se partagent le travail de façon croisée : l'hémisphère <b>gauche</b> commande le côté <b>droit</b> du corps, et inversement.",
+ "Le <b>cerveau</b> d'un adulte pèse environ <b>1,3 kg</b> et contient environ <b>86 milliards de neurones</b>. Il est divisé en deux <b>hémisphères</b> qui se partagent le travail de façon croisée : l'hémisphère <b>gauche</b> commande le côté <b>droit</b> du corps, et inversement. Chaque hémisphère compte quatre <b>lobes</b> : le lobe <b>frontal</b> (réflexion, mouvements volontaires), <b>pariétal</b> (toucher), <b>temporal</b> (audition, mémoire) et <b>occipital</b>, à l'arrière, qui traite la <b>vision</b>.",
  "Le <b>cervelet</b>, à l'arrière, gère l'équilibre et la coordination des mouvements. La <b>moelle épinière</b>, protégée par la colonne vertébrale, relaie les messages entre le cerveau et le reste du corps par les <b>nerfs</b>.",
  "Nous avons traditionnellement <b>cinq sens</b> : la vue, l'ouïe, le toucher, le goût et l'odorat. Dans l'œil, la <b>rétine</b> contient des <b>cônes</b>, qui perçoivent les couleurs, et des <b>bâtonnets</b>, qui permettent de voir quand il fait sombre. L'<b>oreille interne</b> sert aussi à garder l'équilibre.",
  "La langue reconnaît cinq saveurs : le sucré, le salé, l'acide, l'amer et l'<b>umami</b>, une saveur « savoureuse » identifiée au Japon. Quant au toucher, il passe par la <b>peau</b>, le plus grand organe du corps.",
@@ -204,6 +206,8 @@ L("hb-3","Le cerveau et les sens", P(
   Q("Combien de neurones compte environ le cerveau humain ?",["Environ 86 milliards","Environ 86 millions","Environ 86 000","Environ 86 billions"],0,"Selon les estimations récentes.",sCerv),
   Q("Quel hémisphère commande le côté droit du corps ?",["L'hémisphère gauche","L'hémisphère droit","Les deux à égalité","Le cervelet"],0,"La commande est croisée.",sCerv),
   T("Quelle partie du cerveau gère l'équilibre et la coordination ?",["Cervelet","le cervelet"],"Il se trouve à l'arrière, sous le cerveau.",W("Cervelet")),
+  Q("Quel lobe du cerveau traite la vision ?",["Le lobe occipital","Le lobe frontal","Le lobe temporal","Le lobe pariétal"],0,"Il se trouve à l'arrière de la tête.",W("Lobe occipital")),
+  Q("Combien de lobes compte chaque hémisphère cérébral ?",["Quatre","Deux","Six","Huit"],0,"Frontal, pariétal, temporal et occipital (on y ajoute parfois l'insula).",W("Lobe cérébral")),
   Q("Quelles cellules de la rétine perçoivent les couleurs ?",["Les cônes","Les bâtonnets","Les neurones moteurs","Les globules"],0,"Les bâtonnets servent à voir dans la pénombre.",W("Rétine")),
   Q("Quel organe sert aussi à garder l'équilibre ?",["L'oreille interne","Le nez","La langue","Le foie"],0,"Le vestibule détecte les mouvements de la tête.",W("Oreille interne")),
   T("Quelle est la cinquième saveur, après sucré, salé, acide et amer ?",["Umami"],"Identifiée par le chimiste japonais Kikunae Ikeda en 1908.",W("Umami")),
@@ -227,9 +231,16 @@ L("hb-4","Digestion et respiration", P(
  ]),
 ]
 HB_IMG = {
- "hb-1":[IMG("Da Vinci Vitruve Luc Viatour.jpg","L'Homme de Vitruve, Léonard de Vinci, vers 1490 : les proportions idéales du corps humain.")],
- "hb-2":[IMG("Leonardo da Vinci - RCIN 919087, Verso Studies of the motion of the heart c. 1511-13.jpg","Études du cœur, Léonard de Vinci, vers 1511-1513 (Royal Collection).")],
- "hb-3":[IMG("Andreas Vesalius De Humani Corporis Fabrica, Plate 7 of Book VII.jpg","Planche sur le cerveau, De humani corporis fabrica d'André Vésale, 1543.")],
+ "hb-1":[IMG("Human skeleton front fr.svg","Le squelette humain vu de face, avec le nom des principaux os."),
+         IMG("Da Vinci Vitruve Luc Viatour.jpg","L'Homme de Vitruve, Léonard de Vinci, vers 1490 : les proportions idéales du corps humain.")],
+ "hb-2":[IMG("Diagram of the human heart (cropped)-fr.svg","Coupe du cœur. Attention : sur un schéma, le côté droit du cœur apparaît à gauche, comme si l'on faisait face à la personne. En bleu, le sang pauvre en oxygène ; en rouge, le sang riche en oxygène.","CC BY-SA 3.0, Wapcaplet"),
+         IMG("Circulatory System fr.svg","Le système circulatoire : artères en rouge, veines en bleu."),
+         IMG("Leonardo da Vinci - RCIN 919087, Verso Studies of the motion of the heart c. 1511-13.jpg","Études du cœur, Léonard de Vinci, vers 1511-1513 (Royal Collection).")],
+ "hb-3":[IMG("Cerebrum lobes-FR.svg","Les quatre lobes de chaque hémisphère : frontal, pariétal, temporal et occipital.","CC BY-SA 3.0, Jkwchui"),
+         IMG("Schematic diagram of the human eye fr.svg","Coupe de l'œil humain : la lumière traverse la cornée et le cristallin avant d'atteindre la rétine.","CC BY-SA 3.0, Rhcastilhos"),
+         IMG("Andreas Vesalius De Humani Corporis Fabrica, Plate 7 of Book VII.jpg","Planche sur le cerveau, De humani corporis fabrica d'André Vésale, 1543.")],
+ "hb-4":[IMG("Digestive system diagram fr.svg","L'appareil digestif, de la bouche au rectum, avec le foie, la vésicule biliaire et le pancréas."),
+         IMG("Respiratory system complete fr.svg","L'appareil respiratoire : trachée, bronches, poumons et diaphragme.","CC BY-SA 3.0, LadyofHats, Berru, Jmarchn")],
 }
 
 # ===================== ÉCRIVAINS DU XIXe SIÈCLE =====================

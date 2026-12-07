@@ -215,8 +215,17 @@ function validate() {
   if (q.type === 'order') document.getElementById('order').innerHTML = orderHtml(q);
   document.getElementById('fb').innerHTML = `<div class="feedback ${ok ? '' : 'ko'}">
     <b>${ok ? 'Bonne réponse !' : 'Raté.'}</b> ${!ok && expected ? `Réponse : <b>${esc(expected)}</b>. ` : ''}${esc(q.explain || '')}
-    ${q.source ? `<br><small>Source : <a href="${esc(q.source.url)}" target="_blank" rel="noopener">${esc(q.source.label)}</a></small>` : ''}</div>`;
+    ${q.source ? `<br><small>Source : <a href="${esc(q.source.url)}" target="_blank" rel="noopener">${esc(q.source.label)}</a></small>` : ''}
+    <br><small><a href="${reportUrl(q)}" target="_blank" rel="noopener">⚑ Signaler une erreur</a></small></div>`;
   document.getElementById('validate').textContent = quiz.i + 1 < quiz.qs.length ? 'Question suivante' : 'Voir le résultat';
+}
+
+// Ouvre un ticket GitHub prérempli (le joueur ajoute son commentaire et valide).
+function reportUrl(q) {
+  const good = q.type === 'qcm' ? q.choices[q.answer] : q.type === 'number' ? q.answer : q.type === 'text' ? q.answers[0] : q.items.join(' → ');
+  const title = `Erreur : ${quiz.id} — ${q.q}`.slice(0, 120);
+  const body = `Leçon : ${quiz.id}\nQuestion : ${q.q}\nRéponse attendue : ${good}\n\nCe qui ne va pas : `;
+  return `https://github.com/timsaidi/culture-g/issues/new?labels=erreur&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
 }
 
 function next() {

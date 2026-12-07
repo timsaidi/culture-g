@@ -4,6 +4,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gen_helpers import *
 from packs_lot2 import nap, myth, geo, NAP_IMG, MYTH_IMG, GEO_IMG
 from packs_lot3 import ww, eg, hb, lit, WW_IMG, EG_IMG, HB_IMG, LIT_IMG
+from packs_cinema1 import debuts, nv, DEB_IMG, NV_IMG
+from packs_cinema2 import hit, kub, spi, HIT_IMG, KUB_IMG, SPI_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
 sRev = W("Révolution française"); sEG = W("États généraux de 1789"); sAR=W("Ancien Régime")
@@ -259,12 +261,12 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 content = {
- "version": 4,
+ "version": 5,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
   {"id":"histoire","title":"Histoire","themes":[
@@ -283,7 +285,12 @@ content = {
     {"id":"ecrivains-xixe","title":"Les grands écrivains du XIXᵉ siècle","emoji":"🖋️","bonus":20,"description":"Hugo, Balzac, Flaubert, Baudelaire, Zola : le siècle d'or du roman français.","lessons":lit}]},
   {"id":"beaux-arts","title":"Beaux-arts","themes":[
     {"id":"impressionnisme","title":"L'impressionnisme","emoji":"🎨","bonus":20,"description":"Le mouvement qui a fait sortir la peinture de l'atelier pour capter la lumière.","lessons":imp}]},
-  {"id":"cinema","title":"Cinéma","themes":[]},
+  {"id":"cinema","title":"Cinéma","themes":[
+    {"id":"debuts-cinema","title":"Les débuts du cinéma","emoji":"🎞️","bonus":20,"description":"Des frères Lumière à Citizen Kane : l'invention du septième art.","lessons":debuts},
+    {"id":"nouvelle-vague","title":"La Nouvelle Vague","emoji":"🌊","bonus":20,"description":"Truffaut, Godard, Varda et les autres : la jeunesse qui a bousculé le cinéma français.","lessons":nv},
+    {"id":"hitchcock","title":"Alfred Hitchcock","emoji":"🐦","bonus":20,"description":"Le maître du suspense, film par film.","lessons":hit},
+    {"id":"kubrick","title":"Stanley Kubrick","emoji":"🛰️","bonus":20,"description":"Le perfectionniste qui a exploré tous les genres, film par film.","lessons":kub},
+    {"id":"spielberg","title":"Steven Spielberg","emoji":"🦖","bonus":20,"description":"Du requin aux dinosaures, l'inventeur du blockbuster, film par film.","lessons":spi}]},
  ]
 }
 # contrôles

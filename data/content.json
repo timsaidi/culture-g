@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "settings": {
   "passRatio": 0.8,
   "retryDelayMinutes": 1
@@ -3446,6 +3446,12 @@
        ],
        "images": [
         {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Human_skeleton_front_fr.svg?width=960",
+         "caption": "Le squelette humain vu de face, avec le nom des principaux os.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Human_skeleton_front_fr.svg"
+        },
+        {
          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Da_Vinci_Vitruve_Luc_Viatour.jpg?width=960",
          "caption": "L'Homme de Vitruve, Léonard de Vinci, vers 1490 : les proportions idéales du corps humain.",
          "credit": "Domaine public, Wikimedia Commons",
@@ -3458,7 +3464,7 @@
        "title": "Le cœur et le sang",
        "points": 20,
        "pick": 5,
-       "html": "<p>Le <b>cœur</b> est un muscle de la taille d'un poing, qui pompe le sang dans tout le corps. Il compte <b>quatre cavités</b> : deux <b>oreillettes</b> en haut et deux <b>ventricules</b> en bas. Au repos, il bat environ <b>60 à 100 fois par minute</b>.</p><p>Les <b>artères</b> transportent le sang du cœur vers les organes ; les <b>veines</b> le ramènent au cœur. La plus grosse artère est l'<b>aorte</b>. C'est le médecin anglais <b>William Harvey</b> qui démontre en <b>1628</b> que le sang circule en boucle.</p><p>Un adulte a environ <b>5 litres</b> de sang. Les <b>globules rouges</b> transportent l'oxygène grâce à l'<b>hémoglobine</b>, qui contient du fer et donne au sang sa couleur. Les <b>globules blancs</b> défendent le corps contre les microbes, et les <b>plaquettes</b> font coaguler le sang en cas de blessure.</p><p>En 1900, <b>Karl Landsteiner</b> découvre les <b>groupes sanguins</b> A, B, AB et O, ce qui rend les transfusions sûres. Le groupe <b>O négatif</b> est le « donneur universel ».</p><p class=\"key\">4 cavités, 60 à 100 battements par minute, environ 5 litres de sang. Globules rouges (oxygène), blancs (défense), plaquettes (coagulation). O négatif : donneur universel.</p>",
+       "html": "<p>Le <b>cœur</b> est un muscle de la taille d'un poing, qui pompe le sang dans tout le corps. Il compte <b>quatre cavités</b> : deux <b>oreillettes</b> en haut et deux <b>ventricules</b> en bas. Au repos, il bat environ <b>60 à 100 fois par minute</b>. Le cœur <b>droit</b> envoie le sang vers les <b>poumons</b> pour qu'il se charge en oxygène ; le cœur <b>gauche</b>, plus musclé, l'envoie dans <b>tout le corps</b>. Des <b>valves</b> empêchent le sang de refluer.</p><p>Les <b>artères</b> transportent le sang du cœur vers les organes ; les <b>veines</b> le ramènent au cœur. La plus grosse artère est l'<b>aorte</b>. C'est le médecin anglais <b>William Harvey</b> qui démontre en <b>1628</b> que le sang circule en boucle.</p><p>Un adulte a environ <b>5 litres</b> de sang. Les <b>globules rouges</b> transportent l'oxygène grâce à l'<b>hémoglobine</b>, qui contient du fer et donne au sang sa couleur. Les <b>globules blancs</b> défendent le corps contre les microbes, et les <b>plaquettes</b> font coaguler le sang en cas de blessure.</p><p>En 1900, <b>Karl Landsteiner</b> découvre les <b>groupes sanguins</b> A, B, AB et O, ce qui rend les transfusions sûres. Le groupe <b>O négatif</b> est le « donneur universel ».</p><p class=\"key\">4 cavités, 60 à 100 battements par minute, environ 5 litres de sang. Globules rouges (oxygène), blancs (défense), plaquettes (coagulation). O négatif : donneur universel.</p>",
        "sources": [
         {
          "label": "Wikipédia : Cœur humain",
@@ -3480,6 +3486,38 @@
          "answer": 4,
          "tolerance": 0,
          "explain": "Deux oreillettes et deux ventricules.",
+         "source": {
+          "label": "Wikipédia : Cœur humain",
+          "url": "https://fr.wikipedia.org/wiki/Cœur_humain"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Vers où le ventricule droit envoie-t-il le sang ?",
+         "choices": [
+          "Vers les poumons",
+          "Vers le cerveau",
+          "Vers tout le corps",
+          "Vers le foie"
+         ],
+         "answer": 0,
+         "explain": "C'est le ventricule gauche qui l'envoie dans tout le corps.",
+         "source": {
+          "label": "Wikipédia : Cœur humain",
+          "url": "https://fr.wikipedia.org/wiki/Cœur_humain"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles cavités se trouvent dans la partie haute du cœur ?",
+         "choices": [
+          "Les oreillettes",
+          "Les ventricules",
+          "Les valves",
+          "Les alvéoles"
+         ],
+         "answer": 0,
+         "explain": "Les ventricules sont en bas.",
          "source": {
           "label": "Wikipédia : Cœur humain",
           "url": "https://fr.wikipedia.org/wiki/Cœur_humain"
@@ -3609,6 +3647,18 @@
        ],
        "images": [
         {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Diagram_of_the_human_heart_%28cropped%29-fr.svg?width=960",
+         "caption": "Coupe du cœur. Attention : sur un schéma, le côté droit du cœur apparaît à gauche, comme si l'on faisait face à la personne. En bleu, le sang pauvre en oxygène ; en rouge, le sang riche en oxygène.",
+         "credit": "CC BY-SA 3.0, Wapcaplet, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_human_heart_%28cropped%29-fr.svg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Circulatory_System_fr.svg?width=960",
+         "caption": "Le système circulatoire : artères en rouge, veines en bleu.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Circulatory_System_fr.svg"
+        },
+        {
          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_-_RCIN_919087%2C_Verso_Studies_of_the_motion_of_the_heart_c._1511-13.jpg?width=960",
          "caption": "Études du cœur, Léonard de Vinci, vers 1511-1513 (Royal Collection).",
          "credit": "Domaine public, Wikimedia Commons",
@@ -3621,7 +3671,7 @@
        "title": "Le cerveau et les sens",
        "points": 20,
        "pick": 5,
-       "html": "<p>Le <b>cerveau</b> d'un adulte pèse environ <b>1,3 kg</b> et contient environ <b>86 milliards de neurones</b>. Il est divisé en deux <b>hémisphères</b> qui se partagent le travail de façon croisée : l'hémisphère <b>gauche</b> commande le côté <b>droit</b> du corps, et inversement.</p><p>Le <b>cervelet</b>, à l'arrière, gère l'équilibre et la coordination des mouvements. La <b>moelle épinière</b>, protégée par la colonne vertébrale, relaie les messages entre le cerveau et le reste du corps par les <b>nerfs</b>.</p><p>Nous avons traditionnellement <b>cinq sens</b> : la vue, l'ouïe, le toucher, le goût et l'odorat. Dans l'œil, la <b>rétine</b> contient des <b>cônes</b>, qui perçoivent les couleurs, et des <b>bâtonnets</b>, qui permettent de voir quand il fait sombre. L'<b>oreille interne</b> sert aussi à garder l'équilibre.</p><p>La langue reconnaît cinq saveurs : le sucré, le salé, l'acide, l'amer et l'<b>umami</b>, une saveur « savoureuse » identifiée au Japon. Quant au toucher, il passe par la <b>peau</b>, le plus grand organe du corps.</p><p class=\"key\">Environ 1,3 kg et 86 milliards de neurones. Commande croisée. Cervelet : équilibre. Rétine : cônes (couleurs), bâtonnets (pénombre). Cinq saveurs, dont l'umami.</p>",
+       "html": "<p>Le <b>cerveau</b> d'un adulte pèse environ <b>1,3 kg</b> et contient environ <b>86 milliards de neurones</b>. Il est divisé en deux <b>hémisphères</b> qui se partagent le travail de façon croisée : l'hémisphère <b>gauche</b> commande le côté <b>droit</b> du corps, et inversement. Chaque hémisphère compte quatre <b>lobes</b> : le lobe <b>frontal</b> (réflexion, mouvements volontaires), <b>pariétal</b> (toucher), <b>temporal</b> (audition, mémoire) et <b>occipital</b>, à l'arrière, qui traite la <b>vision</b>.</p><p>Le <b>cervelet</b>, à l'arrière, gère l'équilibre et la coordination des mouvements. La <b>moelle épinière</b>, protégée par la colonne vertébrale, relaie les messages entre le cerveau et le reste du corps par les <b>nerfs</b>.</p><p>Nous avons traditionnellement <b>cinq sens</b> : la vue, l'ouïe, le toucher, le goût et l'odorat. Dans l'œil, la <b>rétine</b> contient des <b>cônes</b>, qui perçoivent les couleurs, et des <b>bâtonnets</b>, qui permettent de voir quand il fait sombre. L'<b>oreille interne</b> sert aussi à garder l'équilibre.</p><p>La langue reconnaît cinq saveurs : le sucré, le salé, l'acide, l'amer et l'<b>umami</b>, une saveur « savoureuse » identifiée au Japon. Quant au toucher, il passe par la <b>peau</b>, le plus grand organe du corps.</p><p class=\"key\">Environ 1,3 kg et 86 milliards de neurones. Commande croisée. Cervelet : équilibre. Rétine : cônes (couleurs), bâtonnets (pénombre). Cinq saveurs, dont l'umami.</p>",
        "sources": [
         {
          "label": "Wikipédia : Cerveau humain",
@@ -3700,6 +3750,38 @@
         },
         {
          "type": "qcm",
+         "q": "Quel lobe du cerveau traite la vision ?",
+         "choices": [
+          "Le lobe occipital",
+          "Le lobe frontal",
+          "Le lobe temporal",
+          "Le lobe pariétal"
+         ],
+         "answer": 0,
+         "explain": "Il se trouve à l'arrière de la tête.",
+         "source": {
+          "label": "Wikipédia : Lobe occipital",
+          "url": "https://fr.wikipedia.org/wiki/Lobe_occipital"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de lobes compte chaque hémisphère cérébral ?",
+         "choices": [
+          "Quatre",
+          "Deux",
+          "Six",
+          "Huit"
+         ],
+         "answer": 0,
+         "explain": "Frontal, pariétal, temporal et occipital (on y ajoute parfois l'insula).",
+         "source": {
+          "label": "Wikipédia : Lobe cérébral",
+          "url": "https://fr.wikipedia.org/wiki/Lobe_cérébral"
+         }
+        },
+        {
+         "type": "qcm",
          "q": "Quelles cellules de la rétine perçoivent les couleurs ?",
          "choices": [
           "Les cônes",
@@ -3760,6 +3842,18 @@
         }
        ],
        "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerebrum_lobes-FR.svg?width=960",
+         "caption": "Les quatre lobes de chaque hémisphère : frontal, pariétal, temporal et occipital.",
+         "credit": "CC BY-SA 3.0, Jkwchui, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Cerebrum_lobes-FR.svg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Schematic_diagram_of_the_human_eye_fr.svg?width=960",
+         "caption": "Coupe de l'œil humain : la lumière traverse la cornée et le cristallin avant d'atteindre la rétine.",
+         "credit": "CC BY-SA 3.0, Rhcastilhos, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Schematic_diagram_of_the_human_eye_fr.svg"
+        },
         {
          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Andreas_Vesalius_De_Humani_Corporis_Fabrica%2C_Plate_7_of_Book_VII.jpg?width=960",
          "caption": "Planche sur le cerveau, De humani corporis fabrica d'André Vésale, 1543.",
@@ -3926,6 +4020,20 @@
           "label": "Wikipédia : Microbiote intestinal humain",
           "url": "https://fr.wikipedia.org/wiki/Microbiote_intestinal_humain"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Digestive_system_diagram_fr.svg?width=960",
+         "caption": "L'appareil digestif, de la bouche au rectum, avec le foie, la vésicule biliaire et le pancréas.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Digestive_system_diagram_fr.svg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Respiratory_system_complete_fr.svg?width=960",
+         "caption": "L'appareil respiratoire : trachée, bronches, poumons et diaphragme.",
+         "credit": "CC BY-SA 3.0, LadyofHats, Berru, Jmarchn, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Respiratory_system_complete_fr.svg"
         }
        ]
       }
@@ -6592,7 +6700,3930 @@
   {
    "id": "cinema",
    "title": "Cinéma",
-   "themes": []
+   "themes": [
+    {
+     "id": "debuts-cinema",
+     "title": "Les débuts du cinéma",
+     "emoji": "🎞️",
+     "bonus": 20,
+     "description": "Des frères Lumière à Citizen Kane : l'invention du septième art.",
+     "lessons": [
+      {
+       "id": "deb-1",
+       "title": "Les inventeurs (1891-1895)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Au début des années 1890, l'Américain <b>Thomas Edison</b> et son assistant William Dickson mettent au point le <b>kinétoscope</b> : une boîte dans laquelle une seule personne à la fois regarde de courtes scènes animées.</p><p>À Lyon, les frères <b>Auguste et Louis Lumière</b>, fabricants de plaques photographiques, brevètent en <b>1895</b> le <b>cinématographe</b>, un appareil qui filme, développe et surtout <b>projette</b> les images sur un écran, devant toute une salle.</p><p>Le <b>28 décembre 1895</b>, ils organisent la première projection publique payante, au <b>Salon indien du Grand Café</b>, boulevard des Capucines à Paris. Au programme, des films d'une minute environ, dont <i>La Sortie de l'usine Lumière à Lyon</i> et <i>L'Arroseur arrosé</i>, la première fiction comique.</p><p>Leur <i>Arrivée d'un train en gare de La Ciotat</i> est entourée d'une légende tenace : les spectateurs se seraient enfuis, terrifiés par la locomotive qui fonce vers eux. Les historiens doutent fortement de cette panique.</p><p class=\"key\">Edison : le kinétoscope, pour un seul spectateur. Les Lumière : le cinématographe (1895) et la première séance publique payante le 28 décembre 1895 à Paris.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Auguste et Louis Lumière",
+         "url": "https://fr.wikipedia.org/wiki/Auguste_et_Louis_Lumière"
+        },
+        {
+         "label": "Wikipédia : Cinématographe",
+         "url": "https://fr.wikipedia.org/wiki/Cinématographe"
+        },
+        {
+         "label": "Wikipédia : Kinétoscope",
+         "url": "https://fr.wikipedia.org/wiki/Kinétoscope"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel appareil d'Edison permet à une seule personne de voir des images animées ?",
+         "choices": [
+          "Le kinétoscope",
+          "Le cinématographe",
+          "Le phonographe",
+          "Le praxinoscope"
+         ],
+         "answer": 0,
+         "explain": "On regarde à l'intérieur d'une boîte, sans projection.",
+         "source": {
+          "label": "Wikipédia : Kinétoscope",
+          "url": "https://fr.wikipedia.org/wiki/Kinétoscope"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle l'appareil breveté par les frères Lumière en 1895 ?",
+         "answers": [
+          "Cinématographe",
+          "cinematographe",
+          "le cinématographe"
+         ],
+         "explain": "Il filme, tire les copies et projette.",
+         "source": {
+          "label": "Wikipédia : Cinématographe",
+          "url": "https://fr.wikipedia.org/wiki/Cinématographe"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville travaillent les frères Lumière ?",
+         "choices": [
+          "Lyon",
+          "Paris",
+          "Marseille",
+          "Lille"
+         ],
+         "answer": 0,
+         "explain": "Leur usine se trouve dans le quartier de Monplaisir.",
+         "source": {
+          "label": "Wikipédia : Auguste et Louis Lumière",
+          "url": "https://fr.wikipedia.org/wiki/Auguste_et_Louis_Lumière"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel jour a lieu la première projection publique payante des Lumière ?",
+         "choices": [
+          "Le 28 décembre 1895",
+          "Le 14 juillet 1889",
+          "Le 1er janvier 1900",
+          "Le 22 mars 1895"
+         ],
+         "answer": 0,
+         "explain": "Au Salon indien du Grand Café, à Paris.",
+         "source": {
+          "label": "Wikipédia : Projection cinématographique du 28 décembre 1895",
+          "url": "https://fr.wikipedia.org/wiki/Projection_cinématographique_du_28_décembre_1895"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année les Lumière organisent-ils la première séance de cinéma payante ?",
+         "answer": 1895,
+         "tolerance": 0,
+         "explain": "Le 28 décembre 1895.",
+         "source": {
+          "label": "Wikipédia : Auguste et Louis Lumière",
+          "url": "https://fr.wikipedia.org/wiki/Auguste_et_Louis_Lumière"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film des Lumière est considéré comme la première fiction comique ?",
+         "choices": [
+          "L'Arroseur arrosé",
+          "La Sortie de l'usine Lumière",
+          "Le Repas de bébé",
+          "L'Arrivée d'un train"
+         ],
+         "answer": 0,
+         "explain": "Un jardinier reçoit le jet de son propre tuyau.",
+         "source": {
+          "label": "Wikipédia : L'Arroseur arrosé",
+          "url": "https://fr.wikipedia.org/wiki/L'Arroseur_arrosé"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle légende entoure L'Arrivée d'un train en gare de La Ciotat ?",
+         "choices": [
+          "Les spectateurs auraient fui de peur",
+          "Le film aurait pris feu",
+          "Le train aurait déraillé pendant le tournage",
+          "Le film aurait été interdit"
+         ],
+         "answer": 0,
+         "explain": "Une panique dont les historiens doutent fortement.",
+         "source": {
+          "label": "Wikipédia : L'Arrivée d'un train en gare de La Ciotat",
+          "url": "https://fr.wikipedia.org/wiki/L'Arrivée_d'un_train_en_gare_de_La_Ciotat"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que permet le cinématographe, contrairement au kinétoscope ?",
+         "choices": [
+          "Projeter les images devant une salle",
+          "Enregistrer le son",
+          "Filmer en couleur",
+          "Filmer de nuit"
+         ],
+         "answer": 0,
+         "explain": "C'est la naissance du spectacle collectif.",
+         "source": {
+          "label": "Wikipédia : Cinématographe",
+          "url": "https://fr.wikipedia.org/wiki/Cinématographe"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cinematographe_Lumiere.jpg?width=960",
+         "caption": "Affiche du Cinématographe Lumière par Marcellin Auzolle, 1896 : on y voit L'Arroseur arrosé.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Cinematographe_Lumiere.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Arrival_of_a_Train_at_La_Ciotat%2C_1896_stills.png?width=960",
+         "caption": "Images de L'Arrivée d'un train en gare de La Ciotat, frères Lumière.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Arrival_of_a_Train_at_La_Ciotat%2C_1896_stills.png"
+        }
+       ]
+      },
+      {
+       "id": "deb-2",
+       "title": "Méliès, le magicien du cinéma",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Présent à la séance des Lumière en 1895, <b>Georges Méliès</b> est un illusionniste qui dirige le <b>théâtre Robert-Houdin</b>, à Paris. Il comprend que le cinéma peut créer de la magie, pas seulement filmer la réalité.</p><p>Selon la légende, sa caméra se bloque un jour pendant qu'il filme une rue : en projetant la scène, il voit un omnibus se transformer en corbillard. Il découvre ainsi le <b>trucage par arrêt de caméra</b> (la substitution). Il invente ou développe de nombreux autres effets : surimpressions, fondus, décors peints.</p><p>En 1897, il construit à <b>Montreuil</b> l'un des premiers <b>studios de cinéma</b>, une grande verrière. Son film le plus célèbre, <b>Le Voyage dans la Lune</b> (<b>1902</b>), inspiré de Jules Verne et H. G. Wells, montre un obus de savants qui vient se planter dans l'œil de la Lune.</p><p>Méliès réalise plus de 500 films, mais il est ruiné après la Première Guerre mondiale et finit par vendre des jouets en <b>gare Montparnasse</b>. Redécouvert à la fin des années 1920, il est célébré par Martin Scorsese dans <i>Hugo Cabret</i> (2011).</p><p class=\"key\">Méliès : illusionniste, trucages, studio de Montreuil, Le Voyage dans la Lune (1902), plus de 500 films, kiosque à jouets gare Montparnasse.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Georges Méliès",
+         "url": "https://fr.wikipedia.org/wiki/Georges_Méliès"
+        },
+        {
+         "label": "Wikipédia : Le Voyage dans la Lune",
+         "url": "https://fr.wikipedia.org/wiki/Le_Voyage_dans_la_Lune"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel était le premier métier de Georges Méliès ?",
+         "choices": [
+          "Illusionniste",
+          "Photographe",
+          "Peintre",
+          "Ingénieur"
+         ],
+         "answer": 0,
+         "explain": "Il dirigeait le théâtre Robert-Houdin.",
+         "source": {
+          "label": "Wikipédia : Georges Méliès",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Méliès"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort Le Voyage dans la Lune ?",
+         "answer": 1902,
+         "tolerance": 0,
+         "explain": "Un film d'environ un quart d'heure, très long pour l'époque.",
+         "source": {
+          "label": "Wikipédia : Le Voyage dans la Lune",
+          "url": "https://fr.wikipedia.org/wiki/Le_Voyage_dans_la_Lune"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle partie de la Lune l'obus se plante-t-il ?",
+         "choices": [
+          "Dans son œil",
+          "Dans sa bouche",
+          "Sur son nez",
+          "Dans un cratère vide"
+         ],
+         "answer": 0,
+         "explain": "L'une des images les plus célèbres du cinéma.",
+         "source": {
+          "label": "Wikipédia : Le Voyage dans la Lune",
+          "url": "https://fr.wikipedia.org/wiki/Le_Voyage_dans_la_Lune"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel trucage Méliès aurait-il découvert par accident ?",
+         "choices": [
+          "L'arrêt de caméra (substitution)",
+          "Le ralenti",
+          "La couleur",
+          "Le gros plan"
+         ],
+         "answer": 0,
+         "explain": "Sa caméra se serait bloquée pendant le tournage d'une rue.",
+         "source": {
+          "label": "Wikipédia : Georges Méliès",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Méliès"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Dans quelle ville Méliès construit-il son studio en 1897 ?",
+         "answers": [
+          "Montreuil",
+          "Montreuil-sous-Bois"
+         ],
+         "explain": "Une verrière pour profiter de la lumière du jour.",
+         "source": {
+          "label": "Wikipédia : Georges Méliès",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Méliès"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de films Méliès a-t-il réalisés environ ?",
+         "choices": [
+          "Plus de 500",
+          "Une dizaine",
+          "Une cinquantaine",
+          "Plus de 5 000"
+         ],
+         "answer": 0,
+         "explain": "Beaucoup ont été perdus.",
+         "source": {
+          "label": "Wikipédia : Georges Méliès",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Méliès"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où Méliès, ruiné, a-t-il tenu une boutique de jouets ?",
+         "choices": [
+          "Gare Montparnasse",
+          "Gare de Lyon",
+          "Aux Halles",
+          "Sur les Champs-Élysées"
+         ],
+         "answer": 0,
+         "explain": "Avant d'être redécouvert à la fin des années 1920.",
+         "source": {
+          "label": "Wikipédia : Georges Méliès",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Méliès"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film de Scorsese rend hommage à Méliès ?",
+         "choices": [
+          "Hugo Cabret",
+          "Taxi Driver",
+          "Le Loup de Wall Street",
+          "Aviator"
+         ],
+         "answer": 0,
+         "explain": "Sorti en 2011.",
+         "source": {
+          "label": "Wikipédia : Hugo Cabret (film)",
+          "url": "https://fr.wikipedia.org/wiki/Hugo_Cabret_(film)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_voyage_dans_la_lune_drawing.jpg?width=960",
+         "caption": "Dessin de Georges Méliès pour Le Voyage dans la Lune, 1902.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Le_voyage_dans_la_lune_drawing.jpg"
+        }
+       ]
+      },
+      {
+       "id": "deb-3",
+       "title": "Le temps du muet : Chaplin, Keaton et l'expressionnisme",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans les années 1910, l'industrie du cinéma américain s'installe à <b>Hollywood</b>, en Californie, pour son soleil et ses paysages variés. Les films s'allongent, et les intertitres remplacent les dialogues.</p><b>Charlie Chaplin</b>, né à Londres, invente en 1914 le personnage de <b>Charlot</b> (« The Tramp ») : chapeau melon, canne, moustache et chaussures trop grandes. Il signe <i>Le Kid</i> (1921) et <i>La Ruée vers l'or</i> (1925). Son rival <b>Buster Keaton</b>, « l'homme qui ne rit jamais », réalise ses propres cascades, comme dans <i>Le Mécano de la General</i> (1926).<p>En Allemagne, l'<b>expressionnisme</b> utilise décors déformés et ombres inquiétantes : <i>Le Cabinet du docteur Caligari</i> (1920), <b>Nosferatu</b> de <b>Murnau</b> (1922), avec le comte Orlok, et <b>Metropolis</b> de <b>Fritz Lang</b> (1927), une cité futuriste avec son robot féminin.</p><p>En URSS, <b>Eisenstein</b> révolutionne le montage avec <b>Le Cuirassé Potemkine</b> (1925) et sa célèbre scène de l'<b>escalier d'Odessa</b>.</p><p class=\"key\">Hollywood (années 1910). Chaplin et Charlot, Keaton. Expressionnisme allemand : Caligari, Nosferatu (Murnau), Metropolis (Lang). Eisenstein : Le Cuirassé Potemkine.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Cinéma muet",
+         "url": "https://fr.wikipedia.org/wiki/Cinéma_muet"
+        },
+        {
+         "label": "Wikipédia : Charlie Chaplin",
+         "url": "https://fr.wikipedia.org/wiki/Charlie_Chaplin"
+        },
+        {
+         "label": "Wikipédia : Expressionnisme allemand (cinéma)",
+         "url": "https://fr.wikipedia.org/wiki/Expressionnisme_allemand_(cinéma)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Comment s'appelle en français le vagabond incarné par Chaplin ?",
+         "answers": [
+          "Charlot"
+         ],
+         "explain": "The Tramp en anglais, créé en 1914.",
+         "source": {
+          "label": "Wikipédia : Charlot",
+          "url": "https://fr.wikipedia.org/wiki/Charlot"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel acteur est surnommé « l'homme qui ne rit jamais » ?",
+         "choices": [
+          "Buster Keaton",
+          "Charlie Chaplin",
+          "Harold Lloyd",
+          "Stan Laurel"
+         ],
+         "answer": 0,
+         "explain": "Il garde un visage impassible dans toutes les situations.",
+         "source": {
+          "label": "Wikipédia : Buster Keaton",
+          "url": "https://fr.wikipedia.org/wiki/Buster_Keaton"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a réalisé Nosferatu (1922) ?",
+         "choices": [
+          "Murnau",
+          "Fritz Lang",
+          "Eisenstein",
+          "Chaplin"
+         ],
+         "answer": 0,
+         "explain": "Friedrich Wilhelm Murnau.",
+         "source": {
+          "label": "Wikipédia : Nosferatu le vampire",
+          "url": "https://fr.wikipedia.org/wiki/Nosferatu_le_vampire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film de Fritz Lang montre une cité futuriste et un robot ?",
+         "choices": [
+          "Metropolis",
+          "M le maudit",
+          "Caligari",
+          "Nosferatu"
+         ],
+         "answer": 0,
+         "explain": "Sorti en 1927.",
+         "source": {
+          "label": "Wikipédia : Metropolis (film, 1927)",
+          "url": "https://fr.wikipedia.org/wiki/Metropolis_(film,_1927)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle scène célèbre se trouve dans Le Cuirassé Potemkine ?",
+         "choices": [
+          "L'escalier d'Odessa",
+          "La douche",
+          "Le train de La Ciotat",
+          "Le combat sur le toit"
+         ],
+         "answer": 0,
+         "explain": "Un sommet de l'art du montage.",
+         "source": {
+          "label": "Wikipédia : Le Cuirassé Potemkine",
+          "url": "https://fr.wikipedia.org/wiki/Le_Cuirassé_Potemkine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi le cinéma américain s'installe-t-il à Hollywood ?",
+         "choices": [
+          "Pour le soleil et la variété des paysages",
+          "Pour la proximité de New York",
+          "Pour échapper à la guerre",
+          "Parce que le pétrole y était bon marché"
+         ],
+         "answer": 0,
+         "explain": "On tournait beaucoup en lumière naturelle.",
+         "source": {
+          "label": "Wikipédia : Hollywood",
+          "url": "https://fr.wikipedia.org/wiki/Hollywood"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel mouvement allemand utilise décors déformés et ombres inquiétantes ?",
+         "choices": [
+          "L'expressionnisme",
+          "Le surréalisme",
+          "Le néoréalisme",
+          "Le cubisme"
+         ],
+         "answer": 0,
+         "explain": "Le Cabinet du docteur Caligari en est l'exemple type.",
+         "source": {
+          "label": "Wikipédia : Expressionnisme allemand (cinéma)",
+          "url": "https://fr.wikipedia.org/wiki/Expressionnisme_allemand_(cinéma)"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces films dans l'ordre de sortie.",
+         "items": [
+          "Le Kid",
+          "Nosferatu",
+          "Le Cuirassé Potemkine",
+          "Metropolis"
+         ],
+         "explain": "1921, 1922, 1925, 1927.",
+         "source": {
+          "label": "Wikipédia : Cinéma muet",
+          "url": "https://fr.wikipedia.org/wiki/Cinéma_muet"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chaplin_The_Kid.jpg?width=960",
+         "caption": "Charlie Chaplin et Jackie Coogan dans Le Kid, 1921.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Chaplin_The_Kid.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Max_Schreck_as_Count_Orlok_in_Nosferatu_%E2%80%93_Eine_Symphonie_des_Grauens_%281922%29.jpg?width=960",
+         "caption": "Max Schreck dans le rôle du comte Orlok, Nosferatu de Murnau, 1922.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Max_Schreck_as_Count_Orlok_in_Nosferatu_%E2%80%93_Eine_Symphonie_des_Grauens_%281922%29.jpg"
+        }
+       ]
+      },
+      {
+       "id": "deb-4",
+       "title": "Le parlant et l'âge d'or d'Hollywood",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1927</b>, <b>Le Chanteur de jazz</b>, avec Al Jolson, est le premier long métrage avec des scènes chantées et parlées synchronisées. En quelques années, le <b>parlant</b> remplace le muet ; beaucoup de stars à la voix ingrate disparaissent. Chaplin résiste longtemps : <i>Les Temps modernes</i> (1936) est encore presque muet.</p><p>Hollywood vit alors son <b>âge d'or</b>. De grands <b>studios</b> (MGM, Paramount, Warner, Fox…) produisent des centaines de films par an et gardent les acteurs sous contrat. Le <b>Technicolor</b> apporte des couleurs éclatantes.</p><p>En 1937, Walt Disney sort <b>Blanche-Neige et les Sept Nains</b>, son premier long métrage d'animation. En <b>1939</b> sortent <b>Le Magicien d'Oz</b> et <b>Autant en emporte le vent</b>.</p><p>En 1941, <b>Orson Welles</b>, 25 ans, réalise <b>Citizen Kane</b>. L'enquête sur le dernier mot d'un magnat de la presse, « <b>Rosebud</b> », et ses audaces de mise en scène en font l'un des films les plus admirés de l'histoire.</p><p class=\"key\">Le Chanteur de jazz (1927) lance le parlant. L'âge d'or des studios, le Technicolor, Blanche-Neige (1937), Le Magicien d'Oz et Autant en emporte le vent (1939), Citizen Kane (1941).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Cinéma sonore",
+         "url": "https://fr.wikipedia.org/wiki/Cinéma_sonore"
+        },
+        {
+         "label": "Wikipédia : Le Chanteur de jazz",
+         "url": "https://fr.wikipedia.org/wiki/Le_Chanteur_de_jazz"
+        },
+        {
+         "label": "Wikipédia : Citizen Kane",
+         "url": "https://fr.wikipedia.org/wiki/Citizen_Kane"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année sort Le Chanteur de jazz, qui lance le parlant ?",
+         "answer": 1927,
+         "tolerance": 0,
+         "explain": "Avec Al Jolson.",
+         "source": {
+          "label": "Wikipédia : Le Chanteur de jazz",
+          "url": "https://fr.wikipedia.org/wiki/Le_Chanteur_de_jazz"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film de 1927 est le premier long métrage parlant et chantant ?",
+         "choices": [
+          "Le Chanteur de jazz",
+          "Metropolis",
+          "Les Temps modernes",
+          "Citizen Kane"
+         ],
+         "answer": 0,
+         "explain": "Il mêle encore intertitres et scènes sonores.",
+         "source": {
+          "label": "Wikipédia : Le Chanteur de jazz",
+          "url": "https://fr.wikipedia.org/wiki/Le_Chanteur_de_jazz"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film de Chaplin, en 1936, reste presque muet ?",
+         "choices": [
+          "Les Temps modernes",
+          "Le Dictateur",
+          "Le Kid",
+          "Les Lumières de la ville"
+         ],
+         "answer": 0,
+         "explain": "Chaplin y chante pourtant une chanson en charabia.",
+         "source": {
+          "label": "Wikipédia : Les Temps modernes",
+          "url": "https://fr.wikipedia.org/wiki/Les_Temps_modernes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le premier long métrage d'animation de Disney ?",
+         "choices": [
+          "Blanche-Neige et les Sept Nains",
+          "Pinocchio",
+          "Fantasia",
+          "Bambi"
+         ],
+         "answer": 0,
+         "explain": "Sorti en 1937.",
+         "source": {
+          "label": "Wikipédia : Blanche-Neige et les Sept Nains (film, 1937)",
+          "url": "https://fr.wikipedia.org/wiki/Blanche-Neige_et_les_Sept_Nains_(film,_1937)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le dernier mot de Charles Foster Kane dans Citizen Kane ?",
+         "answers": [
+          "Rosebud"
+         ],
+         "explain": "Tout le film enquête sur sa signification.",
+         "source": {
+          "label": "Wikipédia : Citizen Kane",
+          "url": "https://fr.wikipedia.org/wiki/Citizen_Kane"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui a réalisé Citizen Kane ?",
+         "answers": [
+          "Orson Welles",
+          "Welles"
+         ],
+         "explain": "Il a 25 ans lors du tournage et joue aussi le rôle principal.",
+         "source": {
+          "label": "Wikipédia : Orson Welles",
+          "url": "https://fr.wikipedia.org/wiki/Orson_Welles"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle technique apporte des couleurs éclatantes au cinéma hollywoodien ?",
+         "choices": [
+          "Le Technicolor",
+          "Le CinemaScope",
+          "Le Dolby",
+          "L'IMAX"
+         ],
+         "answer": 0,
+         "explain": "Utilisée notamment pour Le Magicien d'Oz.",
+         "source": {
+          "label": "Wikipédia : Technicolor",
+          "url": "https://fr.wikipedia.org/wiki/Technicolor"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels grands films sortent tous deux en 1939 ?",
+         "choices": [
+          "Le Magicien d'Oz et Autant en emporte le vent",
+          "Citizen Kane et Casablanca",
+          "Metropolis et Nosferatu",
+          "Psychose et Vertigo"
+         ],
+         "answer": 0,
+         "explain": "1939 est souvent considérée comme l'année reine d'Hollywood.",
+         "source": {
+          "label": "Wikipédia : Autant en emporte le vent (film)",
+          "url": "https://fr.wikipedia.org/wiki/Autant_en_emporte_le_vent_(film)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Jazz_Singer_1927_Poster.jpg?width=960",
+         "caption": "Affiche du Chanteur de jazz, 1927.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:The_Jazz_Singer_1927_Poster.jpg"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nouvelle-vague",
+     "title": "La Nouvelle Vague",
+     "emoji": "🌊",
+     "bonus": 20,
+     "description": "Truffaut, Godard, Varda et les autres : la jeunesse qui a bousculé le cinéma français.",
+     "lessons": [
+      {
+       "id": "nv-1",
+       "title": "Les Cahiers du cinéma et la « politique des auteurs »",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1951</b>, le critique <b>André Bazin</b> fonde la revue <b>Les Cahiers du cinéma</b>, avec Jacques Doniol-Valcroze et Joseph-Marie Lo Duca. De jeunes critiques passionnés y écrivent : <b>François Truffaut</b>, <b>Jean-Luc Godard</b>, <b>Claude Chabrol</b>, <b>Éric Rohmer</b> et <b>Jacques Rivette</b>.</p><p>En 1954, Truffaut publie un article incendiaire, « Une certaine tendance du cinéma français ». Il y attaque le cinéma de « qualité française », trop sage, trop littéraire et tourné en studio.</p><p>Ces critiques défendent la <b>politique des auteurs</b> : le vrai auteur d'un film est son <b>réalisateur</b>, qui y imprime son style. Ils admirent des cinéastes américains alors jugés « commerciaux », comme <b>Alfred Hitchcock</b> et Howard Hawks. Truffaut publiera plus tard un livre d'entretiens avec Hitchcock.</p><p>L'expression « <b>Nouvelle Vague</b> » vient d'une enquête de la journaliste <b>Françoise Giroud</b> sur la jeunesse, publiée dans <i>L'Express</i> en 1957. Elle est vite appliquée à ces jeunes cinéastes, qui passent à la réalisation à la fin des années 1950.</p><p class=\"key\">Les Cahiers du cinéma (1951, André Bazin). Les critiques Truffaut, Godard, Chabrol, Rohmer, Rivette. La politique des auteurs : le réalisateur est l'auteur.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Cahiers du cinéma",
+         "url": "https://fr.wikipedia.org/wiki/Cahiers_du_cinéma"
+        },
+        {
+         "label": "Wikipédia : Nouvelle Vague",
+         "url": "https://fr.wikipedia.org/wiki/Nouvelle_Vague"
+        },
+        {
+         "label": "Wikipédia : Politique des auteurs",
+         "url": "https://fr.wikipedia.org/wiki/Politique_des_auteurs"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle revue a formé les cinéastes de la Nouvelle Vague ?",
+         "choices": [
+          "Les Cahiers du cinéma",
+          "Positif",
+          "Télérama",
+          "Première"
+         ],
+         "answer": 0,
+         "explain": "Fondée en 1951.",
+         "source": {
+          "label": "Wikipédia : Cahiers du cinéma",
+          "url": "https://fr.wikipedia.org/wiki/Cahiers_du_cinéma"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel critique fonde les Cahiers du cinéma en 1951 ?",
+         "answers": [
+          "André Bazin",
+          "Bazin"
+         ],
+         "explain": "Avec Jacques Doniol-Valcroze et Joseph-Marie Lo Duca.",
+         "source": {
+          "label": "Wikipédia : Cahiers du cinéma",
+          "url": "https://fr.wikipedia.org/wiki/Cahiers_du_cinéma"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sont fondés les Cahiers du cinéma ?",
+         "answer": 1951,
+         "tolerance": 0,
+         "explain": "La revue existe toujours.",
+         "source": {
+          "label": "Wikipédia : Cahiers du cinéma",
+          "url": "https://fr.wikipedia.org/wiki/Cahiers_du_cinéma"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Selon la « politique des auteurs », qui est le véritable auteur d'un film ?",
+         "choices": [
+          "Le réalisateur",
+          "Le scénariste",
+          "Le producteur",
+          "L'acteur principal"
+         ],
+         "answer": 0,
+         "explain": "Il imprime son style à chaque film.",
+         "source": {
+          "label": "Wikipédia : Politique des auteurs",
+          "url": "https://fr.wikipedia.org/wiki/Politique_des_auteurs"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel réalisateur américain les jeunes critiques admiraient-ils particulièrement ?",
+         "choices": [
+          "Alfred Hitchcock",
+          "Walt Disney",
+          "Cecil B. DeMille",
+          "George Lucas"
+         ],
+         "answer": 0,
+         "explain": "Truffaut lui a consacré un célèbre livre d'entretiens.",
+         "source": {
+          "label": "Wikipédia : François Truffaut",
+          "url": "https://fr.wikipedia.org/wiki/François_Truffaut"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est à l'origine de l'expression « Nouvelle Vague » ?",
+         "choices": [
+          "La journaliste Françoise Giroud",
+          "François Truffaut",
+          "André Malraux",
+          "Jean-Paul Sartre"
+         ],
+         "answer": 0,
+         "explain": "Dans une enquête sur la jeunesse publiée dans L'Express en 1957.",
+         "source": {
+          "label": "Wikipédia : Nouvelle Vague",
+          "url": "https://fr.wikipedia.org/wiki/Nouvelle_Vague"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel cinéma Truffaut attaque-t-il en 1954 ?",
+         "choices": [
+          "La « qualité française »",
+          "Le cinéma hollywoodien",
+          "Le néoréalisme italien",
+          "Le cinéma muet"
+         ],
+         "answer": 0,
+         "explain": "Dans « Une certaine tendance du cinéma français ».",
+         "source": {
+          "label": "Wikipédia : François Truffaut",
+          "url": "https://fr.wikipedia.org/wiki/François_Truffaut"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Lequel de ces cinéastes n'était PAS critique aux Cahiers du cinéma ?",
+         "choices": [
+          "Jacques Demy",
+          "Éric Rohmer",
+          "Claude Chabrol",
+          "Jacques Rivette"
+         ],
+         "answer": 0,
+         "explain": "Demy est proche du mouvement mais ne venait pas des Cahiers.",
+         "source": {
+          "label": "Wikipédia : Cahiers du cinéma",
+          "url": "https://fr.wikipedia.org/wiki/Cahiers_du_cinéma"
+         }
+        }
+       ]
+      },
+      {
+       "id": "nv-2",
+       "title": "Truffaut et Les Quatre Cents Coups",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1959</b>, <b>François Truffaut</b> réalise son premier long métrage, <b>Les Quatre Cents Coups</b>, largement inspiré de sa propre enfance. Il remporte le <b>prix de la mise en scène</b> au <b>Festival de Cannes</b> : c'est le coup d'envoi de la Nouvelle Vague.</p><p>Le héros, <b>Antoine Doinel</b>, est un adolescent parisien mal aimé qui fait l'école buissonnière, vole une machine à écrire et finit en centre pour mineurs. Il est joué par <b>Jean-Pierre Léaud</b>, 14 ans, qui reprendra ce rôle dans quatre autres films sur vingt ans. Le film se termine sur un <b>arrêt sur image</b> devenu mythique : Antoine, face à la mer, regarde la caméra.</p><p>Truffaut enchaîne avec <b>Jules et Jim</b> (1962), un trio amoureux avec <b>Jeanne Moreau</b>, puis <b>La Nuit américaine</b> (1973), qui raconte un tournage et remporte l'Oscar du meilleur film étranger, et <b>Le Dernier Métro</b> (1980), avec Catherine Deneuve et Gérard Depardieu, couronné de dix César.</p><p>Truffaut meurt en 1984, à 52 ans.</p><p class=\"key\">Les Quatre Cents Coups (1959) : Antoine Doinel, Jean-Pierre Léaud, l'arrêt sur image final. Puis Jules et Jim, La Nuit américaine, Le Dernier Métro.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : François Truffaut",
+         "url": "https://fr.wikipedia.org/wiki/François_Truffaut"
+        },
+        {
+         "label": "Wikipédia : Les Quatre Cents Coups",
+         "url": "https://fr.wikipedia.org/wiki/Les_Quatre_Cents_Coups"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année sort Les Quatre Cents Coups ?",
+         "answer": 1959,
+         "tolerance": 0,
+         "explain": "Le film est présenté à Cannes en mai 1959.",
+         "source": {
+          "label": "Wikipédia : Les Quatre Cents Coups",
+          "url": "https://fr.wikipedia.org/wiki/Les_Quatre_Cents_Coups"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle le jeune héros des Quatre Cents Coups ?",
+         "answers": [
+          "Antoine Doinel",
+          "Doinel",
+          "Antoine"
+         ],
+         "explain": "Un double de Truffaut.",
+         "source": {
+          "label": "Wikipédia : Les Quatre Cents Coups",
+          "url": "https://fr.wikipedia.org/wiki/Les_Quatre_Cents_Coups"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel acteur joue Antoine Doinel ?",
+         "answers": [
+          "Jean-Pierre Léaud",
+          "Léaud",
+          "Leaud"
+         ],
+         "explain": "Il a 14 ans lors du tournage.",
+         "source": {
+          "label": "Wikipédia : Jean-Pierre Léaud",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Léaud"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel prix Les Quatre Cents Coups remporte-t-il à Cannes ?",
+         "choices": [
+          "Le prix de la mise en scène",
+          "La Palme d'or",
+          "Le prix d'interprétation",
+          "Le Grand Prix"
+         ],
+         "answer": 0,
+         "explain": "Au Festival de Cannes 1959.",
+         "source": {
+          "label": "Wikipédia : Les Quatre Cents Coups",
+          "url": "https://fr.wikipedia.org/wiki/Les_Quatre_Cents_Coups"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quelle image se termine Les Quatre Cents Coups ?",
+         "choices": [
+          "Un arrêt sur image d'Antoine face à la mer",
+          "Antoine au cinéma",
+          "Un baiser",
+          "Un train qui part"
+         ],
+         "answer": 0,
+         "explain": "Le regard caméra le plus célèbre du cinéma français.",
+         "source": {
+          "label": "Wikipédia : Les Quatre Cents Coups",
+          "url": "https://fr.wikipedia.org/wiki/Les_Quatre_Cents_Coups"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film de Truffaut raconte un trio amoureux avec Jeanne Moreau ?",
+         "choices": [
+          "Jules et Jim",
+          "Le Mépris",
+          "Cléo de 5 à 7",
+          "La Femme d'à côté"
+         ],
+         "answer": 0,
+         "explain": "Sorti en 1962.",
+         "source": {
+          "label": "Wikipédia : Jules et Jim",
+          "url": "https://fr.wikipedia.org/wiki/Jules_et_Jim"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film de Truffaut raconte un tournage de film ?",
+         "choices": [
+          "La Nuit américaine",
+          "Le Dernier Métro",
+          "L'Enfant sauvage",
+          "Baisers volés"
+         ],
+         "answer": 0,
+         "explain": "Oscar du meilleur film étranger.",
+         "source": {
+          "label": "Wikipédia : La Nuit américaine",
+          "url": "https://fr.wikipedia.org/wiki/La_Nuit_américaine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de César Le Dernier Métro a-t-il remportés ?",
+         "choices": [
+          "Dix",
+          "Un",
+          "Trois",
+          "Vingt"
+         ],
+         "answer": 0,
+         "explain": "Un record à l'époque.",
+         "source": {
+          "label": "Wikipédia : Le Dernier Métro",
+          "url": "https://fr.wikipedia.org/wiki/Le_Dernier_Métro"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Photo_Portrait_of_Fran%C3%A7ois_Truffaut_sitting_and_leaning_against_a_wooden_bench_1959_-_Touring_Club_Italiano_04_1159_%28cropped%29.jpg?width=960",
+         "caption": "François Truffaut en 1959.",
+         "credit": "CC BY-SA 4.0, Touring Club Italiano, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Photo_Portrait_of_Fran%C3%A7ois_Truffaut_sitting_and_leaning_against_a_wooden_bench_1959_-_Touring_Club_Italiano_04_1159_%28cropped%29.jpg"
+        }
+       ]
+      },
+      {
+       "id": "nv-3",
+       "title": "Godard et À bout de souffle",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1960</b>, <b>Jean-Luc Godard</b> sort son premier long métrage, <b>À bout de souffle</b>, sur une idée de Truffaut. <b>Jean-Paul Belmondo</b> y joue Michel Poiccard, un petit voyou qui a tué un policier, et <b>Jean Seberg</b> une étudiante américaine qui vend le <i>New York Herald Tribune</i> sur les Champs-Élysées.</p><p>Le film fait l'effet d'une bombe. Godard tourne dans la rue, caméra à l'épaule, en lumière naturelle et avec très peu d'argent. Il multiplie les <b>faux raccords</b> (« jump cuts ») : des coupes brutales au milieu d'un même plan, contraires à toutes les règles du montage classique.</p><p>Godard enchaîne les films expérimentaux : <b>Le Mépris</b> (1963), avec Brigitte Bardot et Michel Piccoli, tourné à Capri, et <b>Pierrot le fou</b> (1965), à nouveau avec Belmondo et avec Anna Karina, son épouse et actrice fétiche.</p><p>Cinéaste de plus en plus politique après 1968, Godard reste actif jusqu'à sa mort en 2022, en Suisse, à 91 ans.</p><p class=\"key\">À bout de souffle (1960) : Belmondo et Seberg, tournage dans la rue, faux raccords. Puis Le Mépris (Bardot) et Pierrot le fou.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Jean-Luc Godard",
+         "url": "https://fr.wikipedia.org/wiki/Jean-Luc_Godard"
+        },
+        {
+         "label": "Wikipédia : À bout de souffle (film, 1960)",
+         "url": "https://fr.wikipedia.org/wiki/À_bout_de_souffle_(film,_1960)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année sort À bout de souffle ?",
+         "answer": 1960,
+         "tolerance": 0,
+         "explain": "Premier long métrage de Godard.",
+         "source": {
+          "label": "Wikipédia : À bout de souffle (film, 1960)",
+          "url": "https://fr.wikipedia.org/wiki/À_bout_de_souffle_(film,_1960)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel acteur joue le héros d'À bout de souffle ?",
+         "answers": [
+          "Jean-Paul Belmondo",
+          "Belmondo"
+         ],
+         "explain": "Il y joue Michel Poiccard.",
+         "source": {
+          "label": "Wikipédia : À bout de souffle (film, 1960)",
+          "url": "https://fr.wikipedia.org/wiki/À_bout_de_souffle_(film,_1960)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel journal vend Jean Seberg sur les Champs-Élysées ?",
+         "choices": [
+          "Le New York Herald Tribune",
+          "Le Monde",
+          "Le Figaro",
+          "Le Times"
+         ],
+         "answer": 0,
+         "explain": "Une scène devenue culte.",
+         "source": {
+          "label": "Wikipédia : À bout de souffle (film, 1960)",
+          "url": "https://fr.wikipedia.org/wiki/À_bout_de_souffle_(film,_1960)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle technique de montage a rendu À bout de souffle célèbre ?",
+         "choices": [
+          "Les faux raccords (jump cuts)",
+          "Le split screen",
+          "Le plan-séquence",
+          "Le ralenti"
+         ],
+         "answer": 0,
+         "explain": "Des coupes brutales à l'intérieur d'un même plan.",
+         "source": {
+          "label": "Wikipédia : À bout de souffle (film, 1960)",
+          "url": "https://fr.wikipedia.org/wiki/À_bout_de_souffle_(film,_1960)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a eu l'idée de départ d'À bout de souffle ?",
+         "choices": [
+          "François Truffaut",
+          "Claude Chabrol",
+          "Éric Rohmer",
+          "Jean-Paul Belmondo"
+         ],
+         "answer": 0,
+         "explain": "Chabrol a été conseiller technique.",
+         "source": {
+          "label": "Wikipédia : À bout de souffle (film, 1960)",
+          "url": "https://fr.wikipedia.org/wiki/À_bout_de_souffle_(film,_1960)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle actrice joue dans Le Mépris (1963) ?",
+         "choices": [
+          "Brigitte Bardot",
+          "Jeanne Moreau",
+          "Catherine Deneuve",
+          "Anna Karina"
+         ],
+         "answer": 0,
+         "explain": "Aux côtés de Michel Piccoli.",
+         "source": {
+          "label": "Wikipédia : Le Mépris",
+          "url": "https://fr.wikipedia.org/wiki/Le_Mépris"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle actrice fut l'épouse et l'actrice fétiche de Godard dans les années 1960 ?",
+         "choices": [
+          "Anna Karina",
+          "Jean Seberg",
+          "Agnès Varda",
+          "Brigitte Bardot"
+         ],
+         "answer": 0,
+         "explain": "Elle joue notamment dans Pierrot le fou.",
+         "source": {
+          "label": "Wikipédia : Anna Karina",
+          "url": "https://fr.wikipedia.org/wiki/Anna_Karina"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Godard tourne-t-il À bout de souffle ?",
+         "choices": [
+          "Dans la rue, caméra à l'épaule, en lumière naturelle",
+          "En studio, avec de grands décors",
+          "En couleur et en CinemaScope",
+          "Entièrement de nuit"
+         ],
+         "answer": 0,
+         "explain": "Avec un tout petit budget.",
+         "source": {
+          "label": "Wikipédia : À bout de souffle (film, 1960)",
+          "url": "https://fr.wikipedia.org/wiki/À_bout_de_souffle_(film,_1960)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Luc_Godard_at_Berkeley%2C_1968.jpg?width=960",
+         "caption": "Jean-Luc Godard à Berkeley, 1968.",
+         "credit": "CC BY 2.0, Gary Stevens, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Jean-Luc_Godard_at_Berkeley%2C_1968.jpg"
+        }
+       ]
+      },
+      {
+       "id": "nv-4",
+       "title": "Chabrol, Rohmer, Varda, Resnais et Demy",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Claude Chabrol</b> réalise <b>Le Beau Serge</b>, tourné en 1957 et souvent considéré comme le premier film de la Nouvelle Vague, puis <i>Les Cousins</i>. Il deviendra un maître du portrait de la bourgeoisie de province.<b>Éric Rohmer</b> construit des cycles de films bavards et subtils, comme les <b>Contes moraux</b>, dont <i>Ma nuit chez Maud</i> (1969).<b>Agnès Varda</b> réalise dès 1955 <i>La Pointe courte</i>, ce qui lui vaut le surnom de « grand-mère de la Nouvelle Vague ». Dans <b>Cléo de 5 à 7</b> (1962), elle suit presque en temps réel une chanteuse qui attend des résultats d'examens médicaux.<p>Proches du mouvement, <b>Alain Resnais</b> signe <b>Hiroshima mon amour</b> (1959), sur un scénario de Marguerite Duras, et <b>Jacques Demy</b> <b>Les Parapluies de Cherbourg</b> (1964), un film entièrement chanté avec Catherine Deneuve, Palme d'or à Cannes.</p><p class=\"key\">Chabrol : Le Beau Serge (1958). Rohmer : les Contes moraux. Varda : Cléo de 5 à 7. Resnais : Hiroshima mon amour. Demy : Les Parapluies de Cherbourg (Palme d'or 1964).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Nouvelle Vague",
+         "url": "https://fr.wikipedia.org/wiki/Nouvelle_Vague"
+        },
+        {
+         "label": "Wikipédia : Agnès Varda",
+         "url": "https://fr.wikipedia.org/wiki/Agnès_Varda"
+        },
+        {
+         "label": "Wikipédia : Les Parapluies de Cherbourg",
+         "url": "https://fr.wikipedia.org/wiki/Les_Parapluies_de_Cherbourg"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel film de Chabrol est souvent considéré comme le premier de la Nouvelle Vague ?",
+         "choices": [
+          "Le Beau Serge",
+          "Les Cousins",
+          "À bout de souffle",
+          "Les Quatre Cents Coups"
+         ],
+         "answer": 0,
+         "explain": "Tourné en 1957 dans la Creuse.",
+         "source": {
+          "label": "Wikipédia : Le Beau Serge",
+          "url": "https://fr.wikipedia.org/wiki/Le_Beau_Serge"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle réalisatrice a signé Cléo de 5 à 7 ?",
+         "answers": [
+          "Agnès Varda",
+          "Varda"
+         ],
+         "explain": "Sorti en 1962.",
+         "source": {
+          "label": "Wikipédia : Cléo de 5 à 7",
+          "url": "https://fr.wikipedia.org/wiki/Cléo_de_5_à_7"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle cinéaste est surnommée « la grand-mère de la Nouvelle Vague » ?",
+         "choices": [
+          "Agnès Varda",
+          "Jeanne Moreau",
+          "Marguerite Duras",
+          "Anna Karina"
+         ],
+         "answer": 0,
+         "explain": "Grâce à La Pointe courte (1955).",
+         "source": {
+          "label": "Wikipédia : Agnès Varda",
+          "url": "https://fr.wikipedia.org/wiki/Agnès_Varda"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film de Jacques Demy est entièrement chanté ?",
+         "choices": [
+          "Les Parapluies de Cherbourg",
+          "Peau d'âne",
+          "Lola",
+          "Cléo de 5 à 7"
+         ],
+         "answer": 0,
+         "explain": "Musique de Michel Legrand.",
+         "source": {
+          "label": "Wikipédia : Les Parapluies de Cherbourg",
+          "url": "https://fr.wikipedia.org/wiki/Les_Parapluies_de_Cherbourg"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle récompense obtiennent Les Parapluies de Cherbourg en 1964 ?",
+         "choices": [
+          "La Palme d'or",
+          "L'Oscar du meilleur film",
+          "Le Lion d'or",
+          "L'Ours d'or"
+         ],
+         "answer": 0,
+         "explain": "Au Festival de Cannes.",
+         "source": {
+          "label": "Wikipédia : Les Parapluies de Cherbourg",
+          "url": "https://fr.wikipedia.org/wiki/Les_Parapluies_de_Cherbourg"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a écrit le scénario de Hiroshima mon amour ?",
+         "choices": [
+          "Marguerite Duras",
+          "Françoise Sagan",
+          "Simone de Beauvoir",
+          "Agnès Varda"
+         ],
+         "answer": 0,
+         "explain": "Le film est réalisé par Alain Resnais.",
+         "source": {
+          "label": "Wikipédia : Hiroshima mon amour",
+          "url": "https://fr.wikipedia.org/wiki/Hiroshima_mon_amour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel cycle de Rohmer fait partie Ma nuit chez Maud ?",
+         "choices": [
+          "Les Contes moraux",
+          "Comédies et proverbes",
+          "Contes des quatre saisons",
+          "La Comédie humaine"
+         ],
+         "answer": 0,
+         "explain": "Six films sur le désir et les choix moraux.",
+         "source": {
+          "label": "Wikipédia : Éric Rohmer",
+          "url": "https://fr.wikipedia.org/wiki/Éric_Rohmer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle actrice joue dans Les Parapluies de Cherbourg ?",
+         "choices": [
+          "Catherine Deneuve",
+          "Brigitte Bardot",
+          "Jeanne Moreau",
+          "Isabelle Adjani"
+         ],
+         "answer": 0,
+         "explain": "Elle a 20 ans.",
+         "source": {
+          "label": "Wikipédia : Les Parapluies de Cherbourg",
+          "url": "https://fr.wikipedia.org/wiki/Les_Parapluies_de_Cherbourg"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Agn%C3%A8s_Varda_%28Berlinale_2019%29_%28cropped%29.jpg?width=960",
+         "caption": "Agnès Varda à la Berlinale, 2019.",
+         "credit": "CC BY-SA 4.0, Martin Kraft, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Agn%C3%A8s_Varda_%28Berlinale_2019%29_%28cropped%29.jpg"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hitchcock",
+     "title": "Alfred Hitchcock",
+     "emoji": "🐦",
+     "bonus": 20,
+     "description": "Le maître du suspense, film par film.",
+     "lessons": [
+      {
+       "id": "hit-0",
+       "title": "Hitchcock, le maître du suspense",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Alfred Hitchcock</b> naît à <b>Londres</b> en <b>1899</b>. Il fait ses débuts dans le cinéma muet britannique et connaît le succès avec des thrillers comme <i>Les 39 Marches</i> (1935). En 1939, il part pour <b>Hollywood</b>, où son premier film américain, <b>Rebecca</b> (1940), remporte l'Oscar du meilleur film. Lui-même ne gagnera jamais l'Oscar du meilleur réalisateur, malgré cinq nominations.<p>Il théorise la différence entre <b>surprise</b> et <b>suspense</b>. Une bombe explose sous une table sans prévenir : quelques secondes de surprise. Si le spectateur sait que la bombe est là et que les personnages l'ignorent, on obtient de longues minutes de suspense.</p><p>Il popularise le <b>MacGuffin</b> : un objet qui fait avancer l'intrigue (des documents, un secret…) mais dont la nature importe peu au spectateur. Il apparaît aussi furtivement dans la plupart de ses films : ce sont ses célèbres <b>caméos</b>.</p><p>Il présente à la télévision la série <i>Alfred Hitchcock présente</i>, à partir de 1955. Anobli en 1980, il meurt la même année à Los Angeles.</p><p class=\"key\">Né à Londres en 1899. Rebecca (1940), seul Oscar du meilleur film. Suspense contre surprise, le MacGuffin, les caméos.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Alfred Hitchcock",
+         "url": "https://fr.wikipedia.org/wiki/Alfred_Hitchcock"
+        },
+        {
+         "label": "Wikipédia : MacGuffin",
+         "url": "https://fr.wikipedia.org/wiki/MacGuffin"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Dans quelle ville naît Alfred Hitchcock ?",
+         "answers": [
+          "Londres",
+          "London"
+         ],
+         "explain": "En 1899, dans le quartier de Leytonstone.",
+         "source": {
+          "label": "Wikipédia : Alfred Hitchcock",
+          "url": "https://fr.wikipedia.org/wiki/Alfred_Hitchcock"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film d'Hitchcock a remporté l'Oscar du meilleur film ?",
+         "choices": [
+          "Rebecca",
+          "Psychose",
+          "Sueurs froides",
+          "Les Oiseaux"
+         ],
+         "answer": 0,
+         "explain": "Son premier film américain, en 1940.",
+         "source": {
+          "label": "Wikipédia : Rebecca (film, 1940)",
+          "url": "https://fr.wikipedia.org/wiki/Rebecca_(film,_1940)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien d'Oscars du meilleur réalisateur Hitchcock a-t-il gagnés ?",
+         "choices": [
+          "Aucun",
+          "Un",
+          "Deux",
+          "Cinq"
+         ],
+         "answer": 0,
+         "explain": "Il a été nommé cinq fois.",
+         "source": {
+          "label": "Wikipédia : Alfred Hitchcock",
+          "url": "https://fr.wikipedia.org/wiki/Alfred_Hitchcock"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment appelle-t-on l'objet qui fait avancer l'intrigue sans importer vraiment ?",
+         "answers": [
+          "MacGuffin",
+          "Mac Guffin",
+          "McGuffin"
+         ],
+         "explain": "Un terme popularisé par Hitchcock.",
+         "source": {
+          "label": "Wikipédia : MacGuffin",
+          "url": "https://fr.wikipedia.org/wiki/MacGuffin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Selon Hitchcock, qu'est-ce qui crée le suspense ?",
+         "choices": [
+          "Le spectateur en sait plus que les personnages",
+          "Une explosion soudaine",
+          "Une musique forte",
+          "Une fin heureuse"
+         ],
+         "answer": 0,
+         "explain": "C'est l'exemple de la bombe sous la table.",
+         "source": {
+          "label": "Wikipédia : Alfred Hitchcock",
+          "url": "https://fr.wikipedia.org/wiki/Alfred_Hitchcock"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on les brèves apparitions d'Hitchcock dans ses films ?",
+         "choices": [
+          "Des caméos",
+          "Des cliffhangers",
+          "Des génériques",
+          "Des flash-back"
+         ],
+         "answer": 0,
+         "explain": "On le voit dans la plupart de ses films.",
+         "source": {
+          "label": "Wikipédia : Caméo",
+          "url": "https://fr.wikipedia.org/wiki/Caméo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel thriller britannique de 1935 a fait connaître Hitchcock ?",
+         "choices": [
+          "Les 39 Marches",
+          "Psychose",
+          "Vertigo",
+          "Rebecca"
+         ],
+         "answer": 0,
+         "explain": "D'après le roman de John Buchan.",
+         "source": {
+          "label": "Wikipédia : Les 39 Marches (film, 1935)",
+          "url": "https://fr.wikipedia.org/wiki/Les_39_Marches_(film,_1935)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Hitchcock part-il pour Hollywood ?",
+         "answer": 1939,
+         "tolerance": 0,
+         "explain": "Appelé par le producteur David O. Selznick.",
+         "source": {
+          "label": "Wikipédia : Alfred Hitchcock",
+          "url": "https://fr.wikipedia.org/wiki/Alfred_Hitchcock"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Hitchcock_NYWTS.jpg?width=960",
+         "caption": "Alfred Hitchcock photographié par Fred Palumbo.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Alfred_Hitchcock_NYWTS.jpg"
+        }
+       ]
+      },
+      {
+       "id": "hit-1",
+       "title": "Fenêtre sur cour (1954)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>Fenêtre sur cour</b> (Rear Window), un photographe, L. B. « Jeff » Jefferies, joué par <b>James Stewart</b>, est immobilisé dans son appartement de New York, la <b>jambe dans le plâtre</b>.</p><p>Pour tuer le temps, il observe ses voisins à travers la fenêtre de la cour, avec son <b>téléobjectif</b>. Il finit par soupçonner l'un d'eux, <b>Lars Thorwald</b>, d'avoir assassiné sa femme.</p><p>Sa fiancée, l'élégante <b>Lisa</b>, jouée par <b>Grace Kelly</b>, d'abord sceptique, mène l'enquête avec lui, ainsi que son infirmière. Pour se défendre lorsque le suspect l'attaque, Jeff l'éblouit avec les <b>flashs</b> de son appareil photo.</p><p>Le film entier est tourné depuis l'appartement du héros, dans un immense décor construit en studio. Le spectateur, comme Jeff, devient un <b>voyeur</b> : c'est l'une des grandes réflexions d'Hitchcock sur le regard au cinéma.</p><p class=\"key\">James Stewart, photographe à la jambe plâtrée, Grace Kelly, le voisin Thorwald, le téléobjectif, les flashs. Tout est vu depuis l'appartement.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Fenêtre sur cour",
+         "url": "https://fr.wikipedia.org/wiki/Fenêtre_sur_cour"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Pourquoi le héros de Fenêtre sur cour est-il immobilisé ?",
+         "choices": [
+          "Il a la jambe dans le plâtre",
+          "Il est aveugle",
+          "Il est en prison",
+          "Il est assigné à résidence"
+         ],
+         "answer": 0,
+         "explain": "Il s'est blessé pendant un reportage.",
+         "source": {
+          "label": "Wikipédia : Fenêtre sur cour",
+          "url": "https://fr.wikipedia.org/wiki/Fenêtre_sur_cour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le métier du héros ?",
+         "choices": [
+          "Photographe",
+          "Policier",
+          "Journaliste",
+          "Médecin"
+         ],
+         "answer": 0,
+         "explain": "Un photographe reporter.",
+         "source": {
+          "label": "Wikipédia : Fenêtre sur cour",
+          "url": "https://fr.wikipedia.org/wiki/Fenêtre_sur_cour"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel acteur joue le héros de Fenêtre sur cour ?",
+         "answers": [
+          "James Stewart",
+          "Stewart",
+          "Jimmy Stewart"
+         ],
+         "explain": "L'un des acteurs fétiches d'Hitchcock.",
+         "source": {
+          "label": "Wikipédia : Fenêtre sur cour",
+          "url": "https://fr.wikipedia.org/wiki/Fenêtre_sur_cour"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle actrice joue sa fiancée Lisa ?",
+         "answers": [
+          "Grace Kelly",
+          "Kelly"
+         ],
+         "explain": "Future princesse de Monaco.",
+         "source": {
+          "label": "Wikipédia : Fenêtre sur cour",
+          "url": "https://fr.wikipedia.org/wiki/Fenêtre_sur_cour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quoi le héros soupçonne-t-il son voisin ?",
+         "choices": [
+          "D'avoir tué sa femme",
+          "D'être un espion",
+          "De voler des tableaux",
+          "De fabriquer de la fausse monnaie"
+         ],
+         "answer": 0,
+         "explain": "Le voisin s'appelle Lars Thorwald.",
+         "source": {
+          "label": "Wikipédia : Fenêtre sur cour",
+          "url": "https://fr.wikipedia.org/wiki/Fenêtre_sur_cour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment le héros se défend-il contre le suspect ?",
+         "choices": [
+          "Avec les flashs de son appareil photo",
+          "Avec un revolver",
+          "Avec sa canne",
+          "En appelant la police"
+         ],
+         "answer": 0,
+         "explain": "Il l'éblouit pour gagner du temps.",
+         "source": {
+          "label": "Wikipédia : Fenêtre sur cour",
+          "url": "https://fr.wikipedia.org/wiki/Fenêtre_sur_cour"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort Fenêtre sur cour ?",
+         "answer": 1954,
+         "tolerance": 0,
+         "explain": "Avec James Stewart et Grace Kelly.",
+         "source": {
+          "label": "Wikipédia : Fenêtre sur cour",
+          "url": "https://fr.wikipedia.org/wiki/Fenêtre_sur_cour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "D'où est filmée presque toute l'action ?",
+         "choices": [
+          "Depuis l'appartement du héros",
+          "Depuis un toit",
+          "Dans la rue",
+          "Dans un commissariat"
+         ],
+         "answer": 0,
+         "explain": "Dans un énorme décor de studio.",
+         "source": {
+          "label": "Wikipédia : Fenêtre sur cour",
+          "url": "https://fr.wikipedia.org/wiki/Fenêtre_sur_cour"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rearwindow_trailer_1.jpg?width=960",
+         "caption": "Image de la bande-annonce de Fenêtre sur cour, 1954.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Rearwindow_trailer_1.jpg"
+        }
+       ]
+      },
+      {
+       "id": "hit-2",
+       "title": "Sueurs froides (Vertigo, 1958)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Sueurs froides</b> est adapté d'un roman français, <b>D'entre les morts</b>, de <b>Boileau-Narcejac</b>. À <b>San Francisco</b>, John « Scottie » Ferguson, joué par <b>James Stewart</b>, est un ancien policier qui souffre d'<b>acrophobie</b> (la peur du vide) depuis qu'un collègue est mort sous ses yeux.<p>Un ami lui demande de suivre sa femme, <b>Madeleine</b>, au comportement étrange. Scottie tombe amoureux d'elle, mais son vertige l'empêche de la suivre en haut d'un <b>clocher</b>. Plus tard, il rencontre <b>Judy</b>, sosie de Madeleine, et cherche à la transformer à son image. Les deux rôles sont joués par <b>Kim Novak</b>.</p><p>Pour montrer le vertige, Hitchcock utilise un <b>travelling compensé</b> : la caméra recule pendant qu'on zoome vers l'avant. Le décor semble s'étirer : on l'appelle depuis l'« <b>effet Vertigo</b> ». La musique est de <b>Bernard Herrmann</b>.</p><p>Mal reçu à sa sortie, le film est aujourd'hui considéré comme un chef-d'œuvre : en <b>2012</b>, le sondage de la revue <i>Sight and Sound</i> l'a désigné meilleur film de tous les temps, devant Citizen Kane.</p><p class=\"key\">D'après Boileau-Narcejac. San Francisco, Scottie et sa peur du vide, Kim Novak dans un double rôle, l'« effet Vertigo », la musique de Bernard Herrmann.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Sueurs froides",
+         "url": "https://fr.wikipedia.org/wiki/Sueurs_froides"
+        },
+        {
+         "label": "Wikipédia : Travelling compensé",
+         "url": "https://fr.wikipedia.org/wiki/Travelling_compensé"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "De quoi souffre Scottie, le héros de Sueurs froides ?",
+         "choices": [
+          "Du vertige (peur du vide)",
+          "D'amnésie",
+          "De cécité",
+          "D'insomnie"
+         ],
+         "answer": 0,
+         "explain": "Le titre original est Vertigo.",
+         "source": {
+          "label": "Wikipédia : Sueurs froides",
+          "url": "https://fr.wikipedia.org/wiki/Sueurs_froides"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Dans quelle ville se déroule Sueurs froides ?",
+         "answers": [
+          "San Francisco"
+         ],
+         "explain": "Avec ses collines, ses rues en pente et le Golden Gate.",
+         "source": {
+          "label": "Wikipédia : Sueurs froides",
+          "url": "https://fr.wikipedia.org/wiki/Sueurs_froides"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels écrivains ont écrit le roman qui a inspiré Sueurs froides ?",
+         "choices": [
+          "Boileau-Narcejac",
+          "Agatha Christie",
+          "Georges Simenon",
+          "Patricia Highsmith"
+         ],
+         "answer": 0,
+         "explain": "Le roman D'entre les morts.",
+         "source": {
+          "label": "Wikipédia : D'entre les morts",
+          "url": "https://fr.wikipedia.org/wiki/D'entre_les_morts"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle actrice joue Madeleine et Judy ?",
+         "choices": [
+          "Kim Novak",
+          "Grace Kelly",
+          "Tippi Hedren",
+          "Janet Leigh"
+         ],
+         "answer": 0,
+         "explain": "Un double rôle au cœur de l'intrigue.",
+         "source": {
+          "label": "Wikipédia : Sueurs froides",
+          "url": "https://fr.wikipedia.org/wiki/Sueurs_froides"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel effet de caméra donne la sensation de vertige ?",
+         "choices": [
+          "Le travelling compensé",
+          "Le ralenti",
+          "Le plan-séquence",
+          "Le split screen"
+         ],
+         "answer": 0,
+         "explain": "La caméra recule pendant qu'on zoome vers l'avant.",
+         "source": {
+          "label": "Wikipédia : Travelling compensé",
+          "url": "https://fr.wikipedia.org/wiki/Travelling_compensé"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel compositeur signe la musique de Sueurs froides ?",
+         "answers": [
+          "Bernard Herrmann",
+          "Herrmann"
+         ],
+         "explain": "Il a aussi composé celles de Psychose et de La Mort aux trousses.",
+         "source": {
+          "label": "Wikipédia : Bernard Herrmann",
+          "url": "https://fr.wikipedia.org/wiki/Bernard_Herrmann"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort Sueurs froides ?",
+         "answer": 1958,
+         "tolerance": 0,
+         "explain": "Avec James Stewart.",
+         "source": {
+          "label": "Wikipédia : Sueurs froides",
+          "url": "https://fr.wikipedia.org/wiki/Sueurs_froides"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film Sueurs froides a-t-il détrôné en 2012 au classement de Sight and Sound ?",
+         "choices": [
+          "Citizen Kane",
+          "Le Parrain",
+          "Casablanca",
+          "2001, l'Odyssée de l'espace"
+         ],
+         "answer": 0,
+         "explain": "Citizen Kane était premier depuis 1962.",
+         "source": {
+          "label": "Wikipédia : Sueurs froides",
+          "url": "https://fr.wikipedia.org/wiki/Sueurs_froides"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vertigo_1958_trailer_Stewart_hanging_on.jpg?width=960",
+         "caption": "James Stewart dans la bande-annonce de Sueurs froides, 1958.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Vertigo_1958_trailer_Stewart_hanging_on.jpg"
+        }
+       ]
+      },
+      {
+       "id": "hit-3",
+       "title": "La Mort aux trousses (1959)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>La Mort aux trousses</b> (North by Northwest), <b>Roger Thornhill</b>, un publicitaire new-yorkais joué par <b>Cary Grant</b>, est pris par erreur pour un certain <b>George Kaplan</b>. Des espions menés par Vandamm (James Mason) veulent l'éliminer… alors que Kaplan n'existe pas : c'est un agent fictif inventé par les services secrets.</p><p>Accusé en plus d'un meurtre, Thornhill traverse les États-Unis en fuyant à la fois la police et les espions. Dans le train, il rencontre la mystérieuse <b>Eve Kendall</b>, jouée par Eva Marie Saint.</p><p>Le film contient deux scènes parmi les plus célèbres du cinéma : Cary Grant poursuivi en rase campagne par un <b>avion épandeur</b> dans un <b>champ de maïs</b>, et la poursuite finale sur les visages géants du <b>mont Rushmore</b>.</p><p>Le générique est signé <b>Saul Bass</b> et la musique Bernard Herrmann. C'est un modèle du film d'aventures et d'espionnage, souvent cité comme un ancêtre de James Bond.</p><p class=\"key\">Cary Grant pris pour George Kaplan, un agent qui n'existe pas. L'avion dans le champ de maïs, le final sur le mont Rushmore.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : La Mort aux trousses",
+         "url": "https://fr.wikipedia.org/wiki/La_Mort_aux_trousses"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quel acteur joue Roger Thornhill dans La Mort aux trousses ?",
+         "answers": [
+          "Cary Grant",
+          "Grant"
+         ],
+         "explain": "Un publicitaire new-yorkais.",
+         "source": {
+          "label": "Wikipédia : La Mort aux trousses",
+          "url": "https://fr.wikipedia.org/wiki/La_Mort_aux_trousses"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pour qui Roger Thornhill est-il pris par erreur ?",
+         "choices": [
+          "George Kaplan",
+          "James Bond",
+          "Vandamm",
+          "Harry Lime"
+         ],
+         "answer": 0,
+         "explain": "Un agent fictif inventé pour tromper les espions.",
+         "source": {
+          "label": "Wikipédia : La Mort aux trousses",
+          "url": "https://fr.wikipedia.org/wiki/La_Mort_aux_trousses"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la particularité de George Kaplan ?",
+         "choices": [
+          "Il n'existe pas",
+          "C'est le frère du héros",
+          "C'est une femme",
+          "C'est le chef des espions"
+         ],
+         "answer": 0,
+         "explain": "Une invention des services secrets.",
+         "source": {
+          "label": "Wikipédia : La Mort aux trousses",
+          "url": "https://fr.wikipedia.org/wiki/La_Mort_aux_trousses"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui poursuit Cary Grant dans le champ de maïs ?",
+         "choices": [
+          "Un avion épandeur",
+          "Un hélicoptère",
+          "Une voiture",
+          "Des chiens"
+         ],
+         "answer": 0,
+         "explain": "L'une des scènes les plus célèbres du cinéma.",
+         "source": {
+          "label": "Wikipédia : La Mort aux trousses",
+          "url": "https://fr.wikipedia.org/wiki/La_Mort_aux_trousses"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Sur quel monument se déroule la poursuite finale ?",
+         "answers": [
+          "Mont Rushmore",
+          "le mont Rushmore",
+          "Rushmore"
+         ],
+         "explain": "Sur les visages géants des présidents américains.",
+         "source": {
+          "label": "Wikipédia : La Mort aux trousses",
+          "url": "https://fr.wikipedia.org/wiki/La_Mort_aux_trousses"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le métier de Roger Thornhill ?",
+         "choices": [
+          "Publicitaire",
+          "Espion",
+          "Policier",
+          "Avocat"
+         ],
+         "answer": 0,
+         "explain": "Il travaille à Madison Avenue.",
+         "source": {
+          "label": "Wikipédia : La Mort aux trousses",
+          "url": "https://fr.wikipedia.org/wiki/La_Mort_aux_trousses"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a conçu le générique de La Mort aux trousses ?",
+         "choices": [
+          "Saul Bass",
+          "Bernard Herrmann",
+          "Alfred Hitchcock",
+          "Maurice Binder"
+         ],
+         "answer": 0,
+         "explain": "Il a aussi signé ceux de Sueurs froides et Psychose.",
+         "source": {
+          "label": "Wikipédia : Saul Bass",
+          "url": "https://fr.wikipedia.org/wiki/Saul_Bass"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort La Mort aux trousses ?",
+         "answer": 1959,
+         "tolerance": 0,
+         "explain": "Entre Sueurs froides et Psychose.",
+         "source": {
+          "label": "Wikipédia : La Mort aux trousses",
+          "url": "https://fr.wikipedia.org/wiki/La_Mort_aux_trousses"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/North_by_Northwest_movie_trailer_screenshot_%2811%29.jpg?width=960",
+         "caption": "Image de la bande-annonce de La Mort aux trousses, 1959.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:North_by_Northwest_movie_trailer_screenshot_%2811%29.jpg"
+        }
+       ]
+      },
+      {
+       "id": "hit-4",
+       "title": "Psychose (1960)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Psychose</b> est adapté d'un roman de Robert Bloch. <b>Marion Crane</b>, jouée par <b>Janet Leigh</b>, vole 40 000 dollars à son employeur et s'enfuit. Elle s'arrête pour la nuit au <b>Bates Motel</b>, tenu par le timide <b>Norman Bates</b> (<b>Anthony Perkins</b>), qui vit avec sa mère dans la maison voisine.<p>Coup de théâtre : l'héroïne est tuée sous la <b>douche</b> au bout de trois quarts d'heure. Cette scène de quelques dizaines de secondes, découpée en dizaines de plans, est accompagnée des <b>violons stridents</b> de Bernard Herrmann. Le « sang » est du sirop de chocolat, car le film est en <b>noir et blanc</b>.</p><p>Hitchcock tourne vite et avec un petit budget, grâce à l'équipe de sa série télévisée. Pour préserver la surprise finale, il demande aux salles de ne laisser entrer <b>personne après le début</b> du film.</p><p>Le film est un immense succès et marque la naissance du film d'horreur moderne et du « slasher ».</p><p class=\"key\">Marion Crane (Janet Leigh), le Bates Motel, Norman Bates (Anthony Perkins), la scène de la douche, les violons de Herrmann, le noir et blanc.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Psychose (film, 1960)",
+         "url": "https://fr.wikipedia.org/wiki/Psychose_(film,_1960)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Comment s'appelle le motel de Psychose ?",
+         "answers": [
+          "Bates Motel",
+          "Bates"
+         ],
+         "explain": "Tenu par Norman Bates.",
+         "source": {
+          "label": "Wikipédia : Psychose (film, 1960)",
+          "url": "https://fr.wikipedia.org/wiki/Psychose_(film,_1960)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel acteur joue Norman Bates ?",
+         "answers": [
+          "Anthony Perkins",
+          "Perkins"
+         ],
+         "explain": "Ce rôle l'a marqué pour toute sa carrière.",
+         "source": {
+          "label": "Wikipédia : Anthony Perkins",
+          "url": "https://fr.wikipedia.org/wiki/Anthony_Perkins"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où se déroule la scène la plus célèbre de Psychose ?",
+         "choices": [
+          "Sous la douche",
+          "Dans un escalier",
+          "Dans une voiture",
+          "Dans une cave"
+         ],
+         "answer": 0,
+         "explain": "L'une des scènes les plus étudiées du cinéma.",
+         "source": {
+          "label": "Wikipédia : Psychose (film, 1960)",
+          "url": "https://fr.wikipedia.org/wiki/Psychose_(film,_1960)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle actrice joue Marion Crane ?",
+         "choices": [
+          "Janet Leigh",
+          "Kim Novak",
+          "Grace Kelly",
+          "Tippi Hedren"
+         ],
+         "answer": 0,
+         "explain": "Mère de l'actrice Jamie Lee Curtis.",
+         "source": {
+          "label": "Wikipédia : Janet Leigh",
+          "url": "https://fr.wikipedia.org/wiki/Janet_Leigh"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui accompagne la scène de la douche ?",
+         "choices": [
+          "Des violons stridents",
+          "Un silence total",
+          "Une chanson pop",
+          "Un orgue"
+         ],
+         "answer": 0,
+         "explain": "Composés par Bernard Herrmann.",
+         "source": {
+          "label": "Wikipédia : Psychose (film, 1960)",
+          "url": "https://fr.wikipedia.org/wiki/Psychose_(film,_1960)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'a-t-on utilisé comme faux sang ?",
+         "choices": [
+          "Du sirop de chocolat",
+          "De la peinture rouge",
+          "Du jus de tomate",
+          "Du vrai sang"
+         ],
+         "answer": 0,
+         "explain": "Le film étant en noir et blanc, le rendu était parfait.",
+         "source": {
+          "label": "Wikipédia : Psychose (film, 1960)",
+          "url": "https://fr.wikipedia.org/wiki/Psychose_(film,_1960)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'a demandé Hitchcock aux salles de cinéma ?",
+         "choices": [
+          "De ne laisser entrer personne après le début du film",
+          "D'éteindre toutes les lumières",
+          "De distribuer des parapluies",
+          "De passer le film deux fois"
+         ],
+         "answer": 0,
+         "explain": "Pour préserver les surprises.",
+         "source": {
+          "label": "Wikipédia : Psychose (film, 1960)",
+          "url": "https://fr.wikipedia.org/wiki/Psychose_(film,_1960)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort Psychose ?",
+         "answer": 1960,
+         "tolerance": 0,
+         "explain": "En noir et blanc.",
+         "source": {
+          "label": "Wikipédia : Psychose (film, 1960)",
+          "url": "https://fr.wikipedia.org/wiki/Psychose_(film,_1960)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Hitchcock%27s_Psycho_trailer.png?width=960",
+         "caption": "Hitchcock dans la bande-annonce de Psychose, 1960.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Alfred_Hitchcock%27s_Psycho_trailer.png"
+        }
+       ]
+      },
+      {
+       "id": "hit-5",
+       "title": "Les Oiseaux (1963)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Les Oiseaux</b> est adapté d'une nouvelle de <b>Daphne du Maurier</b>, qui avait déjà écrit le roman <i>Rebecca</i>. Melanie Daniels, une riche jeune femme de San Francisco jouée par <b>Tippi Hedren</b>, rejoint le petit port de <b>Bodega Bay</b>, en Californie, pour séduire Mitch Brenner (Rod Taylor).<p>Sans explication, les oiseaux se mettent à attaquer les habitants, de plus en plus massivement. Une scène célèbre montre des <b>corbeaux</b> qui s'accumulent peu à peu sur les jeux d'une cour d'<b>école</b>, derrière l'héroïne qui ne les voit pas, avant d'attaquer les enfants.</p><p>Le film n'a pas de musique classique : les cris des oiseaux ont été créés avec un instrument électronique, le <b>Mixtur-Trautonium</b>, avec Bernard Herrmann comme conseiller sonore.</p><p>L'origine des attaques n'est jamais expliquée, et le film se termine sans dénouement clair, ce qui était très audacieux pour l'époque.</p><p class=\"key\">D'après Daphne du Maurier. Tippi Hedren, Bodega Bay, les corbeaux dans la cour d'école, des sons électroniques et aucune explication.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Les Oiseaux (film)",
+         "url": "https://fr.wikipedia.org/wiki/Les_Oiseaux_(film)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle autrice a écrit la nouvelle qui a inspiré Les Oiseaux ?",
+         "choices": [
+          "Daphne du Maurier",
+          "Agatha Christie",
+          "Patricia Highsmith",
+          "Mary Shelley"
+         ],
+         "answer": 0,
+         "explain": "Elle avait aussi écrit Rebecca.",
+         "source": {
+          "label": "Wikipédia : Daphne du Maurier",
+          "url": "https://fr.wikipedia.org/wiki/Daphne_du_Maurier"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle actrice joue Melanie Daniels dans Les Oiseaux ?",
+         "answers": [
+          "Tippi Hedren",
+          "Hedren"
+         ],
+         "explain": "Son premier grand rôle.",
+         "source": {
+          "label": "Wikipédia : Tippi Hedren",
+          "url": "https://fr.wikipedia.org/wiki/Tippi_Hedren"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Dans quel petit port de Californie se déroule le film ?",
+         "answers": [
+          "Bodega Bay"
+         ],
+         "explain": "Au nord de San Francisco.",
+         "source": {
+          "label": "Wikipédia : Les Oiseaux (film)",
+          "url": "https://fr.wikipedia.org/wiki/Les_Oiseaux_(film)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels oiseaux s'accumulent sur les jeux de la cour d'école ?",
+         "choices": [
+          "Des corbeaux",
+          "Des mouettes",
+          "Des pigeons",
+          "Des moineaux"
+         ],
+         "answer": 0,
+         "explain": "Une scène de suspense pur.",
+         "source": {
+          "label": "Wikipédia : Les Oiseaux (film)",
+          "url": "https://fr.wikipedia.org/wiki/Les_Oiseaux_(film)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment ont été créés les cris des oiseaux ?",
+         "choices": [
+          "Avec un instrument électronique",
+          "Avec un orchestre",
+          "Avec des oiseaux dressés uniquement",
+          "Par des imitateurs"
+         ],
+         "answer": 0,
+         "explain": "Le Mixtur-Trautonium.",
+         "source": {
+          "label": "Wikipédia : Les Oiseaux (film)",
+          "url": "https://fr.wikipedia.org/wiki/Les_Oiseaux_(film)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi les oiseaux attaquent-ils ?",
+         "choices": [
+          "Le film ne l'explique jamais",
+          "À cause d'une expérience militaire",
+          "À cause d'une pollution",
+          "Pour venger un oiseau tué"
+         ],
+         "answer": 0,
+         "explain": "Une fin ouverte audacieuse.",
+         "source": {
+          "label": "Wikipédia : Les Oiseaux (film)",
+          "url": "https://fr.wikipedia.org/wiki/Les_Oiseaux_(film)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sortent Les Oiseaux ?",
+         "answer": 1963,
+         "tolerance": 0,
+         "explain": "Trois ans après Psychose.",
+         "source": {
+          "label": "Wikipédia : Les Oiseaux (film)",
+          "url": "https://fr.wikipedia.org/wiki/Les_Oiseaux_(film)"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces films d'Hitchcock dans l'ordre de sortie.",
+         "items": [
+          "Rebecca",
+          "Fenêtre sur cour",
+          "Sueurs froides",
+          "Psychose",
+          "Les Oiseaux"
+         ],
+         "explain": "1940, 1954, 1958, 1960, 1963.",
+         "source": {
+          "label": "Wikipédia : Alfred Hitchcock",
+          "url": "https://fr.wikipedia.org/wiki/Alfred_Hitchcock"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Birds_%281963%29_Trailer_-_Crows.png?width=960",
+         "caption": "Les corbeaux, dans la bande-annonce des Oiseaux, 1963.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:The_Birds_%281963%29_Trailer_-_Crows.png"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "kubrick",
+     "title": "Stanley Kubrick",
+     "emoji": "🛰️",
+     "bonus": 20,
+     "description": "Le perfectionniste qui a exploré tous les genres, film par film.",
+     "lessons": [
+      {
+       "id": "kub-0",
+       "title": "Kubrick, le perfectionniste",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Stanley Kubrick</b> naît en <b>1928</b> à <b>New York</b>. Adolescent passionné d'échecs et de photo, il devient à 17 ans photographe pour le magazine <i>Look</i>, avant de passer au cinéma.<p>Il se fait remarquer avec <b>Les Sentiers de la gloire</b> (1957), un film antimilitariste sur l'armée française en 1916, puis réalise la superproduction <b>Spartacus</b> (1960) avec Kirk Douglas. Lassé du contrôle des studios, il s'installe en <b>Angleterre</b> au début des années 1960 et n'en repartira plus.</p><p>Perfectionniste légendaire, il tourne parfois des dizaines de prises pour un même plan et prépare chaque film pendant des années. Il aborde tous les genres : satire, science-fiction, film historique, horreur, film de guerre.</p><p>Il ne réalise que 13 longs métrages. Le dernier, <b>Eyes Wide Shut</b>, avec Tom Cruise et Nicole Kidman, sort en 1999, quelques mois après sa mort. Son projet <i>A.I.</i> sera repris par Steven Spielberg.</p><p class=\"key\">Né à New York en 1928, photographe, puis Les Sentiers de la gloire et Spartacus. Installé en Angleterre. 13 longs métrages, jusqu'à Eyes Wide Shut (1999).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Stanley Kubrick",
+         "url": "https://fr.wikipedia.org/wiki/Stanley_Kubrick"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Dans quelle ville naît Stanley Kubrick ?",
+         "answers": [
+          "New York",
+          "New-York"
+         ],
+         "explain": "En 1928, dans le Bronx.",
+         "source": {
+          "label": "Wikipédia : Stanley Kubrick",
+          "url": "https://fr.wikipedia.org/wiki/Stanley_Kubrick"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel était le premier métier de Kubrick ?",
+         "choices": [
+          "Photographe",
+          "Comédien",
+          "Journaliste",
+          "Peintre"
+         ],
+         "answer": 0,
+         "explain": "Pour le magazine Look, dès 17 ans.",
+         "source": {
+          "label": "Wikipédia : Stanley Kubrick",
+          "url": "https://fr.wikipedia.org/wiki/Stanley_Kubrick"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel pays Kubrick s'installe-t-il au début des années 1960 ?",
+         "choices": [
+          "L'Angleterre",
+          "La France",
+          "L'Italie",
+          "Le Canada"
+         ],
+         "answer": 0,
+         "explain": "Il y tourne tous ses films suivants.",
+         "source": {
+          "label": "Wikipédia : Stanley Kubrick",
+          "url": "https://fr.wikipedia.org/wiki/Stanley_Kubrick"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film de Kubrick dénonce l'armée française de 1916 ?",
+         "choices": [
+          "Les Sentiers de la gloire",
+          "Full Metal Jacket",
+          "Spartacus",
+          "Barry Lyndon"
+         ],
+         "answer": 0,
+         "explain": "Il fut longtemps peu diffusé en France.",
+         "source": {
+          "label": "Wikipédia : Les Sentiers de la gloire",
+          "url": "https://fr.wikipedia.org/wiki/Les_Sentiers_de_la_gloire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le dernier film de Kubrick ?",
+         "choices": [
+          "Eyes Wide Shut",
+          "Shining",
+          "Full Metal Jacket",
+          "A.I."
+         ],
+         "answer": 0,
+         "explain": "Sorti en 1999, après sa mort.",
+         "source": {
+          "label": "Wikipédia : Eyes Wide Shut",
+          "url": "https://fr.wikipedia.org/wiki/Eyes_Wide_Shut"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a repris le projet A.I. de Kubrick ?",
+         "choices": [
+          "Steven Spielberg",
+          "Christopher Nolan",
+          "Ridley Scott",
+          "James Cameron"
+         ],
+         "answer": 0,
+         "explain": "Le film sort en 2001.",
+         "source": {
+          "label": "Wikipédia : A.I. Intelligence artificielle",
+          "url": "https://fr.wikipedia.org/wiki/A.I._Intelligence_artificielle"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de longs métrages Kubrick a-t-il réalisés ?",
+         "answer": 13,
+         "tolerance": 0,
+         "explain": "Une filmographie courte mais très variée.",
+         "source": {
+          "label": "Wikipédia : Stanley Kubrick",
+          "url": "https://fr.wikipedia.org/wiki/Stanley_Kubrick"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle star joue dans Spartacus (1960) ?",
+         "choices": [
+          "Kirk Douglas",
+          "Charlton Heston",
+          "Marlon Brando",
+          "James Dean"
+         ],
+         "answer": 0,
+         "explain": "Il était aussi producteur du film.",
+         "source": {
+          "label": "Wikipédia : Spartacus (film, 1960)",
+          "url": "https://fr.wikipedia.org/wiki/Spartacus_(film,_1960)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stanley_Kubrick_%281949_portrait_by_Phillip_Harrington%29.jpg?width=960",
+         "caption": "Stanley Kubrick en 1949, photographié par Phillip Harrington.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_%281949_portrait_by_Phillip_Harrington%29.jpg"
+        }
+       ]
+      },
+      {
+       "id": "kub-1",
+       "title": "Docteur Folamour (1964)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En pleine <b>guerre froide</b>, <b>Docteur Folamour</b> est une comédie noire sur la menace nucléaire. Un général américain devenu fou, Jack D. Ripper, lance de sa propre initiative une attaque nucléaire contre l'URSS.</p><p>Dans la « salle de guerre » du Pentagone, le président américain tente d'arrêter les bombardiers. On découvre que les Soviétiques ont construit une <b>machine apocalyptique</b>, qui détruira toute vie sur Terre en cas d'attaque.</p><p>L'acteur <b>Peter Sellers</b> joue <b>trois rôles</b> : un officier britannique, le président des États-Unis et le docteur Folamour, un savant ancien nazi dont le bras se lève tout seul pour faire le salut hitlérien.</p><p>La scène la plus célèbre montre le major Kong qui chevauche une bombe atomique comme un cow-boy son cheval. Le film est en <b>noir et blanc</b>.</p><p class=\"key\">Comédie noire sur la guerre froide. Un général fou, la machine apocalyptique, Peter Sellers dans trois rôles, le major Kong à cheval sur la bombe.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Docteur Folamour",
+         "url": "https://fr.wikipedia.org/wiki/Docteur_Folamour"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel est le genre de Docteur Folamour ?",
+         "choices": [
+          "Une comédie noire",
+          "Un film d'horreur",
+          "Un western",
+          "Une comédie musicale"
+         ],
+         "answer": 0,
+         "explain": "Une satire de la guerre froide.",
+         "source": {
+          "label": "Wikipédia : Docteur Folamour",
+          "url": "https://fr.wikipedia.org/wiki/Docteur_Folamour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de rôles Peter Sellers joue-t-il dans le film ?",
+         "choices": [
+          "Trois",
+          "Un",
+          "Deux",
+          "Cinq"
+         ],
+         "answer": 0,
+         "explain": "Un officier britannique, le président et le docteur Folamour.",
+         "source": {
+          "label": "Wikipédia : Docteur Folamour",
+          "url": "https://fr.wikipedia.org/wiki/Docteur_Folamour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que construisent les Soviétiques dans le film ?",
+         "choices": [
+          "Une machine apocalyptique",
+          "Un bouclier spatial",
+          "Une base lunaire",
+          "Un sous-marin géant"
+         ],
+         "answer": 0,
+         "explain": "Elle détruirait toute vie en cas d'attaque.",
+         "source": {
+          "label": "Wikipédia : Docteur Folamour",
+          "url": "https://fr.wikipedia.org/wiki/Docteur_Folamour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quoi le major Kong est-il assis dans la scène finale ?",
+         "choices": [
+          "Une bombe atomique",
+          "Un missile en vol",
+          "Un cheval",
+          "Un char"
+         ],
+         "answer": 0,
+         "explain": "Il la chevauche comme un rodéo.",
+         "source": {
+          "label": "Wikipédia : Docteur Folamour",
+          "url": "https://fr.wikipedia.org/wiki/Docteur_Folamour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel geste incontrôlable a le docteur Folamour ?",
+         "choices": [
+          "Son bras fait le salut nazi",
+          "Il cligne de l'œil",
+          "Il siffle",
+          "Il se gratte la tête"
+         ],
+         "answer": 0,
+         "explain": "Un ancien savant nazi.",
+         "source": {
+          "label": "Wikipédia : Docteur Folamour",
+          "url": "https://fr.wikipedia.org/wiki/Docteur_Folamour"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort Docteur Folamour ?",
+         "answer": 1964,
+         "tolerance": 0,
+         "explain": "Deux ans après la crise des missiles de Cuba.",
+         "source": {
+          "label": "Wikipédia : Docteur Folamour",
+          "url": "https://fr.wikipedia.org/wiki/Docteur_Folamour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel contexte historique se déroule le film ?",
+         "choices": [
+          "La guerre froide",
+          "La Seconde Guerre mondiale",
+          "La guerre du Vietnam",
+          "La guerre de Corée"
+         ],
+         "answer": 0,
+         "explain": "La peur d'une guerre nucléaire.",
+         "source": {
+          "label": "Wikipédia : Docteur Folamour",
+          "url": "https://fr.wikipedia.org/wiki/Docteur_Folamour"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel acteur joue le docteur Folamour ?",
+         "answers": [
+          "Peter Sellers",
+          "Sellers"
+         ],
+         "explain": "Célèbre aussi pour l'inspecteur Clouseau.",
+         "source": {
+          "label": "Wikipédia : Peter Sellers",
+          "url": "https://fr.wikipedia.org/wiki/Peter_Sellers"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stanley_Kubrick_in_Dr._Strangelove_Trailer_%281%29.jpg?width=960",
+         "caption": "Kubrick dans la bande-annonce de Docteur Folamour, 1964.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_in_Dr._Strangelove_Trailer_%281%29.jpg"
+        }
+       ]
+      },
+      {
+       "id": "kub-2",
+       "title": "2001, l'Odyssée de l'espace (1968)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>2001, l'Odyssée de l'espace</b> est écrit avec l'auteur de science-fiction <b>Arthur C. Clarke</b>. Il commence à l'aube de l'humanité : un mystérieux <b>monolithe noir</b> apparaît devant des préhumains, qui apprennent à se servir d'un os comme arme. L'os lancé en l'air se transforme en satellite : c'est l'un des raccords les plus célèbres du cinéma, quatre millions d'années en une coupe.<p>Dans la seconde partie, des astronautes partent vers Jupiter. Le vaisseau est contrôlé par <b>HAL 9000</b>, un ordinateur qui parle d'une voix calme… et qui se retourne contre l'équipage. L'astronaute <b>Dave Bowman</b> finit par le déconnecter, pendant que HAL chante la chanson <i>Daisy Bell</i>.</p><p>La musique est empruntée au répertoire classique : <b>Ainsi parlait Zarathoustra</b> de Richard Strauss et <b>Le Beau Danube bleu</b> de Johann Strauss fils, qui accompagne le ballet des vaisseaux.</p><p>Sorti en 1968, un an avant les premiers pas sur la Lune, le film impressionne par son réalisme. Il vaut à Kubrick son seul Oscar personnel, celui des <b>effets visuels</b>.</p><p class=\"key\">Écrit avec Arthur C. Clarke. Le monolithe, l'os devenu satellite, l'ordinateur HAL 9000, Dave Bowman, les valses de Strauss. Seul Oscar de Kubrick : les effets visuels.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : 2001, l'Odyssée de l'espace",
+         "url": "https://fr.wikipedia.org/wiki/2001,_l'Odyssée_de_l'espace"
+        },
+        {
+         "label": "Wikipédia : HAL 9000",
+         "url": "https://fr.wikipedia.org/wiki/HAL_9000"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Avec quel écrivain Kubrick a-t-il écrit 2001 ?",
+         "choices": [
+          "Arthur C. Clarke",
+          "Isaac Asimov",
+          "Ray Bradbury",
+          "Philip K. Dick"
+         ],
+         "answer": 0,
+         "explain": "D'après sa nouvelle La Sentinelle.",
+         "source": {
+          "label": "Wikipédia : 2001, l'Odyssée de l'espace",
+          "url": "https://fr.wikipedia.org/wiki/2001,_l'Odyssée_de_l'espace"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle l'ordinateur de bord ?",
+         "answers": [
+          "HAL 9000",
+          "HAL",
+          "Hal"
+         ],
+         "explain": "Il se retourne contre l'équipage.",
+         "source": {
+          "label": "Wikipédia : HAL 9000",
+          "url": "https://fr.wikipedia.org/wiki/HAL_9000"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel objet mystérieux apparaît plusieurs fois dans le film ?",
+         "choices": [
+          "Un monolithe noir",
+          "Un cube rouge",
+          "Une sphère dorée",
+          "Un anneau de lumière"
+         ],
+         "answer": 0,
+         "explain": "Il marque chaque étape de l'évolution.",
+         "source": {
+          "label": "Wikipédia : 2001, l'Odyssée de l'espace",
+          "url": "https://fr.wikipedia.org/wiki/2001,_l'Odyssée_de_l'espace"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "En quoi se transforme l'os lancé en l'air ?",
+         "choices": [
+          "En un satellite",
+          "En un oiseau",
+          "En une fusée",
+          "En une étoile"
+         ],
+         "answer": 0,
+         "explain": "Un raccord de quatre millions d'années.",
+         "source": {
+          "label": "Wikipédia : 2001, l'Odyssée de l'espace",
+          "url": "https://fr.wikipedia.org/wiki/2001,_l'Odyssée_de_l'espace"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle valse accompagne le ballet des vaisseaux spatiaux ?",
+         "choices": [
+          "Le Beau Danube bleu",
+          "La Valse de l'empereur",
+          "Le Boléro",
+          "La Marche de Radetzky"
+         ],
+         "answer": 0,
+         "explain": "De Johann Strauss fils.",
+         "source": {
+          "label": "Wikipédia : 2001, l'Odyssée de l'espace",
+          "url": "https://fr.wikipedia.org/wiki/2001,_l'Odyssée_de_l'espace"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle œuvre de Richard Strauss ouvre le film ?",
+         "choices": [
+          "Ainsi parlait Zarathoustra",
+          "Le Chevalier à la rose",
+          "Salomé",
+          "Une vie de héros"
+         ],
+         "answer": 0,
+         "explain": "Ses premières notes sont devenues mythiques.",
+         "source": {
+          "label": "Wikipédia : 2001, l'Odyssée de l'espace",
+          "url": "https://fr.wikipedia.org/wiki/2001,_l'Odyssée_de_l'espace"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel Oscar Kubrick a-t-il remporté pour 2001 ?",
+         "choices": [
+          "Les effets visuels",
+          "Le meilleur réalisateur",
+          "Le meilleur film",
+          "Le meilleur scénario"
+         ],
+         "answer": 0,
+         "explain": "Son seul Oscar personnel.",
+         "source": {
+          "label": "Wikipédia : Stanley Kubrick",
+          "url": "https://fr.wikipedia.org/wiki/Stanley_Kubrick"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort 2001, l'Odyssée de l'espace ?",
+         "answer": 1968,
+         "tolerance": 0,
+         "explain": "Un an avant les premiers pas sur la Lune.",
+         "source": {
+          "label": "Wikipédia : 2001, l'Odyssée de l'espace",
+          "url": "https://fr.wikipedia.org/wiki/2001,_l'Odyssée_de_l'espace"
+         }
+        }
+       ]
+      },
+      {
+       "id": "kub-3",
+       "title": "Orange mécanique (1971)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Orange mécanique</b> adapte le roman d'<b>Anthony Burgess</b> (1962). Dans une Angleterre futuriste, <b>Alex</b>, joué par <b>Malcolm McDowell</b>, mène une bande de jeunes voyous, ses « droogs », qui commettent des actes d'« ultraviolence ».<p>Ils parlent le <b>nadsat</b>, un argot inventé par Burgess, mêlé de mots russes. Alex est fou de musique classique, en particulier de « Ludwig van », c'est-à-dire <b>Beethoven</b> et sa Neuvième Symphonie.</p><p>Arrêté, Alex accepte de subir le <b>traitement Ludovico</b> : attaché, les yeux maintenus ouverts, il est forcé de regarder des images violentes jusqu'à en être dégoûté. Le film pose une question troublante : vaut-il mieux un homme libre de faire le mal, ou un homme conditionné à faire le bien ?</p><p>Accusé d'inspirer des violences, le film est retiré des écrans britanniques à la demande de Kubrick lui-même, et il n'y est plus montré jusqu'à sa mort.</p><p class=\"key\">D'après Anthony Burgess. Alex et ses droogs, l'argot nadsat, Beethoven, le traitement Ludovico. Retiré des écrans britanniques par Kubrick.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Orange mécanique",
+         "url": "https://fr.wikipedia.org/wiki/Orange_mécanique"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qui a écrit le roman Orange mécanique ?",
+         "choices": [
+          "Anthony Burgess",
+          "George Orwell",
+          "Aldous Huxley",
+          "Stephen King"
+         ],
+         "answer": 0,
+         "explain": "Publié en 1962.",
+         "source": {
+          "label": "Wikipédia : L'Orange mécanique",
+          "url": "https://fr.wikipedia.org/wiki/L'Orange_mécanique"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle le héros d'Orange mécanique ?",
+         "answers": [
+          "Alex",
+          "Alex DeLarge"
+         ],
+         "explain": "Joué par Malcolm McDowell.",
+         "source": {
+          "label": "Wikipédia : Orange mécanique",
+          "url": "https://fr.wikipedia.org/wiki/Orange_mécanique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel compositeur Alex adore-t-il ?",
+         "choices": [
+          "Beethoven",
+          "Mozart",
+          "Wagner",
+          "Bach"
+         ],
+         "answer": 0,
+         "explain": "Il l'appelle « Ludwig van ».",
+         "source": {
+          "label": "Wikipédia : Orange mécanique",
+          "url": "https://fr.wikipedia.org/wiki/Orange_mécanique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le traitement que subit Alex ?",
+         "choices": [
+          "Le traitement Ludovico",
+          "La méthode Pavlov",
+          "La cure Kubrick",
+          "Le protocole Nadsat"
+         ],
+         "answer": 0,
+         "explain": "Un conditionnement par l'aversion.",
+         "source": {
+          "label": "Wikipédia : Orange mécanique",
+          "url": "https://fr.wikipedia.org/wiki/Orange_mécanique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que le nadsat ?",
+         "choices": [
+          "Un argot inventé, mêlé de russe",
+          "Une drogue",
+          "Le nom de la prison",
+          "Une bande rivale"
+         ],
+         "answer": 0,
+         "explain": "Inventé par Anthony Burgess.",
+         "source": {
+          "label": "Wikipédia : Orange mécanique",
+          "url": "https://fr.wikipedia.org/wiki/Orange_mécanique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Alex appelle-t-il les membres de sa bande ?",
+         "choices": [
+          "Ses droogs",
+          "Ses frères",
+          "Ses soldats",
+          "Ses copains"
+         ],
+         "answer": 0,
+         "explain": "Du russe drug, « ami ».",
+         "source": {
+          "label": "Wikipédia : Orange mécanique",
+          "url": "https://fr.wikipedia.org/wiki/Orange_mécanique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'a décidé Kubrick après la sortie du film au Royaume-Uni ?",
+         "choices": [
+          "Le retirer des écrans",
+          "En tourner une suite",
+          "Le couper de moitié",
+          "Le ressortir en couleur"
+         ],
+         "answer": 0,
+         "explain": "Il n'y est plus montré jusqu'à sa mort en 1999.",
+         "source": {
+          "label": "Wikipédia : Orange mécanique",
+          "url": "https://fr.wikipedia.org/wiki/Orange_mécanique"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort Orange mécanique ?",
+         "answer": 1971,
+         "tolerance": 0,
+         "explain": "Trois ans après 2001.",
+         "source": {
+          "label": "Wikipédia : Orange mécanique",
+          "url": "https://fr.wikipedia.org/wiki/Orange_mécanique"
+         }
+        }
+       ]
+      },
+      {
+       "id": "kub-4",
+       "title": "Barry Lyndon (1975)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Barry Lyndon</b> adapte un roman de l'Anglais <b>William Thackeray</b>. Il raconte l'ascension puis la chute d'un jeune Irlandais ambitieux au XVIIIᵉ siècle, joué par <b>Ryan O'Neal</b>, qui passe d'une armée à l'autre pendant la guerre de Sept Ans avant d'épouser une riche aristocrate.<p>Kubrick veut que chaque plan ressemble à un <b>tableau</b> de l'époque, à la manière de Gainsborough ou de Hogarth. Ses lents zooms arrière partent d'un détail pour révéler tout le paysage.</p><p>Prouesse technique : certaines scènes sont tournées <b>uniquement à la lumière des bougies</b>. Pour y parvenir, Kubrick utilise des objectifs ultra-lumineux conçus par Zeiss pour la <b>NASA</b>.</p><p>La musique, dont la célèbre <b>Sarabande de Haendel</b>, accompagne les grands moments du récit. Le film remporte quatre Oscars, dont celui de la photographie.</p><p class=\"key\">D'après Thackeray. Un Irlandais ambitieux au XVIIIᵉ siècle (Ryan O'Neal), des plans comme des tableaux, des scènes à la bougie grâce à des objectifs de la NASA, la Sarabande de Haendel.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Barry Lyndon",
+         "url": "https://fr.wikipedia.org/wiki/Barry_Lyndon"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "À quel siècle se déroule Barry Lyndon ?",
+         "choices": [
+          "Au XVIIIᵉ siècle",
+          "Au XVIᵉ siècle",
+          "Au XIXᵉ siècle",
+          "Au XXᵉ siècle"
+         ],
+         "answer": 0,
+         "explain": "Pendant la guerre de Sept Ans notamment.",
+         "source": {
+          "label": "Wikipédia : Barry Lyndon",
+          "url": "https://fr.wikipedia.org/wiki/Barry_Lyndon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel romancier a écrit le livre adapté dans Barry Lyndon ?",
+         "choices": [
+          "William Thackeray",
+          "Charles Dickens",
+          "Jane Austen",
+          "Walter Scott"
+         ],
+         "answer": 0,
+         "explain": "L'auteur de La Foire aux vanités.",
+         "source": {
+          "label": "Wikipédia : Barry Lyndon",
+          "url": "https://fr.wikipedia.org/wiki/Barry_Lyndon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment certaines scènes ont-elles été éclairées ?",
+         "choices": [
+          "Uniquement à la bougie",
+          "Avec des néons",
+          "Avec des projecteurs de stade",
+          "En lumière infrarouge"
+         ],
+         "answer": 0,
+         "explain": "Une prouesse inédite.",
+         "source": {
+          "label": "Wikipédia : Barry Lyndon",
+          "url": "https://fr.wikipedia.org/wiki/Barry_Lyndon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pour qui avaient été conçus les objectifs utilisés ?",
+         "choices": [
+          "La NASA",
+          "L'armée britannique",
+          "La BBC",
+          "Hollywood"
+         ],
+         "answer": 0,
+         "explain": "Des objectifs Zeiss ultra-lumineux.",
+         "source": {
+          "label": "Wikipédia : Barry Lyndon",
+          "url": "https://fr.wikipedia.org/wiki/Barry_Lyndon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle musique célèbre accompagne le film ?",
+         "choices": [
+          "La Sarabande de Haendel",
+          "Le Beau Danube bleu",
+          "La Neuvième de Beethoven",
+          "Les Quatre Saisons de Vivaldi"
+         ],
+         "answer": 0,
+         "explain": "Reprise à plusieurs moments clés.",
+         "source": {
+          "label": "Wikipédia : Barry Lyndon",
+          "url": "https://fr.wikipedia.org/wiki/Barry_Lyndon"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel acteur joue Barry Lyndon ?",
+         "answers": [
+          "Ryan O'Neal",
+          "O'Neal",
+          "Ryan ONeal"
+         ],
+         "explain": "Une star depuis Love Story.",
+         "source": {
+          "label": "Wikipédia : Barry Lyndon",
+          "url": "https://fr.wikipedia.org/wiki/Barry_Lyndon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quoi Kubrick voulait-il que ses plans ressemblent ?",
+         "choices": [
+          "À des tableaux de l'époque",
+          "À des bandes dessinées",
+          "À des photos de presse",
+          "À des documentaires animaliers"
+         ],
+         "answer": 0,
+         "explain": "Gainsborough, Hogarth…",
+         "source": {
+          "label": "Wikipédia : Barry Lyndon",
+          "url": "https://fr.wikipedia.org/wiki/Barry_Lyndon"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort Barry Lyndon ?",
+         "answer": 1975,
+         "tolerance": 0,
+         "explain": "Il remporte quatre Oscars.",
+         "source": {
+          "label": "Wikipédia : Barry Lyndon",
+          "url": "https://fr.wikipedia.org/wiki/Barry_Lyndon"
+         }
+        }
+       ]
+      },
+      {
+       "id": "kub-5",
+       "title": "Shining (1980)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Shining</b> adapte le roman de <b>Stephen King</b> (1977), qui n'a jamais aimé cette version. L'écrivain Jack Torrance, joué par <b>Jack Nicholson</b>, devient gardien d'hiver de l'<b>hôtel Overlook</b>, isolé dans les montagnes du Colorado, avec sa femme Wendy (Shelley Duvall) et leur fils <b>Danny</b>.<p>Danny possède un don de voyance, le « shining ». Il a des visions terrifiantes : des <b>jumelles</b> dans un couloir, des flots de sang qui sortent d'un ascenseur, la mystérieuse <b>chambre 237</b>. Pendant ce temps, Jack sombre dans la folie : sa femme découvre que son « roman » n'est qu'une seule phrase tapée des centaines de fois.</p><p>Kubrick utilise la toute nouvelle <b>Steadicam</b>, une caméra stabilisée portée par l'opérateur, pour suivre Danny qui parcourt les couloirs sur son <b>tricycle</b>.</p><p>La scène où Jack défonce une porte à la hache en lançant « <b>Here's Johnny!</b> » est devenue culte. Le film se termine dans un <b>labyrinthe</b> végétal enneigé.</p><p class=\"key\">D'après Stephen King. Jack Nicholson, l'hôtel Overlook, Danny et son tricycle filmé en Steadicam, les jumelles, la chambre 237, « Here's Johnny! », le labyrinthe.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Shining (film)",
+         "url": "https://fr.wikipedia.org/wiki/Shining_(film)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel écrivain a écrit le roman Shining ?",
+         "choices": [
+          "Stephen King",
+          "Anthony Burgess",
+          "H. P. Lovecraft",
+          "Edgar Allan Poe"
+         ],
+         "answer": 0,
+         "explain": "Il n'a jamais aimé l'adaptation de Kubrick.",
+         "source": {
+          "label": "Wikipédia : Shining (film)",
+          "url": "https://fr.wikipedia.org/wiki/Shining_(film)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel acteur joue Jack Torrance ?",
+         "answers": [
+          "Jack Nicholson",
+          "Nicholson"
+         ],
+         "explain": "Un rôle devenu culte.",
+         "source": {
+          "label": "Wikipédia : Shining (film)",
+          "url": "https://fr.wikipedia.org/wiki/Shining_(film)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle l'hôtel de Shining ?",
+         "answers": [
+          "Overlook",
+          "l'Overlook",
+          "hôtel Overlook"
+         ],
+         "explain": "Isolé dans les montagnes du Colorado.",
+         "source": {
+          "label": "Wikipédia : Shining (film)",
+          "url": "https://fr.wikipedia.org/wiki/Shining_(film)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle caméra Kubrick utilise-t-il pour suivre Danny sur son tricycle ?",
+         "choices": [
+          "La Steadicam",
+          "Une caméra sur grue",
+          "Un drone",
+          "Une caméra IMAX"
+         ],
+         "answer": 0,
+         "explain": "Une caméra stabilisée toute récente à l'époque.",
+         "source": {
+          "label": "Wikipédia : Steadicam",
+          "url": "https://fr.wikipedia.org/wiki/Steadicam"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel numéro porte la chambre interdite ?",
+         "choices": [
+          "237",
+          "101",
+          "13",
+          "666"
+         ],
+         "answer": 0,
+         "explain": "Dans le roman, c'était la chambre 217.",
+         "source": {
+          "label": "Wikipédia : Shining (film)",
+          "url": "https://fr.wikipedia.org/wiki/Shining_(film)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que crie Jack en passant la tête par la porte défoncée ?",
+         "choices": [
+          "Here's Johnny!",
+          "I'm the king of the world!",
+          "You talkin' to me?",
+          "Hasta la vista, baby!"
+         ],
+         "answer": 0,
+         "explain": "Une référence à une émission de télévision américaine.",
+         "source": {
+          "label": "Wikipédia : Shining (film)",
+          "url": "https://fr.wikipedia.org/wiki/Shining_(film)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel lieu se termine le film ?",
+         "choices": [
+          "Un labyrinthe végétal",
+          "Un ascenseur",
+          "Une salle de bal",
+          "Une forêt"
+         ],
+         "answer": 0,
+         "explain": "Dans le roman, c'étaient des animaux taillés dans les haies.",
+         "source": {
+          "label": "Wikipédia : Shining (film)",
+          "url": "https://fr.wikipedia.org/wiki/Shining_(film)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que le « shining » ?",
+         "choices": [
+          "Un don de voyance",
+          "Une maladie",
+          "Le nom de l'hôtel",
+          "Un fantôme"
+         ],
+         "answer": 0,
+         "explain": "Danny le partage avec le cuisinier de l'hôtel.",
+         "source": {
+          "label": "Wikipédia : Shining (film)",
+          "url": "https://fr.wikipedia.org/wiki/Shining_(film)"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces films de Kubrick dans l'ordre de sortie.",
+         "items": [
+          "Docteur Folamour",
+          "2001, l'Odyssée de l'espace",
+          "Orange mécanique",
+          "Barry Lyndon",
+          "Shining"
+         ],
+         "explain": "1964, 1968, 1971, 1975, 1980.",
+         "source": {
+          "label": "Wikipédia : Stanley Kubrick",
+          "url": "https://fr.wikipedia.org/wiki/Stanley_Kubrick"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "spielberg",
+     "title": "Steven Spielberg",
+     "emoji": "🦖",
+     "bonus": 20,
+     "description": "Du requin aux dinosaures, l'inventeur du blockbuster, film par film.",
+     "lessons": [
+      {
+       "id": "spi-0",
+       "title": "Spielberg, le roi du blockbuster",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Steven Spielberg</b> naît en <b>1946</b> à Cincinnati, aux États-Unis. Enfant, il tourne déjà de petits films avec la caméra familiale. Il se fait remarquer avec <b>Duel</b> (1971), un téléfilm où un automobiliste est poursuivi par un camion dont on ne voit jamais le chauffeur.<p>Avec <b>Les Dents de la mer</b> (1975), il invente le <b>blockbuster</b> d'été. Il enchaîne les succès : Rencontres du troisième type, Indiana Jones, E.T., Jurassic Park. Presque tous ses films ont une musique de <b>John Williams</b>, son compositeur fidèle depuis 1974.</p><p>Il fonde la société de production <b>Amblin</b>, dont le logo montre le vélo d'E.T. devant la lune, puis le studio <b>DreamWorks</b> en 1994.</p><p>Il montre aussi un visage plus grave avec <b>La Liste de Schindler</b> et <b>Il faut sauver le soldat Ryan</b>, qui lui valent ses deux Oscars du meilleur réalisateur. En 2022, il raconte sa propre jeunesse dans <i>The Fabelmans</i>.</p><p class=\"key\">Né en 1946. Duel (1971), puis Les Dents de la mer (1975), premier blockbuster. John Williams à la musique. Amblin, DreamWorks. Deux Oscars du meilleur réalisateur.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Steven Spielberg",
+         "url": "https://fr.wikipedia.org/wiki/Steven_Spielberg"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année naît Steven Spielberg ?",
+         "answer": 1946,
+         "tolerance": 0,
+         "explain": "À Cincinnati, dans l'Ohio.",
+         "source": {
+          "label": "Wikipédia : Steven Spielberg",
+          "url": "https://fr.wikipedia.org/wiki/Steven_Spielberg"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel téléfilm de 1971 a révélé Spielberg ?",
+         "choices": [
+          "Duel",
+          "Les Dents de la mer",
+          "Sugarland Express",
+          "1941"
+         ],
+         "answer": 0,
+         "explain": "Un automobiliste poursuivi par un camion.",
+         "source": {
+          "label": "Wikipédia : Duel (téléfilm)",
+          "url": "https://fr.wikipedia.org/wiki/Duel_(téléfilm)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel compositeur signe la musique de presque tous ses films ?",
+         "answers": [
+          "John Williams",
+          "Williams"
+         ],
+         "explain": "Leur collaboration commence en 1974.",
+         "source": {
+          "label": "Wikipédia : John Williams",
+          "url": "https://fr.wikipedia.org/wiki/John_Williams"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel logo représente la société Amblin ?",
+         "choices": [
+          "Le vélo d'E.T. devant la lune",
+          "Un requin",
+          "Un dinosaure",
+          "Un chapeau d'Indiana Jones"
+         ],
+         "answer": 0,
+         "explain": "Tiré d'une scène d'E.T.",
+         "source": {
+          "label": "Wikipédia : Amblin Entertainment",
+          "url": "https://fr.wikipedia.org/wiki/Amblin_Entertainment"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel studio Spielberg cofonde-t-il en 1994 ?",
+         "choices": [
+          "DreamWorks",
+          "Pixar",
+          "Lucasfilm",
+          "Miramax"
+         ],
+         "answer": 0,
+         "explain": "Avec Jeffrey Katzenberg et David Geffen.",
+         "source": {
+          "label": "Wikipédia : DreamWorks",
+          "url": "https://fr.wikipedia.org/wiki/DreamWorks"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pour quels films Spielberg a-t-il reçu l'Oscar du meilleur réalisateur ?",
+         "choices": [
+          "La Liste de Schindler et Il faut sauver le soldat Ryan",
+          "E.T. et Jurassic Park",
+          "Les Dents de la mer et Indiana Jones",
+          "Lincoln et Munich"
+         ],
+         "answer": 0,
+         "explain": "En 1994 et 1999.",
+         "source": {
+          "label": "Wikipédia : Steven Spielberg",
+          "url": "https://fr.wikipedia.org/wiki/Steven_Spielberg"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film raconte la jeunesse de Spielberg ?",
+         "choices": [
+          "The Fabelmans",
+          "Arrête-moi si tu peux",
+          "Hook",
+          "Le Terminal"
+         ],
+         "answer": 0,
+         "explain": "Sorti en 2022.",
+         "source": {
+          "label": "Wikipédia : The Fabelmans",
+          "url": "https://fr.wikipedia.org/wiki/The_Fabelmans"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film est considéré comme le premier blockbuster d'été ?",
+         "choices": [
+          "Les Dents de la mer",
+          "Star Wars",
+          "E.T.",
+          "Jurassic Park"
+         ],
+         "answer": 0,
+         "explain": "Sorti en juin 1975.",
+         "source": {
+          "label": "Wikipédia : Les Dents de la mer",
+          "url": "https://fr.wikipedia.org/wiki/Les_Dents_de_la_mer"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Steven_Spielberg_by_Gage_Skidmore.jpg?width=960",
+         "caption": "Steven Spielberg en 2017.",
+         "credit": "CC BY-SA 3.0, Gage Skidmore, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Steven_Spielberg_by_Gage_Skidmore.jpg"
+        }
+       ]
+      },
+      {
+       "id": "spi-1",
+       "title": "Les Dents de la mer (1975)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Les Dents de la mer</b> (Jaws) adapte le roman de Peter Benchley. Sur l'île balnéaire d'<b>Amity</b>, un grand <b>requin blanc</b> tue des baigneurs. Le chef de la police, <b>Brody</b>, veut fermer les plages, mais le maire refuse : la saison touristique commence.<p>Brody part chasser le requin avec un jeune océanographe, Hooper, et un vieux pêcheur, <b>Quint</b>. En découvrant la taille de l'animal, Brody lâche une réplique devenue culte : « Il va nous falloir un plus gros bateau. »</p><p>Le requin mécanique, surnommé « <b>Bruce</b> » par l'équipe, tombe sans cesse en panne dans l'eau de mer. Spielberg doit donc le montrer très peu : on le devine, et le suspense n'en est que plus fort.</p><p>Les <b>deux notes</b> obsédantes de <b>John Williams</b> annoncent l'approche du monstre. Le film bat tous les records et crée la mode du blockbuster de l'été.</p><p class=\"key\">L'île d'Amity, le chef Brody, Quint, « un plus gros bateau », le requin mécanique Bruce qu'on voit peu, les deux notes de John Williams.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Les Dents de la mer",
+         "url": "https://fr.wikipedia.org/wiki/Les_Dents_de_la_mer"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel animal terrorise l'île d'Amity ?",
+         "choices": [
+          "Un grand requin blanc",
+          "Une orque",
+          "Un crocodile",
+          "Un calmar géant"
+         ],
+         "answer": 0,
+         "explain": "D'après le roman de Peter Benchley.",
+         "source": {
+          "label": "Wikipédia : Les Dents de la mer",
+          "url": "https://fr.wikipedia.org/wiki/Les_Dents_de_la_mer"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle le chef de la police ?",
+         "answers": [
+          "Brody",
+          "Martin Brody"
+         ],
+         "explain": "Joué par Roy Scheider.",
+         "source": {
+          "label": "Wikipédia : Les Dents de la mer",
+          "url": "https://fr.wikipedia.org/wiki/Les_Dents_de_la_mer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi voit-on peu le requin à l'écran ?",
+         "choices": [
+          "Le requin mécanique tombait sans cesse en panne",
+          "Par manque d'argent",
+          "À cause de la censure",
+          "Parce qu'il était trop effrayant"
+         ],
+         "answer": 0,
+         "explain": "Une contrainte devenue un atout.",
+         "source": {
+          "label": "Wikipédia : Les Dents de la mer",
+          "url": "https://fr.wikipedia.org/wiki/Les_Dents_de_la_mer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel surnom l'équipe donnait-elle au requin mécanique ?",
+         "choices": [
+          "Bruce",
+          "Jaws",
+          "Moby",
+          "Steven"
+         ],
+         "answer": 0,
+         "explain": "En référence à l'avocat de Spielberg.",
+         "source": {
+          "label": "Wikipédia : Les Dents de la mer",
+          "url": "https://fr.wikipedia.org/wiki/Les_Dents_de_la_mer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle réplique Brody lance-t-il en voyant le requin ?",
+         "choices": [
+          "Il va nous falloir un plus gros bateau",
+          "Houston, on a un problème",
+          "Je reviendrai",
+          "Que la Force soit avec toi"
+         ],
+         "answer": 0,
+         "explain": "« You're gonna need a bigger boat. »",
+         "source": {
+          "label": "Wikipédia : Les Dents de la mer",
+          "url": "https://fr.wikipedia.org/wiki/Les_Dents_de_la_mer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi le maire refuse-t-il de fermer les plages ?",
+         "choices": [
+          "Pour ne pas gâcher la saison touristique",
+          "Parce qu'il ne croit pas aux requins",
+          "Pour être réélu grâce à une fête",
+          "Parce que l'État l'interdit"
+         ],
+         "answer": 0,
+         "explain": "L'été vient de commencer.",
+         "source": {
+          "label": "Wikipédia : Les Dents de la mer",
+          "url": "https://fr.wikipedia.org/wiki/Les_Dents_de_la_mer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de notes compte le célèbre thème du requin ?",
+         "choices": [
+          "Deux",
+          "Une",
+          "Quatre",
+          "Sept"
+         ],
+         "answer": 0,
+         "explain": "Une alternance obsédante composée par John Williams.",
+         "source": {
+          "label": "Wikipédia : Les Dents de la mer",
+          "url": "https://fr.wikipedia.org/wiki/Les_Dents_de_la_mer"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort Les Dents de la mer ?",
+         "answer": 1975,
+         "tolerance": 0,
+         "explain": "En juin 1975.",
+         "source": {
+          "label": "Wikipédia : Les Dents de la mer",
+          "url": "https://fr.wikipedia.org/wiki/Les_Dents_de_la_mer"
+         }
+        }
+       ]
+      },
+      {
+       "id": "spi-2",
+       "title": "Les Aventuriers de l'arche perdue (1981)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Imaginé par <b>George Lucas</b>, le créateur de Star Wars, et réalisé par Spielberg, <b>Les Aventuriers de l'arche perdue</b> fait naître <b>Indiana Jones</b>, professeur d'archéologie et aventurier, joué par <b>Harrison Ford</b>, avec son <b>chapeau</b>, son blouson et son <b>fouet</b>.</p><p>En <b>1936</b>, Indy doit retrouver l'<b>Arche d'alliance</b> avant les <b>nazis</b>, qui comptent utiliser son pouvoir. L'aventure le mène du Népal à l'Égypte, avec son ancienne compagne Marion.</p><p>Le film s'ouvre sur une scène d'anthologie : dans un temple piégé d'Amérique du Sud, Indy s'empare d'une idole d'or et doit fuir devant une <b>énorme boule de pierre</b>. Malgré son courage, notre héros a une phobie : les <b>serpents</b>.</p><p>Le film inspire trois suites dans les années 1980 et 2000, puis un cinquième épisode en 2023, réalisé par James Mangold.</p><p class=\"key\">Une idée de George Lucas. Indiana Jones (Harrison Ford), chapeau et fouet, l'Arche d'alliance contre les nazis en 1936, la boule de pierre, la peur des serpents.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Les Aventuriers de l'arche perdue",
+         "url": "https://fr.wikipedia.org/wiki/Les_Aventuriers_de_l'arche_perdue"
+        },
+        {
+         "label": "Wikipédia : Indiana Jones",
+         "url": "https://fr.wikipedia.org/wiki/Indiana_Jones"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quel acteur joue Indiana Jones ?",
+         "answers": [
+          "Harrison Ford",
+          "Ford"
+         ],
+         "explain": "Il jouait déjà Han Solo dans Star Wars.",
+         "source": {
+          "label": "Wikipédia : Indiana Jones",
+          "url": "https://fr.wikipedia.org/wiki/Indiana_Jones"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a imaginé le personnage d'Indiana Jones ?",
+         "choices": [
+          "George Lucas",
+          "Steven Spielberg",
+          "Francis Ford Coppola",
+          "Harrison Ford"
+         ],
+         "answer": 0,
+         "explain": "Le créateur de Star Wars.",
+         "source": {
+          "label": "Wikipédia : Indiana Jones",
+          "url": "https://fr.wikipedia.org/wiki/Indiana_Jones"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le métier d'Indiana Jones ?",
+         "choices": [
+          "Professeur d'archéologie",
+          "Pilote",
+          "Journaliste",
+          "Militaire"
+         ],
+         "answer": 0,
+         "explain": "Entre deux aventures, il enseigne à l'université.",
+         "source": {
+          "label": "Wikipédia : Indiana Jones",
+          "url": "https://fr.wikipedia.org/wiki/Indiana_Jones"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel objet biblique Indy doit-il retrouver ?",
+         "answers": [
+          "L'Arche d'alliance",
+          "Arche d'alliance",
+          "l'Arche"
+         ],
+         "explain": "Avant les nazis.",
+         "source": {
+          "label": "Wikipédia : Les Aventuriers de l'arche perdue",
+          "url": "https://fr.wikipedia.org/wiki/Les_Aventuriers_de_l'arche_perdue"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels ennemis Indy affronte-t-il ?",
+         "choices": [
+          "Les nazis",
+          "Les Soviétiques",
+          "Des pirates",
+          "Des extraterrestres"
+         ],
+         "answer": 0,
+         "explain": "L'action se passe en 1936.",
+         "source": {
+          "label": "Wikipédia : Les Aventuriers de l'arche perdue",
+          "url": "https://fr.wikipedia.org/wiki/Les_Aventuriers_de_l'arche_perdue"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quoi Indiana Jones a-t-il peur ?",
+         "choices": [
+          "Des serpents",
+          "Des araignées",
+          "Du vide",
+          "Du noir"
+         ],
+         "answer": 0,
+         "explain": "« Des serpents… Pourquoi faut-il toujours que ce soit des serpents ? »",
+         "source": {
+          "label": "Wikipédia : Indiana Jones",
+          "url": "https://fr.wikipedia.org/wiki/Indiana_Jones"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui poursuit Indy au début du film ?",
+         "choices": [
+          "Une énorme boule de pierre",
+          "Un char",
+          "Un serpent géant",
+          "Une avalanche"
+         ],
+         "answer": 0,
+         "explain": "Après qu'il s'est emparé d'une idole d'or.",
+         "source": {
+          "label": "Wikipédia : Les Aventuriers de l'arche perdue",
+          "url": "https://fr.wikipedia.org/wiki/Les_Aventuriers_de_l'arche_perdue"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année se déroule l'action du film ?",
+         "answer": 1936,
+         "tolerance": 0,
+         "explain": "Juste avant la Seconde Guerre mondiale.",
+         "source": {
+          "label": "Wikipédia : Les Aventuriers de l'arche perdue",
+          "url": "https://fr.wikipedia.org/wiki/Les_Aventuriers_de_l'arche_perdue"
+         }
+        }
+       ]
+      },
+      {
+       "id": "spi-3",
+       "title": "E.T. l'extra-terrestre (1982)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>E.T. l'extra-terrestre</b>, un petit extraterrestre est oublié sur Terre par ses congénères. Il est recueilli par <b>Elliott</b>, un garçon de 10 ans qui vit en banlieue avec sa mère, son grand frère et sa petite sœur <b>Gertie</b>, jouée par une très jeune <b>Drew Barrymore</b>.</p><p>Elliott attire E.T. avec des bonbons, des <b>Reese's Pieces</b>. Entre eux naît une amitié si forte qu'ils ressentent les mêmes émotions. E.T. fabrique un émetteur pour appeler les siens : « <b>E.T. téléphone maison</b> ».</p><p>Poursuivis par des agents du gouvernement, Elliott et ses amis s'enfuient à vélo, et E.T. les fait <b>s'envoler devant la pleine lune</b>. Cette image deviendra le logo d'Amblin, la société de Spielberg.</p><p>Inspiré de la solitude de Spielberg enfant après le divorce de ses parents, le film devient le <b>plus gros succès de l'histoire du cinéma</b> à l'époque, jusqu'à ce qu'un autre film de Spielberg le dépasse : Jurassic Park.</p><p class=\"key\">Elliott et E.T., les Reese's Pieces, « E.T. téléphone maison », le vélo qui s'envole devant la lune. Plus gros succès de l'époque.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : E.T. l'extra-terrestre",
+         "url": "https://fr.wikipedia.org/wiki/E.T._l'extra-terrestre"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Comment s'appelle le garçon qui recueille E.T. ?",
+         "answers": [
+          "Elliott",
+          "Eliott"
+         ],
+         "explain": "Il a 10 ans.",
+         "source": {
+          "label": "Wikipédia : E.T. l'extra-terrestre",
+          "url": "https://fr.wikipedia.org/wiki/E.T._l'extra-terrestre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle réplique d'E.T. est devenue culte ?",
+         "choices": [
+          "E.T. téléphone maison",
+          "Je suis ton père",
+          "Je reviendrai",
+          "Vers l'infini et au-delà"
+         ],
+         "answer": 0,
+         "explain": "« E.T. phone home. »",
+         "source": {
+          "label": "Wikipédia : E.T. l'extra-terrestre",
+          "url": "https://fr.wikipedia.org/wiki/E.T._l'extra-terrestre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec quels bonbons Elliott attire-t-il E.T. ?",
+         "choices": [
+          "Des Reese's Pieces",
+          "Des M&M's",
+          "Des Smarties",
+          "Des fraises Tagada"
+         ],
+         "answer": 0,
+         "explain": "La marque des M&M's avait refusé.",
+         "source": {
+          "label": "Wikipédia : E.T. l'extra-terrestre",
+          "url": "https://fr.wikipedia.org/wiki/E.T._l'extra-terrestre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle actrice joue Gertie, la petite sœur ?",
+         "choices": [
+          "Drew Barrymore",
+          "Jodie Foster",
+          "Natalie Portman",
+          "Scarlett Johansson"
+         ],
+         "answer": 0,
+         "explain": "Elle avait 6 ans.",
+         "source": {
+          "label": "Wikipédia : Drew Barrymore",
+          "url": "https://fr.wikipedia.org/wiki/Drew_Barrymore"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Devant quoi les vélos s'envolent-ils ?",
+         "choices": [
+          "La pleine lune",
+          "Un arc-en-ciel",
+          "Le soleil couchant",
+          "Un vaisseau spatial"
+         ],
+         "answer": 0,
+         "explain": "Une image devenue le logo d'Amblin.",
+         "source": {
+          "label": "Wikipédia : E.T. l'extra-terrestre",
+          "url": "https://fr.wikipedia.org/wiki/E.T._l'extra-terrestre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film a dépassé E.T. comme plus gros succès de l'histoire ?",
+         "choices": [
+          "Jurassic Park",
+          "Titanic",
+          "Star Wars",
+          "Avatar"
+         ],
+         "answer": 0,
+         "explain": "Un autre film de Spielberg, en 1993.",
+         "source": {
+          "label": "Wikipédia : E.T. l'extra-terrestre",
+          "url": "https://fr.wikipedia.org/wiki/E.T._l'extra-terrestre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quoi s'inspire Spielberg pour E.T. ?",
+         "choices": [
+          "De sa solitude après le divorce de ses parents",
+          "D'un fait divers",
+          "D'une bande dessinée",
+          "D'un roman de Jules Verne"
+         ],
+         "answer": 0,
+         "explain": "Un film très personnel.",
+         "source": {
+          "label": "Wikipédia : E.T. l'extra-terrestre",
+          "url": "https://fr.wikipedia.org/wiki/E.T._l'extra-terrestre"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort E.T. ?",
+         "answer": 1982,
+         "tolerance": 0,
+         "explain": "Présenté en clôture du Festival de Cannes.",
+         "source": {
+          "label": "Wikipédia : E.T. l'extra-terrestre",
+          "url": "https://fr.wikipedia.org/wiki/E.T._l'extra-terrestre"
+         }
+        }
+       ]
+      },
+      {
+       "id": "spi-4",
+       "title": "Jurassic Park (1993)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Jurassic Park</b> adapte le roman de <b>Michael Crichton</b>. Le milliardaire John Hammond crée sur l'île d'<b>Isla Nublar</b>, au large du Costa Rica, un parc d'attractions peuplé de dinosaures recréés grâce à l'<b>ADN</b> retrouvé dans des <b>moustiques fossilisés dans l'ambre</b>.<p>Avant l'ouverture, il invite des experts : le paléontologue <b>Alan Grant</b> (Sam Neill), la paléobotaniste Ellie Sattler (Laura Dern) et le mathématicien <b>Ian Malcolm</b> (Jeff Goldblum), qui prédit la catastrophe. Une panne de courant libère les animaux, dont le <b>T. rex</b> et les redoutables <b>vélociraptors</b>.</p><p>Le film est une révolution technique : il mêle animatroniques grandeur nature et <b>images de synthèse</b> réalistes, une première à cette échelle. L'approche du T. rex est annoncée par les ondes dans un <b>verre d'eau</b> qui vibre.</p><p>Il devient le plus gros succès de l'histoire à sa sortie et remporte trois Oscars techniques.</p><p class=\"key\">D'après Michael Crichton. Isla Nublar, l'ADN dans le moustique pris dans l'ambre, Grant et Malcolm, le T. rex et le verre d'eau, les images de synthèse.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Jurassic Park (film)",
+         "url": "https://fr.wikipedia.org/wiki/Jurassic_Park_(film)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qui a écrit le roman Jurassic Park ?",
+         "choices": [
+          "Michael Crichton",
+          "Stephen King",
+          "Peter Benchley",
+          "Arthur C. Clarke"
+         ],
+         "answer": 0,
+         "explain": "Publié en 1990.",
+         "source": {
+          "label": "Wikipédia : Jurassic Park (film)",
+          "url": "https://fr.wikipedia.org/wiki/Jurassic_Park_(film)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "D'où vient l'ADN des dinosaures ?",
+         "choices": [
+          "De moustiques fossilisés dans l'ambre",
+          "D'os retrouvés en Chine",
+          "D'œufs congelés",
+          "D'oiseaux modernes"
+         ],
+         "answer": 0,
+         "explain": "Le moustique avait piqué un dinosaure.",
+         "source": {
+          "label": "Wikipédia : Jurassic Park (film)",
+          "url": "https://fr.wikipedia.org/wiki/Jurassic_Park_(film)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Sur quelle île se trouve le parc ?",
+         "answers": [
+          "Isla Nublar",
+          "Nublar"
+         ],
+         "explain": "Au large du Costa Rica.",
+         "source": {
+          "label": "Wikipédia : Jurassic Park (film)",
+          "url": "https://fr.wikipedia.org/wiki/Jurassic_Park_(film)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel personnage, mathématicien, prédit la catastrophe ?",
+         "choices": [
+          "Ian Malcolm",
+          "Alan Grant",
+          "John Hammond",
+          "Dennis Nedry"
+         ],
+         "answer": 0,
+         "explain": "Joué par Jeff Goldblum.",
+         "source": {
+          "label": "Wikipédia : Jurassic Park (film)",
+          "url": "https://fr.wikipedia.org/wiki/Jurassic_Park_(film)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui annonce l'arrivée du T. rex ?",
+         "choices": [
+          "Un verre d'eau qui vibre",
+          "Un rugissement lointain",
+          "Des oiseaux qui s'envolent",
+          "Une sirène"
+         ],
+         "answer": 0,
+         "explain": "Une des scènes les plus célèbres.",
+         "source": {
+          "label": "Wikipédia : Jurassic Park (film)",
+          "url": "https://fr.wikipedia.org/wiki/Jurassic_Park_(film)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle innovation technique rend le film célèbre ?",
+         "choices": [
+          "Les images de synthèse réalistes",
+          "Le cinéma en 3D",
+          "La couleur",
+          "Le son Dolby"
+         ],
+         "answer": 0,
+         "explain": "Associées à des animatroniques.",
+         "source": {
+          "label": "Wikipédia : Jurassic Park (film)",
+          "url": "https://fr.wikipedia.org/wiki/Jurassic_Park_(film)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le métier d'Alan Grant ?",
+         "answers": [
+          "Paléontologue"
+         ],
+         "explain": "Joué par Sam Neill.",
+         "source": {
+          "label": "Wikipédia : Jurassic Park (film)",
+          "url": "https://fr.wikipedia.org/wiki/Jurassic_Park_(film)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort Jurassic Park ?",
+         "answer": 1993,
+         "tolerance": 0,
+         "explain": "La même année que La Liste de Schindler.",
+         "source": {
+          "label": "Wikipédia : Jurassic Park (film)",
+          "url": "https://fr.wikipedia.org/wiki/Jurassic_Park_(film)"
+         }
+        }
+       ]
+      },
+      {
+       "id": "spi-5",
+       "title": "La Liste de Schindler (1993)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>La Liste de Schindler</b> raconte l'histoire vraie d'<b>Oskar Schindler</b>, un industriel allemand membre du parti nazi, joué par <b>Liam Neeson</b>. À <b>Cracovie</b>, en Pologne occupée, il fait travailler des Juifs dans son usine pour s'enrichir.<p>Témoin des massacres et de la cruauté du commandant du camp de Płaszów, <b>Amon Göth</b> (Ralph Fiennes), il dépense peu à peu toute sa fortune pour sauver ses ouvriers. Avec son comptable juif Itzhak Stern (Ben Kingsley), il dresse une liste qui sauve environ <b>1 100 Juifs</b>.</p><p>Le film est tourné en <b>noir et blanc</b>. Une seule touche de couleur : le <b>manteau rouge</b> d'une petite fille dans le ghetto, que Schindler suit du regard.</p><p>Il remporte <b>sept Oscars</b>, dont ceux du meilleur film et du meilleur réalisateur. Spielberg refuse d'en toucher les bénéfices personnels et crée une fondation pour recueillir les témoignages des survivants de la Shoah.</p><p class=\"key\">Histoire vraie : Oskar Schindler (Liam Neeson) sauve environ 1 100 Juifs. Cracovie, Amon Göth. Noir et blanc, le manteau rouge. Sept Oscars.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : La Liste de Schindler",
+         "url": "https://fr.wikipedia.org/wiki/La_Liste_de_Schindler"
+        },
+        {
+         "label": "Wikipédia : Oskar Schindler",
+         "url": "https://fr.wikipedia.org/wiki/Oskar_Schindler"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quel acteur joue Oskar Schindler ?",
+         "answers": [
+          "Liam Neeson",
+          "Neeson"
+         ],
+         "explain": "Une performance qui l'a révélé.",
+         "source": {
+          "label": "Wikipédia : La Liste de Schindler",
+          "url": "https://fr.wikipedia.org/wiki/La_Liste_de_Schindler"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville se déroule l'essentiel du film ?",
+         "choices": [
+          "Cracovie",
+          "Berlin",
+          "Varsovie",
+          "Vienne"
+         ],
+         "answer": 0,
+         "explain": "En Pologne occupée.",
+         "source": {
+          "label": "Wikipédia : La Liste de Schindler",
+          "url": "https://fr.wikipedia.org/wiki/La_Liste_de_Schindler"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de Juifs Schindler a-t-il sauvés environ ?",
+         "choices": [
+          "Environ 1 100",
+          "Environ 100",
+          "Environ 11 000",
+          "Environ 50"
+         ],
+         "answer": 0,
+         "explain": "Grâce à sa liste.",
+         "source": {
+          "label": "Wikipédia : Oskar Schindler",
+          "url": "https://fr.wikipedia.org/wiki/Oskar_Schindler"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la seule touche de couleur du film en noir et blanc ?",
+         "choices": [
+          "Le manteau rouge d'une petite fille",
+          "Un drapeau nazi",
+          "Une bougie",
+          "Des fleurs"
+         ],
+         "answer": 0,
+         "explain": "Hormis le prologue et l'épilogue.",
+         "source": {
+          "label": "Wikipédia : La Liste de Schindler",
+          "url": "https://fr.wikipedia.org/wiki/La_Liste_de_Schindler"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui joue le commandant Amon Göth ?",
+         "choices": [
+          "Ralph Fiennes",
+          "Ben Kingsley",
+          "Liam Neeson",
+          "Daniel Craig"
+         ],
+         "answer": 0,
+         "explain": "Ben Kingsley joue le comptable Itzhak Stern.",
+         "source": {
+          "label": "Wikipédia : La Liste de Schindler",
+          "url": "https://fr.wikipedia.org/wiki/La_Liste_de_Schindler"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien d'Oscars le film a-t-il remportés ?",
+         "choices": [
+          "Sept",
+          "Un",
+          "Trois",
+          "Onze"
+         ],
+         "answer": 0,
+         "explain": "Dont meilleur film et meilleur réalisateur.",
+         "source": {
+          "label": "Wikipédia : La Liste de Schindler",
+          "url": "https://fr.wikipedia.org/wiki/La_Liste_de_Schindler"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que fait Spielberg pour la mémoire de la Shoah ?",
+         "choices": [
+          "Il crée une fondation qui recueille des témoignages",
+          "Il construit un musée en Pologne",
+          "Il écrit un livre",
+          "Il tourne une série"
+         ],
+         "answer": 0,
+         "explain": "La Shoah Foundation, créée en 1994.",
+         "source": {
+          "label": "Wikipédia : Steven Spielberg",
+          "url": "https://fr.wikipedia.org/wiki/Steven_Spielberg"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui était Oskar Schindler au départ ?",
+         "choices": [
+          "Un industriel membre du parti nazi",
+          "Un résistant polonais",
+          "Un officier SS",
+          "Un diplomate suisse"
+         ],
+         "answer": 0,
+         "explain": "Il cherchait d'abord à s'enrichir.",
+         "source": {
+          "label": "Wikipédia : Oskar Schindler",
+          "url": "https://fr.wikipedia.org/wiki/Oskar_Schindler"
+         }
+        }
+       ]
+      },
+      {
+       "id": "spi-6",
+       "title": "Il faut sauver le soldat Ryan (1998)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Il faut sauver le soldat Ryan</b> s'ouvre sur le <b>débarquement de Normandie</b>, le 6 juin 1944, sur la plage d'<b>Omaha Beach</b>. Pendant une vingtaine de minutes, caméra à l'épaule et couleurs délavées, Spielberg plonge le spectateur dans le chaos et la violence des combats, comme jamais le cinéma ne l'avait fait.<p>Le capitaine <b>Miller</b>, joué par <b>Tom Hanks</b>, reçoit une mission étrange : retrouver derrière les lignes ennemies le soldat <b>James Ryan</b> (Matt Damon), dont les <b>trois frères</b> viennent d'être tués, pour le renvoyer chez sa mère.</p><p>Ses hommes se demandent s'il est juste de risquer huit vies pour en sauver une. L'histoire s'inspire de celle, vraie, des frères Niland.</p><p>Le film vaut à Spielberg son deuxième Oscar du meilleur réalisateur et a profondément influencé la façon de filmer la guerre.</p><p class=\"key\">Omaha Beach, le 6 juin 1944, filmé caméra à l'épaule. Le capitaine Miller (Tom Hanks) doit retrouver James Ryan (Matt Damon), dont les trois frères sont morts.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Il faut sauver le soldat Ryan",
+         "url": "https://fr.wikipedia.org/wiki/Il_faut_sauver_le_soldat_Ryan"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel événement ouvre le film ?",
+         "choices": [
+          "Le débarquement de Normandie",
+          "La bataille de Verdun",
+          "Pearl Harbor",
+          "La libération de Paris"
+         ],
+         "answer": 0,
+         "explain": "Le 6 juin 1944.",
+         "source": {
+          "label": "Wikipédia : Il faut sauver le soldat Ryan",
+          "url": "https://fr.wikipedia.org/wiki/Il_faut_sauver_le_soldat_Ryan"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Sur quelle plage se déroule la scène d'ouverture ?",
+         "answers": [
+          "Omaha Beach",
+          "Omaha"
+         ],
+         "explain": "L'une des cinq plages du débarquement.",
+         "source": {
+          "label": "Wikipédia : Il faut sauver le soldat Ryan",
+          "url": "https://fr.wikipedia.org/wiki/Il_faut_sauver_le_soldat_Ryan"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel acteur joue le capitaine Miller ?",
+         "answers": [
+          "Tom Hanks",
+          "Hanks"
+         ],
+         "explain": "Sa première collaboration avec Spielberg.",
+         "source": {
+          "label": "Wikipédia : Il faut sauver le soldat Ryan",
+          "url": "https://fr.wikipedia.org/wiki/Il_faut_sauver_le_soldat_Ryan"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi faut-il retrouver le soldat Ryan ?",
+         "choices": [
+          "Ses trois frères ont été tués",
+          "Il détient un secret",
+          "Il est blessé",
+          "Il a déserté"
+         ],
+         "answer": 0,
+         "explain": "L'armée veut le renvoyer chez sa mère.",
+         "source": {
+          "label": "Wikipédia : Il faut sauver le soldat Ryan",
+          "url": "https://fr.wikipedia.org/wiki/Il_faut_sauver_le_soldat_Ryan"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel acteur joue le soldat Ryan ?",
+         "choices": [
+          "Matt Damon",
+          "Ben Affleck",
+          "Leonardo DiCaprio",
+          "Brad Pitt"
+         ],
+         "answer": 0,
+         "explain": "Il était alors peu connu.",
+         "source": {
+          "label": "Wikipédia : Il faut sauver le soldat Ryan",
+          "url": "https://fr.wikipedia.org/wiki/Il_faut_sauver_le_soldat_Ryan"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quelle histoire vraie le film s'inspire-t-il ?",
+         "choices": [
+          "Celle des frères Niland",
+          "Celle des frères Sullivan",
+          "Celle d'Audie Murphy",
+          "Celle des frères Wright"
+         ],
+         "answer": 0,
+         "explain": "Plusieurs frères Niland avaient été portés disparus ou tués.",
+         "source": {
+          "label": "Wikipédia : Il faut sauver le soldat Ryan",
+          "url": "https://fr.wikipedia.org/wiki/Il_faut_sauver_le_soldat_Ryan"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Spielberg filme-t-il le débarquement ?",
+         "choices": [
+          "Caméra à l'épaule, couleurs délavées",
+          "En plan fixe et en couleurs vives",
+          "En noir et blanc",
+          "Au ralenti uniquement"
+         ],
+         "answer": 0,
+         "explain": "Pour un réalisme saisissant.",
+         "source": {
+          "label": "Wikipédia : Il faut sauver le soldat Ryan",
+          "url": "https://fr.wikipedia.org/wiki/Il_faut_sauver_le_soldat_Ryan"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort Il faut sauver le soldat Ryan ?",
+         "answer": 1998,
+         "tolerance": 0,
+         "explain": "Spielberg y gagne son deuxième Oscar du meilleur réalisateur.",
+         "source": {
+          "label": "Wikipédia : Il faut sauver le soldat Ryan",
+          "url": "https://fr.wikipedia.org/wiki/Il_faut_sauver_le_soldat_Ryan"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces films de Spielberg dans l'ordre de sortie.",
+         "items": [
+          "Les Dents de la mer",
+          "Les Aventuriers de l'arche perdue",
+          "E.T. l'extra-terrestre",
+          "Jurassic Park",
+          "Il faut sauver le soldat Ryan"
+         ],
+         "explain": "1975, 1981, 1982, 1993, 1998.",
+         "source": {
+          "label": "Wikipédia : Steven Spielberg",
+          "url": "https://fr.wikipedia.org/wiki/Steven_Spielberg"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
