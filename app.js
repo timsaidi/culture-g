@@ -78,23 +78,41 @@ function viewHome() {
     <div class="progress"><div style="width:${pct}%"></div></div>
     <div class="muted">${next ? `${next.min - state.points} pts avant <b>${esc(next.name)}</b>` : 'Rang maximal atteint'}</div>
     <button class="btn secondary" onclick="go('#/collection')">Ma collection</button></div>`;
+  h += `<h2>Les sections</h2><div class="sections">`;
   for (const ch of content.chapters) {
     if (!ch.themes.length) continue; // section sans pack pour l'instant
-    h += `<h2>${esc(ch.title)}</h2>`;
-    for (const th of ch.themes) {
-      const n = th.lessons.filter(l => lessonPassed(l.id)).length;
-      h += `<button class="tile" onclick="go('#/theme/${th.id}')"><span>${th.emoji || ''} <b>${esc(th.title)}</b>
-        <small>${n}/${th.lessons.length} leçons</small></span>
-        <span class="tag ${themeDone(th) ? 'done' : ''}">${themeDone(th) ? 'Acquis' : themePoints(th) + ' pts'}</span></button>`;
-    }
+    const done = ch.themes.filter(themeDone).length;
+    h += `<button class="section-tile" onclick="go('#/section/${ch.id}')"><span class="emoji">${ch.emoji || '📘'}</span>
+      <b>${esc(ch.title)}</b><small>${ch.themes.length} thèmes · ${done} acquis</small></button>`;
   }
+  $app.innerHTML = h + '</div>';
+}
+function themeTile(th) {
+  const n = th.lessons.filter(l => lessonPassed(l.id)).length;
+  return `<button class="tile" onclick="go('#/theme/${th.id}')"><span>${th.emoji || ''} <b>${esc(th.title)}</b>
+    <small>${n}/${th.lessons.length} leçons</small></span>
+    <span class="tag ${themeDone(th) ? 'done' : ''}">${themeDone(th) ? 'Acquis' : themePoints(th) + ' pts'}</span></button>`;
+}
+function viewSection(id) {
+  const ch = content.chapters.find(c => c.id === id); if (!ch) return go('#/');
+  let h = `<p class="muted"><a href="#/">Accueil</a></p><h1>${ch.emoji || ''} ${esc(ch.title)}</h1>`;
+  if (ch.description) h += `<p>${esc(ch.description)}</p>`;
+  // Les thèmes sont regroupés en sous-sections (champ « group »), dans l'ordre d'apparition.
+  const groups = [];
+  for (const th of ch.themes) {
+    const g = th.group || '';
+    let e = groups.find(x => x.name === g); if (!e) groups.push(e = { name: g, themes: [] });
+    e.themes.push(th);
+  }
+  for (const g of groups) { if (g.name) h += `<h2>${esc(g.name)}</h2>`; h += g.themes.map(themeTile).join(''); }
   $app.innerHTML = h;
+  window.scrollTo(0, 0);
 }
 const themePoints = th => th.lessons.reduce((s, l) => s + l.points, 0) + (th.bonus || 0);
 
 function viewTheme(id) {
   const th = idx.theme[id]; if (!th) return go('#/');
-  let h = `<p class="muted">${esc(idx.chapterOfTheme[id].title)}</p><h1>${th.emoji || ''} ${esc(th.title)}</h1>
+  let h = `<p class="muted"><a href="#/section/${idx.chapterOfTheme[id].id}">${esc(idx.chapterOfTheme[id].title)}</a>${th.group ? ' · ' + esc(th.group) : ''}</p><h1>${th.emoji || ''} ${esc(th.title)}</h1>
     <p>${esc(th.description || '')}</p>`;
   th.lessons.forEach((l, i) => {
     const lock = lockRemaining(l.id);
@@ -287,6 +305,7 @@ function route() {
   const [, view, id] = location.hash.split('/');
   if (view !== 'quiz') quiz = null; // quitter un quiz = essai consommé (le verrou est déjà posé)
   renderRank();
+  if (view === 'section') return viewSection(id);
   if (view === 'theme') return viewTheme(id);
   if (view === 'lesson') return viewLesson(id);
   if (view === 'quiz') return quiz ? viewQuiz() : viewLesson(id);

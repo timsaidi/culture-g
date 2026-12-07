@@ -14,6 +14,9 @@ from packs_geo2 import cm, fm, reg, CM_IMG, FM_IMG, REG_IMG
 from packs_lit2 import tc, rom, poe, TC_IMG, ROM_IMG, POE_IMG
 from packs_art2 import ri, pic, RI_IMG, PIC_IMG
 from packs_musique1 import bach, moz, bee, MUS1_IMG
+from packs_musique2 import viv, cho, tch, deb, ope, MUS2_IMG
+from packs_musique3 import roc, btl, stn, que, pfl, mj, MUS3_IMG
+from packs_musique4 import piaf, brel, brassens, gainsbourg, MUS4_IMG
 from packs_cinema4 import sco, tar, nol, miy, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
@@ -270,50 +273,50 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 content = {
- "version": 10,
+ "version": 11,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
-  {"id":"histoire","title":"Histoire","themes":[
+  {"id":"histoire","title":"Histoire","emoji":"📜","description":"De l'Égypte des pharaons à 1914.","themes":[
     {"id":"egypte","title":"L'Égypte antique","emoji":"🏺","bonus":20,"description":"Trois mille ans de pharaons, de pyramides et de dieux, jusqu'au déchiffrement des hiéroglyphes.","lessons":eg},
     {"id":"rome","title":"La Rome antique","emoji":"🏛️","bonus":20,"description":"De Romulus à la chute de l'Empire : mille ans d'histoire romaine.","lessons":rome},
     {"id":"moyen-age","title":"Le Moyen Âge","emoji":"🏰","bonus":20,"description":"Clovis, Charlemagne, châteaux forts, croisades et Jeanne d'Arc.","lessons":ma},
     {"id":"renaissance-decouvertes","title":"Renaissance et grandes découvertes","emoji":"⛵","bonus":20,"description":"Gutenberg, Colomb, Magellan, les conquistadors et la Réforme.","lessons":ren},
     {"id":"revolution","title":"La Révolution française","emoji":"⚔️","bonus":20,"description":"De la crise de 1788 à la chute de Robespierre : comment la France passe de la monarchie absolue à la République.","lessons":rev},
     {"id":"napoleon","title":"Napoléon et l'Empire","emoji":"🦅","bonus":20,"description":"De la Corse à Sainte-Hélène : l'ascension et la chute de Napoléon Bonaparte.","lessons":nap}]},
-  {"id":"geopolitique","title":"Géopolitique","themes":[
-    {"id":"premiere-guerre","title":"La Première Guerre mondiale","emoji":"🎖️","bonus":20,"description":"De Sarajevo au traité de Versailles : la guerre qui a fait basculer le XXᵉ siècle.","lessons":ww},
-    {"id":"seconde-guerre","title":"La Seconde Guerre mondiale","emoji":"🪖","bonus":20,"description":"De l'invasion de la Pologne à Hiroshima : la guerre la plus meurtrière de l'Histoire.","lessons":gm},
-    {"id":"guerre-froide","title":"La guerre froide","emoji":"🧱","bonus":20,"description":"États-Unis contre URSS : Berlin, Cuba, la Lune, jusqu'à la chute de l'URSS.","lessons":gf},
-    {"id":"decolonisation","title":"La décolonisation","emoji":"🌍","bonus":20,"description":"Gandhi, l'Indochine, l'Algérie et les indépendances africaines.","lessons":dec},
-    {"id":"construction-europeenne","title":"La construction européenne","emoji":"🇪🇺","bonus":20,"description":"De la déclaration Schuman à l'Union à 27 : comment l'Europe s'est unie.","lessons":ue}]},
-  {"id":"sciences","title":"Sciences","themes":[
+  {"id":"geopolitique","title":"Géopolitique","emoji":"🌐","description":"Le monde de 1914 à nos jours : guerres, blocs et construction européenne.","themes":[
+    {"id":"premiere-guerre","title":"La Première Guerre mondiale","emoji":"🎖️","bonus":20,"description":"De Sarajevo au traité de Versailles : la guerre qui a fait basculer le XXᵉ siècle.","lessons":ww,"group":"Guerres mondiales"},
+    {"id":"seconde-guerre","title":"La Seconde Guerre mondiale","emoji":"🪖","bonus":20,"description":"De l'invasion de la Pologne à Hiroshima : la guerre la plus meurtrière de l'Histoire.","lessons":gm,"group":"Guerres mondiales"},
+    {"id":"guerre-froide","title":"La guerre froide","emoji":"🧱","bonus":20,"description":"États-Unis contre URSS : Berlin, Cuba, la Lune, jusqu'à la chute de l'URSS.","lessons":gf,"group":"Après 1945"},
+    {"id":"decolonisation","title":"La décolonisation","emoji":"🌍","bonus":20,"description":"Gandhi, l'Indochine, l'Algérie et les indépendances africaines.","lessons":dec,"group":"Après 1945"},
+    {"id":"construction-europeenne","title":"La construction européenne","emoji":"🇪🇺","bonus":20,"description":"De la déclaration Schuman à l'Union à 27 : comment l'Europe s'est unie.","lessons":ue,"group":"Après 1945"}]},
+  {"id":"sciences","title":"Sciences","emoji":"🔬","description":"L'Univers, le vivant, la matière et les inventions.","themes":[
     {"id":"systeme-solaire","title":"Le Système solaire","emoji":"🪐","bonus":20,"description":"Le Soleil, les huit planètes et tout ce qui gravite autour.","lessons":sol},
     {"id":"corps-humain","title":"Le corps humain","emoji":"🫀","bonus":20,"description":"Os, muscles, cœur, cerveau et digestion : la machine que l'on habite.","lessons":hb},
     {"id":"inventions","title":"Les grandes inventions","emoji":"💡","bonus":20,"description":"De la roue au smartphone : les inventions qui ont changé le monde.","lessons":inv},
     {"id":"tableau-periodique","title":"Le tableau périodique","emoji":"⚗️","bonus":20,"description":"Atomes, éléments et familles : la carte de toute la matière.","lessons":tp},
     {"id":"darwin","title":"Darwin et l'évolution","emoji":"🐢","bonus":20,"description":"Du voyage du Beagle à l'ADN : comment les espèces se transforment.","lessons":dar},
     {"id":"dinosaures","title":"Les dinosaures","emoji":"🦕","bonus":20,"description":"Du Trias à l'astéroïde : plus de 160 millions d'années de règne.","lessons":dino}]},
-  {"id":"geographie","title":"Géographie","themes":[
+  {"id":"geographie","title":"Géographie","emoji":"🗺️","description":"Pays, capitales, fleuves, montagnes et régions.","themes":[
     {"id":"capitales-europe","title":"Pays et capitales d'Europe","emoji":"🗺️","bonus":20,"description":"Quatre tours d'Europe pour ne plus confondre Riga et Vilnius, ni Slovénie et Slovaquie.","lessons":geo},
     {"id":"capitales-monde","title":"Capitales du monde","emoji":"🌏","bonus":20,"description":"Asie, Moyen-Orient, Afrique, Amériques et Océanie, avec tous les pièges.","lessons":cm},
     {"id":"fleuves-montagnes","title":"Fleuves et montagnes","emoji":"🏔️","bonus":20,"description":"Du Nil à l'Everest, de la Loire au mont Blanc.","lessons":fm},
     {"id":"regions-france","title":"Les régions de France","emoji":"🇫🇷","bonus":20,"description":"Les 18 régions, leurs chefs-lieux et ce qui les rend célèbres.","lessons":reg}]},
-  {"id":"litterature","title":"Littérature","themes":[
+  {"id":"litterature","title":"Littérature","emoji":"📖","description":"Mythes, théâtre, romans et poésie.","themes":[
     {"id":"mythologie","title":"La mythologie grecque","emoji":"🏛️","bonus":20,"description":"Dieux, héros et épopées d'Homère : les histoires qui irriguent encore notre langue.","lessons":myth},
     {"id":"theatre-classique","title":"Molière et le théâtre classique","emoji":"🎭","bonus":20,"description":"Molière, Corneille, Racine et les règles du Grand Siècle.","lessons":tc},
     {"id":"ecrivains-xixe","title":"Les grands écrivains du XIXᵉ siècle","emoji":"🖋️","bonus":20,"description":"Hugo, Balzac, Flaubert, Baudelaire, Zola : le siècle d'or du roman français.","lessons":lit},
     {"id":"romans-etrangers","title":"Les grands romans étrangers","emoji":"📚","bonus":20,"description":"De Don Quichotte à Cent ans de solitude : les romans que le monde entier a lus.","lessons":rom},
     {"id":"poesie","title":"La poésie","emoji":"🪶","bonus":20,"description":"Des Fables de La Fontaine à Apollinaire, en passant par Verlaine et Rimbaud.","lessons":poe}]},
-  {"id":"beaux-arts","title":"Beaux-arts","themes":[
+  {"id":"beaux-arts","title":"Beaux-arts","emoji":"🎨","description":"Les grands peintres et sculpteurs, de la Renaissance à l'art moderne.","themes":[
     {"id":"renaissance-italienne","title":"La Renaissance italienne","emoji":"🖌️","bonus":20,"description":"Botticelli, Léonard de Vinci, Michel-Ange, Raphaël et Titien.","lessons":ri},
     {"id":"impressionnisme","title":"L'impressionnisme","emoji":"🎨","bonus":20,"description":"Le mouvement qui a fait sortir la peinture de l'atelier pour capter la lumière.","lessons":imp},
     {"id":"picasso-art-moderne","title":"Picasso et l'art moderne","emoji":"🖼️","bonus":20,"description":"Du cubisme au pop art : la révolution des avant-gardes.","lessons":pic}]},
-  {"id":"cinema","title":"Cinéma","themes":[
+  {"id":"cinema","title":"Cinéma","emoji":"🎬","description":"Les débuts du septième art et les grands réalisateurs, film par film.","themes":[
     {"id":"debuts-cinema","title":"Les débuts du cinéma","emoji":"🎞️","bonus":20,"description":"Des frères Lumière à Citizen Kane : l'invention du septième art.","lessons":debuts},
     {"id":"nouvelle-vague","title":"La Nouvelle Vague","emoji":"🌊","bonus":20,"description":"Truffaut, Godard, Varda et les autres : la jeunesse qui a bousculé le cinéma français.","lessons":nv},
     {"id":"hitchcock","title":"Alfred Hitchcock","emoji":"🐦","bonus":20,"description":"Le maître du suspense, film par film.","lessons":hit},
@@ -326,10 +329,25 @@ content = {
     {"id":"tarantino","title":"Quentin Tarantino","emoji":"🗡️","bonus":20,"description":"Dialogues cultes, chapitres et vengeances, film par film.","lessons":tar},
     {"id":"nolan","title":"Christopher Nolan","emoji":"🌀","bonus":20,"description":"Le réalisateur qui joue avec le temps, de Memento à Oppenheimer.","lessons":nol},
     {"id":"miyazaki","title":"Hayao Miyazaki","emoji":"🌳","bonus":20,"description":"Totoro, Chihiro et le studio Ghibli, film par film.","lessons":miy}]},
-  {"id":"musique","title":"Musique","themes":[
-    {"id":"bach","title":"Jean-Sébastien Bach","emoji":"🎹","bonus":20,"description":"Le maître du baroque, de l'orgue aux Variations Goldberg.","lessons":bach},
-    {"id":"mozart","title":"Wolfgang Amadeus Mozart","emoji":"🎻","bonus":20,"description":"L'enfant prodige, ses opéras et son Requiem, œuvre par œuvre.","lessons":moz},
-    {"id":"beethoven","title":"Ludwig van Beethoven","emoji":"🎼","bonus":20,"description":"Le génie sourd, de la Lettre à Élise à l'Ode à la joie.","lessons":bee}]},
+  {"id":"musique","title":"Musique","emoji":"🎵","description":"Les grands compositeurs et musiciens, œuvre par œuvre.","themes":[
+    {"id":"vivaldi","title":"Antonio Vivaldi","emoji":"🍂","bonus":20,"description":"Le Prêtre roux de Venise, des Quatre Saisons au Gloria.","lessons":viv,"group":"Musique classique"},
+    {"id":"bach","title":"Jean-Sébastien Bach","emoji":"🎹","bonus":20,"description":"Le maître du baroque, de l'orgue aux Variations Goldberg.","lessons":bach,"group":"Musique classique"},
+    {"id":"mozart","title":"Wolfgang Amadeus Mozart","emoji":"🎻","bonus":20,"description":"L'enfant prodige, ses opéras et son Requiem, œuvre par œuvre.","lessons":moz,"group":"Musique classique"},
+    {"id":"beethoven","title":"Ludwig van Beethoven","emoji":"🎼","bonus":20,"description":"Le génie sourd, de la Lettre à Élise à l'Ode à la joie.","lessons":bee,"group":"Musique classique"},
+    {"id":"chopin","title":"Frédéric Chopin","emoji":"🌙","bonus":20,"description":"Le poète du piano, entre Pologne et Paris.","lessons":cho,"group":"Musique classique"},
+    {"id":"tchaikovski","title":"Piotr Ilitch Tchaïkovski","emoji":"🦢","bonus":20,"description":"Le Lac des cygnes, Casse-Noisette et l'âme russe.","lessons":tch,"group":"Musique classique"},
+    {"id":"debussy","title":"Claude Debussy","emoji":"🌊","bonus":20,"description":"Le Faune, La Mer, Clair de lune : la révolution des sons.","lessons":deb,"group":"Musique classique"},
+    {"id":"opera","title":"L'opéra : Verdi, Puccini, Bizet","emoji":"🎭","bonus":20,"description":"Les bases de l'opéra et ses trois compositeurs les plus joués.","lessons":ope,"group":"Musique classique"},
+    {"id":"origines-rock","title":"Les origines du rock","emoji":"🎸","bonus":20,"description":"Du blues à Elvis, de Chuck Berry à Johnny Hallyday.","lessons":roc,"group":"Rock et pop"},
+    {"id":"beatles","title":"Les Beatles","emoji":"🪲","bonus":20,"description":"Quatre garçons de Liverpool qui ont changé la musique.","lessons":btl,"group":"Rock et pop"},
+    {"id":"rolling-stones","title":"Les Rolling Stones","emoji":"👅","bonus":20,"description":"Les mauvais garçons du rock, depuis 1962.","lessons":stn,"group":"Rock et pop"},
+    {"id":"queen","title":"Queen","emoji":"👑","bonus":20,"description":"Freddie Mercury, Bohemian Rhapsody et les hymnes de stade.","lessons":que,"group":"Rock et pop"},
+    {"id":"pink-floyd","title":"Pink Floyd","emoji":"🌈","bonus":20,"description":"Du psychédélisme à The Wall, album par album.","lessons":pfl,"group":"Rock et pop"},
+    {"id":"michael-jackson","title":"Michael Jackson","emoji":"🕺","bonus":20,"description":"Des Jackson 5 à Thriller : le Roi de la pop.","lessons":mj,"group":"Rock et pop"},
+    {"id":"piaf","title":"Édith Piaf","emoji":"🐦","bonus":20,"description":"La Môme, de la rue à l'Olympia.","lessons":piaf,"group":"Chanson française"},
+    {"id":"brel","title":"Jacques Brel","emoji":"⛵","bonus":20,"description":"Le Grand Jacques, de Bruxelles aux Marquises.","lessons":brel,"group":"Chanson française"},
+    {"id":"brassens","title":"Georges Brassens","emoji":"🎶","bonus":20,"description":"Le poète à la pipe et à la guitare.","lessons":brassens,"group":"Chanson française"},
+    {"id":"gainsbourg","title":"Serge Gainsbourg","emoji":"🚬","bonus":20,"description":"Du Poinçonneur des Lilas à Gainsbarre.","lessons":gainsbourg,"group":"Chanson française"}]},
  ]
 }
 # contrôles
