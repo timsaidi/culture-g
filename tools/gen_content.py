@@ -6,6 +6,8 @@ from packs_lot2 import nap, myth, geo, NAP_IMG, MYTH_IMG, GEO_IMG
 from packs_lot3 import ww, eg, hb, lit, WW_IMG, EG_IMG, HB_IMG, LIT_IMG
 from packs_cinema1 import debuts, nv, DEB_IMG, NV_IMG
 from packs_cinema2 import hit, kub, spi, HIT_IMG, KUB_IMG, SPI_IMG
+from packs_cinema3 import cha, kur, cop, CHA_IMG, KUR_IMG, COP_IMG
+from packs_cinema4 import sco, tar, nol, miy, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
 sRev = W("Révolution française"); sEG = W("États généraux de 1789"); sAR=W("Ancien Régime")
@@ -261,12 +263,12 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 content = {
- "version": 5,
+ "version": 6,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
   {"id":"histoire","title":"Histoire","themes":[
@@ -290,7 +292,14 @@ content = {
     {"id":"nouvelle-vague","title":"La Nouvelle Vague","emoji":"🌊","bonus":20,"description":"Truffaut, Godard, Varda et les autres : la jeunesse qui a bousculé le cinéma français.","lessons":nv},
     {"id":"hitchcock","title":"Alfred Hitchcock","emoji":"🐦","bonus":20,"description":"Le maître du suspense, film par film.","lessons":hit},
     {"id":"kubrick","title":"Stanley Kubrick","emoji":"🛰️","bonus":20,"description":"Le perfectionniste qui a exploré tous les genres, film par film.","lessons":kub},
-    {"id":"spielberg","title":"Steven Spielberg","emoji":"🦖","bonus":20,"description":"Du requin aux dinosaures, l'inventeur du blockbuster, film par film.","lessons":spi}]},
+    {"id":"spielberg","title":"Steven Spielberg","emoji":"🦖","bonus":20,"description":"Du requin aux dinosaures, l'inventeur du blockbuster, film par film.","lessons":spi},
+    {"id":"chaplin","title":"Charlie Chaplin","emoji":"🎩","bonus":20,"description":"Charlot, le vagabond qui a fait rire et pleurer le monde, film par film.","lessons":cha},
+    {"id":"kurosawa","title":"Akira Kurosawa","emoji":"⚔️","bonus":20,"description":"Le maître japonais des samouraïs, qui a inspiré Hollywood, film par film.","lessons":kur},
+    {"id":"coppola","title":"Francis Ford Coppola","emoji":"🍷","bonus":20,"description":"Le Parrain et Apocalypse Now : le géant du Nouvel Hollywood.","lessons":cop},
+    {"id":"scorsese","title":"Martin Scorsese","emoji":"🚕","bonus":20,"description":"New York, la mafia et la culpabilité, de Taxi Driver au Loup de Wall Street.","lessons":sco},
+    {"id":"tarantino","title":"Quentin Tarantino","emoji":"🗡️","bonus":20,"description":"Dialogues cultes, chapitres et vengeances, film par film.","lessons":tar},
+    {"id":"nolan","title":"Christopher Nolan","emoji":"🌀","bonus":20,"description":"Le réalisateur qui joue avec le temps, de Memento à Oppenheimer.","lessons":nol},
+    {"id":"miyazaki","title":"Hayao Miyazaki","emoji":"🌳","bonus":20,"description":"Totoro, Chihiro et le studio Ghibli, film par film.","lessons":miy}]},
  ]
 }
 # contrôles
