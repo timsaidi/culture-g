@@ -248,9 +248,30 @@ L("imp-4","Héritage : post-impressionnisme et au-delà", P(
  ]),
 ]
 
+# ---------- illustrations (Wikimedia Commons, domaine public ou CC0) ----------
+from urllib.parse import quote
+def IMG(file, caption, licence="Domaine public"):
+    f=file.replace(" ","_")
+    return {"src":"https://commons.wikimedia.org/wiki/Special:FilePath/"+quote(f)+"?width=960",
+            "caption":caption,"credit":licence+", Wikimedia Commons","page":"https://commons.wikimedia.org/wiki/File:"+quote(f)}
+IMAGES = {
+ "rev-1":[IMG("Révolution française. Ancien Régime. Caricature sur les Trois-Ordres Le Tiers-Etat portant sur son dos le Clergé et la, G.23830.jpg","Caricature de 1789 : le tiers état porte sur son dos le clergé et la noblesse. Gravure anonyme, musée Carnavalet.","CC0")],
+ "rev-2":[IMG("Le Serment du Jeu de paume.jpg","Le Serment du Jeu de paume, Jacques-Louis David, 1791 (dessin)."),
+          IMG("Anonymous - Prise de la Bastille.jpg","La Prise de la Bastille, 14 juillet 1789. Peintre anonyme, fin du XVIIIᵉ siècle.")],
+ "rev-3":[IMG("Valmy Battle painting.jpg","La Bataille de Valmy, Horace Vernet, 1826.")],
+ "rev-4":[IMG("Death of Marat by David.jpg","La Mort de Marat, Jacques-Louis David, 1793.")],
+ "imp-1":[IMG("Monet - Impression, Sunrise.jpg","Impression, soleil levant, Claude Monet, 1872. Le tableau qui a donné son nom au mouvement."),
+          IMG("Edouard Manet - Luncheon on the Grass - Google Art Project.jpg","Le Déjeuner sur l'herbe, Édouard Manet, 1863. Le scandale du Salon des refusés.")],
+ "imp-2":[IMG("Pierre-Auguste Renoir, Le Moulin de la Galette.jpg","Bal du moulin de la Galette, Pierre-Auguste Renoir, 1876.")],
+ "imp-3":[IMG("Claude Monet - The Saint-Lazare Station - Google Art Project.jpg","La Gare Saint-Lazare, Claude Monet, 1877 : fumée, vapeur et lumière.")],
+ "imp-4":[IMG("Van Gogh - Starry Night - Google Art Project.jpg","La Nuit étoilée, Vincent van Gogh, 1889.")],
+}
+for le in rev+imp:
+    if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
+
 content = {
- "version": 1,
- "settings": {"passRatio": 0.8, "retryDelayMinutes": 10},
+ "version": 2,
+ "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
   {"id":"histoire","title":"Histoire","themes":[{"id":"revolution","title":"La Révolution française","emoji":"⚔️","bonus":20,
     "description":"De la crise de 1788 à la chute de Robespierre : comment la France passe de la monarchie absolue à la République.","lessons":rev}]},

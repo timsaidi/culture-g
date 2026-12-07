@@ -1,8 +1,8 @@
 {
- "version": 1,
+ "version": 2,
  "settings": {
   "passRatio": 0.8,
-  "retryDelayMinutes": 10
+  "retryDelayMinutes": 1
  },
  "chapters": [
   {
@@ -163,6 +163,14 @@
           "url": "https://fr.wikipedia.org/wiki/Cahiers_de_doléances_de_1789"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A9volution_fran%C3%A7aise._Ancien_R%C3%A9gime._Caricature_sur_les_Trois-Ordres_Le_Tiers-Etat_portant_sur_son_dos_le_Clerg%C3%A9_et_la%2C_G.23830.jpg?width=960",
+         "caption": "Caricature de 1789 : le tiers état porte sur son dos le clergé et la noblesse. Gravure anonyme, musée Carnavalet.",
+         "credit": "CC0, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9volution_fran%C3%A7aise._Ancien_R%C3%A9gime._Caricature_sur_les_Trois-Ordres_Le_Tiers-Etat_portant_sur_son_dos_le_Clerg%C3%A9_et_la%2C_G.23830.jpg"
+        }
        ]
       },
       {
@@ -305,6 +313,20 @@
           "label": "Wikipédia : Journées des 5 et 6 octobre 1789",
           "url": "https://fr.wikipedia.org/wiki/Journées_des_5_et_6_octobre_1789"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Serment_du_Jeu_de_paume.jpg?width=960",
+         "caption": "Le Serment du Jeu de paume, Jacques-Louis David, 1791 (dessin).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Le_Serment_du_Jeu_de_paume.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Anonymous_-_Prise_de_la_Bastille.jpg?width=960",
+         "caption": "La Prise de la Bastille, 14 juillet 1789. Peintre anonyme, fin du XVIIIᵉ siècle.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg"
         }
        ]
       },
@@ -467,6 +489,14 @@
           "url": "https://fr.wikipedia.org/wiki/Révolution_française"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Valmy_Battle_painting.jpg?width=960",
+         "caption": "La Bataille de Valmy, Horace Vernet, 1826.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Valmy_Battle_painting.jpg"
+        }
        ]
       },
       {
@@ -625,6 +655,14 @@
           "label": "Wikipédia : Terreur (Révolution française)",
           "url": "https://fr.wikipedia.org/wiki/Terreur_(Révolution_française)"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Death_of_Marat_by_David.jpg?width=960",
+         "caption": "La Mort de Marat, Jacques-Louis David, 1793.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg"
         }
        ]
       }
@@ -1430,6 +1468,20 @@
           "url": "https://fr.wikipedia.org/wiki/Impressionnisme"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Monet_-_Impression%2C_Sunrise.jpg?width=960",
+         "caption": "Impression, soleil levant, Claude Monet, 1872. Le tableau qui a donné son nom au mouvement.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg?width=960",
+         "caption": "Le Déjeuner sur l'herbe, Édouard Manet, 1863. Le scandale du Salon des refusés.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg"
+        }
        ]
       },
       {
@@ -1596,6 +1648,14 @@
           "url": "https://fr.wikipedia.org/wiki/Mary_Cassatt"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg?width=960",
+         "caption": "Bal du moulin de la Galette, Pierre-Auguste Renoir, 1876.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg"
+        }
        ]
       },
       {
@@ -1739,6 +1799,14 @@
           "label": "Wikipédia : Impressionnisme",
           "url": "https://fr.wikipedia.org/wiki/Impressionnisme"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_The_Saint-Lazare_Station_-_Google_Art_Project.jpg?width=960",
+         "caption": "La Gare Saint-Lazare, Claude Monet, 1877 : fumée, vapeur et lumière.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Saint-Lazare_Station_-_Google_Art_Project.jpg"
         }
        ]
       },
@@ -1894,6 +1962,14 @@
           "label": "Wikipédia : Impressionnisme",
           "url": "https://fr.wikipedia.org/wiki/Impressionnisme"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=960",
+         "caption": "La Nuit étoilée, Vincent van Gogh, 1889.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
         }
        ]
       }

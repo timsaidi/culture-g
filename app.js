@@ -111,13 +111,20 @@ function viewLesson(id) {
   const lock = lockRemaining(id);
   const passed = lessonPassed(id);
   $app.innerHTML = `<p class="muted"><a href="#/theme/${th.id}">${esc(th.title)}</a></p><h1>${esc(le.title)}</h1>
+    ${figure(le.images?.[0])}
     <article class="lesson">${le.html}</article>
+    ${(le.images || []).slice(1).map(figure).join('')}
     ${le.sources?.length ? `<p class="muted">Sources : ${le.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(' · ')}</p>` : ''}
     <div class="card"><b>Quiz : ${le.pick} questions</b>, une seule réponse par question.
       Il faut ${passMark(le)}/${le.pick} pour réussir${passed ? ' (déjà réussie : tu peux t\'entraîner, sans points)' : ` et gagner ${le.points} pts`}.
       ${lock && !passed ? `<p>Prochain essai possible dans ${fmtDelay(lock)}. Relis la leçon en attendant.</p>` : ''}
       <br><button class="btn" ${lock && !passed ? 'disabled' : ''} onclick="startQuiz('${id}')">Commencer le quiz</button></div>`;
   window.scrollTo(0, 0);
+}
+function figure(img) {
+  if (!img) return '';
+  return `<figure class="illus"><img src="${esc(img.src)}" alt="${esc(img.caption)}" loading="lazy">
+    <figcaption>${esc(img.caption)} <a href="${esc(img.page)}" target="_blank" rel="noopener">${esc(img.credit)}</a></figcaption></figure>`;
 }
 const passMark = le => Math.ceil(le.pick * (content.settings.passRatio || 0.8));
 
@@ -278,6 +285,17 @@ function route() {
   window.scrollTo(0, 0);
 }
 document.getElementById('home-btn').onclick = () => go('#/');
+// Thème clair par défaut, sombre au choix (mémorisé sur l'appareil).
+function applyTheme(t) {
+  document.documentElement.dataset.theme = t;
+  document.getElementById('theme-btn').textContent = t === 'dark' ? '☀️' : '🌙';
+  document.querySelector('meta[name=theme-color]').content = t === 'dark' ? '#12161f' : '#1f2a44';
+}
+applyTheme(localStorage.getItem('cg-theme') || 'light');
+document.getElementById('theme-btn').onclick = () => {
+  const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  localStorage.setItem('cg-theme', t); applyTheme(t);
+};
 // Raccourcis clavier sur ordinateur : 1-4 pour choisir une réponse, Entrée pour valider.
 document.addEventListener('keydown', e => {
   if (!quiz || e.target.tagName === 'INPUT') return;
