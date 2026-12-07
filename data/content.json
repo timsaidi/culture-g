@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "settings": {
   "passRatio": 0.8,
   "retryDelayMinutes": 1
@@ -9012,6 +9012,2416 @@
        ]
       }
      ]
+    },
+    {
+     "id": "inventions",
+     "title": "Les grandes inventions",
+     "emoji": "💡",
+     "bonus": 20,
+     "description": "De la roue au smartphone : les inventions qui ont changé le monde.",
+     "lessons": [
+      {
+       "id": "inv-1",
+       "title": "Des premières inventions à l'imprimerie",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Les premiers humains maîtrisent le <b>feu</b> il y a plusieurs centaines de milliers d'années : il chauffe, éclaire, protège et permet de cuire les aliments.</p><p>La <b>roue</b> apparaît vers <b>3500 av. J.-C.</b> en <b>Mésopotamie</b> (l'Irak actuel), d'abord pour les potiers puis pour les chars. C'est aussi en Mésopotamie, à <b>Sumer</b>, qu'est inventée l'<b>écriture</b> vers <b>3300 av. J.-C.</b> : l'écriture <b>cunéiforme</b>, faite de signes en forme de clous imprimés dans l'argile.</p><p>La <b>Chine</b> est à l'origine de quatre grandes inventions : le <b>papier</b> (perfectionné par Cai Lun vers 105), la <b>boussole</b>, la <b>poudre à canon</b> et l'imprimerie. En Europe, Gutenberg met au point l'imprimerie à caractères mobiles en métal vers 1450.</p><p class=\"key\">Feu, roue (Mésopotamie, vers 3500 av. J.-C.), écriture cunéiforme (Sumer, vers 3300 av. J.-C.). La Chine invente le papier, la boussole, la poudre et l'imprimerie.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Roue",
+         "url": "https://fr.wikipedia.org/wiki/Roue"
+        },
+        {
+         "label": "Wikipédia : Écriture cunéiforme",
+         "url": "https://fr.wikipedia.org/wiki/Écriture_cunéiforme"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Où la roue apparaît-elle ?",
+         "choices": [
+          "En Mésopotamie",
+          "En Égypte",
+          "En Chine",
+          "En Grèce"
+         ],
+         "answer": 0,
+         "explain": "Vers 3500 av. J.-C.",
+         "source": {
+          "label": "Wikipédia : Roue",
+          "url": "https://fr.wikipedia.org/wiki/Roue"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle la première écriture, inventée à Sumer ?",
+         "choices": [
+          "Le cunéiforme",
+          "Les hiéroglyphes",
+          "L'alphabet grec",
+          "Les idéogrammes chinois"
+         ],
+         "answer": 0,
+         "explain": "Des signes en forme de clous.",
+         "source": {
+          "label": "Wikipédia : Écriture cunéiforme",
+          "url": "https://fr.wikipedia.org/wiki/Écriture_cunéiforme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quel support écrivait-on en cunéiforme ?",
+         "choices": [
+          "Des tablettes d'argile",
+          "Du papyrus",
+          "Du papier",
+          "Du parchemin"
+         ],
+         "answer": 0,
+         "explain": "Avec un roseau taillé.",
+         "source": {
+          "label": "Wikipédia : Écriture cunéiforme",
+          "url": "https://fr.wikipedia.org/wiki/Écriture_cunéiforme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pays a inventé le papier ?",
+         "choices": [
+          "La Chine",
+          "L'Égypte",
+          "L'Inde",
+          "La Grèce"
+         ],
+         "answer": 0,
+         "explain": "Le papyrus égyptien n'est pas du papier.",
+         "source": {
+          "label": "Wikipédia : Papier",
+          "url": "https://fr.wikipedia.org/wiki/Papier"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Laquelle de ces inventions n'est PAS chinoise ?",
+         "choices": [
+          "La roue",
+          "La boussole",
+          "La poudre à canon",
+          "Le papier"
+         ],
+         "answer": 0,
+         "explain": "La roue vient de Mésopotamie.",
+         "source": {
+          "label": "Wikipédia : Quatre grandes inventions de la Chine ancienne",
+          "url": "https://fr.wikipedia.org/wiki/Quatre_grandes_inventions_de_la_Chine_ancienne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quoi servait d'abord la poudre noire en Chine ?",
+         "choices": [
+          "Aux feux d'artifice et aux armes",
+          "À la cuisine",
+          "À la médecine uniquement",
+          "À l'écriture"
+         ],
+         "answer": 0,
+         "explain": "Elle est découverte par des alchimistes chinois.",
+         "source": {
+          "label": "Wikipédia : Poudre noire",
+          "url": "https://fr.wikipedia.org/wiki/Poudre_noire"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Vers quelle année av. J.-C. l'écriture apparaît-elle à Sumer ?",
+         "answer": 3300,
+         "tolerance": 200,
+         "explain": "C'est la fin de la Préhistoire.",
+         "source": {
+          "label": "Wikipédia : Écriture",
+          "url": "https://fr.wikipedia.org/wiki/Écriture"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel pays actuel se trouvait la Mésopotamie ?",
+         "choices": [
+          "L'Irak",
+          "L'Égypte",
+          "La Turquie",
+          "L'Iran"
+         ],
+         "answer": 0,
+         "explain": "Entre le Tigre et l'Euphrate.",
+         "source": {
+          "label": "Wikipédia : Mésopotamie",
+          "url": "https://fr.wikipedia.org/wiki/Mésopotamie"
+         }
+        }
+       ]
+      },
+      {
+       "id": "inv-2",
+       "title": "Vapeur, photo et électricité",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Au XVIIIᵉ siècle, la <b>machine à vapeur</b>, perfectionnée par l'Écossais <b>James Watt</b> à partir de 1769, lance la <b>révolution industrielle</b>. Elle actionne les usines, les bateaux, puis les <b>locomotives</b>, comme la <i>Rocket</i> de George <b>Stephenson</b> (1829). En France, Cugnot construit en 1769 le <b>fardier</b>, premier véhicule à se déplacer seul.</p><p>Vers <b>1827</b>, le Français <b>Nicéphore Niépce</b> réalise la plus ancienne <b>photographie</b> conservée, une vue depuis sa fenêtre qui a demandé des heures de pose. Son associé <b>Daguerre</b> rend le procédé pratique en 1839 avec le <b>daguerréotype</b>.</p><p>L'Italien <b>Volta</b> invente la <b>pile électrique</b> en 1800. Puis viennent le <b>télégraphe</b> de <b>Morse</b> et son code de points et de traits, le <b>téléphone</b> de <b>Graham Bell</b> (<b>1876</b>) et l'<b>ampoule électrique</b> à incandescence mise au point par <b>Thomas Edison</b> en <b>1879</b>.</p><p class=\"key\">Machine à vapeur de James Watt (1769), locomotive de Stephenson. Première photographie de Niépce (vers 1827), daguerréotype (1839). Pile de Volta (1800), télégraphe de Morse, téléphone de Bell (1876), ampoule d'Edison (1879).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Révolution industrielle",
+         "url": "https://fr.wikipedia.org/wiki/Révolution_industrielle"
+        },
+        {
+         "label": "Wikipédia : Thomas Edison",
+         "url": "https://fr.wikipedia.org/wiki/Thomas_Edison"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quel Écossais perfectionne la machine à vapeur ?",
+         "answers": [
+          "James Watt",
+          "Watt"
+         ],
+         "explain": "Le watt, unité de puissance, porte son nom.",
+         "source": {
+          "label": "Wikipédia : James Watt",
+          "url": "https://fr.wikipedia.org/wiki/James_Watt"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle invention lance la révolution industrielle ?",
+         "choices": [
+          "La machine à vapeur",
+          "L'électricité",
+          "Le moteur à essence",
+          "L'ordinateur"
+         ],
+         "answer": 0,
+         "explain": "Au XVIIIᵉ siècle, en Grande-Bretagne.",
+         "source": {
+          "label": "Wikipédia : Révolution industrielle",
+          "url": "https://fr.wikipedia.org/wiki/Révolution_industrielle"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel Français réalise la plus ancienne photographie conservée ?",
+         "answers": [
+          "Niépce",
+          "Nicéphore Niépce",
+          "Niepce"
+         ],
+         "explain": "Vers 1827.",
+         "source": {
+          "label": "Wikipédia : Nicéphore Niépce",
+          "url": "https://fr.wikipedia.org/wiki/Nicéphore_Niépce"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le procédé photographique de Daguerre ?",
+         "choices": [
+          "Le daguerréotype",
+          "Le cinématographe",
+          "La diapositive",
+          "Le polaroid"
+         ],
+         "answer": 0,
+         "explain": "Présenté en 1839.",
+         "source": {
+          "label": "Wikipédia : Daguerréotype",
+          "url": "https://fr.wikipedia.org/wiki/Daguerréotype"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui invente la pile électrique en 1800 ?",
+         "choices": [
+          "Alessandro Volta",
+          "Thomas Edison",
+          "André-Marie Ampère",
+          "Benjamin Franklin"
+         ],
+         "answer": 0,
+         "explain": "Le volt porte son nom.",
+         "source": {
+          "label": "Wikipédia : Alessandro Volta",
+          "url": "https://fr.wikipedia.org/wiki/Alessandro_Volta"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui dépose le brevet du téléphone en 1876 ?",
+         "choices": [
+          "Graham Bell",
+          "Thomas Edison",
+          "Samuel Morse",
+          "Guglielmo Marconi"
+         ],
+         "answer": 0,
+         "explain": "Alexander Graham Bell.",
+         "source": {
+          "label": "Wikipédia : Alexander Graham Bell",
+          "url": "https://fr.wikipedia.org/wiki/Alexander_Graham_Bell"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec quoi transmet-on des messages en code Morse ?",
+         "choices": [
+          "Des points et des traits",
+          "Des chiffres de 1 à 9",
+          "Des couleurs",
+          "Des notes de musique"
+         ],
+         "answer": 0,
+         "explain": "SOS : · · · — — — · · ·",
+         "source": {
+          "label": "Wikipédia : Morse (alphabet)",
+          "url": "https://fr.wikipedia.org/wiki/Morse_(alphabet)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Edison met-il au point son ampoule électrique ?",
+         "answer": 1879,
+         "tolerance": 0,
+         "explain": "Le Britannique Joseph Swan travaillait au même moment sur une ampoule.",
+         "source": {
+          "label": "Wikipédia : Thomas Edison",
+          "url": "https://fr.wikipedia.org/wiki/Thomas_Edison"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel véhicule Cugnot construit-il en 1769 ?",
+         "choices": [
+          "Le fardier, premier véhicule à se déplacer seul",
+          "Le premier vélo",
+          "La première montgolfière",
+          "Le premier sous-marin"
+         ],
+         "answer": 0,
+         "explain": "Une sorte de tracteur à vapeur.",
+         "source": {
+          "label": "Wikipédia : Fardier de Cugnot",
+          "url": "https://fr.wikipedia.org/wiki/Fardier_de_Cugnot"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Maquina_vapor_Watt_ETSIIM.jpg?width=960",
+         "caption": "Une machine à vapeur de Watt, École d'ingénieurs industriels de Madrid.",
+         "credit": "CC BY-SA 3.0, Nicolás Pérez, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_the_Window_at_Le_Gras%2C_Joseph_Nic%C3%A9phore_Ni%C3%A9pce.jpg?width=960",
+         "caption": "Point de vue du Gras, de Nicéphore Niépce, vers 1827 : la plus ancienne photographie conservée.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:View_from_the_Window_at_Le_Gras%2C_Joseph_Nic%C3%A9phore_Ni%C3%A9pce.jpg"
+        }
+       ]
+      },
+      {
+       "id": "inv-3",
+       "title": "Moteurs, avions et médecine",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1886</b>, l'Allemand <b>Carl Benz</b> brevète la première <b>automobile</b> à moteur à essence. Le <b>17 décembre 1903</b>, à Kitty Hawk, aux États-Unis, les <b>frères Wright</b> réalisent le premier vol motorisé et contrôlé d'un avion : 12 secondes et 37 mètres. En <b>1909</b>, <b>Louis Blériot</b> traverse la <b>Manche</b> en avion.</p><p>La médecine fait des pas de géant. <b>Louis Pasteur</b> met au point le <b>vaccin contre la rage</b>, testé en 1885 sur le jeune Joseph Meister. En 1895, l'Allemand <b>Röntgen</b> découvre les <b>rayons X</b>, qui permettent de voir les os. En <b>1928</b>, l'Écossais <b>Alexander Fleming</b> découvre par hasard la <b>pénicilline</b>, le premier antibiotique, produite par une moisissure tombée dans une boîte de culture oubliée.</p><p>Les ondes transforment la communication : l'Italien <b>Marconi</b> développe la <b>radio</b> à la fin du XIXᵉ siècle, et la <b>télévision</b> apparaît dans les années 1920.</p><p class=\"key\">Automobile de Benz (1886). Premier vol des frères Wright (17 décembre 1903). Blériot traverse la Manche (1909). Vaccin contre la rage de Pasteur (1885). Rayons X de Röntgen (1895). Pénicilline de Fleming (1928). Radio de Marconi.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Frères Wright",
+         "url": "https://fr.wikipedia.org/wiki/Frères_Wright"
+        },
+        {
+         "label": "Wikipédia : Pénicilline",
+         "url": "https://fr.wikipedia.org/wiki/Pénicilline"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qui réalise le premier vol motorisé et contrôlé en 1903 ?",
+         "choices": [
+          "Les frères Wright",
+          "Louis Blériot",
+          "Clément Ader",
+          "Les frères Montgolfier"
+         ],
+         "answer": 0,
+         "explain": "À Kitty Hawk, aux États-Unis.",
+         "source": {
+          "label": "Wikipédia : Frères Wright",
+          "url": "https://fr.wikipedia.org/wiki/Frères_Wright"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de temps dure le premier vol des frères Wright ?",
+         "choices": [
+          "12 secondes",
+          "12 minutes",
+          "1 heure",
+          "2 secondes"
+         ],
+         "answer": 0,
+         "explain": "Pour 37 mètres.",
+         "source": {
+          "label": "Wikipédia : Wright Flyer",
+          "url": "https://fr.wikipedia.org/wiki/Wright_Flyer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que traverse Louis Blériot en 1909 ?",
+         "choices": [
+          "La Manche",
+          "L'Atlantique",
+          "Les Alpes",
+          "La Méditerranée"
+         ],
+         "answer": 0,
+         "explain": "Entre Calais et Douvres.",
+         "source": {
+          "label": "Wikipédia : Louis Blériot",
+          "url": "https://fr.wikipedia.org/wiki/Louis_Blériot"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui brevète la première automobile à essence en 1886 ?",
+         "choices": [
+          "Carl Benz",
+          "Henry Ford",
+          "Louis Renault",
+          "Gottlieb Daimler"
+         ],
+         "answer": 0,
+         "explain": "La Benz Patent-Motorwagen.",
+         "source": {
+          "label": "Wikipédia : Carl Benz",
+          "url": "https://fr.wikipedia.org/wiki/Carl_Benz"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Contre quelle maladie Pasteur met-il au point un vaccin en 1885 ?",
+         "choices": [
+          "La rage",
+          "La variole",
+          "La tuberculose",
+          "La grippe"
+         ],
+         "answer": 0,
+         "explain": "Testé sur le jeune Joseph Meister.",
+         "source": {
+          "label": "Wikipédia : Louis Pasteur",
+          "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que la pénicilline ?",
+         "choices": [
+          "Le premier antibiotique",
+          "Un vaccin",
+          "Un anesthésiant",
+          "Une vitamine"
+         ],
+         "answer": 0,
+         "explain": "Produite par une moisissure.",
+         "source": {
+          "label": "Wikipédia : Pénicilline",
+          "url": "https://fr.wikipedia.org/wiki/Pénicilline"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui découvre la pénicilline en 1928 ?",
+         "answers": [
+          "Fleming",
+          "Alexander Fleming"
+         ],
+         "explain": "Prix Nobel de médecine en 1945.",
+         "source": {
+          "label": "Wikipédia : Alexander Fleming",
+          "url": "https://fr.wikipedia.org/wiki/Alexander_Fleming"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que permettent de voir les rayons X découverts par Röntgen ?",
+         "choices": [
+          "Les os à travers la peau",
+          "Les étoiles lointaines",
+          "Les microbes",
+          "Les ondes radio"
+         ],
+         "answer": 0,
+         "explain": "La première radio est celle de la main de sa femme.",
+         "source": {
+          "label": "Wikipédia : Rayon X",
+          "url": "https://fr.wikipedia.org/wiki/Rayon_X"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces inventions dans l'ordre.",
+         "items": [
+          "Machine à vapeur de Watt",
+          "Téléphone",
+          "Premier vol des frères Wright",
+          "Pénicilline"
+         ],
+         "explain": "1769, 1876, 1903, 1928.",
+         "source": {
+          "label": "Wikipédia : Histoire des techniques",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_des_techniques"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Firstflight_2_cropped.jpg?width=960",
+         "caption": "Le premier vol des frères Wright, à Kitty Hawk, le 17 décembre 1903.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Firstflight_2_cropped.jpg"
+        }
+       ]
+      },
+      {
+       "id": "inv-4",
+       "title": "L'ère du numérique",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1947</b>, trois chercheurs des laboratoires Bell inventent le <b>transistor</b>, un minuscule interrupteur électronique. Des milliards d'entre eux composent aujourd'hui les <b>puces</b> de nos appareils. Les premiers ordinateurs, comme l'ENIAC américain (1945), occupaient des salles entières.</p><p>En <b>1969</b>, l'armée et les universités américaines relient leurs ordinateurs dans le réseau <b>ARPANET</b>, ancêtre d'<b>Internet</b>. En <b>1989</b>, au <b>CERN</b> près de Genève, le Britannique <b>Tim Berners-Lee</b> invente le <b>World Wide Web</b> : des pages reliées par des liens hypertextes, qu'on consulte avec un navigateur. Internet est le réseau ; le Web est l'un des services qui l'utilisent, comme l'e-mail.</p><p>Les inventions françaises ne manquent pas : la <b>carte à puce</b> de <b>Roland Moreno</b> (1974), le <b>Minitel</b> (1982). En <b>2007</b>, l'<b>iPhone</b> popularise le <b>smartphone</b> à écran tactile.</p><p class=\"key\">Transistor (1947). ENIAC (1945). ARPANET (1969), ancêtre d'Internet. Le Web de Tim Berners-Lee au CERN (1989). Carte à puce de Roland Moreno (1974). Smartphone avec l'iPhone (2007).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Transistor",
+         "url": "https://fr.wikipedia.org/wiki/Transistor"
+        },
+        {
+         "label": "Wikipédia : World Wide Web",
+         "url": "https://fr.wikipedia.org/wiki/World_Wide_Web"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année est inventé le transistor ?",
+         "answer": 1947,
+         "tolerance": 0,
+         "explain": "Aux laboratoires Bell.",
+         "source": {
+          "label": "Wikipédia : Transistor",
+          "url": "https://fr.wikipedia.org/wiki/Transistor"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui invente le World Wide Web ?",
+         "answers": [
+          "Tim Berners-Lee",
+          "Berners-Lee"
+         ],
+         "explain": "En 1989.",
+         "source": {
+          "label": "Wikipédia : Tim Berners-Lee",
+          "url": "https://fr.wikipedia.org/wiki/Tim_Berners-Lee"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où Tim Berners-Lee invente-t-il le Web ?",
+         "choices": [
+          "Au CERN, près de Genève",
+          "À la Silicon Valley",
+          "Au MIT",
+          "Chez Microsoft"
+         ],
+         "answer": 0,
+         "explain": "Pour partager des documents entre physiciens.",
+         "source": {
+          "label": "Wikipédia : World Wide Web",
+          "url": "https://fr.wikipedia.org/wiki/World_Wide_Web"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la différence entre Internet et le Web ?",
+         "choices": [
+          "Internet est le réseau, le Web un service qui l'utilise",
+          "C'est la même chose",
+          "Le Web est plus ancien",
+          "Internet est français, le Web américain"
+         ],
+         "answer": 0,
+         "explain": "L'e-mail est un autre service d'Internet.",
+         "source": {
+          "label": "Wikipédia : Internet",
+          "url": "https://fr.wikipedia.org/wiki/Internet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle l'ancêtre d'Internet, créé en 1969 ?",
+         "choices": [
+          "ARPANET",
+          "Minitel",
+          "ENIAC",
+          "Usenet"
+         ],
+         "answer": 0,
+         "explain": "Un réseau américain.",
+         "source": {
+          "label": "Wikipédia : ARPANET",
+          "url": "https://fr.wikipedia.org/wiki/ARPANET"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel Français invente la carte à puce ?",
+         "answers": [
+          "Roland Moreno",
+          "Moreno"
+         ],
+         "explain": "En 1974.",
+         "source": {
+          "label": "Wikipédia : Roland Moreno",
+          "url": "https://fr.wikipedia.org/wiki/Roland_Moreno"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel service télématique français est lancé en 1982 ?",
+         "choices": [
+          "Le Minitel",
+          "Le Bi-bop",
+          "Le Tam-tam",
+          "Le Télécran"
+         ],
+         "answer": 0,
+         "explain": "Il a fonctionné jusqu'en 2012.",
+         "source": {
+          "label": "Wikipédia : Minitel",
+          "url": "https://fr.wikipedia.org/wiki/Minitel"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année sort le premier iPhone ?",
+         "answer": 2007,
+         "tolerance": 0,
+         "explain": "Il popularise le smartphone tactile.",
+         "source": {
+          "label": "Wikipédia : IPhone",
+          "url": "https://fr.wikipedia.org/wiki/IPhone"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle taille faisaient les premiers ordinateurs ?",
+         "choices": [
+          "Ils occupaient une salle entière",
+          "Celle d'une valise",
+          "Celle d'un téléphone",
+          "Celle d'un livre"
+         ],
+         "answer": 0,
+         "explain": "L'ENIAC pesait environ 30 tonnes.",
+         "source": {
+          "label": "Wikipédia : ENIAC",
+          "url": "https://fr.wikipedia.org/wiki/ENIAC"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/First_Web_Server.jpg?width=960",
+         "caption": "Le premier serveur Web, l'ordinateur NeXT de Tim Berners-Lee, au CERN.",
+         "credit": "CC BY-SA 3.0, Coolcaesar, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tableau-periodique",
+     "title": "Le tableau périodique",
+     "emoji": "⚗️",
+     "bonus": 20,
+     "description": "Atomes, éléments et familles : la carte de toute la matière.",
+     "lessons": [
+      {
+       "id": "tp-1",
+       "title": "Atomes et tableau de Mendeleïev",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Toute la matière est faite d'<b>atomes</b>. Chaque atome possède un <b>noyau</b>, formé de <b>protons</b> (charge positive) et de <b>neutrons</b> (sans charge), autour duquel tournent des <b>électrons</b> (charge négative), bien plus légers.</p><p>Un <b>élément chimique</b> est défini par son nombre de protons : c'est son <b>numéro atomique</b>. L'hydrogène en a 1, le carbone 6, l'oxygène 8, l'or 79.</p><p>En <b>1869</b>, le chimiste russe <b>Dmitri Mendeleïev</b> range les éléments connus par masse croissante et remarque que leurs propriétés se répètent périodiquement. Il ose laisser des <b>cases vides</b> et prédit les propriétés d'éléments encore inconnus, découverts ensuite, comme le gallium. On connaît aujourd'hui <b>118 éléments</b>. Les lignes du tableau sont les <b>périodes</b>, les colonnes les <b>familles</b> (ou groupes), dont les éléments se ressemblent.</p><p class=\"key\">Atome : noyau (protons + neutrons) et électrons. Numéro atomique = nombre de protons. Tableau de Mendeleïev (1869), avec des cases vides prédictives. 118 éléments. Lignes = périodes, colonnes = familles.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Tableau périodique des éléments",
+         "url": "https://fr.wikipedia.org/wiki/Tableau_périodique_des_éléments"
+        },
+        {
+         "label": "Wikipédia : Dmitri Mendeleïev",
+         "url": "https://fr.wikipedia.org/wiki/Dmitri_Mendeleïev"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelles particules forment le noyau d'un atome ?",
+         "choices": [
+          "Les protons et les neutrons",
+          "Les électrons et les protons",
+          "Les électrons seulement",
+          "Les photons"
+         ],
+         "answer": 0,
+         "explain": "Les électrons tournent autour.",
+         "source": {
+          "label": "Wikipédia : Atome",
+          "url": "https://fr.wikipedia.org/wiki/Atome"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la charge électrique de l'électron ?",
+         "choices": [
+          "Négative",
+          "Positive",
+          "Nulle",
+          "Variable"
+         ],
+         "answer": 0,
+         "explain": "Le proton est positif, le neutron neutre.",
+         "source": {
+          "label": "Wikipédia : Électron",
+          "url": "https://fr.wikipedia.org/wiki/Électron"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que donne le numéro atomique d'un élément ?",
+         "choices": [
+          "Son nombre de protons",
+          "Sa masse",
+          "Son nombre de neutrons",
+          "Son année de découverte"
+         ],
+         "answer": 0,
+         "explain": "Il définit l'élément.",
+         "source": {
+          "label": "Wikipédia : Numéro atomique",
+          "url": "https://fr.wikipedia.org/wiki/Numéro_atomique"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel chimiste russe invente le tableau périodique ?",
+         "answers": [
+          "Mendeleïev",
+          "Mendeleiev",
+          "Dmitri Mendeleïev",
+          "Mendeleev"
+         ],
+         "explain": "En 1869.",
+         "source": {
+          "label": "Wikipédia : Dmitri Mendeleïev",
+          "url": "https://fr.wikipedia.org/wiki/Dmitri_Mendeleïev"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Mendeleïev présente-t-il son tableau ?",
+         "answer": 1869,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Dmitri Mendeleïev",
+          "url": "https://fr.wikipedia.org/wiki/Dmitri_Mendeleïev"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi Mendeleïev laisse-t-il des cases vides ?",
+         "choices": [
+          "Pour des éléments pas encore découverts",
+          "Par erreur",
+          "Pour les gaz",
+          "Pour les éléments radioactifs"
+         ],
+         "answer": 0,
+         "explain": "Il prédit leurs propriétés.",
+         "source": {
+          "label": "Wikipédia : Tableau périodique des éléments",
+          "url": "https://fr.wikipedia.org/wiki/Tableau_périodique_des_éléments"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien d'éléments chimiques connaît-on aujourd'hui ?",
+         "answer": 118,
+         "tolerance": 0,
+         "explain": "Les plus lourds sont fabriqués en laboratoire.",
+         "source": {
+          "label": "Wikipédia : Tableau périodique des éléments",
+          "url": "https://fr.wikipedia.org/wiki/Tableau_périodique_des_éléments"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que représentent les colonnes du tableau périodique ?",
+         "choices": [
+          "Des familles d'éléments aux propriétés proches",
+          "L'ordre de découverte",
+          "Les états solide, liquide, gaz",
+          "Les pays de découverte"
+         ],
+         "answer": 0,
+         "explain": "Les lignes sont les périodes.",
+         "source": {
+          "label": "Wikipédia : Tableau périodique des éléments",
+          "url": "https://fr.wikipedia.org/wiki/Tableau_périodique_des_éléments"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Quel est le numéro atomique du carbone ?",
+         "answer": 6,
+         "tolerance": 0,
+         "explain": "Six protons.",
+         "source": {
+          "label": "Wikipédia : Carbone",
+          "url": "https://fr.wikipedia.org/wiki/Carbone"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tableau_p%C3%A9riodique_des_%C3%A9l%C3%A9ments_simplifi%C3%A9.svg?width=960",
+         "caption": "Le tableau périodique des éléments.",
+         "credit": "CC BY-SA 3.0, Scaler, Michka B, Cdivoux, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Tableau_p%C3%A9riodique_des_%C3%A9l%C3%A9ments_simplifi%C3%A9.svg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dmitri_Mendeleev_1890s.jpg?width=960",
+         "caption": "Dmitri Mendeleïev, dans les années 1890.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev_1890s.jpg"
+        }
+       ]
+      },
+      {
+       "id": "tp-2",
+       "title": "Les éléments du quotidien",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>L'<b>hydrogène</b> (H, numéro 1) est l'élément le plus léger et le plus abondant de l'Univers : les étoiles en sont surtout faites. L'<b>hélium</b> (He) vient ensuite ; il a été découvert en <b>1868</b> dans la lumière du <b>Soleil</b> (<i>hêlios</i> en grec), avant d'être trouvé sur Terre. Plus léger que l'air, il gonfle les ballons.</p><p>L'air que nous respirons contient environ <b>78 % d'azote</b> (N) et <b>21 % d'oxygène</b> (O). Le <b>carbone</b> (C) est la base de la vie ; le <b>diamant</b> et le graphite des crayons sont tous deux du carbone pur, organisé différemment.</p><p>Certains symboles viennent du <b>latin</b> : <b>Fe</b> pour le fer (<i>ferrum</i>), <b>Au</b> pour l'or (<i>aurum</i>), <b>Ag</b> pour l'argent (<i>argentum</i>), <b>Pb</b> pour le plomb (<i>plumbum</i>), <b>Cu</b> pour le cuivre (<i>cuprum</i>), <b>Na</b> pour le sodium (<i>natrium</i>), <b>K</b> pour le potassium (<i>kalium</i>), <b>Hg</b> pour le mercure (<i>hydrargyrum</i>).</p><p class=\"key\">Hydrogène : le plus léger et le plus abondant de l'Univers. Hélium : découvert dans le Soleil. Air : 78 % d'azote, 21 % d'oxygène. Diamant et graphite = carbone. Symboles latins : Fe, Au, Ag, Pb, Cu, Na, K, Hg.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Tableau périodique des éléments",
+         "url": "https://fr.wikipedia.org/wiki/Tableau_périodique_des_éléments"
+        },
+        {
+         "label": "Wikipédia : Symbole chimique",
+         "url": "https://fr.wikipedia.org/wiki/Symbole_chimique"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel est l'élément le plus abondant de l'Univers ?",
+         "choices": [
+          "L'hydrogène",
+          "L'oxygène",
+          "Le carbone",
+          "Le fer"
+         ],
+         "answer": 0,
+         "explain": "Les étoiles en sont surtout faites.",
+         "source": {
+          "label": "Wikipédia : Hydrogène",
+          "url": "https://fr.wikipedia.org/wiki/Hydrogène"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où l'hélium a-t-il été découvert ?",
+         "choices": [
+          "Dans la lumière du Soleil",
+          "Dans une mine",
+          "Dans l'océan",
+          "Sur la Lune"
+         ],
+         "answer": 0,
+         "explain": "D'où son nom, du grec hêlios.",
+         "source": {
+          "label": "Wikipédia : Hélium",
+          "url": "https://fr.wikipedia.org/wiki/Hélium"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Quel pourcentage d'azote contient l'air ?",
+         "answer": 78,
+         "tolerance": 1,
+         "explain": "L'oxygène n'en représente qu'environ 21 %.",
+         "source": {
+          "label": "Wikipédia : Air",
+          "url": "https://fr.wikipedia.org/wiki/Air"
+         },
+         "unit": "%"
+        },
+        {
+         "type": "qcm",
+         "q": "De quel élément le diamant est-il fait ?",
+         "choices": [
+          "Du carbone",
+          "Du silicium",
+          "Du verre",
+          "De l'oxygène"
+         ],
+         "answer": 0,
+         "explain": "Comme le graphite des crayons.",
+         "source": {
+          "label": "Wikipédia : Diamant",
+          "url": "https://fr.wikipedia.org/wiki/Diamant"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le symbole chimique de l'or ?",
+         "answers": [
+          "Au"
+         ],
+         "explain": "Du latin aurum.",
+         "source": {
+          "label": "Wikipédia : Or",
+          "url": "https://fr.wikipedia.org/wiki/Or"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le symbole chimique du fer ?",
+         "answers": [
+          "Fe"
+         ],
+         "explain": "Du latin ferrum.",
+         "source": {
+          "label": "Wikipédia : Fer",
+          "url": "https://fr.wikipedia.org/wiki/Fer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel élément a pour symbole Na ?",
+         "choices": [
+          "Le sodium",
+          "L'azote",
+          "Le néon",
+          "Le nickel"
+         ],
+         "answer": 0,
+         "explain": "Du latin natrium.",
+         "source": {
+          "label": "Wikipédia : Sodium",
+          "url": "https://fr.wikipedia.org/wiki/Sodium"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel élément a pour symbole Pb ?",
+         "choices": [
+          "Le plomb",
+          "Le phosphore",
+          "Le platine",
+          "Le polonium"
+         ],
+         "answer": 0,
+         "explain": "Du latin plumbum.",
+         "source": {
+          "label": "Wikipédia : Plomb",
+          "url": "https://fr.wikipedia.org/wiki/Plomb"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel élément a pour symbole K ?",
+         "choices": [
+          "Le potassium",
+          "Le krypton",
+          "Le calcium",
+          "Le cobalt"
+         ],
+         "answer": 0,
+         "explain": "Du latin kalium.",
+         "source": {
+          "label": "Wikipédia : Potassium",
+          "url": "https://fr.wikipedia.org/wiki/Potassium"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel élément a pour symbole O ?",
+         "answers": [
+          "Oxygène",
+          "l'oxygène"
+         ],
+         "explain": "Numéro atomique 8.",
+         "source": {
+          "label": "Wikipédia : Oxygène",
+          "url": "https://fr.wikipedia.org/wiki/Oxygène"
+         }
+        }
+       ]
+      },
+      {
+       "id": "tp-3",
+       "title": "Familles et records",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Les <b>métaux alcalins</b> (lithium, sodium, potassium…), dans la première colonne, réagissent violemment avec l'eau, parfois en explosant.</p><p>Les <b>gaz nobles</b> (hélium, néon, argon, krypton, xénon, radon), dans la dernière colonne, sont presque totalement <b>inertes</b> : ils ne réagissent quasiment avec rien. Le <b>néon</b> donne sa lumière rouge-orangé aux enseignes lumineuses.</p><p>Les <b>halogènes</b> (fluor, chlore, brome, iode) réagissent très facilement. Le <b>chlore</b> désinfecte l'eau des piscines, et associé au sodium il forme le <b>sel de table</b> (chlorure de sodium, NaCl).</p><p>Quelques records : le <b>mercure</b> est le seul <b>métal liquide</b> à température ambiante, et le brome le seul autre élément liquide. Le <b>tungstène</b> a la température de fusion la plus élevée des métaux, plus de 3 400 °C, d'où son usage dans les filaments d'ampoules. L'<b>osmium</b> est l'élément le plus dense.</p><p class=\"key\">Métaux alcalins : réagissent violemment avec l'eau. Gaz nobles : inertes (néon des enseignes). Halogènes : chlore, sel = NaCl. Mercure : seul métal liquide. Tungstène : fusion la plus haute. Osmium : le plus dense.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Tableau périodique des éléments",
+         "url": "https://fr.wikipedia.org/wiki/Tableau_périodique_des_éléments"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle famille réagit violemment avec l'eau ?",
+         "choices": [
+          "Les métaux alcalins",
+          "Les gaz nobles",
+          "Les halogènes",
+          "Les métaux précieux"
+         ],
+         "answer": 0,
+         "explain": "Le sodium ou le potassium peuvent exploser.",
+         "source": {
+          "label": "Wikipédia : Métal alcalin",
+          "url": "https://fr.wikipedia.org/wiki/Métal_alcalin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi appelle-t-on certains gaz « nobles » ?",
+         "choices": [
+          "Ils ne réagissent presque avec rien",
+          "Ils sont rares et chers",
+          "Ils ont été découverts par des nobles",
+          "Ils sont lourds"
+         ],
+         "answer": 0,
+         "explain": "Ils sont inertes.",
+         "source": {
+          "label": "Wikipédia : Gaz noble",
+          "url": "https://fr.wikipedia.org/wiki/Gaz_noble"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel gaz noble illumine les enseignes lumineuses ?",
+         "choices": [
+          "Le néon",
+          "Le radon",
+          "L'azote",
+          "Le chlore"
+         ],
+         "answer": 0,
+         "explain": "D'une lumière rouge-orangé.",
+         "source": {
+          "label": "Wikipédia : Néon",
+          "url": "https://fr.wikipedia.org/wiki/Néon"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le seul métal liquide à température ambiante ?",
+         "answers": [
+          "Mercure",
+          "le mercure"
+         ],
+         "explain": "Utilisé autrefois dans les thermomètres.",
+         "source": {
+          "label": "Wikipédia : Mercure (chimie)",
+          "url": "https://fr.wikipedia.org/wiki/Mercure_(chimie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la formule chimique du sel de table ?",
+         "choices": [
+          "NaCl",
+          "H2O",
+          "CO2",
+          "NaOH"
+         ],
+         "answer": 0,
+         "explain": "Chlorure de sodium.",
+         "source": {
+          "label": "Wikipédia : Chlorure de sodium",
+          "url": "https://fr.wikipedia.org/wiki/Chlorure_de_sodium"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel élément sert à désinfecter l'eau des piscines ?",
+         "choices": [
+          "Le chlore",
+          "Le néon",
+          "Le fer",
+          "L'hélium"
+         ],
+         "answer": 0,
+         "explain": "C'est un halogène.",
+         "source": {
+          "label": "Wikipédia : Chlore",
+          "url": "https://fr.wikipedia.org/wiki/Chlore"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel métal a la température de fusion la plus élevée ?",
+         "choices": [
+          "Le tungstène",
+          "Le fer",
+          "L'or",
+          "Le titane"
+         ],
+         "answer": 0,
+         "explain": "Plus de 3 400 °C.",
+         "source": {
+          "label": "Wikipédia : Tungstène",
+          "url": "https://fr.wikipedia.org/wiki/Tungstène"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est l'élément le plus dense ?",
+         "choices": [
+          "L'osmium",
+          "Le plomb",
+          "L'or",
+          "L'uranium"
+         ],
+         "answer": 0,
+         "explain": "Il est plus dense que l'or ou le plomb.",
+         "source": {
+          "label": "Wikipédia : Osmium",
+          "url": "https://fr.wikipedia.org/wiki/Osmium"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle famille appartient le chlore ?",
+         "choices": [
+          "Les halogènes",
+          "Les gaz nobles",
+          "Les métaux alcalins",
+          "Les terres rares"
+         ],
+         "answer": 0,
+         "explain": "Avec le fluor, le brome et l'iode.",
+         "source": {
+          "label": "Wikipédia : Halogène",
+          "url": "https://fr.wikipedia.org/wiki/Halogène"
+         }
+        }
+       ]
+      },
+      {
+       "id": "tp-4",
+       "title": "Noms d'éléments et grandes découvertes",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le Français <b>Antoine Lavoisier</b>, père de la chimie moderne, montre au XVIIIᵉ siècle que la masse se conserve lors d'une réaction : « <b>Rien ne se perd, rien ne se crée, tout se transforme</b> », formule qu'on lui attribue. Il donne leur nom à l'oxygène et à l'hydrogène. Il est guillotiné en 1794.</p><p>En <b>1898</b>, <b>Marie Curie</b> et son mari Pierre découvrent deux éléments <b>radioactifs</b> : le <b>polonium</b>, nommé d'après la <b>Pologne</b>, pays natal de Marie, et le <b>radium</b>. Elle est la première femme prix Nobel, et la seule personne à en avoir reçu deux dans deux sciences différentes (physique en 1903, chimie en 1911).</p><p>Les noms d'éléments ont des origines variées : des lieux (le <b>francium</b>, découvert par la Française Marguerite Perey en 1939 ; le gallium, de la Gaule ; l'américium), des planètes (l'<b>uranium</b>, d'Uranus ; le plutonium, de Pluton), des savants (le <b>curium</b>, l'<b>einsteinium</b>, le <b>mendélévium</b>).</p><p class=\"key\">Lavoisier : conservation de la masse, nomme l'oxygène et l'hydrogène. Marie et Pierre Curie découvrent le polonium et le radium (1898) ; Marie a deux prix Nobel. Noms : francium, gallium (lieux), uranium (planète), curium, einsteinium, mendélévium (savants).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Antoine Lavoisier",
+         "url": "https://fr.wikipedia.org/wiki/Antoine_Lavoisier"
+        },
+        {
+         "label": "Wikipédia : Marie Curie",
+         "url": "https://fr.wikipedia.org/wiki/Marie_Curie"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quel chimiste français est considéré comme le père de la chimie moderne ?",
+         "answers": [
+          "Lavoisier",
+          "Antoine Lavoisier"
+         ],
+         "explain": "Guillotiné en 1794.",
+         "source": {
+          "label": "Wikipédia : Antoine Lavoisier",
+          "url": "https://fr.wikipedia.org/wiki/Antoine_Lavoisier"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle formule attribue-t-on à Lavoisier ?",
+         "choices": [
+          "Rien ne se perd, rien ne se crée, tout se transforme",
+          "E = mc²",
+          "Eurêka !",
+          "Je pense donc je suis"
+         ],
+         "answer": 0,
+         "explain": "La conservation de la masse.",
+         "source": {
+          "label": "Wikipédia : Antoine Lavoisier",
+          "url": "https://fr.wikipedia.org/wiki/Antoine_Lavoisier"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "D'après quel pays le polonium est-il nommé ?",
+         "choices": [
+          "La Pologne",
+          "La France",
+          "La Russie",
+          "L'Allemagne"
+         ],
+         "answer": 0,
+         "explain": "Le pays natal de Marie Curie.",
+         "source": {
+          "label": "Wikipédia : Polonium",
+          "url": "https://fr.wikipedia.org/wiki/Polonium"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel élément Marie et Pierre Curie découvrent-ils avec le polonium ?",
+         "choices": [
+          "Le radium",
+          "L'uranium",
+          "Le plutonium",
+          "Le radon"
+         ],
+         "answer": 0,
+         "explain": "En 1898.",
+         "source": {
+          "label": "Wikipédia : Radium",
+          "url": "https://fr.wikipedia.org/wiki/Radium"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de prix Nobel Marie Curie a-t-elle reçus ?",
+         "answer": 2,
+         "tolerance": 0,
+         "explain": "Physique (1903) et chimie (1911).",
+         "source": {
+          "label": "Wikipédia : Marie Curie",
+          "url": "https://fr.wikipedia.org/wiki/Marie_Curie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "D'après quelle planète l'uranium est-il nommé ?",
+         "choices": [
+          "Uranus",
+          "Neptune",
+          "Saturne",
+          "Mars"
+         ],
+         "answer": 0,
+         "explain": "Découverte peu avant, en 1781.",
+         "source": {
+          "label": "Wikipédia : Uranium",
+          "url": "https://fr.wikipedia.org/wiki/Uranium"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel élément a été découvert par une Française en 1939 ?",
+         "choices": [
+          "Le francium",
+          "Le gallium",
+          "Le curium",
+          "Le germanium"
+         ],
+         "answer": 0,
+         "explain": "Par Marguerite Perey.",
+         "source": {
+          "label": "Wikipédia : Francium",
+          "url": "https://fr.wikipedia.org/wiki/Francium"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Lequel de ces éléments porte le nom d'un savant ?",
+         "choices": [
+          "L'einsteinium",
+          "Le gallium",
+          "L'hélium",
+          "Le polonium"
+         ],
+         "answer": 0,
+         "explain": "En l'honneur d'Albert Einstein.",
+         "source": {
+          "label": "Wikipédia : Einsteinium",
+          "url": "https://fr.wikipedia.org/wiki/Einsteinium"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel mot vient le gallium ?",
+         "choices": [
+          "Gallia, la Gaule",
+          "Gallus, le coq",
+          "Galilée",
+          "Galle, une ville"
+         ],
+         "answer": 0,
+         "explain": "Découvert par un Français en 1875.",
+         "source": {
+          "label": "Wikipédia : Gallium",
+          "url": "https://fr.wikipedia.org/wiki/Gallium"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie_Curie_c1920.jpg?width=960",
+         "caption": "Marie Curie vers 1920, photographie d'Henri Manuel.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c1920.jpg"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "darwin",
+     "title": "Darwin et l'évolution",
+     "emoji": "🐢",
+     "bonus": 20,
+     "description": "Du voyage du Beagle à l'ADN : comment les espèces se transforment.",
+     "lessons": [
+      {
+       "id": "dar-1",
+       "title": "Le voyage du Beagle",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Charles Darwin</b> naît en Angleterre le <b>12 février 1809</b>, le même jour qu'Abraham Lincoln. Étudiant médiocre en médecine puis en théologie, il est passionné par la nature et collectionne les insectes.<p>En <b>1831</b>, à 22 ans, il embarque comme naturaliste sur le navire <b>HMS Beagle</b> pour un tour du monde de <b>cinq ans</b>. Il observe des fossiles géants en Amérique du Sud, un tremblement de terre au Chili, la forêt tropicale du Brésil.</p><p>Aux îles <b>Galápagos</b>, au large de l'Équateur, il remarque que les <b>tortues géantes</b> et les petits oiseaux qu'on appellera « <b>pinsons de Darwin</b> » diffèrent d'une île à l'autre. Les becs des pinsons, par exemple, sont adaptés à leur nourriture : graines dures, insectes, cactus. Pourquoi ces différences ? La réponse va lui prendre vingt ans.</p><p class=\"key\">Darwin né le 12 février 1809 (même jour que Lincoln). Voyage du Beagle (1831-1836), cinq ans. Aux Galápagos, tortues et pinsons différents selon les îles : des becs adaptés à la nourriture.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Charles Darwin",
+         "url": "https://fr.wikipedia.org/wiki/Charles_Darwin"
+        },
+        {
+         "label": "Wikipédia : HMS Beagle",
+         "url": "https://fr.wikipedia.org/wiki/HMS_Beagle"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Sur quel navire Darwin fait-il le tour du monde ?",
+         "choices": [
+          "Le Beagle",
+          "Le Titanic",
+          "Le Bounty",
+          "L'Endeavour"
+         ],
+         "answer": 0,
+         "explain": "HMS Beagle.",
+         "source": {
+          "label": "Wikipédia : HMS Beagle",
+          "url": "https://fr.wikipedia.org/wiki/HMS_Beagle"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien d'années dure le voyage du Beagle ?",
+         "answer": 5,
+         "tolerance": 0,
+         "explain": "De 1831 à 1836.",
+         "source": {
+          "label": "Wikipédia : Second voyage du HMS Beagle",
+          "url": "https://fr.wikipedia.org/wiki/Second_voyage_du_HMS_Beagle"
+         },
+         "unit": "ans"
+        },
+        {
+         "type": "text",
+         "q": "Sur quel archipel Darwin observe-t-il des pinsons différents d'une île à l'autre ?",
+         "answers": [
+          "Galápagos",
+          "Galapagos",
+          "les Galápagos",
+          "îles Galápagos"
+         ],
+         "explain": "Au large de l'Équateur.",
+         "source": {
+          "label": "Wikipédia : Îles Galápagos",
+          "url": "https://fr.wikipedia.org/wiki/Îles_Galápagos"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel pays les Galápagos dépendent-elles ?",
+         "choices": [
+          "L'Équateur",
+          "Le Chili",
+          "Le Pérou",
+          "L'Espagne"
+         ],
+         "answer": 0,
+         "explain": "Dans l'océan Pacifique.",
+         "source": {
+          "label": "Wikipédia : Îles Galápagos",
+          "url": "https://fr.wikipedia.org/wiki/Îles_Galápagos"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui varie chez les pinsons selon les îles ?",
+         "choices": [
+          "La forme du bec",
+          "La couleur des yeux",
+          "Le nombre de pattes",
+          "Le chant uniquement"
+         ],
+         "answer": 0,
+         "explain": "Adapté à leur nourriture.",
+         "source": {
+          "label": "Wikipédia : Pinsons de Darwin",
+          "url": "https://fr.wikipedia.org/wiki/Pinsons_de_Darwin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel président américain est né le même jour que Darwin ?",
+         "choices": [
+          "Abraham Lincoln",
+          "George Washington",
+          "Thomas Jefferson",
+          "Theodore Roosevelt"
+         ],
+         "answer": 0,
+         "explain": "Le 12 février 1809.",
+         "source": {
+          "label": "Wikipédia : Charles Darwin",
+          "url": "https://fr.wikipedia.org/wiki/Charles_Darwin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel grand animal des Galápagos intrigue aussi Darwin ?",
+         "choices": [
+          "La tortue géante",
+          "L'éléphant de mer",
+          "Le dragon de Komodo",
+          "Le kangourou"
+         ],
+         "answer": 0,
+         "explain": "Les carapaces diffèrent selon les îles.",
+         "source": {
+          "label": "Wikipédia : Îles Galápagos",
+          "url": "https://fr.wikipedia.org/wiki/Îles_Galápagos"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année naît Charles Darwin ?",
+         "answer": 1809,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Charles Darwin",
+          "url": "https://fr.wikipedia.org/wiki/Charles_Darwin"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/HMS_Beagle_by_Conrad_Martens.jpg?width=960",
+         "caption": "Le HMS Beagle en Terre de Feu, aquarelle de Conrad Martens.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:HMS_Beagle_by_Conrad_Martens.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Darwin%27s_finches_by_Gould.jpg?width=960",
+         "caption": "Les becs de quatre pinsons des Galápagos, dessinés par John Gould pour Darwin.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg"
+        }
+       ]
+      },
+      {
+       "id": "dar-2",
+       "title": "La sélection naturelle",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Avant Darwin, le Français <b>Lamarck</b> avait déjà proposé que les espèces se transforment. Selon lui, la girafe a un long cou parce que ses ancêtres l'ont étiré pour atteindre les feuilles, et ont transmis ce caractère acquis : une explication qui s'est révélée fausse.</p><p>L'idée de Darwin est différente. Dans une espèce, les individus sont tous un peu <b>différents</b>. Ceux dont les particularités sont avantageuses dans leur milieu survivent et se reproduisent davantage, et transmettent ces particularités. Génération après génération, l'espèce se transforme : c'est la <b>sélection naturelle</b>.</p><p>En 1858, le naturaliste <b>Alfred Russel Wallace</b> lui envoie un texte qui contient la même idée. Darwin publie enfin, en <b>1859</b>, <b>L'Origine des espèces</b>, qui fait scandale : il contredit l'idée que chaque espèce a été créée telle quelle.</p><p class=\"key\">Lamarck : transmission des caractères acquis (faux). Darwin : variation entre individus, survie et reproduction des mieux adaptés, transmission : la sélection naturelle. Wallace a eu la même idée. L'Origine des espèces (1859).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Sélection naturelle",
+         "url": "https://fr.wikipedia.org/wiki/Sélection_naturelle"
+        },
+        {
+         "label": "Wikipédia : De l'origine des espèces",
+         "url": "https://fr.wikipedia.org/wiki/De_l'origine_des_espèces"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le mécanisme proposé par Darwin ?",
+         "choices": [
+          "La sélection naturelle",
+          "La génération spontanée",
+          "La transmission des caractères acquis",
+          "Le créationnisme"
+         ],
+         "answer": 0,
+         "explain": "Les mieux adaptés se reproduisent davantage.",
+         "source": {
+          "label": "Wikipédia : Sélection naturelle",
+          "url": "https://fr.wikipedia.org/wiki/Sélection_naturelle"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît L'Origine des espèces ?",
+         "answer": 1859,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : De l'origine des espèces",
+          "url": "https://fr.wikipedia.org/wiki/De_l'origine_des_espèces"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel naturaliste français avait proposé avant Darwin une transformation des espèces ?",
+         "answers": [
+          "Lamarck",
+          "Jean-Baptiste de Lamarck"
+         ],
+         "explain": "Avec l'exemple du cou de la girafe.",
+         "source": {
+          "label": "Wikipédia : Jean-Baptiste de Lamarck",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_de_Lamarck"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Selon Lamarck, pourquoi la girafe a-t-elle un long cou ?",
+         "choices": [
+          "Ses ancêtres l'ont étiré et ont transmis ce caractère",
+          "Les girafes au plus long cou ont survécu",
+          "Elle a été créée ainsi",
+          "Par mutation soudaine"
+         ],
+         "answer": 0,
+         "explain": "Une explication fausse : les caractères acquis ne se transmettent pas.",
+         "source": {
+          "label": "Wikipédia : Lamarckisme",
+          "url": "https://fr.wikipedia.org/wiki/Lamarckisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a eu la même idée que Darwin en même temps que lui ?",
+         "choices": [
+          "Alfred Russel Wallace",
+          "Gregor Mendel",
+          "Louis Pasteur",
+          "Isaac Newton"
+         ],
+         "answer": 0,
+         "explain": "En 1858.",
+         "source": {
+          "label": "Wikipédia : Alfred Russel Wallace",
+          "url": "https://fr.wikipedia.org/wiki/Alfred_Russel_Wallace"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quoi repose la sélection naturelle ?",
+         "choices": [
+          "Les différences entre individus d'une même espèce",
+          "La volonté des animaux",
+          "Les efforts faits pendant la vie",
+          "Le hasard seul"
+         ],
+         "answer": 0,
+         "explain": "Puis la survie et la reproduction des mieux adaptés.",
+         "source": {
+          "label": "Wikipédia : Sélection naturelle",
+          "url": "https://fr.wikipedia.org/wiki/Sélection_naturelle"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi le livre de Darwin fait-il scandale ?",
+         "choices": [
+          "Il contredit l'idée que chaque espèce a été créée telle quelle",
+          "Il attaque la reine",
+          "Il est écrit en latin",
+          "Il nie l'existence des fossiles"
+         ],
+         "answer": 0,
+         "explain": "Il heurte les croyances religieuses.",
+         "source": {
+          "label": "Wikipédia : De l'origine des espèces",
+          "url": "https://fr.wikipedia.org/wiki/De_l'origine_des_espèces"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la bonne affirmation selon Darwin ?",
+         "choices": [
+          "Les individus les mieux adaptés ont plus de descendants",
+          "Les animaux changent volontairement",
+          "Les espèces ne changent jamais",
+          "Les plus forts gagnent toujours"
+         ],
+         "answer": 0,
+         "explain": "« Adapté » ne veut pas dire « fort ».",
+         "source": {
+          "label": "Wikipédia : Sélection naturelle",
+          "url": "https://fr.wikipedia.org/wiki/Sélection_naturelle"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Darwin_seated_crop.jpg?width=960",
+         "caption": "Charles Darwin vers 1854.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Darwin_Tree_1837.png?width=960",
+         "caption": "« I think » : le premier arbre de l'évolution, esquissé par Darwin dans son carnet en 1837.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Darwin_Tree_1837.png"
+        }
+       ]
+      },
+      {
+       "id": "dar-3",
+       "title": "L'évolution de l'homme et la génétique",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1871</b>, dans <i>La Filiation de l'homme</i>, Darwin applique sa théorie à l'être humain. Contrairement à une idée répandue, il ne dit pas que l'homme « descend du singe », mais que l'homme et les grands singes ont un <b>ancêtre commun</b>.</p><p>En <b>1974</b>, en <b>Éthiopie</b>, des chercheurs dont le Français <b>Yves Coppens</b> découvrent le squelette de <b>Lucy</b>, une australopithèque vieille d'environ <b>3,2 millions d'années</b> qui marchait déjà debout. Notre espèce, <b>Homo sapiens</b>, apparaît en Afrique il y a environ <b>300 000 ans</b> ; elle a côtoyé d'autres humains, comme l'<b>homme de Néandertal</b>.</p><p>Darwin ignorait comment les caractères se transmettent. Le moine <b>Gregor Mendel</b>, en croisant des <b>petits pois</b>, avait pourtant découvert les lois de l'hérédité dès 1865. En <b>1953</b>, <b>Watson et Crick</b>, grâce aux images de <b>Rosalind Franklin</b>, décrivent la structure de l'<b>ADN</b> : une <b>double hélice</b> qui porte l'information génétique.</p><p class=\"key\">La Filiation de l'homme (1871) : un ancêtre commun avec les grands singes. Lucy (1974, Éthiopie, 3,2 millions d'années). Homo sapiens : environ 300 000 ans, en Afrique. Mendel et ses petits pois. ADN en double hélice (1953).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Évolution (biologie)",
+         "url": "https://fr.wikipedia.org/wiki/Évolution_(biologie)"
+        },
+        {
+         "label": "Wikipédia : Lucy (australopithèque)",
+         "url": "https://fr.wikipedia.org/wiki/Lucy_(australopithèque)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Que dit vraiment Darwin sur l'homme et le singe ?",
+         "choices": [
+          "Ils ont un ancêtre commun",
+          "L'homme descend du chimpanzé",
+          "Ils n'ont aucun lien",
+          "Le singe descend de l'homme"
+         ],
+         "answer": 0,
+         "explain": "Dans La Filiation de l'homme (1871).",
+         "source": {
+          "label": "Wikipédia : Évolution (biologie)",
+          "url": "https://fr.wikipedia.org/wiki/Évolution_(biologie)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le surnom du célèbre squelette d'australopithèque découvert en 1974 ?",
+         "answers": [
+          "Lucy"
+         ],
+         "explain": "D'après une chanson des Beatles qu'écoutaient les chercheurs.",
+         "source": {
+          "label": "Wikipédia : Lucy (australopithèque)",
+          "url": "https://fr.wikipedia.org/wiki/Lucy_(australopithèque)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel pays Lucy a-t-elle été découverte ?",
+         "choices": [
+          "L'Éthiopie",
+          "Le Kenya",
+          "L'Afrique du Sud",
+          "La France"
+         ],
+         "answer": 0,
+         "explain": "En 1974.",
+         "source": {
+          "label": "Wikipédia : Lucy (australopithèque)",
+          "url": "https://fr.wikipedia.org/wiki/Lucy_(australopithèque)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel âge a Lucy ?",
+         "choices": [
+          "Environ 3,2 millions d'années",
+          "Environ 10 000 ans",
+          "Environ 65 millions d'années",
+          "Environ 300 000 ans"
+         ],
+         "answer": 0,
+         "explain": "Elle marchait déjà debout.",
+         "source": {
+          "label": "Wikipédia : Lucy (australopithèque)",
+          "url": "https://fr.wikipedia.org/wiki/Lucy_(australopithèque)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Depuis combien de temps environ existe Homo sapiens ?",
+         "choices": [
+          "300 000 ans",
+          "3 millions d'années",
+          "30 000 ans",
+          "3 000 ans"
+         ],
+         "answer": 0,
+         "explain": "Il apparaît en Afrique.",
+         "source": {
+          "label": "Wikipédia : Homo sapiens",
+          "url": "https://fr.wikipedia.org/wiki/Homo_sapiens"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec quelle plante Mendel découvre-t-il les lois de l'hérédité ?",
+         "choices": [
+          "Le petit pois",
+          "Le blé",
+          "La rose",
+          "Le maïs"
+         ],
+         "answer": 0,
+         "explain": "En croisant différentes variétés.",
+         "source": {
+          "label": "Wikipédia : Gregor Mendel",
+          "url": "https://fr.wikipedia.org/wiki/Gregor_Mendel"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la forme de la molécule d'ADN ?",
+         "choices": [
+          "Une double hélice",
+          "Un cube",
+          "Une sphère",
+          "Une ligne droite"
+         ],
+         "answer": 0,
+         "explain": "Décrite en 1953.",
+         "source": {
+          "label": "Wikipédia : Acide désoxyribonucléique",
+          "url": "https://fr.wikipedia.org/wiki/Acide_désoxyribonucléique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle chercheuse a pris les images essentielles de l'ADN ?",
+         "choices": [
+          "Rosalind Franklin",
+          "Marie Curie",
+          "Ada Lovelace",
+          "Jane Goodall"
+         ],
+         "answer": 0,
+         "explain": "Elle est longtemps restée dans l'ombre.",
+         "source": {
+          "label": "Wikipédia : Rosalind Franklin",
+          "url": "https://fr.wikipedia.org/wiki/Rosalind_Franklin"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel paléontologue français a participé à la découverte de Lucy ?",
+         "answers": [
+          "Yves Coppens",
+          "Coppens"
+         ],
+         "explain": "Avec Donald Johanson et Maurice Taieb.",
+         "source": {
+          "label": "Wikipédia : Yves Coppens",
+          "url": "https://fr.wikipedia.org/wiki/Yves_Coppens"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cast_of_the_skeleton_of_Lucy_at_MHNG-IMG_1481-white.jpg?width=960",
+         "caption": "Moulage du squelette de Lucy, muséum d'histoire naturelle de Genève.",
+         "credit": "CC BY-SA 3.0, Rama, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Cast_of_the_skeleton_of_Lucy_at_MHNG-IMG_1481-white.jpg"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dinosaures",
+     "title": "Les dinosaures",
+     "emoji": "🦕",
+     "bonus": 20,
+     "description": "Du Trias à l'astéroïde : plus de 160 millions d'années de règne.",
+     "lessons": [
+      {
+       "id": "dino-1",
+       "title": "L'ère des dinosaures",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Les <b>dinosaures</b> apparaissent il y a environ <b>230 millions d'années</b> et dominent la Terre pendant l'ère <b>secondaire</b> (le Mésozoïque), divisée en trois périodes : le <b>Trias</b>, le <b>Jurassique</b> et le <b>Crétacé</b>. Le Jurassique doit son nom au massif du <b>Jura</b>, où ses roches ont été étudiées.</p><p>Le mot « dinosaure » a été inventé en <b>1842</b> par le Britannique <b>Richard Owen</b> : il signifie « <b>terrible lézard</b> » en grec.</p><p>Attention aux pièges : les <b>ptérosaures</b> volants (comme le ptérodactyle) et les grands reptiles marins (<b>plésiosaures</b>, <b>ichtyosaures</b>) vivaient à la même époque, mais ne sont <b>pas des dinosaures</b>. En revanche, les <b>oiseaux</b> sont des dinosaures : ils descendent de petits dinosaures carnivores à plumes, et sont les seuls à avoir survécu.</p><p>Le <b>Tyrannosaure</b> a vécu plus près de nous dans le temps que du <b>Stégosaure</b> : environ 80 millions d'années séparent ces deux espèces.</p><p class=\"key\">Apparition il y a environ 230 millions d'années. Trias, Jurassique (nommé d'après le Jura), Crétacé. « Terrible lézard » (Owen, 1842). Ptérosaures et reptiles marins ne sont pas des dinosaures ; les oiseaux, si.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Dinosauria",
+         "url": "https://fr.wikipedia.org/wiki/Dinosauria"
+        },
+        {
+         "label": "Wikipédia : Mésozoïque",
+         "url": "https://fr.wikipedia.org/wiki/Mésozoïque"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Que signifie le mot « dinosaure » ?",
+         "choices": [
+          "Terrible lézard",
+          "Grand reptile",
+          "Ancien animal",
+          "Roi des lézards"
+         ],
+         "answer": 0,
+         "explain": "Du grec deinos (terrible) et sauros (lézard).",
+         "source": {
+          "label": "Wikipédia : Dinosauria",
+          "url": "https://fr.wikipedia.org/wiki/Dinosauria"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles sont les trois périodes de l'ère des dinosaures ?",
+         "choices": [
+          "Trias, Jurassique, Crétacé",
+          "Cambrien, Jurassique, Pléistocène",
+          "Trias, Carbonifère, Crétacé",
+          "Paléolithique, Néolithique, Jurassique"
+         ],
+         "answer": 0,
+         "explain": "Le Mésozoïque.",
+         "source": {
+          "label": "Wikipédia : Mésozoïque",
+          "url": "https://fr.wikipedia.org/wiki/Mésozoïque"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "D'où vient le nom « Jurassique » ?",
+         "choices": [
+          "Du massif du Jura",
+          "D'un savant nommé Jurassi",
+          "D'un mot grec",
+          "D'un film"
+         ],
+         "answer": 0,
+         "explain": "Où ses roches ont été étudiées.",
+         "source": {
+          "label": "Wikipédia : Jurassique",
+          "url": "https://fr.wikipedia.org/wiki/Jurassique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Lequel de ces animaux est un dinosaure ?",
+         "choices": [
+          "Le pigeon",
+          "Le ptérodactyle",
+          "Le plésiosaure",
+          "L'ichtyosaure"
+         ],
+         "answer": 0,
+         "explain": "Les oiseaux sont des dinosaures.",
+         "source": {
+          "label": "Wikipédia : Oiseau",
+          "url": "https://fr.wikipedia.org/wiki/Oiseau"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Les ptérosaures volants sont-ils des dinosaures ?",
+         "choices": [
+          "Non, ce sont des reptiles cousins",
+          "Oui",
+          "Seulement les plus grands",
+          "Seulement au Crétacé"
+         ],
+         "answer": 0,
+         "explain": "Ils forment un groupe à part.",
+         "source": {
+          "label": "Wikipédia : Pterosauria",
+          "url": "https://fr.wikipedia.org/wiki/Pterosauria"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui invente le mot « dinosaure » en 1842 ?",
+         "choices": [
+          "Richard Owen",
+          "Charles Darwin",
+          "Georges Cuvier",
+          "Mary Anning"
+         ],
+         "answer": 0,
+         "explain": "Un anatomiste britannique.",
+         "source": {
+          "label": "Wikipédia : Richard Owen",
+          "url": "https://fr.wikipedia.org/wiki/Richard_Owen"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Depuis environ quand existent les dinosaures ?",
+         "choices": [
+          "230 millions d'années",
+          "65 millions d'années",
+          "2 millions d'années",
+          "1 milliard d'années"
+         ],
+         "answer": 0,
+         "explain": "Au Trias.",
+         "source": {
+          "label": "Wikipédia : Dinosauria",
+          "url": "https://fr.wikipedia.org/wiki/Dinosauria"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a vécu le plus près de nous dans le temps ?",
+         "choices": [
+          "Le Tyrannosaure",
+          "Le Stégosaure",
+          "Le Diplodocus",
+          "Les deux premiers en même temps"
+         ],
+         "answer": 0,
+         "explain": "Le Stégosaure vivait au Jurassique, le T. rex à la fin du Crétacé.",
+         "source": {
+          "label": "Wikipédia : Tyrannosaurus",
+          "url": "https://fr.wikipedia.org/wiki/Tyrannosaurus"
+         }
+        }
+       ]
+      },
+      {
+       "id": "dino-2",
+       "title": "Les grands carnivores",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Les dinosaures carnivores, les <b>théropodes</b>, marchent sur deux pattes. Le plus célèbre, le <b>Tyrannosaurus rex</b> (« roi des lézards tyrans »), vit à la toute fin du Crétacé en <b>Amérique du Nord</b>. Long d'environ 12 mètres, il a une morsure parmi les plus puissantes de tous les animaux terrestres, mais de tout <b>petits bras</b> à <b>deux doigts</b>.</p><p>Le <b>Vélociraptor</b>, vedette de films, était en réalité de la taille d'une grosse <b>dinde</b>, couvert de <b>plumes</b>, et vivait en <b>Mongolie</b>.</p><p>Le <b>Spinosaure</b>, découvert en Égypte, portait une grande <b>voile</b> sur le dos et chassait sans doute les poissons : on pense qu'il était en partie aquatique. L'<b>Allosaure</b> était le grand prédateur du Jurassique en Amérique du Nord.</p><p class=\"key\">Théropodes : carnivores bipèdes. T. rex : fin du Crétacé, Amérique du Nord, 12 m, petits bras à deux doigts. Vélociraptor : taille d'une dinde, à plumes, Mongolie. Spinosaure : voile dorsale, mangeur de poissons. Allosaure : Jurassique.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Tyrannosaurus",
+         "url": "https://fr.wikipedia.org/wiki/Tyrannosaurus"
+        },
+        {
+         "label": "Wikipédia : Theropoda",
+         "url": "https://fr.wikipedia.org/wiki/Theropoda"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appellent les dinosaures carnivores bipèdes ?",
+         "choices": [
+          "Les théropodes",
+          "Les sauropodes",
+          "Les ornithopodes",
+          "Les cératopsiens"
+         ],
+         "answer": 0,
+         "explain": "Les oiseaux en font partie.",
+         "source": {
+          "label": "Wikipédia : Theropoda",
+          "url": "https://fr.wikipedia.org/wiki/Theropoda"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que signifie Tyrannosaurus rex ?",
+         "choices": [
+          "Roi des lézards tyrans",
+          "Lézard géant",
+          "Terrible roi",
+          "Dent de tyran"
+         ],
+         "answer": 0,
+         "explain": "Rex veut dire « roi » en latin.",
+         "source": {
+          "label": "Wikipédia : Tyrannosaurus",
+          "url": "https://fr.wikipedia.org/wiki/Tyrannosaurus"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de doigts le T. rex a-t-il à chaque main ?",
+         "answer": 2,
+         "tolerance": 0,
+         "explain": "Ses bras étaient minuscules.",
+         "source": {
+          "label": "Wikipédia : Tyrannosaurus",
+          "url": "https://fr.wikipedia.org/wiki/Tyrannosaurus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quel continent vivait le T. rex ?",
+         "choices": [
+          "L'Amérique du Nord",
+          "L'Afrique",
+          "L'Europe",
+          "L'Asie"
+         ],
+         "answer": 0,
+         "explain": "Ses fossiles viennent des États-Unis et du Canada.",
+         "source": {
+          "label": "Wikipédia : Tyrannosaurus",
+          "url": "https://fr.wikipedia.org/wiki/Tyrannosaurus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle période vivait le T. rex ?",
+         "choices": [
+          "À la fin du Crétacé",
+          "Au Trias",
+          "Au Jurassique",
+          "Après les dinosaures"
+         ],
+         "answer": 0,
+         "explain": "Il fait partie des derniers dinosaures.",
+         "source": {
+          "label": "Wikipédia : Tyrannosaurus",
+          "url": "https://fr.wikipedia.org/wiki/Tyrannosaurus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle était la taille réelle du Vélociraptor ?",
+         "choices": [
+          "Celle d'une grosse dinde",
+          "Celle d'un éléphant",
+          "Celle d'un homme",
+          "Celle d'une souris"
+         ],
+         "answer": 0,
+         "explain": "Il était couvert de plumes.",
+         "source": {
+          "label": "Wikipédia : Velociraptor",
+          "url": "https://fr.wikipedia.org/wiki/Velociraptor"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où vivait le Vélociraptor ?",
+         "choices": [
+          "En Mongolie",
+          "Au Texas",
+          "En France",
+          "En Australie"
+         ],
+         "answer": 0,
+         "explain": "Dans le désert de Gobi.",
+         "source": {
+          "label": "Wikipédia : Velociraptor",
+          "url": "https://fr.wikipedia.org/wiki/Velociraptor"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel dinosaure portait une grande voile sur le dos ?",
+         "choices": [
+          "Le Spinosaure",
+          "Le Tricératops",
+          "Le Diplodocus",
+          "L'Ankylosaure"
+         ],
+         "answer": 0,
+         "explain": "Il mangeait sans doute des poissons.",
+         "source": {
+          "label": "Wikipédia : Spinosaurus",
+          "url": "https://fr.wikipedia.org/wiki/Spinosaurus"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FMNH_Tyrannosaurus_rex_Sue.jpg?width=960",
+         "caption": "Sue, le squelette de Tyrannosaurus rex du Field Museum de Chicago.",
+         "credit": "CC BY-SA 4.0, Zissoudisctrucker, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:FMNH_Tyrannosaurus_rex_Sue.jpg"
+        }
+       ]
+      },
+      {
+       "id": "dino-3",
+       "title": "Géants herbivores et cuirassés",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Les plus grands animaux terrestres de tous les temps sont des <b>sauropodes</b>, herbivores à <b>long cou</b> et longue queue qui marchent à quatre pattes : le <b>Diplodocus</b>, le <b>Brachiosaure</b> aux pattes avant plus longues que celles de derrière, ou l'<b>Argentinosaure</b>, qui dépassait peut-être 30 mètres.</p><p>D'autres herbivores se défendent par leurs armes. Le <b>Tricératops</b> porte <b>trois cornes</b> et une large <b>collerette</b> osseuse. Le <b>Stégosaure</b>, au Jurassique, a des <b>plaques</b> sur le dos et une queue garnie de <b>pointes</b>, et un cerveau de la taille d'une noix. L'<b>Ankylosaure</b>, véritable char d'assaut, est couvert d'une armure et porte une <b>massue</b> au bout de la queue.</p><p>L'<b>Iguanodon</b>, l'un des tout premiers dinosaures découverts, au début du XIXᵉ siècle, avait le pouce en forme de pointe. On a d'abord cru que c'était une corne sur son nez !</p><p class=\"key\">Sauropodes : géants à long cou (Diplodocus, Brachiosaure, Argentinosaure). Tricératops : trois cornes et collerette. Stégosaure : plaques et queue à pointes, petit cerveau. Ankylosaure : armure et massue. Iguanodon : pouce pointu pris pour une corne.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Sauropoda",
+         "url": "https://fr.wikipedia.org/wiki/Sauropoda"
+        },
+        {
+         "label": "Wikipédia : Triceratops",
+         "url": "https://fr.wikipedia.org/wiki/Triceratops"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appellent les dinosaures géants à long cou ?",
+         "choices": [
+          "Les sauropodes",
+          "Les théropodes",
+          "Les ptérosaures",
+          "Les cératopsiens"
+         ],
+         "answer": 0,
+         "explain": "Les plus grands animaux terrestres de l'histoire.",
+         "source": {
+          "label": "Wikipédia : Sauropoda",
+          "url": "https://fr.wikipedia.org/wiki/Sauropoda"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de cornes porte le Tricératops ?",
+         "answer": 3,
+         "tolerance": 0,
+         "explain": "Son nom signifie « tête à trois cornes ».",
+         "source": {
+          "label": "Wikipédia : Triceratops",
+          "url": "https://fr.wikipedia.org/wiki/Triceratops"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui caractérise le Stégosaure ?",
+         "choices": [
+          "Des plaques sur le dos et une queue à pointes",
+          "Trois cornes",
+          "Une voile",
+          "De longues plumes"
+         ],
+         "answer": 0,
+         "explain": "Il vivait au Jurassique.",
+         "source": {
+          "label": "Wikipédia : Stegosaurus",
+          "url": "https://fr.wikipedia.org/wiki/Stegosaurus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel dinosaure portait une massue au bout de la queue ?",
+         "choices": [
+          "L'Ankylosaure",
+          "Le Diplodocus",
+          "Le Vélociraptor",
+          "Le Brachiosaure"
+         ],
+         "answer": 0,
+         "explain": "Il était couvert d'une armure.",
+         "source": {
+          "label": "Wikipédia : Ankylosaurus",
+          "url": "https://fr.wikipedia.org/wiki/Ankylosaurus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle particularité a le Brachiosaure ?",
+         "choices": [
+          "Des pattes avant plus longues que celles de derrière",
+          "Un bec de canard",
+          "Des ailes",
+          "Une carapace"
+         ],
+         "answer": 0,
+         "explain": "Ce qui lui donne une silhouette de girafe.",
+         "source": {
+          "label": "Wikipédia : Brachiosaurus",
+          "url": "https://fr.wikipedia.org/wiki/Brachiosaurus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel dinosaure compte parmi les plus grands jamais découverts ?",
+         "choices": [
+          "L'Argentinosaure",
+          "Le Vélociraptor",
+          "Le Stégosaure",
+          "L'Iguanodon"
+         ],
+         "answer": 0,
+         "explain": "Plus de 30 mètres, peut-être.",
+         "source": {
+          "label": "Wikipédia : Argentinosaurus",
+          "url": "https://fr.wikipedia.org/wiki/Argentinosaurus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle erreur a-t-on commise avec l'Iguanodon ?",
+         "choices": [
+          "On a placé son pouce pointu sur son nez",
+          "On l'a cru carnivore",
+          "On l'a pris pour un oiseau",
+          "On l'a cru marin"
+         ],
+         "answer": 0,
+         "explain": "Le pouce a d'abord été pris pour une corne.",
+         "source": {
+          "label": "Wikipédia : Iguanodon",
+          "url": "https://fr.wikipedia.org/wiki/Iguanodon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la taille du cerveau du Stégosaure ?",
+         "choices": [
+          "Celle d'une noix",
+          "Celle d'un melon",
+          "Celle d'un cerveau humain",
+          "Celle d'un ballon"
+         ],
+         "answer": 0,
+         "explain": "Pour un animal de plusieurs tonnes.",
+         "source": {
+          "label": "Wikipédia : Stegosaurus",
+          "url": "https://fr.wikipedia.org/wiki/Stegosaurus"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Triceratops_skeleton_mount.jpg?width=960",
+         "caption": "Squelette de Tricératops.",
+         "credit": "CC BY 4.0, Vanadium Erbium, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Triceratops_skeleton_mount.jpg"
+        }
+       ]
+      },
+      {
+       "id": "dino-4",
+       "title": "L'extinction et les fossiles",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Il y a <b>66 millions d'années</b>, à la fin du Crétacé, les dinosaures non aviens disparaissent, avec environ les trois quarts des espèces vivantes. La cause principale : un <b>astéroïde</b> d'environ <b>10 km</b> de diamètre qui frappe la Terre au <b>Mexique</b>, creusant le cratère de <b>Chicxulub</b>, dans le Yucatán. Poussières et suie obscurcissent le ciel et refroidissent le climat. De gigantesques éruptions volcaniques en Inde, les <b>trapps du Deccan</b>, ont aussi joué un rôle.</p><p>L'indice clé a été trouvé en 1980 par les Alvarez, père et fils : une fine couche de roche riche en <b>iridium</b>, un métal rare sur Terre mais fréquent dans les astéroïdes, présente partout dans le monde à cette date.</p><p>Nous connaissons les dinosaures grâce aux <b>fossiles</b> : os, dents, empreintes et même œufs transformés en pierre. L'<b>Archéoptéryx</b>, trouvé en Allemagne en 1861, mi-dinosaure mi-oiseau avec plumes, dents et griffes, a montré le lien entre dinosaures et oiseaux. La pionnière anglaise <b>Mary Anning</b> a découvert au début du XIXᵉ siècle de nombreux reptiles marins fossiles.</p><p class=\"key\">Extinction il y a 66 millions d'années. Astéroïde d'environ 10 km, cratère de Chicxulub (Mexique). Couche d'iridium (Alvarez, 1980). Trapps du Deccan. Fossiles. Archéoptéryx (1861), lien avec les oiseaux. Mary Anning.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Extinction Crétacé-Paléogène",
+         "url": "https://fr.wikipedia.org/wiki/Extinction_Crétacé-Paléogène"
+        },
+        {
+         "label": "Wikipédia : Cratère de Chicxulub",
+         "url": "https://fr.wikipedia.org/wiki/Cratère_de_Chicxulub"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "Il y a combien de millions d'années les dinosaures non aviens disparaissent-ils ?",
+         "answer": 66,
+         "tolerance": 0,
+         "explain": "À la fin du Crétacé.",
+         "source": {
+          "label": "Wikipédia : Extinction Crétacé-Paléogène",
+          "url": "https://fr.wikipedia.org/wiki/Extinction_Crétacé-Paléogène"
+         },
+         "unit": "millions d'années"
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la principale cause de leur extinction ?",
+         "choices": [
+          "La chute d'un astéroïde",
+          "Une glaciation",
+          "Les premiers humains",
+          "Une épidémie"
+         ],
+         "answer": 0,
+         "explain": "Avec de grandes éruptions volcaniques.",
+         "source": {
+          "label": "Wikipédia : Extinction Crétacé-Paléogène",
+          "url": "https://fr.wikipedia.org/wiki/Extinction_Crétacé-Paléogène"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle le cratère laissé par l'astéroïde ?",
+         "answers": [
+          "Chicxulub"
+         ],
+         "explain": "Dans le Yucatán.",
+         "source": {
+          "label": "Wikipédia : Cratère de Chicxulub",
+          "url": "https://fr.wikipedia.org/wiki/Cratère_de_Chicxulub"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel pays se trouve ce cratère ?",
+         "choices": [
+          "Le Mexique",
+          "Les États-Unis",
+          "L'Inde",
+          "La Russie"
+         ],
+         "answer": 0,
+         "explain": "Dans la péninsule du Yucatán.",
+         "source": {
+          "label": "Wikipédia : Cratère de Chicxulub",
+          "url": "https://fr.wikipedia.org/wiki/Cratère_de_Chicxulub"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel métal rare a mis les chercheurs sur la piste de l'astéroïde ?",
+         "choices": [
+          "L'iridium",
+          "L'or",
+          "L'uranium",
+          "Le fer"
+         ],
+         "answer": 0,
+         "explain": "Fréquent dans les astéroïdes.",
+         "source": {
+          "label": "Wikipédia : Extinction Crétacé-Paléogène",
+          "url": "https://fr.wikipedia.org/wiki/Extinction_Crétacé-Paléogène"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel diamètre faisait l'astéroïde ?",
+         "choices": [
+          "Environ 10 km",
+          "Environ 100 m",
+          "Environ 1 000 km",
+          "Environ 1 km"
+         ],
+         "answer": 0,
+         "explain": "Assez pour bouleverser le climat mondial.",
+         "source": {
+          "label": "Wikipédia : Cratère de Chicxulub",
+          "url": "https://fr.wikipedia.org/wiki/Cratère_de_Chicxulub"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel fossile mi-dinosaure mi-oiseau est découvert en 1861 ?",
+         "choices": [
+          "L'Archéoptéryx",
+          "Le Ptérodactyle",
+          "Le Dodo",
+          "L'Iguanodon"
+         ],
+         "answer": 0,
+         "explain": "En Allemagne.",
+         "source": {
+          "label": "Wikipédia : Archaeopteryx",
+          "url": "https://fr.wikipedia.org/wiki/Archaeopteryx"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles éruptions volcaniques ont aussi joué un rôle ?",
+         "choices": [
+          "Les trapps du Deccan, en Inde",
+          "L'Etna",
+          "Le Vésuve",
+          "Le Krakatoa"
+         ],
+         "answer": 0,
+         "explain": "D'immenses coulées de lave.",
+         "source": {
+          "label": "Wikipédia : Trapps du Deccan",
+          "url": "https://fr.wikipedia.org/wiki/Trapps_du_Deccan"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels dinosaures ont survécu à l'extinction ?",
+         "choices": [
+          "Les oiseaux",
+          "Les petits carnivores",
+          "Les sauropodes",
+          "Aucun"
+         ],
+         "answer": 0,
+         "explain": "On parle d'extinction des dinosaures « non aviens ».",
+         "source": {
+          "label": "Wikipédia : Oiseau",
+          "url": "https://fr.wikipedia.org/wiki/Oiseau"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces périodes dans l'ordre.",
+         "items": [
+          "Trias",
+          "Jurassique",
+          "Crétacé",
+          "Extinction des dinosaures non aviens"
+         ],
+         "explain": "La dernière date d'il y a 66 millions d'années.",
+         "source": {
+          "label": "Wikipédia : Mésozoïque",
+          "url": "https://fr.wikipedia.org/wiki/Mésozoïque"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chicxulub_impact_-_artist_impression.jpg?width=960",
+         "caption": "Vue d'artiste de l'impact de Chicxulub, par Donald E. Davis (NASA).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Chicxulub_impact_-_artist_impression.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Archaeopteryx_lithographica_%28Berlin_specimen%29.jpg?width=960",
+         "caption": "Le spécimen de Berlin de l'Archéoptéryx.",
+         "credit": "CC BY-SA 3.0, H. Raab, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_%28Berlin_specimen%29.jpg"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -9654,6 +12064,1993 @@
          "source": {
           "label": "Wikipédia : La Valette",
           "url": "https://fr.wikipedia.org/wiki/La_Valette"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "capitales-monde",
+     "title": "Capitales du monde",
+     "emoji": "🌏",
+     "bonus": 20,
+     "description": "Asie, Moyen-Orient, Afrique, Amériques et Océanie, avec tous les pièges.",
+     "lessons": [
+      {
+       "id": "cm-1",
+       "title": "Capitales d'Asie",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En Asie de l'Est : <b>Pékin</b> (Beijing) pour la <b>Chine</b>, <b>Tokyo</b> pour le <b>Japon</b>, <b>Séoul</b> pour la <b>Corée du Sud</b>, et <b>Oulan-Bator</b> pour la <b>Mongolie</b>, la capitale la plus froide du monde.</p><p>En Asie du Sud-Est : <b>Bangkok</b> (<b>Thaïlande</b>), <b>Hanoï</b> (<b>Viêt Nam</b>, et non Hô-Chi-Minh-Ville, l'ancienne Saïgon), <b>Manille</b> (<b>Philippines</b>). La <b>Birmanie</b> a déplacé sa capitale en 2005 de Rangoun vers une ville nouvelle, <b>Naypyidaw</b>.</p><p>En Asie du Sud : <b>New Delhi</b> pour l'<b>Inde</b> (et non Bombay), <b>Islamabad</b> pour le <b>Pakistan</b> (et non Karachi). En Asie centrale, le <b>Kazakhstan</b>, plus grand pays sans accès à l'océan, a pour capitale <b>Astana</b>.</p><p class=\"key\">Pékin, Tokyo, Séoul, Oulan-Bator. Bangkok, Hanoï (pas Saïgon), Manille, Naypyidaw (pas Rangoun). New Delhi (pas Bombay), Islamabad (pas Karachi), Astana.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Liste des capitales du monde",
+         "url": "https://fr.wikipedia.org/wiki/Liste_des_capitales_du_monde"
+        },
+        {
+         "label": "Wikipédia : Asie",
+         "url": "https://fr.wikipedia.org/wiki/Asie"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Chine ?",
+         "answers": [
+          "Pékin",
+          "Beijing",
+          "Pekin"
+         ],
+         "explain": "Pékin est la capitale de la Chine.",
+         "source": {
+          "label": "Wikipédia : Chine",
+          "url": "https://fr.wikipedia.org/wiki/Chine"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Corée du Sud ?",
+         "answers": [
+          "Séoul",
+          "Seoul"
+         ],
+         "explain": "Séoul est la capitale de la Corée du Sud.",
+         "source": {
+          "label": "Wikipédia : Corée du Sud",
+          "url": "https://fr.wikipedia.org/wiki/Corée_du_Sud"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Thaïlande ?",
+         "answers": [
+          "Bangkok"
+         ],
+         "explain": "Bangkok est la capitale de la Thaïlande.",
+         "source": {
+          "label": "Wikipédia : Thaïlande",
+          "url": "https://fr.wikipedia.org/wiki/Thaïlande"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale du Viêt Nam ?",
+         "choices": [
+          "Hanoï",
+          "Hô-Chi-Minh-Ville",
+          "Saïgon",
+          "Da Nang"
+         ],
+         "answer": 0,
+         "explain": "Saïgon, rebaptisée Hô-Chi-Minh-Ville, est la plus grande ville.",
+         "source": {
+          "label": "Wikipédia : Viêt Nam",
+          "url": "https://fr.wikipedia.org/wiki/Viêt_Nam"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de l'Inde ?",
+         "choices": [
+          "New Delhi",
+          "Bombay",
+          "Calcutta",
+          "Bangalore"
+         ],
+         "answer": 0,
+         "explain": "Bombay (Mumbai) est la capitale économique.",
+         "source": {
+          "label": "Wikipédia : Inde",
+          "url": "https://fr.wikipedia.org/wiki/Inde"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale du Pakistan ?",
+         "choices": [
+          "Islamabad",
+          "Karachi",
+          "Lahore",
+          "Kaboul"
+         ],
+         "answer": 0,
+         "explain": "Une ville construite dans les années 1960.",
+         "source": {
+          "label": "Wikipédia : Pakistan",
+          "url": "https://fr.wikipedia.org/wiki/Pakistan"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de la Birmanie depuis 2005 ?",
+         "choices": [
+          "Naypyidaw",
+          "Rangoun",
+          "Mandalay",
+          "Bangkok"
+         ],
+         "answer": 0,
+         "explain": "Une ville nouvelle construite au centre du pays.",
+         "source": {
+          "label": "Wikipédia : Birmanie",
+          "url": "https://fr.wikipedia.org/wiki/Birmanie"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Mongolie ?",
+         "answers": [
+          "Oulan-Bator",
+          "Oulan Bator",
+          "Ulaanbaatar"
+         ],
+         "explain": "La capitale la plus froide du monde.",
+         "source": {
+          "label": "Wikipédia : Mongolie",
+          "url": "https://fr.wikipedia.org/wiki/Mongolie"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de les Philippines ?",
+         "answers": [
+          "Manille",
+          "Manila"
+         ],
+         "explain": "Manille est la capitale de les Philippines.",
+         "source": {
+          "label": "Wikipédia : Philippines",
+          "url": "https://fr.wikipedia.org/wiki/Philippines"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale du Kazakhstan ?",
+         "choices": [
+          "Astana",
+          "Almaty",
+          "Tachkent",
+          "Bichkek"
+         ],
+         "answer": 0,
+         "explain": "Almaty était l'ancienne capitale.",
+         "source": {
+          "label": "Wikipédia : Kazakhstan",
+          "url": "https://fr.wikipedia.org/wiki/Kazakhstan"
+         }
+        }
+       ]
+      },
+      {
+       "id": "cm-2",
+       "title": "Capitales du Moyen-Orient",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Piège classique : la capitale de la <b>Turquie</b> n'est pas Istanbul mais <b>Ankara</b>, choisie par Atatürk en 1923. De même, la capitale des <b>Émirats arabes unis</b> est <b>Abou Dabi</b>, et non Dubaï.</p><p>L'<b>Iran</b> a pour capitale <b>Téhéran</b>, l'<b>Irak</b> <b>Bagdad</b>, sur le Tigre, l'<b>Arabie saoudite</b> <b>Riyad</b> (La Mecque est la ville sainte, pas la capitale), la <b>Syrie</b> <b>Damas</b>, l'une des plus anciennes villes habitées du monde, le <b>Liban</b> <b>Beyrouth</b>, et la <b>Jordanie</b> <b>Amman</b>.</p><p>Plus à l'est, l'<b>Afghanistan</b> a pour capitale <b>Kaboul</b> ; au sud, le <b>Qatar</b> a pour capitale <b>Doha</b>. Et sur le Nil, <b>Le Caire</b> est la capitale de l'<b>Égypte</b> et la plus grande ville du monde arabe.</p><p class=\"key\">Ankara (pas Istanbul), Abou Dabi (pas Dubaï), Téhéran, Bagdad, Riyad (pas La Mecque), Damas, Beyrouth, Amman, Kaboul, Doha, Le Caire.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Liste des capitales du monde",
+         "url": "https://fr.wikipedia.org/wiki/Liste_des_capitales_du_monde"
+        },
+        {
+         "label": "Wikipédia : Moyen-Orient",
+         "url": "https://fr.wikipedia.org/wiki/Moyen-Orient"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de la Turquie ?",
+         "choices": [
+          "Ankara",
+          "Istanbul",
+          "Izmir",
+          "Antalya"
+         ],
+         "answer": 0,
+         "explain": "Choisie par Atatürk en 1923.",
+         "source": {
+          "label": "Wikipédia : Turquie",
+          "url": "https://fr.wikipedia.org/wiki/Turquie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale des Émirats arabes unis ?",
+         "choices": [
+          "Abou Dabi",
+          "Dubaï",
+          "Doha",
+          "Charjah"
+         ],
+         "answer": 0,
+         "explain": "Dubaï est la ville la plus connue.",
+         "source": {
+          "label": "Wikipédia : Émirats arabes unis",
+          "url": "https://fr.wikipedia.org/wiki/Émirats_arabes_unis"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de l'Iran ?",
+         "answers": [
+          "Téhéran",
+          "Teheran"
+         ],
+         "explain": "Téhéran est la capitale de l'Iran.",
+         "source": {
+          "label": "Wikipédia : Iran",
+          "url": "https://fr.wikipedia.org/wiki/Iran"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de l'Irak ?",
+         "answers": [
+          "Bagdad",
+          "Baghdad"
+         ],
+         "explain": "Bagdad est la capitale de l'Irak.",
+         "source": {
+          "label": "Wikipédia : Irak",
+          "url": "https://fr.wikipedia.org/wiki/Irak"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de l'Arabie saoudite ?",
+         "choices": [
+          "Riyad",
+          "La Mecque",
+          "Djeddah",
+          "Médine"
+         ],
+         "answer": 0,
+         "explain": "La Mecque est la ville sainte.",
+         "source": {
+          "label": "Wikipédia : Arabie saoudite",
+          "url": "https://fr.wikipedia.org/wiki/Arabie_saoudite"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Syrie ?",
+         "answers": [
+          "Damas"
+         ],
+         "explain": "Damas est la capitale de la Syrie.",
+         "source": {
+          "label": "Wikipédia : Syrie",
+          "url": "https://fr.wikipedia.org/wiki/Syrie"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de le Liban ?",
+         "answers": [
+          "Beyrouth"
+         ],
+         "explain": "Beyrouth est la capitale de le Liban.",
+         "source": {
+          "label": "Wikipédia : Liban",
+          "url": "https://fr.wikipedia.org/wiki/Liban"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de l'Afghanistan ?",
+         "answers": [
+          "Kaboul",
+          "Kabul"
+         ],
+         "explain": "Kaboul est la capitale de l'Afghanistan.",
+         "source": {
+          "label": "Wikipédia : Afghanistan",
+          "url": "https://fr.wikipedia.org/wiki/Afghanistan"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de l'Égypte ?",
+         "answers": [
+          "Le Caire",
+          "Caire"
+         ],
+         "explain": "Le Caire est la capitale de l'Égypte.",
+         "source": {
+          "label": "Wikipédia : Égypte",
+          "url": "https://fr.wikipedia.org/wiki/Égypte"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de la Jordanie ?",
+         "choices": [
+          "Amman",
+          "Pétra",
+          "Aqaba",
+          "Damas"
+         ],
+         "answer": 0,
+         "explain": "Pétra est le site antique le plus célèbre du pays.",
+         "source": {
+          "label": "Wikipédia : Jordanie",
+          "url": "https://fr.wikipedia.org/wiki/Jordanie"
+         }
+        }
+       ]
+      },
+      {
+       "id": "cm-3",
+       "title": "Capitales d'Afrique",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Au Maghreb : <b>Rabat</b> pour le <b>Maroc</b> (et non Casablanca), <b>Alger</b> pour l'<b>Algérie</b>, <b>Tunis</b> pour la <b>Tunisie</b>.</p><p>Plusieurs pays ont une capitale qui n'est pas leur plus grande ville : <b>Abuja</b> au <b>Nigeria</b> (et non Lagos), <b>Yaoundé</b> au <b>Cameroun</b> (et non Douala), <b>Yamoussoukro</b> en <b>Côte d'Ivoire</b>, capitale officielle, alors qu'Abidjan reste la capitale économique.</p><p>L'<b>Afrique du Sud</b> a <b>trois capitales</b> : <b>Pretoria</b> (gouvernement), <b>Le Cap</b> (Parlement) et Bloemfontein (justice). <b>Kinshasa</b> (<b>RD Congo</b>) et <b>Brazzaville</b> (<b>République du Congo</b>) se font face de part et d'autre du fleuve Congo : ce sont les deux capitales les plus proches du monde, hors Rome et le Vatican.</p><p>Autres capitales à connaître : <b>Dakar</b> (<b>Sénégal</b>), <b>Bamako</b> (<b>Mali</b>), <b>Nairobi</b> (<b>Kenya</b>), <b>Addis-Abeba</b> (<b>Éthiopie</b>, siège de l'Union africaine), <b>Antananarivo</b> (<b>Madagascar</b>).</p><p class=\"key\">Rabat (pas Casablanca), Alger, Tunis. Abuja (pas Lagos), Yaoundé (pas Douala), Yamoussoukro (pas Abidjan). Afrique du Sud : Pretoria, Le Cap, Bloemfontein. Kinshasa et Brazzaville face à face. Dakar, Bamako, Nairobi, Addis-Abeba, Antananarivo.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Liste des capitales du monde",
+         "url": "https://fr.wikipedia.org/wiki/Liste_des_capitales_du_monde"
+        },
+        {
+         "label": "Wikipédia : Afrique",
+         "url": "https://fr.wikipedia.org/wiki/Afrique"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale du Maroc ?",
+         "choices": [
+          "Rabat",
+          "Casablanca",
+          "Marrakech",
+          "Fès"
+         ],
+         "answer": 0,
+         "explain": "Casablanca est la plus grande ville.",
+         "source": {
+          "label": "Wikipédia : Maroc",
+          "url": "https://fr.wikipedia.org/wiki/Maroc"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale du Nigeria ?",
+         "choices": [
+          "Abuja",
+          "Lagos",
+          "Kano",
+          "Ibadan"
+         ],
+         "answer": 0,
+         "explain": "Depuis 1991.",
+         "source": {
+          "label": "Wikipédia : Nigeria",
+          "url": "https://fr.wikipedia.org/wiki/Nigeria"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale officielle de la Côte d'Ivoire ?",
+         "choices": [
+          "Yamoussoukro",
+          "Abidjan",
+          "Bouaké",
+          "Dakar"
+         ],
+         "answer": 0,
+         "explain": "Abidjan reste la capitale économique.",
+         "source": {
+          "label": "Wikipédia : Côte d'Ivoire",
+          "url": "https://fr.wikipedia.org/wiki/Côte_d'Ivoire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale du Cameroun ?",
+         "choices": [
+          "Yaoundé",
+          "Douala",
+          "Garoua",
+          "Libreville"
+         ],
+         "answer": 0,
+         "explain": "Douala est le grand port.",
+         "source": {
+          "label": "Wikipédia : Cameroun",
+          "url": "https://fr.wikipedia.org/wiki/Cameroun"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de capitales l'Afrique du Sud compte-t-elle ?",
+         "answer": 3,
+         "tolerance": 0,
+         "explain": "Pretoria, Le Cap et Bloemfontein.",
+         "source": {
+          "label": "Wikipédia : Afrique du Sud",
+          "url": "https://fr.wikipedia.org/wiki/Afrique_du_Sud"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle capitale fait face à Kinshasa, de l'autre côté du fleuve Congo ?",
+         "choices": [
+          "Brazzaville",
+          "Luanda",
+          "Kigali",
+          "Bangui"
+         ],
+         "answer": 0,
+         "explain": "La capitale de la République du Congo.",
+         "source": {
+          "label": "Wikipédia : Brazzaville",
+          "url": "https://fr.wikipedia.org/wiki/Brazzaville"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de le Sénégal ?",
+         "answers": [
+          "Dakar"
+         ],
+         "explain": "Dakar est la capitale de le Sénégal.",
+         "source": {
+          "label": "Wikipédia : Sénégal",
+          "url": "https://fr.wikipedia.org/wiki/Sénégal"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de le Kenya ?",
+         "answers": [
+          "Nairobi"
+         ],
+         "explain": "Nairobi est la capitale de le Kenya.",
+         "source": {
+          "label": "Wikipédia : Kenya",
+          "url": "https://fr.wikipedia.org/wiki/Kenya"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ville accueille le siège de l'Union africaine ?",
+         "choices": [
+          "Addis-Abeba",
+          "Nairobi",
+          "Le Caire",
+          "Johannesburg"
+         ],
+         "answer": 0,
+         "explain": "La capitale de l'Éthiopie.",
+         "source": {
+          "label": "Wikipédia : Addis-Abeba",
+          "url": "https://fr.wikipedia.org/wiki/Addis-Abeba"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de Madagascar ?",
+         "answers": [
+          "Antananarivo",
+          "Tananarive"
+         ],
+         "explain": "Antananarivo est la capitale de Madagascar.",
+         "source": {
+          "label": "Wikipédia : Madagascar",
+          "url": "https://fr.wikipedia.org/wiki/Madagascar"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de le Mali ?",
+         "answers": [
+          "Bamako"
+         ],
+         "explain": "Bamako est la capitale de le Mali.",
+         "source": {
+          "label": "Wikipédia : Mali",
+          "url": "https://fr.wikipedia.org/wiki/Mali"
+         }
+        }
+       ]
+      },
+      {
+       "id": "cm-4",
+       "title": "Capitales des Amériques et d'Océanie",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En Amérique du Nord : <b>Washington</b> pour les <b>États-Unis</b> (et non New York), <b>Ottawa</b> pour le <b>Canada</b> (et non Toronto ou Montréal), <b>Mexico</b> pour le <b>Mexique</b>, et <b>La Havane</b> pour <b>Cuba</b>.</p><p>En Amérique du Sud : le <b>Brésil</b> a construit en plein centre du pays une capitale nouvelle, <b>Brasília</b>, inaugurée en <b>1960</b>, aux bâtiments dessinés par l'architecte <b>Oscar Niemeyer</b> ; Rio de Janeiro était l'ancienne capitale. L'<b>Argentine</b> a pour capitale <b>Buenos Aires</b>, le <b>Chili</b> <b>Santiago</b>, le <b>Pérou</b> <b>Lima</b>, la <b>Colombie</b> <b>Bogota</b>, le <b>Venezuela</b> <b>Caracas</b>, l'<b>Équateur</b> <b>Quito</b>.</p><p>La <b>Bolivie</b> a deux capitales : <b>Sucre</b>, capitale constitutionnelle, et <b>La Paz</b>, siège du gouvernement, à environ 3 600 m d'altitude : le siège de gouvernement le plus haut du monde.</p><p>En Océanie : <b>Canberra</b> pour l'<b>Australie</b> (et non Sydney), ville construite pour départager Sydney et Melbourne, et <b>Wellington</b> pour la <b>Nouvelle-Zélande</b> (et non Auckland).</p><p class=\"key\">Washington, Ottawa, Mexico, La Havane. Brasília (1960, Niemeyer), Buenos Aires, Santiago, Lima, Bogota, Caracas, Quito. Bolivie : Sucre et La Paz. Canberra (pas Sydney), Wellington (pas Auckland).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Liste des capitales du monde",
+         "url": "https://fr.wikipedia.org/wiki/Liste_des_capitales_du_monde"
+        },
+        {
+         "label": "Wikipédia : Amérique",
+         "url": "https://fr.wikipedia.org/wiki/Amérique"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale du Canada ?",
+         "choices": [
+          "Ottawa",
+          "Toronto",
+          "Montréal",
+          "Québec"
+         ],
+         "answer": 0,
+         "explain": "Dans l'Ontario, à la limite du Québec.",
+         "source": {
+          "label": "Wikipédia : Canada",
+          "url": "https://fr.wikipedia.org/wiki/Canada"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale du Brésil ?",
+         "choices": [
+          "Brasília",
+          "Rio de Janeiro",
+          "São Paulo",
+          "Salvador"
+         ],
+         "answer": 0,
+         "explain": "Inaugurée en 1960.",
+         "source": {
+          "label": "Wikipédia : Brasília",
+          "url": "https://fr.wikipedia.org/wiki/Brasília"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel architecte a dessiné les bâtiments de Brasília ?",
+         "answers": [
+          "Oscar Niemeyer",
+          "Niemeyer"
+         ],
+         "explain": "Un maître de l'architecture moderne.",
+         "source": {
+          "label": "Wikipédia : Oscar Niemeyer",
+          "url": "https://fr.wikipedia.org/wiki/Oscar_Niemeyer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de l'Australie ?",
+         "choices": [
+          "Canberra",
+          "Sydney",
+          "Melbourne",
+          "Perth"
+         ],
+         "answer": 0,
+         "explain": "Construite pour départager Sydney et Melbourne.",
+         "source": {
+          "label": "Wikipédia : Canberra",
+          "url": "https://fr.wikipedia.org/wiki/Canberra"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+         "choices": [
+          "Wellington",
+          "Auckland",
+          "Christchurch",
+          "Queenstown"
+         ],
+         "answer": 0,
+         "explain": "Auckland est la plus grande ville.",
+         "source": {
+          "label": "Wikipédia : Nouvelle-Zélande",
+          "url": "https://fr.wikipedia.org/wiki/Nouvelle-Zélande"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de l'Argentine ?",
+         "answers": [
+          "Buenos Aires"
+         ],
+         "explain": "Buenos Aires est la capitale de l'Argentine.",
+         "source": {
+          "label": "Wikipédia : Argentine",
+          "url": "https://fr.wikipedia.org/wiki/Argentine"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de le Pérou ?",
+         "answers": [
+          "Lima"
+         ],
+         "explain": "Lima est la capitale de le Pérou.",
+         "source": {
+          "label": "Wikipédia : Pérou",
+          "url": "https://fr.wikipedia.org/wiki/Pérou"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de la Colombie ?",
+         "answers": [
+          "Bogota",
+          "Bogotá"
+         ],
+         "explain": "Bogota est la capitale de la Colombie.",
+         "source": {
+          "label": "Wikipédia : Colombie",
+          "url": "https://fr.wikipedia.org/wiki/Colombie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ville est le siège du gouvernement de la Bolivie ?",
+         "choices": [
+          "La Paz",
+          "Sucre",
+          "Santa Cruz",
+          "Quito"
+         ],
+         "answer": 0,
+         "explain": "Sucre est la capitale constitutionnelle.",
+         "source": {
+          "label": "Wikipédia : Bolivie",
+          "url": "https://fr.wikipedia.org/wiki/Bolivie"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de Cuba ?",
+         "answers": [
+          "La Havane",
+          "Havane"
+         ],
+         "explain": "La Havane est la capitale de Cuba.",
+         "source": {
+          "label": "Wikipédia : Cuba",
+          "url": "https://fr.wikipedia.org/wiki/Cuba"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la capitale de le Chili ?",
+         "answers": [
+          "Santiago",
+          "Santiago du Chili"
+         ],
+         "explain": "Santiago est la capitale de le Chili.",
+         "source": {
+          "label": "Wikipédia : Chili",
+          "url": "https://fr.wikipedia.org/wiki/Chili"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brazilian_National_Congress.jpg?width=960",
+         "caption": "Le Congrès national à Brasília, œuvre d'Oscar Niemeyer.",
+         "credit": "CC BY-SA 2.5, Eurico Zimbres, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fleuves-montagnes",
+     "title": "Fleuves et montagnes",
+     "emoji": "🏔️",
+     "bonus": 20,
+     "description": "Du Nil à l'Everest, de la Loire au mont Blanc.",
+     "lessons": [
+      {
+       "id": "fm-1",
+       "title": "Les grands fleuves du monde",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>Nil</b>, en Afrique, et l'<b>Amazone</b>, en Amérique du Sud, se disputent le titre de <b>plus long fleuve du monde</b> (plus de 6 000 km chacun) : tout dépend de l'endroit où l'on fixe leur source. L'<b>Amazone</b> est sans conteste le fleuve au plus fort <b>débit</b> : il déverse environ un cinquième de toute l'eau douce qui rejoint les océans.</p><p>En Asie, le plus long fleuve est le <b>Yangzi Jiang</b> (fleuve Bleu), en Chine, où se trouve le <b>barrage des Trois-Gorges</b>, la plus grande centrale hydroélectrique du monde. Le <b>Gange</b> est sacré pour les hindous.</p><p>Le <b>Congo</b>, deuxième fleuve du monde par le débit, traverse deux fois l'<b>équateur</b>. En Amérique du Nord coule le <b>Mississippi</b>, qui se jette dans le golfe du Mexique.</p><p>En Europe, la <b>Volga</b>, en Russie, est le plus long fleuve ; elle se jette dans la <b>mer Caspienne</b>. Le <b>Danube</b>, né dans la Forêt-Noire allemande, traverse ou longe <b>dix pays</b> et <b>quatre capitales</b> (Vienne, Bratislava, Budapest et Belgrade) avant de rejoindre la <b>mer Noire</b>.</p><p class=\"key\">Nil et Amazone : les plus longs. Amazone : le plus fort débit. Yangzi : le plus long d'Asie, barrage des Trois-Gorges. Congo : traverse deux fois l'équateur. Volga : plus long d'Europe, mer Caspienne. Danube : dix pays, quatre capitales, mer Noire.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Liste des plus longs cours d'eau",
+         "url": "https://fr.wikipedia.org/wiki/Liste_des_plus_longs_cours_d'eau"
+        },
+        {
+         "label": "Wikipédia : Amazone (fleuve)",
+         "url": "https://fr.wikipedia.org/wiki/Amazone_(fleuve)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel fleuve a le plus fort débit du monde ?",
+         "choices": [
+          "L'Amazone",
+          "Le Nil",
+          "Le Mississippi",
+          "Le Yangzi"
+         ],
+         "answer": 0,
+         "explain": "Environ un cinquième de l'eau douce rejoignant les océans.",
+         "source": {
+          "label": "Wikipédia : Amazone (fleuve)",
+          "url": "https://fr.wikipedia.org/wiki/Amazone_(fleuve)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels fleuves se disputent le titre de plus long du monde ?",
+         "choices": [
+          "Le Nil et l'Amazone",
+          "Le Mississippi et la Volga",
+          "Le Yangzi et le Gange",
+          "Le Danube et le Rhin"
+         ],
+         "answer": 0,
+         "explain": "Tout dépend de la source retenue.",
+         "source": {
+          "label": "Wikipédia : Nil",
+          "url": "https://fr.wikipedia.org/wiki/Nil"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le plus long fleuve d'Asie ?",
+         "choices": [
+          "Le Yangzi Jiang",
+          "Le Gange",
+          "Le Mékong",
+          "L'Indus"
+         ],
+         "answer": 0,
+         "explain": "Aussi appelé fleuve Bleu.",
+         "source": {
+          "label": "Wikipédia : Yangzi Jiang",
+          "url": "https://fr.wikipedia.org/wiki/Yangzi_Jiang"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel barrage se trouve sur le Yangzi ?",
+         "choices": [
+          "Le barrage des Trois-Gorges",
+          "Le barrage d'Assouan",
+          "Le barrage Hoover",
+          "Le barrage d'Itaipu"
+         ],
+         "answer": 0,
+         "explain": "La plus grande centrale hydroélectrique du monde.",
+         "source": {
+          "label": "Wikipédia : Barrage des Trois-Gorges",
+          "url": "https://fr.wikipedia.org/wiki/Barrage_des_Trois-Gorges"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le plus long fleuve d'Europe ?",
+         "choices": [
+          "La Volga",
+          "Le Danube",
+          "Le Rhin",
+          "La Loire"
+         ],
+         "answer": 0,
+         "explain": "En Russie.",
+         "source": {
+          "label": "Wikipédia : Volga",
+          "url": "https://fr.wikipedia.org/wiki/Volga"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où se jette la Volga ?",
+         "choices": [
+          "Dans la mer Caspienne",
+          "Dans la mer Noire",
+          "Dans la mer Baltique",
+          "Dans l'océan Arctique"
+         ],
+         "answer": 0,
+         "explain": "Une mer fermée.",
+         "source": {
+          "label": "Wikipédia : Volga",
+          "url": "https://fr.wikipedia.org/wiki/Volga"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Laquelle de ces capitales n'est PAS traversée par le Danube ?",
+         "choices": [
+          "Prague",
+          "Vienne",
+          "Budapest",
+          "Belgrade"
+         ],
+         "answer": 0,
+         "explain": "Prague est sur la Vltava.",
+         "source": {
+          "label": "Wikipédia : Danube",
+          "url": "https://fr.wikipedia.org/wiki/Danube"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où se jette le Danube ?",
+         "choices": [
+          "Dans la mer Noire",
+          "Dans la mer du Nord",
+          "Dans la Méditerranée",
+          "Dans la mer Baltique"
+         ],
+         "answer": 0,
+         "explain": "Par un grand delta en Roumanie.",
+         "source": {
+          "label": "Wikipédia : Danube",
+          "url": "https://fr.wikipedia.org/wiki/Danube"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel fleuve sacré coule en Inde ?",
+         "choices": [
+          "Le Gange",
+          "Le Mékong",
+          "L'Euphrate",
+          "Le Yangzi"
+         ],
+         "answer": 0,
+         "explain": "Les hindous s'y baignent pour se purifier.",
+         "source": {
+          "label": "Wikipédia : Gange",
+          "url": "https://fr.wikipedia.org/wiki/Gange"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel fleuve traverse deux fois l'équateur ?",
+         "choices": [
+          "Le Congo",
+          "Le Nil",
+          "L'Amazone",
+          "Le Niger"
+         ],
+         "answer": 0,
+         "explain": "Deuxième fleuve du monde par le débit.",
+         "source": {
+          "label": "Wikipédia : Congo (fleuve)",
+          "url": "https://fr.wikipedia.org/wiki/Congo_(fleuve)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Amazon_River_-_2018.jpg?width=960",
+         "caption": "L'Amazone, photographiée depuis la Station spatiale internationale par Alexander Gerst, 2018.",
+         "credit": "CC BY-SA 2.0, ESA/Alexander Gerst, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Amazon_River_-_2018.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Satellite_picture_of_the_Nile_Delta%2C_Egypt.jpg?width=960",
+         "caption": "Le delta du Nil vu de l'espace (NASA).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Satellite_picture_of_the_Nile_Delta%2C_Egypt.jpg"
+        }
+       ]
+      },
+      {
+       "id": "fm-2",
+       "title": "Les fleuves de France",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Un <b>fleuve</b> se jette dans la mer ; une <b>rivière</b> se jette dans un autre cours d'eau. La France compte cinq grands fleuves.</p><p>La <b>Loire</b>, environ 1 000 km, est le <b>plus long fleuve de France</b>. Née au mont Gerbier-de-Jonc, en Ardèche, elle se jette dans l'Atlantique près de Saint-Nazaire. On la surnomme « le dernier fleuve sauvage d'Europe » et ses rives sont célèbres pour leurs <b>châteaux</b>.</p><p>La <b>Seine</b> traverse <b>Paris</b> et se jette dans la Manche au <b>Havre</b>. Le <b>Rhône</b> prend sa source dans un glacier en <b>Suisse</b>, traverse le lac Léman, reçoit la <b>Saône</b> à <b>Lyon</b> et forme le delta de la <b>Camargue</b>. La <b>Garonne</b>, née en <b>Espagne</b>, passe à Toulouse et Bordeaux ; avec la Dordogne, elle forme l'estuaire de la <b>Gironde</b>, le plus grand d'Europe de l'Ouest. Le <b>Rhin</b>, qui passe à <b>Strasbourg</b>, marque la frontière avec l'Allemagne.</p><p class=\"key\">Fleuve : se jette dans la mer. Loire : le plus long (environ 1 000 km), châteaux. Seine : Paris, Le Havre. Rhône : né en Suisse, Lyon, Camargue. Garonne : née en Espagne, Toulouse, Bordeaux, Gironde. Rhin : Strasbourg, frontière allemande.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Liste des fleuves de France",
+         "url": "https://fr.wikipedia.org/wiki/Liste_des_fleuves_de_France"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel est le plus long fleuve de France ?",
+         "choices": [
+          "La Loire",
+          "La Seine",
+          "Le Rhône",
+          "La Garonne"
+         ],
+         "answer": 0,
+         "explain": "Environ 1 000 km.",
+         "source": {
+          "label": "Wikipédia : Loire (fleuve)",
+          "url": "https://fr.wikipedia.org/wiki/Loire_(fleuve)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la différence entre un fleuve et une rivière ?",
+         "choices": [
+          "Le fleuve se jette dans la mer",
+          "Le fleuve est plus large",
+          "La rivière est salée",
+          "Il n'y en a aucune"
+         ],
+         "answer": 0,
+         "explain": "La rivière se jette dans un autre cours d'eau.",
+         "source": {
+          "label": "Wikipédia : Fleuve",
+          "url": "https://fr.wikipedia.org/wiki/Fleuve"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel pays le Rhône prend-il sa source ?",
+         "choices": [
+          "La Suisse",
+          "L'Italie",
+          "La France",
+          "L'Allemagne"
+         ],
+         "answer": 0,
+         "explain": "Au glacier du Rhône.",
+         "source": {
+          "label": "Wikipédia : Rhône (fleuve)",
+          "url": "https://fr.wikipedia.org/wiki/Rhône_(fleuve)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel pays la Garonne prend-elle sa source ?",
+         "choices": [
+          "L'Espagne",
+          "La France",
+          "L'Andorre",
+          "Le Portugal"
+         ],
+         "answer": 0,
+         "explain": "Dans le val d'Aran.",
+         "source": {
+          "label": "Wikipédia : Garonne",
+          "url": "https://fr.wikipedia.org/wiki/Garonne"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Dans quelle ville le Rhône reçoit-il la Saône ?",
+         "answers": [
+          "Lyon"
+         ],
+         "explain": "Au quartier de la Confluence.",
+         "source": {
+          "label": "Wikipédia : Lyon",
+          "url": "https://fr.wikipedia.org/wiki/Lyon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où la Seine se jette-t-elle dans la mer ?",
+         "choices": [
+          "Au Havre",
+          "À Rouen",
+          "À Brest",
+          "À Calais"
+         ],
+         "answer": 0,
+         "explain": "Dans la Manche.",
+         "source": {
+          "label": "Wikipédia : Seine",
+          "url": "https://fr.wikipedia.org/wiki/Seine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel delta le Rhône forme-t-il ?",
+         "choices": [
+          "La Camargue",
+          "La Gironde",
+          "Le Marais poitevin",
+          "La Brière"
+         ],
+         "answer": 0,
+         "explain": "Célèbre pour ses chevaux et ses flamants roses.",
+         "source": {
+          "label": "Wikipédia : Camargue",
+          "url": "https://fr.wikipedia.org/wiki/Camargue"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel estuaire forment la Garonne et la Dordogne ?",
+         "answers": [
+          "Gironde",
+          "la Gironde",
+          "estuaire de la Gironde"
+         ],
+         "explain": "Le plus grand d'Europe de l'Ouest.",
+         "source": {
+          "label": "Wikipédia : Estuaire de la Gironde",
+          "url": "https://fr.wikipedia.org/wiki/Estuaire_de_la_Gironde"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel fleuve marque la frontière avec l'Allemagne ?",
+         "choices": [
+          "Le Rhin",
+          "La Moselle",
+          "La Meuse",
+          "Le Danube"
+         ],
+         "answer": 0,
+         "explain": "Il passe à Strasbourg.",
+         "source": {
+          "label": "Wikipédia : Rhin",
+          "url": "https://fr.wikipedia.org/wiki/Rhin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où la Loire prend-elle sa source ?",
+         "choices": [
+          "Au mont Gerbier-de-Jonc",
+          "Au mont Blanc",
+          "Dans les Vosges",
+          "Dans les Pyrénées"
+         ],
+         "answer": 0,
+         "explain": "En Ardèche.",
+         "source": {
+          "label": "Wikipédia : Mont Gerbier-de-Jonc",
+          "url": "https://fr.wikipedia.org/wiki/Mont_Gerbier-de-Jonc"
+         }
+        }
+       ]
+      },
+      {
+       "id": "fm-3",
+       "title": "Les plus hautes montagnes du monde",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le plus haut sommet du monde est l'<b>Everest</b>, culminant à <b>8 849 m</b> selon la mesure de 2020, dans l'<b>Himalaya</b>, à la frontière du <b>Népal</b> et de la Chine (Tibet). Le Néo-Zélandais <b>Edmund Hillary</b> et le sherpa <b>Tenzing Norgay</b> l'atteignent les premiers, le <b>29 mai 1953</b>.</p><p>Le deuxième, le <b>K2</b> (8 611 m), au Pakistan et en Chine, est réputé plus difficile. Le monde compte <b>14 sommets</b> de plus de <b>8 000 m</b>, tous en Asie, dans l'Himalaya et le Karakoram.</p><p>Sur les autres continents : l'<b>Aconcagua</b> (6 961 m), en <b>Argentine</b>, dans la cordillère des <b>Andes</b>, la plus longue chaîne de montagnes du monde (environ 7 000 km) ; le <b>Kilimandjaro</b> (5 895 m), un volcan en <b>Tanzanie</b>, toit de l'Afrique ; le <b>Denali</b> en Alaska. Mesuré depuis sa base au fond de l'océan, le volcan hawaïen <b>Mauna Kea</b> dépasse 10 000 m de haut.</p><p class=\"key\">Everest : 8 849 m, Himalaya, Népal et Chine, Hillary et Tenzing (1953). K2 : 8 611 m. 14 sommets de plus de 8 000 m, tous en Asie. Aconcagua (Andes, la plus longue chaîne). Kilimandjaro, volcan de Tanzanie. Mauna Kea depuis le fond de l'océan.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Everest",
+         "url": "https://fr.wikipedia.org/wiki/Everest"
+        },
+        {
+         "label": "Wikipédia : Liste des plus hauts sommets sur Terre",
+         "url": "https://fr.wikipedia.org/wiki/Liste_des_plus_hauts_sommets_sur_Terre"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "Quelle est l'altitude de l'Everest, en mètres ?",
+         "answer": 8849,
+         "tolerance": 10,
+         "explain": "Selon la mesure sino-népalaise de 2020.",
+         "source": {
+          "label": "Wikipédia : Everest",
+          "url": "https://fr.wikipedia.org/wiki/Everest"
+         },
+         "unit": "m"
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle chaîne se trouve l'Everest ?",
+         "choices": [
+          "L'Himalaya",
+          "Les Andes",
+          "Le Karakoram",
+          "Les Rocheuses"
+         ],
+         "answer": 0,
+         "explain": "À la frontière du Népal et de la Chine.",
+         "source": {
+          "label": "Wikipédia : Everest",
+          "url": "https://fr.wikipedia.org/wiki/Everest"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui atteint le premier le sommet de l'Everest ?",
+         "choices": [
+          "Edmund Hillary et Tenzing Norgay",
+          "George Mallory",
+          "Reinhold Messner",
+          "Maurice Herzog"
+         ],
+         "answer": 0,
+         "explain": "Le 29 mai 1953.",
+         "source": {
+          "label": "Wikipédia : Everest",
+          "url": "https://fr.wikipedia.org/wiki/Everest"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le deuxième plus haut sommet du monde ?",
+         "answers": [
+          "K2",
+          "le K2"
+         ],
+         "explain": "8 611 m.",
+         "source": {
+          "label": "Wikipédia : K2",
+          "url": "https://fr.wikipedia.org/wiki/K2"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de sommets dépassent 8 000 m dans le monde ?",
+         "answer": 14,
+         "tolerance": 0,
+         "explain": "Tous en Asie.",
+         "source": {
+          "label": "Wikipédia : Liste des sommets de plus de 8 000 mètres d'altitude",
+          "url": "https://fr.wikipedia.org/wiki/Liste_des_sommets_de_plus_de_8_000_mètres_d'altitude"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le plus haut sommet d'Amérique ?",
+         "answers": [
+          "Aconcagua",
+          "l'Aconcagua"
+         ],
+         "explain": "6 961 m, en Argentine.",
+         "source": {
+          "label": "Wikipédia : Aconcagua",
+          "url": "https://fr.wikipedia.org/wiki/Aconcagua"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la plus longue chaîne de montagnes du monde ?",
+         "choices": [
+          "Les Andes",
+          "L'Himalaya",
+          "Les Rocheuses",
+          "L'Oural"
+         ],
+         "answer": 0,
+         "explain": "Environ 7 000 km.",
+         "source": {
+          "label": "Wikipédia : Cordillère des Andes",
+          "url": "https://fr.wikipedia.org/wiki/Cordillère_des_Andes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que le Kilimandjaro ?",
+         "choices": [
+          "Un volcan de Tanzanie, toit de l'Afrique",
+          "Une montagne de l'Himalaya",
+          "Un désert",
+          "Un fleuve"
+         ],
+         "answer": 0,
+         "explain": "5 895 m.",
+         "source": {
+          "label": "Wikipédia : Kilimandjaro",
+          "url": "https://fr.wikipedia.org/wiki/Kilimandjaro"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel volcan dépasse 10 000 m de haut mesuré depuis le fond de l'océan ?",
+         "choices": [
+          "Le Mauna Kea",
+          "L'Etna",
+          "Le Fuji",
+          "Le Vésuve"
+         ],
+         "answer": 0,
+         "explain": "À Hawaï.",
+         "source": {
+          "label": "Wikipédia : Mauna Kea",
+          "url": "https://fr.wikipedia.org/wiki/Mauna_Kea"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg?width=960",
+         "caption": "La face nord de l'Everest, côté Tibet.",
+         "credit": "CC BY-SA 2.5, Luca Galuzzi, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kilimanjaro_from_Amboseli.jpg?width=960",
+         "caption": "Le Kilimandjaro vu depuis le parc d'Amboseli, au Kenya.",
+         "credit": "CC BY-SA 4.0, Sergey Pesterev, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg"
+        }
+       ]
+      },
+      {
+       "id": "fm-4",
+       "title": "Les montagnes de France",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>mont Blanc</b>, dans les <b>Alpes</b>, à la frontière franco-italienne, est le plus haut sommet de l'Europe de l'Ouest. Son altitude varie avec l'épaisseur de sa calotte de glace : environ <b>4 805 m</b> lors de la mesure de 2023. Il est gravi pour la première fois le 8 août <b>1786</b> par <b>Jacques Balmat</b> et le docteur <b>Michel Paccard</b>, ce qui marque la naissance de l'alpinisme.</p><p>Les <b>Pyrénées</b> forment la frontière avec l'<b>Espagne</b> et l'Andorre ; leur point culminant, l'<b>Aneto</b>, est côté espagnol. Le <b>Massif central</b> est un ancien massif volcanique : la <b>chaîne des Puys</b>, autour du <b>puy de Dôme</b>, est inscrite au patrimoine mondial de l'Unesco, et son point culminant est le <b>puy de Sancy</b> (1 885 m).</p><p>Le <b>Jura</b> a donné son nom au Jurassique. Les <b>Vosges</b> culminent au Grand Ballon. Le <b>mont Ventoux</b>, « géant de Provence », est célèbre grâce au Tour de France. Enfin, la <b>Corse</b> est une montagne dans la mer, qui culmine au Monte Cinto.</p><p class=\"key\">Mont Blanc : Alpes, frontière italienne, environ 4 805 m, première ascension en 1786 (Balmat et Paccard). Pyrénées : frontière espagnole. Massif central : volcans, chaîne des Puys (Unesco), puy de Sancy. Jura, Vosges, mont Ventoux, Corse.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Mont Blanc",
+         "url": "https://fr.wikipedia.org/wiki/Mont_Blanc"
+        },
+        {
+         "label": "Wikipédia : Géographie de la France",
+         "url": "https://fr.wikipedia.org/wiki/Géographie_de_la_France"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quel massif se trouve le mont Blanc ?",
+         "choices": [
+          "Les Alpes",
+          "Les Pyrénées",
+          "Le Jura",
+          "Le Massif central"
+         ],
+         "answer": 0,
+         "explain": "À la frontière avec l'Italie.",
+         "source": {
+          "label": "Wikipédia : Mont Blanc",
+          "url": "https://fr.wikipedia.org/wiki/Mont_Blanc"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Quelle est l'altitude approximative du mont Blanc, en mètres ?",
+         "answer": 4805,
+         "tolerance": 8,
+         "explain": "Elle varie de quelques mètres selon la neige et la glace.",
+         "source": {
+          "label": "Wikipédia : Mont Blanc",
+          "url": "https://fr.wikipedia.org/wiki/Mont_Blanc"
+         },
+         "unit": "m"
+        },
+        {
+         "type": "number",
+         "q": "En quelle année le mont Blanc est-il gravi pour la première fois ?",
+         "answer": 1786,
+         "tolerance": 0,
+         "explain": "Le 8 août.",
+         "source": {
+          "label": "Wikipédia : Jacques Balmat",
+          "url": "https://fr.wikipedia.org/wiki/Jacques_Balmat"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui réussit la première ascension du mont Blanc ?",
+         "choices": [
+          "Jacques Balmat et Michel Paccard",
+          "Horace-Bénédict de Saussure",
+          "Edmund Hillary",
+          "Roger Frison-Roche"
+         ],
+         "answer": 0,
+         "explain": "De Saussure les suit l'année suivante.",
+         "source": {
+          "label": "Wikipédia : Jacques Balmat",
+          "url": "https://fr.wikipedia.org/wiki/Jacques_Balmat"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle chaîne forme la frontière avec l'Espagne ?",
+         "choices": [
+          "Les Pyrénées",
+          "Les Alpes",
+          "Les Cévennes",
+          "Le Jura"
+         ],
+         "answer": 0,
+         "explain": "Avec l'Andorre au milieu.",
+         "source": {
+          "label": "Wikipédia : Pyrénées",
+          "url": "https://fr.wikipedia.org/wiki/Pyrénées"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel ensemble volcanique du Massif central est inscrit à l'Unesco ?",
+         "choices": [
+          "La chaîne des Puys",
+          "Les Cévennes",
+          "Le Vercors",
+          "Le Morvan"
+         ],
+         "answer": 0,
+         "explain": "Avec la faille de Limagne, depuis 2018.",
+         "source": {
+          "label": "Wikipédia : Chaîne des Puys",
+          "url": "https://fr.wikipedia.org/wiki/Chaîne_des_Puys"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le point culminant du Massif central ?",
+         "answers": [
+          "Puy de Sancy",
+          "Sancy",
+          "le puy de Sancy"
+         ],
+         "explain": "1 885 m.",
+         "source": {
+          "label": "Wikipédia : Puy de Sancy",
+          "url": "https://fr.wikipedia.org/wiki/Puy_de_Sancy"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle montagne est surnommée le « géant de Provence » ?",
+         "choices": [
+          "Le mont Ventoux",
+          "Le mont Aigoual",
+          "La montagne Sainte-Victoire",
+          "Le mont Mézenc"
+         ],
+         "answer": 0,
+         "explain": "Une étape mythique du Tour de France.",
+         "source": {
+          "label": "Wikipédia : Mont Ventoux",
+          "url": "https://fr.wikipedia.org/wiki/Mont_Ventoux"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel massif a donné son nom à une période des dinosaures ?",
+         "choices": [
+          "Le Jura",
+          "Les Vosges",
+          "Les Alpes",
+          "Les Pyrénées"
+         ],
+         "answer": 0,
+         "explain": "Le Jurassique.",
+         "source": {
+          "label": "Wikipédia : Massif du Jura",
+          "url": "https://fr.wikipedia.org/wiki/Massif_du_Jura"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_Mont_Blanc_in_summer.jpg?width=960",
+         "caption": "Le mont Blanc vu du ciel, en été.",
+         "credit": "CC BY 4.0, Olivier Cleynen, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Mont_Blanc_in_summer.jpg"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "regions-france",
+     "title": "Les régions de France",
+     "emoji": "🇫🇷",
+     "bonus": 20,
+     "description": "Les 18 régions, leurs chefs-lieux et ce qui les rend célèbres.",
+     "lessons": [
+      {
+       "id": "reg-1",
+       "title": "Les régions du Nord",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Depuis le <b>1er janvier 2016</b>, la France compte <b>18 régions</b> : <b>13 en métropole</b> et <b>5 en outre-mer</b>. Plusieurs anciennes régions ont été fusionnées. La France compte aussi 101 départements.</p><p>L'<b>Île-de-France</b> (chef-lieu <b>Paris</b>) est la région la plus peuplée : plus de 12 millions d'habitants, près d'un Français sur cinq. Les <b>Hauts-de-France</b> (chef-lieu <b>Lille</b>) réunissent le Nord-Pas-de-Calais et la Picardie ; la braderie de Lille et le maroilles en sont des symboles.</p><p>La <b>Normandie</b> (chef-lieu <b>Rouen</b>) est la terre du <b>camembert</b>, des plages du Débarquement et du <b>Mont-Saint-Michel</b>. La <b>Bretagne</b> (chef-lieu <b>Rennes</b>) est célèbre pour ses crêpes, ses phares et sa langue celtique, le breton. Le <b>Grand Est</b> (chef-lieu <b>Strasbourg</b>) réunit l'Alsace, la Lorraine et la Champagne-Ardenne : choucroute, cathédrale de Strasbourg et vin de <b>Champagne</b>.</p><p class=\"key\">18 régions depuis 2016 : 13 en métropole, 5 en outre-mer. Île-de-France (Paris), la plus peuplée. Hauts-de-France (Lille). Normandie (Rouen) : camembert, Mont-Saint-Michel. Bretagne (Rennes). Grand Est (Strasbourg) : Alsace, Lorraine, Champagne.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Région française",
+         "url": "https://fr.wikipedia.org/wiki/Région_française"
+        },
+        {
+         "label": "Wikipédia : Loi relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral",
+         "url": "https://fr.wikipedia.org/wiki/Loi_relative_à_la_délimitation_des_régions,_aux_élections_régionales_et_départementales_et_modifiant_le_calendrier_électoral"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "Combien de régions compte la France depuis 2016 ?",
+         "answer": 18,
+         "tolerance": 0,
+         "explain": "13 en métropole et 5 en outre-mer.",
+         "source": {
+          "label": "Wikipédia : Région française",
+          "url": "https://fr.wikipedia.org/wiki/Région_française"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de régions compte la France métropolitaine ?",
+         "answer": 13,
+         "tolerance": 0,
+         "explain": "Corse comprise.",
+         "source": {
+          "label": "Wikipédia : Région française",
+          "url": "https://fr.wikipedia.org/wiki/Région_française"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la région la plus peuplée de France ?",
+         "choices": [
+          "L'Île-de-France",
+          "Auvergne-Rhône-Alpes",
+          "Hauts-de-France",
+          "Provence-Alpes-Côte d'Azur"
+         ],
+         "answer": 0,
+         "explain": "Plus de 12 millions d'habitants.",
+         "source": {
+          "label": "Wikipédia : Île-de-France",
+          "url": "https://fr.wikipedia.org/wiki/Île-de-France"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le chef-lieu des Hauts-de-France ?",
+         "answers": [
+          "Lille"
+         ],
+         "explain": "La région réunit le Nord-Pas-de-Calais et la Picardie.",
+         "source": {
+          "label": "Wikipédia : Hauts-de-France",
+          "url": "https://fr.wikipedia.org/wiki/Hauts-de-France"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le chef-lieu de la Normandie ?",
+         "answers": [
+          "Rouen"
+         ],
+         "explain": "Caen accueille le conseil régional.",
+         "source": {
+          "label": "Wikipédia : Normandie (région administrative)",
+          "url": "https://fr.wikipedia.org/wiki/Normandie_(région_administrative)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le chef-lieu de la Bretagne ?",
+         "answers": [
+          "Rennes"
+         ],
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Région Bretagne",
+          "url": "https://fr.wikipedia.org/wiki/Région_Bretagne"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le chef-lieu du Grand Est ?",
+         "answers": [
+          "Strasbourg"
+         ],
+         "explain": "Siège du Parlement européen.",
+         "source": {
+          "label": "Wikipédia : Grand Est",
+          "url": "https://fr.wikipedia.org/wiki/Grand_Est"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles anciennes régions forment le Grand Est ?",
+         "choices": [
+          "Alsace, Lorraine, Champagne-Ardenne",
+          "Alsace, Franche-Comté, Lorraine",
+          "Picardie, Champagne, Lorraine",
+          "Bourgogne, Alsace, Lorraine"
+         ],
+         "answer": 0,
+         "explain": "Fusionnées en 2016.",
+         "source": {
+          "label": "Wikipédia : Grand Est",
+          "url": "https://fr.wikipedia.org/wiki/Grand_Est"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle région se trouve le Mont-Saint-Michel ?",
+         "choices": [
+          "La Normandie",
+          "La Bretagne",
+          "Les Pays de la Loire",
+          "Les Hauts-de-France"
+         ],
+         "answer": 0,
+         "explain": "Le Couesnon, qui marque la frontière, le laisse côté normand.",
+         "source": {
+          "label": "Wikipédia : Mont-Saint-Michel",
+          "url": "https://fr.wikipedia.org/wiki/Mont-Saint-Michel"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A9gions_de_France_2016_avec_outremer.svg?width=960",
+         "caption": "Les 18 régions françaises depuis 2016.",
+         "credit": "CC BY-SA 4.0, Superbenjamin, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9gions_de_France_2016_avec_outremer.svg"
+        }
+       ]
+      },
+      {
+       "id": "reg-2",
+       "title": "Les régions de l'Ouest et du Centre",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Les <b>Pays de la Loire</b> ont pour chef-lieu <b>Nantes</b>, ancienne capitale des ducs de Bretagne. On y court les <b>24 Heures du Mans</b>.</p><p>Le <b>Centre-Val de Loire</b> (chef-lieu <b>Orléans</b>, ville de Jeanne d'Arc) est le pays des <b>châteaux de la Loire</b> : Chambord, Chenonceau, Amboise… ainsi que de la cathédrale de <b>Chartres</b>.</p><p>La <b>Bourgogne-Franche-Comté</b> a pour chef-lieu <b>Dijon</b>, célèbre pour sa <b>moutarde</b>, tandis que le conseil régional siège à Besançon. La région est connue pour ses vins et le comté.</p><p>La <b>Nouvelle-Aquitaine</b> (chef-lieu <b>Bordeaux</b>) est la <b>plus vaste région de France</b>, de peu devant la Guyane. On y trouve les vignobles bordelais, le cognac, la côte basque et la <b>dune du Pilat</b>, la plus haute dune d'Europe.</p><p class=\"key\">Pays de la Loire (Nantes), 24 Heures du Mans. Centre-Val de Loire (Orléans), châteaux de la Loire. Bourgogne-Franche-Comté (Dijon), moutarde. Nouvelle-Aquitaine (Bordeaux), la plus vaste région, dune du Pilat.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Région française",
+         "url": "https://fr.wikipedia.org/wiki/Région_française"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quel est le chef-lieu des Pays de la Loire ?",
+         "answers": [
+          "Nantes"
+         ],
+         "explain": "Ancienne capitale des ducs de Bretagne.",
+         "source": {
+          "label": "Wikipédia : Pays de la Loire",
+          "url": "https://fr.wikipedia.org/wiki/Pays_de_la_Loire"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le chef-lieu du Centre-Val de Loire ?",
+         "answers": [
+          "Orléans",
+          "Orleans"
+         ],
+         "explain": "La ville de Jeanne d'Arc.",
+         "source": {
+          "label": "Wikipédia : Centre-Val de Loire",
+          "url": "https://fr.wikipedia.org/wiki/Centre-Val_de_Loire"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le chef-lieu de la Nouvelle-Aquitaine ?",
+         "answers": [
+          "Bordeaux"
+         ],
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Nouvelle-Aquitaine",
+          "url": "https://fr.wikipedia.org/wiki/Nouvelle-Aquitaine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la plus vaste région de France ?",
+         "choices": [
+          "La Nouvelle-Aquitaine",
+          "L'Occitanie",
+          "Auvergne-Rhône-Alpes",
+          "Le Grand Est"
+         ],
+         "answer": 0,
+         "explain": "De peu devant la Guyane.",
+         "source": {
+          "label": "Wikipédia : Nouvelle-Aquitaine",
+          "url": "https://fr.wikipedia.org/wiki/Nouvelle-Aquitaine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle région se trouve la dune du Pilat ?",
+         "choices": [
+          "La Nouvelle-Aquitaine",
+          "L'Occitanie",
+          "Les Pays de la Loire",
+          "La Bretagne"
+         ],
+         "answer": 0,
+         "explain": "La plus haute dune d'Europe.",
+         "source": {
+          "label": "Wikipédia : Dune du Pilat",
+          "url": "https://fr.wikipedia.org/wiki/Dune_du_Pilat"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle course automobile se déroule dans les Pays de la Loire ?",
+         "choices": [
+          "Les 24 Heures du Mans",
+          "Le Grand Prix de Monaco",
+          "Le Paris-Dakar",
+          "Le Tour de Corse"
+         ],
+         "answer": 0,
+         "explain": "Depuis 1923.",
+         "source": {
+          "label": "Wikipédia : 24 Heures du Mans",
+          "url": "https://fr.wikipedia.org/wiki/24_Heures_du_Mans"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ville est célèbre pour sa moutarde ?",
+         "choices": [
+          "Dijon",
+          "Besançon",
+          "Lyon",
+          "Reims"
+         ],
+         "answer": 0,
+         "explain": "Chef-lieu de la Bourgogne-Franche-Comté.",
+         "source": {
+          "label": "Wikipédia : Moutarde de Dijon",
+          "url": "https://fr.wikipedia.org/wiki/Moutarde_de_Dijon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle région se trouve Chambord ?",
+         "choices": [
+          "Le Centre-Val de Loire",
+          "Les Pays de la Loire",
+          "La Bourgogne-Franche-Comté",
+          "L'Île-de-France"
+         ],
+         "answer": 0,
+         "explain": "Dans le Loir-et-Cher.",
+         "source": {
+          "label": "Wikipédia : Château de Chambord",
+          "url": "https://fr.wikipedia.org/wiki/Château_de_Chambord"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle région n'a PAS été modifiée par la réforme de 2016 ?",
+         "choices": [
+          "La Bretagne",
+          "La Normandie",
+          "Le Grand Est",
+          "L'Occitanie"
+         ],
+         "answer": 0,
+         "explain": "Comme les Pays de la Loire, le Centre-Val de Loire, l'Île-de-France, PACA et la Corse.",
+         "source": {
+          "label": "Wikipédia : Loi relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral",
+          "url": "https://fr.wikipedia.org/wiki/Loi_relative_à_la_délimitation_des_régions,_aux_élections_régionales_et_départementales_et_modifiant_le_calendrier_électoral"
+         }
+        }
+       ]
+      },
+      {
+       "id": "reg-3",
+       "title": "Les régions du Sud",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>L'<b>Auvergne-Rhône-Alpes</b> (chef-lieu <b>Lyon</b>, capitale de la gastronomie) va des volcans d'Auvergne au mont Blanc. On y trouve <b>Clermont-Ferrand</b>, Grenoble et les grandes stations de ski.</p><p>L'<b>Occitanie</b> (chef-lieu <b>Toulouse</b>, la « ville rose », capitale de l'aéronautique avec <b>Airbus</b>) réunit l'ancien Languedoc-Roussillon et Midi-Pyrénées. On y visite la cité médiévale de <b>Carcassonne</b>, le <b>pont du Gard</b> et Lourdes.</p><p>La <b>Provence-Alpes-Côte d'Azur</b> (chef-lieu <b>Marseille</b>, plus ancienne ville de France, fondée par des Grecs vers 600 av. J.-C.) offre les calanques, les champs de <b>lavande</b>, Nice et la Côte d'Azur.</p><p>La <b>Corse</b> (chef-lieu <b>Ajaccio</b>, ville natale de Napoléon), surnommée l'« <b>île de Beauté</b> », est une collectivité au statut particulier.</p><p class=\"key\">Auvergne-Rhône-Alpes (Lyon) : volcans, Alpes. Occitanie (Toulouse) : Airbus, Carcassonne, pont du Gard. Provence-Alpes-Côte d'Azur (Marseille, fondée par des Grecs) : calanques, lavande. Corse (Ajaccio) : l'île de Beauté.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Région française",
+         "url": "https://fr.wikipedia.org/wiki/Région_française"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quel est le chef-lieu de l'Occitanie ?",
+         "answers": [
+          "Toulouse"
+         ],
+         "explain": "La « ville rose ».",
+         "source": {
+          "label": "Wikipédia : Occitanie (région administrative)",
+          "url": "https://fr.wikipedia.org/wiki/Occitanie_(région_administrative)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le chef-lieu d'Auvergne-Rhône-Alpes ?",
+         "answers": [
+          "Lyon"
+         ],
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Auvergne-Rhône-Alpes",
+          "url": "https://fr.wikipedia.org/wiki/Auvergne-Rhône-Alpes"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le chef-lieu de Provence-Alpes-Côte d'Azur ?",
+         "answers": [
+          "Marseille"
+         ],
+         "explain": "La plus ancienne ville de France.",
+         "source": {
+          "label": "Wikipédia : Provence-Alpes-Côte d'Azur",
+          "url": "https://fr.wikipedia.org/wiki/Provence-Alpes-Côte_d'Azur"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le chef-lieu de la Corse ?",
+         "answers": [
+          "Ajaccio"
+         ],
+         "explain": "La ville natale de Napoléon.",
+         "source": {
+          "label": "Wikipédia : Corse",
+          "url": "https://fr.wikipedia.org/wiki/Corse"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel avionneur est installé à Toulouse ?",
+         "choices": [
+          "Airbus",
+          "Boeing",
+          "Dassault",
+          "Embraer"
+         ],
+         "answer": 0,
+         "explain": "Toulouse est la capitale européenne de l'aéronautique.",
+         "source": {
+          "label": "Wikipédia : Toulouse",
+          "url": "https://fr.wikipedia.org/wiki/Toulouse"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle région se trouve la cité de Carcassonne ?",
+         "choices": [
+          "L'Occitanie",
+          "La Provence-Alpes-Côte d'Azur",
+          "La Nouvelle-Aquitaine",
+          "Auvergne-Rhône-Alpes"
+         ],
+         "answer": 0,
+         "explain": "Dans l'Aude.",
+         "source": {
+          "label": "Wikipédia : Cité de Carcassonne",
+          "url": "https://fr.wikipedia.org/wiki/Cité_de_Carcassonne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a fondé Marseille ?",
+         "choices": [
+          "Des Grecs",
+          "Des Romains",
+          "Des Phéniciens",
+          "Des Gaulois"
+         ],
+         "answer": 0,
+         "explain": "Des marins de Phocée, vers 600 av. J.-C.",
+         "source": {
+          "label": "Wikipédia : Marseille",
+          "url": "https://fr.wikipedia.org/wiki/Marseille"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment surnomme-t-on la Corse ?",
+         "choices": [
+          "L'île de Beauté",
+          "L'île aux fleurs",
+          "L'île de lumière",
+          "L'île d'émeraude"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Corse",
+          "url": "https://fr.wikipedia.org/wiki/Corse"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle plante colore les champs de Provence en été ?",
+         "choices": [
+          "La lavande",
+          "Le tournesol uniquement",
+          "Le colza",
+          "La bruyère"
+         ],
+         "answer": 0,
+         "explain": "Notamment sur le plateau de Valensole.",
+         "source": {
+          "label": "Wikipédia : Lavande",
+          "url": "https://fr.wikipedia.org/wiki/Lavande"
+         }
+        }
+       ]
+      },
+      {
+       "id": "reg-4",
+       "title": "Les régions d'outre-mer",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Les <b>cinq régions d'outre-mer</b> sont aussi des départements. Aux <b>Antilles</b>, dans la mer des Caraïbes : la <b>Guadeloupe</b> (chef-lieu <b>Basse-Terre</b>), un archipel dont les deux îles principales dessinent un papillon, et la <b>Martinique</b> (chef-lieu <b>Fort-de-France</b>). En 1902, l'éruption de la <b>montagne Pelée</b> y a détruit la ville de Saint-Pierre, faisant près de 30 000 morts.</p><p>En Amérique du Sud, la <b>Guyane</b> (chef-lieu <b>Cayenne</b>), voisine du <b>Brésil</b> et du Suriname, est couverte à plus de 90 % par la forêt amazonienne. Les fusées européennes décollent du centre spatial de <b>Kourou</b>.</p><p>Dans l'océan Indien : <b>La Réunion</b> (chef-lieu <b>Saint-Denis</b>), où le <b>piton de la Fournaise</b> est l'un des volcans les plus actifs du monde, et <b>Mayotte</b> (chef-lieu <b>Mamoudzou</b>), dans l'archipel des Comores, devenue en <b>2011</b> le 101ᵉ département français.</p><p class=\"key\">Guadeloupe (Basse-Terre), Martinique (Fort-de-France, montagne Pelée 1902), Guyane (Cayenne, forêt amazonienne, Kourou), La Réunion (Saint-Denis, piton de la Fournaise), Mayotte (Mamoudzou, 101ᵉ département en 2011).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Département et région d'outre-mer",
+         "url": "https://fr.wikipedia.org/wiki/Département_et_région_d'outre-mer"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "Combien de régions d'outre-mer compte la France ?",
+         "answer": 5,
+         "tolerance": 0,
+         "explain": "Guadeloupe, Martinique, Guyane, La Réunion, Mayotte.",
+         "source": {
+          "label": "Wikipédia : Département et région d'outre-mer",
+          "url": "https://fr.wikipedia.org/wiki/Département_et_région_d'outre-mer"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le chef-lieu de la Martinique ?",
+         "answers": [
+          "Fort-de-France",
+          "Fort de France"
+         ],
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Martinique",
+          "url": "https://fr.wikipedia.org/wiki/Martinique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le chef-lieu de la Guadeloupe ?",
+         "choices": [
+          "Basse-Terre",
+          "Pointe-à-Pitre",
+          "Les Abymes",
+          "Grande-Terre"
+         ],
+         "answer": 0,
+         "explain": "Pointe-à-Pitre est la ville principale.",
+         "source": {
+          "label": "Wikipédia : Guadeloupe",
+          "url": "https://fr.wikipedia.org/wiki/Guadeloupe"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le chef-lieu de la Guyane ?",
+         "answers": [
+          "Cayenne"
+         ],
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Guyane",
+          "url": "https://fr.wikipedia.org/wiki/Guyane"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle base spatiale se trouve en Guyane ?",
+         "choices": [
+          "Kourou",
+          "Cap Canaveral",
+          "Baïkonour",
+          "Toulouse"
+         ],
+         "answer": 0,
+         "explain": "Le centre spatial guyanais.",
+         "source": {
+          "label": "Wikipédia : Centre spatial guyanais",
+          "url": "https://fr.wikipedia.org/wiki/Centre_spatial_guyanais"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel volcan très actif se trouve à La Réunion ?",
+         "choices": [
+          "Le piton de la Fournaise",
+          "La montagne Pelée",
+          "La Soufrière",
+          "Le Karthala"
+         ],
+         "answer": 0,
+         "explain": "L'un des plus actifs du monde.",
+         "source": {
+          "label": "Wikipédia : Piton de la Fournaise",
+          "url": "https://fr.wikipedia.org/wiki/Piton_de_la_Fournaise"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ville l'éruption de la montagne Pelée détruit-elle en 1902 ?",
+         "choices": [
+          "Saint-Pierre",
+          "Fort-de-France",
+          "Pointe-à-Pitre",
+          "Cayenne"
+         ],
+         "answer": 0,
+         "explain": "Près de 30 000 morts.",
+         "source": {
+          "label": "Wikipédia : Éruption de la montagne Pelée en 1902",
+          "url": "https://fr.wikipedia.org/wiki/Éruption_de_la_montagne_Pelée_en_1902"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Mayotte devient-elle un département ?",
+         "answer": 2011,
+         "tolerance": 0,
+         "explain": "Le 101ᵉ.",
+         "source": {
+          "label": "Wikipédia : Mayotte",
+          "url": "https://fr.wikipedia.org/wiki/Mayotte"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel océan se trouve La Réunion ?",
+         "choices": [
+          "L'océan Indien",
+          "L'océan Atlantique",
+          "L'océan Pacifique",
+          "La mer des Caraïbes"
+         ],
+         "answer": 0,
+         "explain": "Comme Mayotte.",
+         "source": {
+          "label": "Wikipédia : La Réunion",
+          "url": "https://fr.wikipedia.org/wiki/La_Réunion"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels pays bordent la Guyane ?",
+         "choices": [
+          "Le Brésil et le Suriname",
+          "Le Venezuela et la Colombie",
+          "Le Pérou et la Bolivie",
+          "Le Guyana et le Venezuela"
+         ],
+         "answer": 0,
+         "explain": "C'est la plus longue frontière terrestre de la France, avec le Brésil.",
+         "source": {
+          "label": "Wikipédia : Guyane",
+          "url": "https://fr.wikipedia.org/wiki/Guyane"
          }
         }
        ]

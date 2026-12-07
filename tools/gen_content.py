@@ -9,6 +9,8 @@ from packs_cinema2 import hit, kub, spi, HIT_IMG, KUB_IMG, SPI_IMG
 from packs_cinema3 import cha, kur, cop, CHA_IMG, KUR_IMG, COP_IMG
 from packs_hist2 import rome, ma, ren, ROME_IMG, MA_IMG, REN_IMG
 from packs_geopol import gm, gf, dec, ue, GM_IMG, GF_IMG, DEC_IMG, UE_IMG
+from packs_sci2 import inv, tp, dar, dino, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG
+from packs_geo2 import cm, fm, reg, CM_IMG, FM_IMG, REG_IMG
 from packs_cinema4 import sco, tar, nol, miy, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
@@ -265,12 +267,12 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 content = {
- "version": 7,
+ "version": 8,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
   {"id":"histoire","title":"Histoire","themes":[
@@ -288,9 +290,16 @@ content = {
     {"id":"construction-europeenne","title":"La construction européenne","emoji":"🇪🇺","bonus":20,"description":"De la déclaration Schuman à l'Union à 27 : comment l'Europe s'est unie.","lessons":ue}]},
   {"id":"sciences","title":"Sciences","themes":[
     {"id":"systeme-solaire","title":"Le Système solaire","emoji":"🪐","bonus":20,"description":"Le Soleil, les huit planètes et tout ce qui gravite autour.","lessons":sol},
-    {"id":"corps-humain","title":"Le corps humain","emoji":"🫀","bonus":20,"description":"Os, muscles, cœur, cerveau et digestion : la machine que l'on habite.","lessons":hb}]},
+    {"id":"corps-humain","title":"Le corps humain","emoji":"🫀","bonus":20,"description":"Os, muscles, cœur, cerveau et digestion : la machine que l'on habite.","lessons":hb},
+    {"id":"inventions","title":"Les grandes inventions","emoji":"💡","bonus":20,"description":"De la roue au smartphone : les inventions qui ont changé le monde.","lessons":inv},
+    {"id":"tableau-periodique","title":"Le tableau périodique","emoji":"⚗️","bonus":20,"description":"Atomes, éléments et familles : la carte de toute la matière.","lessons":tp},
+    {"id":"darwin","title":"Darwin et l'évolution","emoji":"🐢","bonus":20,"description":"Du voyage du Beagle à l'ADN : comment les espèces se transforment.","lessons":dar},
+    {"id":"dinosaures","title":"Les dinosaures","emoji":"🦕","bonus":20,"description":"Du Trias à l'astéroïde : plus de 160 millions d'années de règne.","lessons":dino}]},
   {"id":"geographie","title":"Géographie","themes":[
-    {"id":"capitales-europe","title":"Pays et capitales d'Europe","emoji":"🗺️","bonus":20,"description":"Quatre tours d'Europe pour ne plus confondre Riga et Vilnius, ni Slovénie et Slovaquie.","lessons":geo}]},
+    {"id":"capitales-europe","title":"Pays et capitales d'Europe","emoji":"🗺️","bonus":20,"description":"Quatre tours d'Europe pour ne plus confondre Riga et Vilnius, ni Slovénie et Slovaquie.","lessons":geo},
+    {"id":"capitales-monde","title":"Capitales du monde","emoji":"🌏","bonus":20,"description":"Asie, Moyen-Orient, Afrique, Amériques et Océanie, avec tous les pièges.","lessons":cm},
+    {"id":"fleuves-montagnes","title":"Fleuves et montagnes","emoji":"🏔️","bonus":20,"description":"Du Nil à l'Everest, de la Loire au mont Blanc.","lessons":fm},
+    {"id":"regions-france","title":"Les régions de France","emoji":"🇫🇷","bonus":20,"description":"Les 18 régions, leurs chefs-lieux et ce qui les rend célèbres.","lessons":reg}]},
   {"id":"litterature","title":"Littérature","themes":[
     {"id":"mythologie","title":"La mythologie grecque","emoji":"🏛️","bonus":20,"description":"Dieux, héros et épopées d'Homère : les histoires qui irriguent encore notre langue.","lessons":myth},
     {"id":"ecrivains-xixe","title":"Les grands écrivains du XIXᵉ siècle","emoji":"🖋️","bonus":20,"description":"Hugo, Balzac, Flaubert, Baudelaire, Zola : le siècle d'or du roman français.","lessons":lit}]},
