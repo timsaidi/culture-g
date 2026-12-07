@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "settings": {
   "passRatio": 0.8,
   "retryDelayMinutes": 1
@@ -1320,13 +1320,1299 @@
        ]
       }
      ]
+    },
+    {
+     "id": "egypte",
+     "title": "L'Égypte antique",
+     "emoji": "🏺",
+     "bonus": 20,
+     "description": "Trois mille ans de pharaons, de pyramides et de dieux, jusqu'au déchiffrement des hiéroglyphes.",
+     "lessons": [
+      {
+       "id": "eg-1",
+       "title": "Le Nil et les pharaons",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>« L'Égypte est un don du Nil », écrivait l'historien grec Hérodote. Chaque été, la <b>crue du Nil</b> dépose sur ses rives un limon noir et fertile : au milieu du désert, une étroite bande de terre permet de nourrir tout un peuple.</p><p>Vers <b>3100 av. J.-C.</b>, la Haute-Égypte (le sud) et la Basse-Égypte (le nord, avec le delta) sont unifiées. Le roi, le <b>pharaon</b>, est considéré comme un dieu vivant. Il porte la double couronne des deux royaumes.</p><p>L'histoire égyptienne dure près de trois millénaires, découpés en <b>Ancien</b>, <b>Moyen</b> et <b>Nouvel Empire</b>. Parmi les pharaons célèbres : <b>Khéops</b>, le bâtisseur de la Grande Pyramide ; <b>Hatchepsout</b>, une femme pharaon ; <b>Ramsès II</b>, qui régna plus de 60 ans au Nouvel Empire.</p><p>La dernière souveraine est <b>Cléopâtre VII</b>, issue d'une dynastie grecque, celle des Ptolémées. À sa mort en <b>30 av. J.-C.</b>, l'Égypte devient une province de <b>Rome</b>.</p><p class=\"key\">Le Nil et sa crue fertile. Unification vers 3100 av. J.-C. Ancien, Moyen et Nouvel Empire. Cléopâtre VII, dernière reine (30 av. J.-C.).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Égypte antique",
+         "url": "https://fr.wikipedia.org/wiki/Égypte_antique"
+        },
+        {
+         "label": "Wikipédia : Pharaon",
+         "url": "https://fr.wikipedia.org/wiki/Pharaon"
+        },
+        {
+         "label": "Wikipédia : Nil",
+         "url": "https://fr.wikipedia.org/wiki/Nil"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qui a écrit que « l'Égypte est un don du Nil » ?",
+         "choices": [
+          "Hérodote",
+          "Platon",
+          "Jules César",
+          "Homère"
+         ],
+         "answer": 0,
+         "explain": "L'historien grec du Vᵉ siècle av. J.-C.",
+         "source": {
+          "label": "Wikipédia : Égypte antique",
+          "url": "https://fr.wikipedia.org/wiki/Égypte_antique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'apporte la crue annuelle du Nil ?",
+         "choices": [
+          "Un limon fertile",
+          "Du sable du désert",
+          "De l'eau salée",
+          "De l'or"
+         ],
+         "answer": 0,
+         "explain": "Ce limon noir a donné à l'Égypte son nom ancien, Kemet, « la terre noire ».",
+         "source": {
+          "label": "Wikipédia : Nil",
+          "url": "https://fr.wikipedia.org/wiki/Nil"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment appelle-t-on le roi de l'Égypte antique ?",
+         "answers": [
+          "Pharaon",
+          "le pharaon"
+         ],
+         "explain": "Le mot vient d'une expression signifiant « la grande maison ».",
+         "source": {
+          "label": "Wikipédia : Pharaon",
+          "url": "https://fr.wikipedia.org/wiki/Pharaon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Vers quand l'Égypte est-elle unifiée ?",
+         "choices": [
+          "Vers 3100 av. J.-C.",
+          "Vers 1000 av. J.-C.",
+          "Vers 500 av. J.-C.",
+          "Vers 10 000 av. J.-C."
+         ],
+         "answer": 0,
+         "explain": "Union de la Haute et de la Basse-Égypte.",
+         "source": {
+          "label": "Wikipédia : Égypte antique",
+          "url": "https://fr.wikipedia.org/wiki/Égypte_antique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pharaon a régné plus de 60 ans au Nouvel Empire ?",
+         "choices": [
+          "Ramsès II",
+          "Toutânkhamon",
+          "Khéops",
+          "Akhenaton"
+         ],
+         "answer": 0,
+         "explain": "Il règne environ 66 ans.",
+         "source": {
+          "label": "Wikipédia : Ramsès II",
+          "url": "https://fr.wikipedia.org/wiki/Ramsès_II"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui était Hatchepsout ?",
+         "choices": [
+          "Une femme pharaon",
+          "Une déesse",
+          "Une reine grecque",
+          "Une prêtresse d'Isis"
+         ],
+         "answer": 0,
+         "explain": "Elle règne au XVᵉ siècle av. J.-C.",
+         "source": {
+          "label": "Wikipédia : Hatchepsout",
+          "url": "https://fr.wikipedia.org/wiki/Hatchepsout"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui est la dernière reine de l'Égypte antique ?",
+         "answers": [
+          "Cléopâtre",
+          "Cleopatre",
+          "Cléopâtre VII"
+         ],
+         "explain": "Cléopâtre VII meurt en 30 av. J.-C.",
+         "source": {
+          "label": "Wikipédia : Cléopâtre VII",
+          "url": "https://fr.wikipedia.org/wiki/Cléopâtre_VII"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel empire annexe l'Égypte en 30 av. J.-C. ?",
+         "choices": [
+          "L'Empire romain",
+          "L'Empire perse",
+          "L'Empire ottoman",
+          "L'Empire d'Alexandre"
+         ],
+         "answer": 0,
+         "explain": "Après la mort de Cléopâtre.",
+         "source": {
+          "label": "Wikipédia : Égypte antique",
+          "url": "https://fr.wikipedia.org/wiki/Égypte_antique"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Pyramid_and_the_Sphinx.jpg?width=960",
+         "caption": "La Grande Pyramide et le Sphinx de Gizeh, photographie du XIXᵉ siècle.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_and_the_Sphinx.jpg"
+        }
+       ]
+      },
+      {
+       "id": "eg-2",
+       "title": "Pyramides et momies",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Les pharaons de l'Ancien Empire se font enterrer dans des <b>pyramides</b>. La plus grande, celle de <b>Khéops</b> à <b>Gizeh</b>, date d'environ 2560 av. J.-C. et mesurait à l'origine environ <b>146 mètres</b>. Elle est restée la plus haute construction humaine pendant près de 4 000 ans, et c'est la seule des Sept Merveilles du monde antique encore debout. Le <b>Sphinx</b>, lion à tête humaine, veille à ses pieds.</p><p>Pour les Égyptiens, le corps doit être conservé pour la vie éternelle : c'est la <b>momification</b>. Elle dure environ <b>70 jours</b>. On retire les organes, placés dans des <b>vases canopes</b>, et le cerveau, extrait par le nez. On dessèche le corps avec du <b>natron</b>, un sel naturel, puis on l'enveloppe de bandelettes de lin.</p><p>Au Nouvel Empire, les pharaons sont plutôt enterrés dans la <b>Vallée des Rois</b>, près de Thèbes (Louxor). C'est là qu'en <b>1922</b>, l'archéologue britannique <b>Howard Carter</b> découvre la tombe presque intacte du jeune <b>Toutânkhamon</b> et son célèbre masque d'or.</p><p class=\"key\">Khéops à Gizeh (146 m, seule merveille antique encore debout). Momification en 70 jours, vases canopes, natron. Toutânkhamon découvert par Carter en 1922.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Pyramide de Khéops",
+         "url": "https://fr.wikipedia.org/wiki/Pyramide_de_Khéops"
+        },
+        {
+         "label": "Wikipédia : Momification dans l'Égypte antique",
+         "url": "https://fr.wikipedia.org/wiki/Momification_dans_l'Égypte_antique"
+        },
+        {
+         "label": "Wikipédia : Toutânkhamon",
+         "url": "https://fr.wikipedia.org/wiki/Toutânkhamon"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Sur quel site se trouve la pyramide de Khéops ?",
+         "answers": [
+          "Gizeh",
+          "Giza"
+         ],
+         "explain": "Près du Caire.",
+         "source": {
+          "label": "Wikipédia : Pyramide de Khéops",
+          "url": "https://fr.wikipedia.org/wiki/Pyramide_de_Khéops"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Quelle était la hauteur d'origine de la pyramide de Khéops, en mètres ?",
+         "answer": 146,
+         "tolerance": 5,
+         "explain": "Environ 146 m ; elle en mesure environ 138 aujourd'hui.",
+         "source": {
+          "label": "Wikipédia : Pyramide de Khéops",
+          "url": "https://fr.wikipedia.org/wiki/Pyramide_de_Khéops"
+         },
+         "unit": "m"
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la seule des Sept Merveilles du monde antique encore debout ?",
+         "choices": [
+          "La pyramide de Khéops",
+          "Le phare d'Alexandrie",
+          "Le colosse de Rhodes",
+          "Les jardins de Babylone"
+         ],
+         "answer": 0,
+         "explain": "Les six autres ont disparu.",
+         "source": {
+          "label": "Wikipédia : Sept Merveilles du monde",
+          "url": "https://fr.wikipedia.org/wiki/Sept_Merveilles_du_monde"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de temps dure environ la momification ?",
+         "choices": [
+          "70 jours",
+          "7 jours",
+          "7 mois",
+          "7 ans"
+         ],
+         "answer": 0,
+         "explain": "Selon Hérodote et les sources égyptiennes.",
+         "source": {
+          "label": "Wikipédia : Momification dans l'Égypte antique",
+          "url": "https://fr.wikipedia.org/wiki/Momification_dans_l'Égypte_antique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où place-t-on les organes du défunt ?",
+         "choices": [
+          "Dans des vases canopes",
+          "Dans un sarcophage à part",
+          "Dans le Nil",
+          "Dans des pyramides miniatures"
+         ],
+         "answer": 0,
+         "explain": "Quatre vases, protégés par les quatre fils d'Horus.",
+         "source": {
+          "label": "Wikipédia : Vase canope",
+          "url": "https://fr.wikipedia.org/wiki/Vase_canope"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel sel naturel sert à dessécher le corps ?",
+         "choices": [
+          "Le natron",
+          "Le sel de mer",
+          "Le salpêtre",
+          "Le bicarbonate"
+         ],
+         "answer": 0,
+         "explain": "Il est récolté dans des lacs asséchés.",
+         "source": {
+          "label": "Wikipédia : Momification dans l'Égypte antique",
+          "url": "https://fr.wikipedia.org/wiki/Momification_dans_l'Égypte_antique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui découvre la tombe de Toutânkhamon en 1922 ?",
+         "choices": [
+          "Howard Carter",
+          "Jean-François Champollion",
+          "Auguste Mariette",
+          "Indiana Jones"
+         ],
+         "answer": 0,
+         "explain": "Avec le financement de Lord Carnarvon.",
+         "source": {
+          "label": "Wikipédia : Toutânkhamon",
+          "url": "https://fr.wikipedia.org/wiki/Toutânkhamon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle vallée sont enterrés les pharaons du Nouvel Empire ?",
+         "choices": [
+          "La Vallée des Rois",
+          "La vallée du Rhône",
+          "La vallée de la Mort",
+          "La vallée du Nil Bleu"
+         ],
+         "answer": 0,
+         "explain": "Sur la rive ouest du Nil, face à Louxor.",
+         "source": {
+          "label": "Wikipédia : Vallée des Rois",
+          "url": "https://fr.wikipedia.org/wiki/Vallée_des_Rois"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que le Sphinx de Gizeh ?",
+         "choices": [
+          "Un lion à tête humaine",
+          "Un oiseau à tête de femme",
+          "Un taureau ailé",
+          "Un serpent géant"
+         ],
+         "answer": 0,
+         "explain": "Il est taillé dans la roche.",
+         "source": {
+          "label": "Wikipédia : Sphinx de Gizeh",
+          "url": "https://fr.wikipedia.org/wiki/Sphinx_de_Gizeh"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tutankhamun%27s_mask%2C_Burton_photograph_P0744%2C_1922.jpg?width=960",
+         "caption": "Le masque funéraire de Toutânkhamon, photographié par Harry Burton lors des fouilles de Howard Carter.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Tutankhamun%27s_mask%2C_Burton_photograph_P0744%2C_1922.jpg"
+        }
+       ]
+      },
+      {
+       "id": "eg-3",
+       "title": "Les dieux et l'au-delà",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Les Égyptiens vénèrent des centaines de dieux, souvent représentés avec une tête d'animal. <b>Rê</b> est le dieu du Soleil. <b>Osiris</b> règne sur le monde des morts : tué par son frère <b>Seth</b>, il est ramené à la vie par son épouse <b>Isis</b>. Leur fils <b>Horus</b> a une tête de <b>faucon</b>.</p><b>Anubis</b>, à tête de <b>chacal</b>, protège les morts et l'embaumement. <b>Thot</b>, à tête d'ibis, est le dieu de l'écriture et du savoir. <b>Bastet</b> est la déesse-chatte.<p>Après la mort, le défunt passe l'épreuve de la <b>pesée du cœur</b> : son cœur est posé sur une balance face à la <b>plume de Maât</b>, symbole de vérité et de justice. S'il est plus lourd que la plume, une créature monstrueuse, Ammit, le dévore. Les formules pour réussir ce voyage sont réunies dans le <b>Livre des morts</b>.</p><p>Vers 1350 av. J.-C., le pharaon <b>Akhenaton</b> tente d'imposer le culte d'un dieu unique, le disque solaire <b>Aton</b>, avec son épouse <b>Néfertiti</b>. Sa réforme est abandonnée après sa mort.</p><p class=\"key\">Rê (Soleil), Osiris (morts), Isis, Horus (faucon), Anubis (chacal), Thot (écriture). Pesée du cœur face à la plume de Maât. Akhenaton et Aton.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Religion de l'Égypte antique",
+         "url": "https://fr.wikipedia.org/wiki/Religion_de_l'Égypte_antique"
+        },
+        {
+         "label": "Wikipédia : Livre des morts des Anciens Égyptiens",
+         "url": "https://fr.wikipedia.org/wiki/Livre_des_morts_des_Anciens_Égyptiens"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel dieu égyptien est le dieu du Soleil ?",
+         "choices": [
+          "Rê",
+          "Osiris",
+          "Anubis",
+          "Seth"
+         ],
+         "answer": 0,
+         "explain": "On l'écrit aussi Râ.",
+         "source": {
+          "label": "Wikipédia : Rê",
+          "url": "https://fr.wikipedia.org/wiki/Rê"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel dieu règne sur le royaume des morts ?",
+         "choices": [
+          "Osiris",
+          "Horus",
+          "Thot",
+          "Rê"
+         ],
+         "answer": 0,
+         "explain": "Ramené à la vie par Isis après son assassinat par Seth.",
+         "source": {
+          "label": "Wikipédia : Osiris",
+          "url": "https://fr.wikipedia.org/wiki/Osiris"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle tête a le dieu Anubis ?",
+         "choices": [
+          "Une tête de chacal",
+          "Une tête de faucon",
+          "Une tête d'ibis",
+          "Une tête de chat"
+         ],
+         "answer": 0,
+         "explain": "Il préside à l'embaumement.",
+         "source": {
+          "label": "Wikipédia : Anubis",
+          "url": "https://fr.wikipedia.org/wiki/Anubis"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel animal représente Horus ?",
+         "choices": [
+          "Le faucon",
+          "Le crocodile",
+          "Le scarabée",
+          "Le lion"
+         ],
+         "answer": 0,
+         "explain": "Fils d'Osiris et d'Isis.",
+         "source": {
+          "label": "Wikipédia : Horus",
+          "url": "https://fr.wikipedia.org/wiki/Horus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel dieu, à tête d'ibis, est le dieu de l'écriture ?",
+         "choices": [
+          "Thot",
+          "Ptah",
+          "Amon",
+          "Sobek"
+         ],
+         "answer": 0,
+         "explain": "Il est le patron des scribes.",
+         "source": {
+          "label": "Wikipédia : Thot",
+          "url": "https://fr.wikipedia.org/wiki/Thot"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Face à quoi le cœur du défunt est-il pesé ?",
+         "choices": [
+          "La plume de Maât",
+          "Une pierre sacrée",
+          "Le cœur d'un taureau",
+          "Une pièce d'or"
+         ],
+         "answer": 0,
+         "explain": "Maât symbolise la vérité et l'ordre du monde.",
+         "source": {
+          "label": "Wikipédia : Psychostasie",
+          "url": "https://fr.wikipedia.org/wiki/Psychostasie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel dieu Akhenaton voulait-il imposer ?",
+         "choices": [
+          "Aton, le disque solaire",
+          "Amon",
+          "Osiris",
+          "Seth"
+         ],
+         "answer": 0,
+         "explain": "Un culte quasi unique, abandonné après lui.",
+         "source": {
+          "label": "Wikipédia : Akhenaton",
+          "url": "https://fr.wikipedia.org/wiki/Akhenaton"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est l'épouse d'Akhenaton, célèbre pour son buste ?",
+         "answers": [
+          "Néfertiti",
+          "Nefertiti"
+         ],
+         "explain": "Son buste est conservé au Neues Museum de Berlin.",
+         "source": {
+          "label": "Wikipédia : Néfertiti",
+          "url": "https://fr.wikipedia.org/wiki/Néfertiti"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/BD_Hunefer_cropped_1.jpg?width=960",
+         "caption": "La pesée du cœur, papyrus de Hunefer (Livre des morts), vers 1300 av. J.-C. Anubis guide le défunt, Thot note le résultat.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:BD_Hunefer_cropped_1.jpg"
+        }
+       ]
+      },
+      {
+       "id": "eg-4",
+       "title": "Champollion et les hiéroglyphes",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Les Égyptiens écrivent avec des <b>hiéroglyphes</b>, un mot grec qui signifie « gravures sacrées ». Certains signes représentent des sons, d'autres des idées. Les noms des pharaons sont entourés d'un ovale, le <b>cartouche</b>. Les <b>scribes</b> écrivent aussi sur du <b>papyrus</b>, fabriqué à partir d'une plante du Nil.</p><p>Après la fin de l'Antiquité, plus personne ne sait les lire. En <b>1799</b>, pendant l'expédition d'Égypte de Bonaparte, des soldats français découvrent à Rosette la <b>pierre de Rosette</b>. Elle porte un même décret en trois écritures : <b>hiéroglyphes</b>, <b>démotique</b> et <b>grec ancien</b>. Récupérée par les Britanniques en 1801, elle est exposée au <b>British Museum</b> de Londres.</p><p>En comparant les textes, le Français <b>Jean-François Champollion</b>, né à <b>Figeac</b>, parvient à déchiffrer les hiéroglyphes. Il annonce sa découverte en <b>1822</b>, dans sa célèbre <i>Lettre à M. Dacier</i>. C'est la naissance de l'<b>égyptologie</b>.</p><p>Autre trace de l'Égypte en France : l'<b>obélisque de Louxor</b>, offert par l'Égypte, se dresse place de la Concorde à Paris depuis 1836.</p><p class=\"key\">Hiéroglyphes = « gravures sacrées ». Pierre de Rosette (1799, trois écritures, British Museum). Champollion déchiffre en 1822.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Hiéroglyphe égyptien",
+         "url": "https://fr.wikipedia.org/wiki/Hiéroglyphe_égyptien"
+        },
+        {
+         "label": "Wikipédia : Pierre de Rosette",
+         "url": "https://fr.wikipedia.org/wiki/Pierre_de_Rosette"
+        },
+        {
+         "label": "Wikipédia : Jean-François Champollion",
+         "url": "https://fr.wikipedia.org/wiki/Jean-François_Champollion"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Que signifie le mot « hiéroglyphe » ?",
+         "choices": [
+          "Gravures sacrées",
+          "Écriture des rois",
+          "Langue du Nil",
+          "Dessins d'animaux"
+         ],
+         "answer": 0,
+         "explain": "Du grec hieros (sacré) et gluphein (graver).",
+         "source": {
+          "label": "Wikipédia : Hiéroglyphe égyptien",
+          "url": "https://fr.wikipedia.org/wiki/Hiéroglyphe_égyptien"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle la pierre qui a permis de déchiffrer les hiéroglyphes ?",
+         "answers": [
+          "Pierre de Rosette",
+          "Rosette",
+          "la pierre de Rosette"
+         ],
+         "explain": "Découverte en 1799 près de Rosette (Rachid).",
+         "source": {
+          "label": "Wikipédia : Pierre de Rosette",
+          "url": "https://fr.wikipedia.org/wiki/Pierre_de_Rosette"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "En combien d'écritures est gravé le texte de la pierre de Rosette ?",
+         "choices": [
+          "Trois",
+          "Deux",
+          "Quatre",
+          "Une seule"
+         ],
+         "answer": 0,
+         "explain": "Hiéroglyphes, démotique et grec ancien.",
+         "source": {
+          "label": "Wikipédia : Pierre de Rosette",
+          "url": "https://fr.wikipedia.org/wiki/Pierre_de_Rosette"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où est conservée la pierre de Rosette ?",
+         "choices": [
+          "Au British Museum, à Londres",
+          "Au Louvre, à Paris",
+          "Au musée du Caire",
+          "À Berlin"
+         ],
+         "answer": 0,
+         "explain": "Les Britanniques l'ont récupérée en 1801.",
+         "source": {
+          "label": "Wikipédia : Pierre de Rosette",
+          "url": "https://fr.wikipedia.org/wiki/Pierre_de_Rosette"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui a déchiffré les hiéroglyphes ?",
+         "answers": [
+          "Champollion",
+          "Jean-François Champollion"
+         ],
+         "explain": "Un Français né à Figeac en 1790.",
+         "source": {
+          "label": "Wikipédia : Jean-François Champollion",
+          "url": "https://fr.wikipedia.org/wiki/Jean-François_Champollion"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Champollion annonce-t-il avoir déchiffré les hiéroglyphes ?",
+         "answer": 1822,
+         "tolerance": 0,
+         "explain": "Dans sa Lettre à M. Dacier.",
+         "source": {
+          "label": "Wikipédia : Jean-François Champollion",
+          "url": "https://fr.wikipedia.org/wiki/Jean-François_Champollion"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on l'ovale qui entoure le nom d'un pharaon ?",
+         "choices": [
+          "Un cartouche",
+          "Un scarabée",
+          "Un obélisque",
+          "Un sceau"
+         ],
+         "answer": 0,
+         "explain": "Les cartouches de Ptolémée et de Cléopâtre ont aidé Champollion.",
+         "source": {
+          "label": "Wikipédia : Cartouche (Égypte antique)",
+          "url": "https://fr.wikipedia.org/wiki/Cartouche_(Égypte_antique)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où se trouve l'obélisque de Louxor à Paris ?",
+         "choices": [
+          "Place de la Concorde",
+          "Place de l'Étoile",
+          "Place de la Bastille",
+          "Au Louvre"
+         ],
+         "answer": 0,
+         "explain": "Érigé en 1836.",
+         "source": {
+          "label": "Wikipédia : Obélisque de Louxor",
+          "url": "https://fr.wikipedia.org/wiki/Obélisque_de_Louxor"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quel support les scribes écrivent-ils ?",
+         "choices": [
+          "Du papyrus",
+          "Du parchemin",
+          "Du papier de riz",
+          "Des tablettes d'argile"
+         ],
+         "answer": 0,
+         "explain": "Fabriqué à partir d'une plante des bords du Nil.",
+         "source": {
+          "label": "Wikipédia : Papyrus",
+          "url": "https://fr.wikipedia.org/wiki/Papyrus"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Leon_Cogniet_-_Jean-Francois_Champollion.jpg?width=960",
+         "caption": "Jean-François Champollion, portrait par Léon Cogniet, 1831.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Leon_Cogniet_-_Jean-Francois_Champollion.jpg"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
   {
    "id": "geopolitique",
    "title": "Géopolitique",
-   "themes": []
+   "themes": [
+    {
+     "id": "premiere-guerre",
+     "title": "La Première Guerre mondiale",
+     "emoji": "🎖️",
+     "bonus": 20,
+     "description": "De Sarajevo au traité de Versailles : la guerre qui a fait basculer le XXᵉ siècle.",
+     "lessons": [
+      {
+       "id": "ww-1",
+       "title": "1914 : l'engrenage",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Au début du XXᵉ siècle, l'Europe est divisée en deux systèmes d'alliances. D'un côté, la <b>Triple-Entente</b> : la France, le Royaume-Uni et la Russie. De l'autre, la <b>Triple-Alliance</b> : l'Allemagne, l'Autriche-Hongrie et l'Italie, qui finira par rejoindre le camp adverse en 1915.</p><p>Le <b>28 juin 1914</b>, à <b>Sarajevo</b>, l'archiduc <b>François-Ferdinand</b>, héritier du trône d'Autriche-Hongrie, est assassiné par <b>Gavrilo Princip</b>, un jeune nationaliste serbe de Bosnie. L'Autriche-Hongrie déclare la guerre à la Serbie le 28 juillet. Par le jeu des alliances, l'Allemagne déclare la guerre à la Russie puis à la France début août, et le Royaume-Uni entre en guerre quand l'Allemagne envahit la <b>Belgique</b> neutre.</p><p>En France, le pacifiste <b>Jean Jaurès</b> est assassiné le 31 juillet. Les armées allemandes foncent vers Paris, mais elles sont arrêtées lors de la <b>bataille de la Marne</b> en septembre 1914 ; des renforts sont même acheminés en <b>taxis</b> parisiens.</p><p>À la fin de 1914, la <b>guerre de mouvement</b> laisse place à une <b>guerre de position</b> : les soldats s'enterrent dans des tranchées.</p><p class=\"key\">Deux alliances, l'attentat de Sarajevo (28 juin 1914), l'invasion de la Belgique, la Marne (septembre 1914), puis les tranchées.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Première Guerre mondiale",
+         "url": "https://fr.wikipedia.org/wiki/Première_Guerre_mondiale"
+        },
+        {
+         "label": "Wikipédia : Attentat de Sarajevo",
+         "url": "https://fr.wikipedia.org/wiki/Attentat_de_Sarajevo"
+        },
+        {
+         "label": "Wikipédia : Première bataille de la Marne",
+         "url": "https://fr.wikipedia.org/wiki/Première_bataille_de_la_Marne"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville l'archiduc François-Ferdinand est-il assassiné ?",
+         "choices": [
+          "Sarajevo",
+          "Vienne",
+          "Belgrade",
+          "Budapest"
+         ],
+         "answer": 0,
+         "explain": "Le 28 juin 1914, en Bosnie, alors annexée par l'Autriche-Hongrie.",
+         "source": {
+          "label": "Wikipédia : Attentat de Sarajevo",
+          "url": "https://fr.wikipedia.org/wiki/Attentat_de_Sarajevo"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui assassine l'archiduc François-Ferdinand ?",
+         "answers": [
+          "Gavrilo Princip",
+          "Princip"
+         ],
+         "explain": "Un nationaliste serbe de Bosnie de 19 ans.",
+         "source": {
+          "label": "Wikipédia : Attentat de Sarajevo",
+          "url": "https://fr.wikipedia.org/wiki/Attentat_de_Sarajevo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels pays forment la Triple-Entente ?",
+         "choices": [
+          "France, Royaume-Uni, Russie",
+          "France, Allemagne, Italie",
+          "Royaume-Uni, États-Unis, Japon",
+          "Russie, Serbie, Autriche"
+         ],
+         "answer": 0,
+         "explain": "Face à l'Allemagne et l'Autriche-Hongrie.",
+         "source": {
+          "label": "Wikipédia : Triple-Entente",
+          "url": "https://fr.wikipedia.org/wiki/Triple-Entente"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle invasion fait entrer le Royaume-Uni dans la guerre ?",
+         "choices": [
+          "Celle de la Belgique",
+          "Celle de la Pologne",
+          "Celle des Pays-Bas",
+          "Celle de la Suisse"
+         ],
+         "answer": 0,
+         "explain": "Le Royaume-Uni garantissait la neutralité belge.",
+         "source": {
+          "label": "Wikipédia : Première Guerre mondiale",
+          "url": "https://fr.wikipedia.org/wiki/Première_Guerre_mondiale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel dirigeant socialiste pacifiste est assassiné le 31 juillet 1914 ?",
+         "choices": [
+          "Jean Jaurès",
+          "Léon Blum",
+          "Georges Clemenceau",
+          "Aristide Briand"
+         ],
+         "answer": 0,
+         "explain": "Tué à Paris, au café du Croissant.",
+         "source": {
+          "label": "Wikipédia : Jean Jaurès",
+          "url": "https://fr.wikipedia.org/wiki/Jean_Jaurès"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle bataille de septembre 1914 arrête l'avancée allemande vers Paris ?",
+         "choices": [
+          "La Marne",
+          "Verdun",
+          "La Somme",
+          "Le Chemin des Dames"
+         ],
+         "answer": 0,
+         "explain": "Avec l'épisode célèbre des taxis de la Marne.",
+         "source": {
+          "label": "Wikipédia : Première bataille de la Marne",
+          "url": "https://fr.wikipedia.org/wiki/Première_bataille_de_la_Marne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on la guerre qui s'installe fin 1914 ?",
+         "choices": [
+          "Une guerre de position",
+          "Une guerre éclair",
+          "Une guerre froide",
+          "Une guerre de cent jours"
+         ],
+         "answer": 0,
+         "explain": "Les armées s'enterrent dans les tranchées.",
+         "source": {
+          "label": "Wikipédia : Première Guerre mondiale",
+          "url": "https://fr.wikipedia.org/wiki/Première_Guerre_mondiale"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces événements de 1914 dans l'ordre.",
+         "items": [
+          "Attentat de Sarajevo",
+          "Assassinat de Jaurès",
+          "Entrée en guerre du Royaume-Uni",
+          "Bataille de la Marne"
+         ],
+         "explain": "28 juin, 31 juillet, 4 août, septembre 1914.",
+         "source": {
+          "label": "Wikipédia : Première Guerre mondiale",
+          "url": "https://fr.wikipedia.org/wiki/Première_Guerre_mondiale"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27assassinat_de_l%27Archiduc_h%C3%A9ritier_d%27Autriche_et_de_la_Duchesse_sa_femme_%C3%A0_Sarajevo_suppl%C3%A9ment_illustr%C3%A9_du_Petit_Journal_du_12_juillet_1914.jpg?width=960",
+         "caption": "L'assassinat de l'archiduc à Sarajevo, à la une du Petit Journal du 12 juillet 1914.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:L%27assassinat_de_l%27Archiduc_h%C3%A9ritier_d%27Autriche_et_de_la_Duchesse_sa_femme_%C3%A0_Sarajevo_suppl%C3%A9ment_illustr%C3%A9_du_Petit_Journal_du_12_juillet_1914.jpg"
+        }
+       ]
+      },
+      {
+       "id": "ww-2",
+       "title": "Verdun et les tranchées",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>De la mer du Nord à la Suisse, un front de tranchées long de plusieurs centaines de kilomètres sépare les armées. Les soldats français, surnommés les <b>poilus</b>, y vivent dans la boue, les rats et le froid, sous les obus.</p><p>En 1915, l'armée allemande utilise pour la première fois à grande échelle des <b>gaz de combat</b>, près d'Ypres, en Belgique. Les soldats reçoivent des masques, et les Français le <b>casque Adrian</b>.</p><p>Le <b>21 février 1916</b>, l'Allemagne lance une offensive massive contre <b>Verdun</b>. La bataille dure dix mois et fait environ <b>300 000 morts</b> dans les deux camps. Le général <b>Pétain</b> organise la défense et le ravitaillement par une route unique, la <b>Voie sacrée</b>. Environ les trois quarts de l'armée française y combattent par rotation, et Verdun devient le symbole de la guerre.</p><p>Pour soulager Verdun, les Britanniques et les Français attaquent sur la <b>Somme</b> à partir du 1ᵉʳ juillet 1916, où apparaissent les premiers <b>chars</b> d'assaut. En 1917, après l'échec meurtrier de l'offensive du <b>Chemin des Dames</b>, des <b>mutineries</b> éclatent dans l'armée française.</p><p class=\"key\">Les poilus dans les tranchées, les gaz (1915), Verdun (1916, environ 300 000 morts, Pétain, Voie sacrée), la Somme et les premiers chars.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Bataille de Verdun (1916)",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun_(1916)"
+        },
+        {
+         "label": "Wikipédia : Bataille de la Somme",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme"
+        },
+        {
+         "label": "Wikipédia : Poilu",
+         "url": "https://fr.wikipedia.org/wiki/Poilu"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Comment surnomme-t-on les soldats français de 14-18 ?",
+         "answers": [
+          "Poilus",
+          "les poilus",
+          "poilu"
+         ],
+         "explain": "Un mot qui signifiait « courageux », « viril ».",
+         "source": {
+          "label": "Wikipédia : Poilu",
+          "url": "https://fr.wikipedia.org/wiki/Poilu"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année a lieu la bataille de Verdun ?",
+         "answer": 1916,
+         "tolerance": 0,
+         "explain": "Du 21 février au 19 décembre 1916.",
+         "source": {
+          "label": "Wikipédia : Bataille de Verdun (1916)",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun_(1916)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de morts environ la bataille de Verdun a-t-elle fait ?",
+         "choices": [
+          "Environ 300 000",
+          "Environ 30 000",
+          "Environ 3 millions",
+          "Environ 3 000"
+         ],
+         "answer": 0,
+         "explain": "Français et Allemands confondus, sans compter les blessés.",
+         "source": {
+          "label": "Wikipédia : Bataille de Verdun (1916)",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun_(1916)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle la route qui ravitaille Verdun ?",
+         "choices": [
+          "La Voie sacrée",
+          "La route Napoléon",
+          "Le Chemin des Dames",
+          "La route des Flandres"
+         ],
+         "answer": 0,
+         "explain": "Elle relie Bar-le-Duc à Verdun ; des camions y passent jour et nuit.",
+         "source": {
+          "label": "Wikipédia : Voie sacrée",
+          "url": "https://fr.wikipedia.org/wiki/Voie_sacrée"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel général organise la défense de Verdun ?",
+         "choices": [
+          "Pétain",
+          "Foch",
+          "Joffre",
+          "de Gaulle"
+         ],
+         "answer": 0,
+         "explain": "Philippe Pétain, surnommé ensuite « le vainqueur de Verdun ».",
+         "source": {
+          "label": "Wikipédia : Bataille de Verdun (1916)",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun_(1916)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle arme nouvelle apparaît lors de la bataille de la Somme ?",
+         "choices": [
+          "Le char d'assaut",
+          "La mitrailleuse",
+          "Le fusil",
+          "Le canon"
+         ],
+         "answer": 0,
+         "explain": "Des chars britanniques, en septembre 1916.",
+         "source": {
+          "label": "Wikipédia : Bataille de la Somme",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle arme l'Allemagne utilise-t-elle à grande échelle pour la première fois en 1915 ?",
+         "choices": [
+          "Les gaz de combat",
+          "La bombe atomique",
+          "Les drones",
+          "Les sous-marins"
+         ],
+         "answer": 0,
+         "explain": "Près d'Ypres, en Belgique, en avril 1915.",
+         "source": {
+          "label": "Wikipédia : Seconde bataille d'Ypres",
+          "url": "https://fr.wikipedia.org/wiki/Seconde_bataille_d'Ypres"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'éclate-t-il dans l'armée française en 1917, après le Chemin des Dames ?",
+         "choices": [
+          "Des mutineries",
+          "Une révolution",
+          "Une épidémie de peste",
+          "Une guerre civile"
+         ],
+         "answer": 0,
+         "explain": "Des soldats refusent de monter à l'assaut.",
+         "source": {
+          "label": "Wikipédia : Mutineries de 1917",
+          "url": "https://fr.wikipedia.org/wiki/Mutineries_de_1917"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Poilus_dans_une_tranch%C3%A9e%2C_AFF3835.jpg?width=960",
+         "caption": "Poilus dans une tranchée.",
+         "credit": "CC0, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Poilus_dans_une_tranch%C3%A9e%2C_AFF3835.jpg"
+        }
+       ]
+      },
+      {
+       "id": "ww-3",
+       "title": "Une guerre mondiale et totale",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>La guerre est <b>totale</b> : toute la société est mobilisée. Les usines tournent pour l'armée, et les <b>femmes</b> remplacent les hommes partis au front, dans les champs comme dans les usines d'obus, où on les surnomme les « munitionnettes ». La presse est <b>censurée</b> et la propagande entretient le moral.</p><p>Elle est aussi <b>mondiale</b>. Les empires coloniaux envoient des soldats, comme les <b>tirailleurs sénégalais</b>, et l'on se bat jusqu'au Proche-Orient. L'Empire ottoman, allié de l'Allemagne, commet en 1915 le <b>génocide des Arméniens</b>.</p><p>En 1917, tout bascule. Les <b>États-Unis</b> entrent en guerre en avril, notamment à cause de la guerre sous-marine allemande, qui avait coulé le paquebot <i>Lusitania</i> en 1915. En <b>Russie</b>, la révolution renverse le tsar. Les bolcheviks au pouvoir signent une paix séparée avec l'Allemagne en mars 1918, le <b>traité de Brest-Litovsk</b>.</p><p class=\"key\">Guerre totale : femmes au travail, censure, propagande. Guerre mondiale : colonies, génocide des Arméniens (1915). 1917 : entrée en guerre des États-Unis, révolution russe.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Première Guerre mondiale",
+         "url": "https://fr.wikipedia.org/wiki/Première_Guerre_mondiale"
+        },
+        {
+         "label": "Wikipédia : Guerre totale",
+         "url": "https://fr.wikipedia.org/wiki/Guerre_totale"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment surnomme-t-on les ouvrières des usines d'armement ?",
+         "choices": [
+          "Les munitionnettes",
+          "Les poilues",
+          "Les suffragettes",
+          "Les cantinières"
+         ],
+         "answer": 0,
+         "explain": "Elles fabriquent obus et cartouches.",
+         "source": {
+          "label": "Wikipédia : Munitionnette",
+          "url": "https://fr.wikipedia.org/wiki/Munitionnette"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année les États-Unis entrent-ils en guerre ?",
+         "answer": 1917,
+         "tolerance": 0,
+         "explain": "En avril 1917.",
+         "source": {
+          "label": "Wikipédia : Première Guerre mondiale",
+          "url": "https://fr.wikipedia.org/wiki/Première_Guerre_mondiale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel paquebot, coulé par un sous-marin allemand en 1915, choque l'opinion américaine ?",
+         "choices": [
+          "Le Lusitania",
+          "Le Titanic",
+          "Le Normandie",
+          "Le Queen Mary"
+         ],
+         "answer": 0,
+         "explain": "Plus de 1 000 morts, dont des Américains.",
+         "source": {
+          "label": "Wikipédia : RMS Lusitania",
+          "url": "https://fr.wikipedia.org/wiki/RMS_Lusitania"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel génocide l'Empire ottoman commet-il à partir de 1915 ?",
+         "choices": [
+          "Le génocide des Arméniens",
+          "Le génocide des Tutsis",
+          "La Shoah",
+          "Le génocide cambodgien"
+         ],
+         "answer": 0,
+         "explain": "Il fait environ 1,2 à 1,5 million de victimes.",
+         "source": {
+          "label": "Wikipédia : Génocide arménien",
+          "url": "https://fr.wikipedia.org/wiki/Génocide_arménien"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Par quel traité la Russie sort-elle de la guerre en 1918 ?",
+         "choices": [
+          "Brest-Litovsk",
+          "Versailles",
+          "Trianon",
+          "Sèvres"
+         ],
+         "answer": 0,
+         "explain": "Signé en mars 1918 avec l'Allemagne.",
+         "source": {
+          "label": "Wikipédia : Traité de Brest-Litovsk",
+          "url": "https://fr.wikipedia.org/wiki/Traité_de_Brest-Litovsk"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'une « guerre totale » ?",
+         "choices": [
+          "Une guerre qui mobilise toute la société",
+          "Une guerre qui touche tous les continents",
+          "Une guerre sans règles",
+          "Une guerre très courte"
+         ],
+         "answer": 0,
+         "explain": "Économie, population, opinion : tout est tourné vers la victoire.",
+         "source": {
+          "label": "Wikipédia : Guerre totale",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_totale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel régime tombe en Russie en 1917 ?",
+         "choices": [
+          "Le tsarisme",
+          "La monarchie constitutionnelle",
+          "La république",
+          "Le communisme"
+         ],
+         "answer": 0,
+         "explain": "Le tsar Nicolas II abdique en mars 1917.",
+         "source": {
+          "label": "Wikipédia : Révolution russe",
+          "url": "https://fr.wikipedia.org/wiki/Révolution_russe"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment appelle-t-on les soldats venus d'Afrique de l'Ouest dans l'armée française ?",
+         "answers": [
+          "Tirailleurs sénégalais",
+          "tirailleurs",
+          "tirailleurs senegalais"
+         ],
+         "explain": "Ils ne venaient pas seulement du Sénégal.",
+         "source": {
+          "label": "Wikipédia : Tirailleurs sénégalais",
+          "url": "https://fr.wikipedia.org/wiki/Tirailleurs_sénégalais"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/011_Usine_de_munitions_de_Gainneville_%28France%29_1914-1918.jpg?width=960",
+         "caption": "Usine de munitions de Gainneville (Seine-Maritime), 1914-1918.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:011_Usine_de_munitions_de_Gainneville_%28France%29_1914-1918.jpg"
+        }
+       ]
+      },
+      {
+       "id": "ww-4",
+       "title": "1918 et la paix",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Au printemps 1918, l'Allemagne tente une dernière offensive, mais les Alliés, commandés par le maréchal <b>Foch</b> et renforcés par les Américains, contre-attaquent. L'Allemagne demande l'armistice, signé le <b>11 novembre 1918</b> dans un wagon, en <b>forêt de Compiègne</b>, près de Rethondes.</p><p>Le bilan est terrible : environ <b>10 millions de soldats</b> sont morts, dont environ 1,4 million de Français. Des centaines de milliers de blessés au visage, les « <b>gueules cassées</b> », en gardent les marques. Chaque commune française érige un <b>monument aux morts</b>.</p><p>Le <b>traité de Versailles</b> est signé le <b>28 juin 1919</b> dans la galerie des Glaces, cinq ans jour pour jour après Sarajevo. L'Allemagne, jugée responsable de la guerre, doit payer des réparations, rendre l'Alsace-Moselle à la France et réduire son armée à 100 000 hommes. Beaucoup d'Allemands le vivent comme un « diktat ».</p><p>Les empires allemand, austro-hongrois, russe et ottoman disparaissent. Pour éviter une nouvelle guerre, on crée la <b>Société des Nations</b> (SDN), voulue par le président américain <b>Wilson</b>, mais les États-Unis n'y entreront jamais.</p><p class=\"key\">Armistice le 11 novembre 1918 à Compiègne. Environ 10 millions de soldats morts. Traité de Versailles le 28 juin 1919. Naissance de la SDN.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Armistice du 11 novembre 1918",
+         "url": "https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918"
+        },
+        {
+         "label": "Wikipédia : Traité de Versailles",
+         "url": "https://fr.wikipedia.org/wiki/Traité_de_Versailles"
+        },
+        {
+         "label": "Wikipédia : Société des Nations",
+         "url": "https://fr.wikipedia.org/wiki/Société_des_Nations"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Où l'armistice de 1918 est-il signé ?",
+         "choices": [
+          "Dans un wagon, en forêt de Compiègne",
+          "Au château de Versailles",
+          "À Paris, à l'Élysée",
+          "À Berlin"
+         ],
+         "answer": 0,
+         "explain": "Près de Rethondes, dans le wagon du maréchal Foch.",
+         "source": {
+          "label": "Wikipédia : Armistice du 11 novembre 1918",
+          "url": "https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel jour l'armistice est-il signé ?",
+         "choices": [
+          "Le 11 novembre 1918",
+          "Le 8 mai 1918",
+          "Le 14 juillet 1918",
+          "Le 28 juin 1918"
+         ],
+         "answer": 0,
+         "explain": "Le 11 novembre est aujourd'hui un jour férié en France.",
+         "source": {
+          "label": "Wikipédia : Armistice du 11 novembre 1918",
+          "url": "https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel maréchal commande les armées alliées en 1918 ?",
+         "choices": [
+          "Foch",
+          "Pétain",
+          "Joffre",
+          "Lyautey"
+         ],
+         "answer": 0,
+         "explain": "Ferdinand Foch devient commandant en chef des armées alliées au printemps 1918.",
+         "source": {
+          "label": "Wikipédia : Ferdinand Foch",
+          "url": "https://fr.wikipedia.org/wiki/Ferdinand_Foch"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de soldats environ sont morts pendant la guerre ?",
+         "choices": [
+          "Environ 10 millions",
+          "Environ 1 million",
+          "Environ 100 000",
+          "Environ 60 millions"
+         ],
+         "answer": 0,
+         "explain": "Dont environ 1,4 million de Français.",
+         "source": {
+          "label": "Wikipédia : Première Guerre mondiale",
+          "url": "https://fr.wikipedia.org/wiki/Première_Guerre_mondiale"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment surnomme-t-on les soldats défigurés par la guerre ?",
+         "answers": [
+          "Gueules cassées",
+          "les gueules cassées"
+         ],
+         "explain": "Une association portant ce nom est fondée en 1921.",
+         "source": {
+          "label": "Wikipédia : Gueules cassées",
+          "url": "https://fr.wikipedia.org/wiki/Gueules_cassées"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année est signé le traité de Versailles ?",
+         "answer": 1919,
+         "tolerance": 0,
+         "explain": "Le 28 juin 1919, dans la galerie des Glaces.",
+         "source": {
+          "label": "Wikipédia : Traité de Versailles",
+          "url": "https://fr.wikipedia.org/wiki/Traité_de_Versailles"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle région la France récupère-t-elle par le traité de Versailles ?",
+         "choices": [
+          "L'Alsace-Moselle",
+          "La Savoie",
+          "La Corse",
+          "La Sarre définitivement"
+         ],
+         "answer": 0,
+         "explain": "Annexée par l'Allemagne en 1871.",
+         "source": {
+          "label": "Wikipédia : Traité de Versailles",
+          "url": "https://fr.wikipedia.org/wiki/Traité_de_Versailles"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle organisation est créée après la guerre pour préserver la paix ?",
+         "choices": [
+          "La Société des Nations",
+          "L'ONU",
+          "L'OTAN",
+          "L'Union européenne"
+         ],
+         "answer": 0,
+         "explain": "L'ONU la remplacera en 1945.",
+         "source": {
+          "label": "Wikipédia : Société des Nations",
+          "url": "https://fr.wikipedia.org/wiki/Société_des_Nations"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel président américain a voulu la Société des Nations ?",
+         "choices": [
+          "Wilson",
+          "Roosevelt",
+          "Lincoln",
+          "Truman"
+         ],
+         "answer": 0,
+         "explain": "Woodrow Wilson, dans ses « Quatorze points ».",
+         "source": {
+          "label": "Wikipédia : Woodrow Wilson",
+          "url": "https://fr.wikipedia.org/wiki/Woodrow_Wilson"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Armisticetrain.jpg?width=960",
+         "caption": "Le wagon de l'armistice en forêt de Compiègne, 11 novembre 1918.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Armisticetrain.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Orpen%2C_William_%28Sir%29_%28RA%29_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors%2C_Versailles%2C_28th_June_1919_-_Google_Art_Project.jpg?width=960",
+         "caption": "La Signature de la paix dans la galerie des Glaces, William Orpen, 1919.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Orpen%2C_William_%28Sir%29_%28RA%29_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors%2C_Versailles%2C_28th_June_1919_-_Google_Art_Project.jpg"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "sciences",
@@ -2007,6 +3293,639 @@
          "caption": "La comète de Halley lors de son passage de 1986.",
          "credit": "Domaine public, Wikimedia Commons",
          "page": "https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "corps-humain",
+     "title": "Le corps humain",
+     "emoji": "🫀",
+     "bonus": 20,
+     "description": "Os, muscles, cœur, cerveau et digestion : la machine que l'on habite.",
+     "lessons": [
+      {
+       "id": "hb-1",
+       "title": "Squelette et muscles",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le squelette d'un adulte compte <b>206 os</b>. Un nouveau-né en a davantage, environ 300, car plusieurs os fusionnent pendant la croissance. Le plus long est le <b>fémur</b>, dans la cuisse ; le plus petit est l'<b>étrier</b>, dans l'oreille moyenne.</p><p>Les os soutiennent le corps et protègent les organes : le <b>crâne</b> protège le cerveau, la <b>cage thoracique</b> le cœur et les poumons. À l'intérieur de certains os, la <b>moelle osseuse</b> fabrique les cellules du sang.</p><p>Le corps compte environ <b>600 muscles</b>. Ils sont reliés aux os par des <b>tendons</b> ; les os sont reliés entre eux par des <b>ligaments</b>. Le plus gros tendon est le <b>tendon d'Achille</b>, au talon, et le plus volumineux muscle le <b>grand fessier</b>.</p><p>Un muscle ne peut que tirer, pas pousser. Les muscles travaillent donc par paires opposées : pour plier le bras, le <b>biceps</b> se contracte ; pour le tendre, c'est le <b>triceps</b>.</p><p class=\"key\">206 os chez l'adulte, fémur le plus long, étrier le plus petit. Environ 600 muscles. Tendons : muscle-os ; ligaments : os-os.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Squelette humain",
+         "url": "https://fr.wikipedia.org/wiki/Squelette_humain"
+        },
+        {
+         "label": "Wikipédia : Muscle",
+         "url": "https://fr.wikipedia.org/wiki/Muscle"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "Combien d'os compte le squelette d'un adulte ?",
+         "answer": 206,
+         "tolerance": 0,
+         "explain": "Un bébé en a environ 300, qui fusionnent en grandissant.",
+         "source": {
+          "label": "Wikipédia : Squelette humain",
+          "url": "https://fr.wikipedia.org/wiki/Squelette_humain"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est l'os le plus long du corps humain ?",
+         "answers": [
+          "Fémur",
+          "le fémur",
+          "femur"
+         ],
+         "explain": "Il se trouve dans la cuisse.",
+         "source": {
+          "label": "Wikipédia : Fémur",
+          "url": "https://fr.wikipedia.org/wiki/Fémur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où se trouve l'os le plus petit du corps ?",
+         "choices": [
+          "Dans l'oreille",
+          "Dans le nez",
+          "Dans le pied",
+          "Dans la main"
+         ],
+         "answer": 0,
+         "explain": "C'est l'étrier, dans l'oreille moyenne.",
+         "source": {
+          "label": "Wikipédia : Étrier (os)",
+          "url": "https://fr.wikipedia.org/wiki/Étrier_(os)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui relie un muscle à un os ?",
+         "choices": [
+          "Un tendon",
+          "Un ligament",
+          "Un cartilage",
+          "Un nerf"
+         ],
+         "answer": 0,
+         "explain": "Les ligaments relient les os entre eux.",
+         "source": {
+          "label": "Wikipédia : Tendon",
+          "url": "https://fr.wikipedia.org/wiki/Tendon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le plus gros tendon du corps ?",
+         "choices": [
+          "Le tendon d'Achille",
+          "Le tendon rotulien",
+          "Le tendon du biceps",
+          "Le tendon du pouce"
+         ],
+         "answer": 0,
+         "explain": "Il relie le mollet au talon.",
+         "source": {
+          "label": "Wikipédia : Tendon calcanéen",
+          "url": "https://fr.wikipedia.org/wiki/Tendon_calcanéen"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de muscles compte environ le corps humain ?",
+         "choices": [
+          "Environ 600",
+          "Environ 60",
+          "Environ 6 000",
+          "Environ 206"
+         ],
+         "answer": 0,
+         "explain": "Le chiffre varie selon la façon de compter.",
+         "source": {
+          "label": "Wikipédia : Muscle",
+          "url": "https://fr.wikipedia.org/wiki/Muscle"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel muscle se contracte quand on plie le bras ?",
+         "choices": [
+          "Le biceps",
+          "Le triceps",
+          "Le deltoïde",
+          "Le pectoral"
+         ],
+         "answer": 0,
+         "explain": "Le triceps, à l'arrière du bras, sert à le tendre.",
+         "source": {
+          "label": "Wikipédia : Muscle biceps brachial",
+          "url": "https://fr.wikipedia.org/wiki/Muscle_biceps_brachial"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où sont fabriquées les cellules du sang ?",
+         "choices": [
+          "Dans la moelle osseuse",
+          "Dans le cœur",
+          "Dans le foie",
+          "Dans les muscles"
+         ],
+         "answer": 0,
+         "explain": "Surtout dans les os plats et le bassin chez l'adulte.",
+         "source": {
+          "label": "Wikipédia : Moelle osseuse",
+          "url": "https://fr.wikipedia.org/wiki/Moelle_osseuse"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Da_Vinci_Vitruve_Luc_Viatour.jpg?width=960",
+         "caption": "L'Homme de Vitruve, Léonard de Vinci, vers 1490 : les proportions idéales du corps humain.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg"
+        }
+       ]
+      },
+      {
+       "id": "hb-2",
+       "title": "Le cœur et le sang",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>cœur</b> est un muscle de la taille d'un poing, qui pompe le sang dans tout le corps. Il compte <b>quatre cavités</b> : deux <b>oreillettes</b> en haut et deux <b>ventricules</b> en bas. Au repos, il bat environ <b>60 à 100 fois par minute</b>.</p><p>Les <b>artères</b> transportent le sang du cœur vers les organes ; les <b>veines</b> le ramènent au cœur. La plus grosse artère est l'<b>aorte</b>. C'est le médecin anglais <b>William Harvey</b> qui démontre en <b>1628</b> que le sang circule en boucle.</p><p>Un adulte a environ <b>5 litres</b> de sang. Les <b>globules rouges</b> transportent l'oxygène grâce à l'<b>hémoglobine</b>, qui contient du fer et donne au sang sa couleur. Les <b>globules blancs</b> défendent le corps contre les microbes, et les <b>plaquettes</b> font coaguler le sang en cas de blessure.</p><p>En 1900, <b>Karl Landsteiner</b> découvre les <b>groupes sanguins</b> A, B, AB et O, ce qui rend les transfusions sûres. Le groupe <b>O négatif</b> est le « donneur universel ».</p><p class=\"key\">4 cavités, 60 à 100 battements par minute, environ 5 litres de sang. Globules rouges (oxygène), blancs (défense), plaquettes (coagulation). O négatif : donneur universel.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Cœur humain",
+         "url": "https://fr.wikipedia.org/wiki/Cœur_humain"
+        },
+        {
+         "label": "Wikipédia : Sang",
+         "url": "https://fr.wikipedia.org/wiki/Sang"
+        },
+        {
+         "label": "Wikipédia : Groupe sanguin",
+         "url": "https://fr.wikipedia.org/wiki/Groupe_sanguin"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "Combien de cavités compte le cœur humain ?",
+         "answer": 4,
+         "tolerance": 0,
+         "explain": "Deux oreillettes et deux ventricules.",
+         "source": {
+          "label": "Wikipédia : Cœur humain",
+          "url": "https://fr.wikipedia.org/wiki/Cœur_humain"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de litres de sang a environ un adulte ?",
+         "answer": 5,
+         "tolerance": 1,
+         "explain": "Entre 4,5 et 6 litres selon la corpulence.",
+         "source": {
+          "label": "Wikipédia : Sang",
+          "url": "https://fr.wikipedia.org/wiki/Sang"
+         },
+         "unit": "litres"
+        },
+        {
+         "type": "qcm",
+         "q": "Quel vaisseau ramène le sang vers le cœur ?",
+         "choices": [
+          "Une veine",
+          "Une artère",
+          "Un ventricule",
+          "Un nerf"
+         ],
+         "answer": 0,
+         "explain": "Les artères partent du cœur.",
+         "source": {
+          "label": "Wikipédia : Veine",
+          "url": "https://fr.wikipedia.org/wiki/Veine"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la plus grosse artère du corps ?",
+         "answers": [
+          "Aorte",
+          "l'aorte"
+         ],
+         "explain": "Elle part du ventricule gauche.",
+         "source": {
+          "label": "Wikipédia : Aorte",
+          "url": "https://fr.wikipedia.org/wiki/Aorte"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le rôle des globules rouges ?",
+         "choices": [
+          "Transporter l'oxygène",
+          "Combattre les microbes",
+          "Faire coaguler le sang",
+          "Digérer les graisses"
+         ],
+         "answer": 0,
+         "explain": "Grâce à l'hémoglobine.",
+         "source": {
+          "label": "Wikipédia : Globule rouge",
+          "url": "https://fr.wikipedia.org/wiki/Globule_rouge"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quoi servent les plaquettes ?",
+         "choices": [
+          "À faire coaguler le sang",
+          "À transporter l'oxygène",
+          "À produire des anticorps",
+          "À filtrer le sang"
+         ],
+         "answer": 0,
+         "explain": "Elles forment un bouchon sur la blessure.",
+         "source": {
+          "label": "Wikipédia : Plaquette sanguine",
+          "url": "https://fr.wikipedia.org/wiki/Plaquette_sanguine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel groupe sanguin est le « donneur universel » ?",
+         "choices": [
+          "O négatif",
+          "AB positif",
+          "A positif",
+          "B négatif"
+         ],
+         "answer": 0,
+         "explain": "AB positif est le « receveur universel ».",
+         "source": {
+          "label": "Wikipédia : Groupe sanguin",
+          "url": "https://fr.wikipedia.org/wiki/Groupe_sanguin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui démontre la circulation du sang en 1628 ?",
+         "choices": [
+          "William Harvey",
+          "Louis Pasteur",
+          "Hippocrate",
+          "Ambroise Paré"
+         ],
+         "answer": 0,
+         "explain": "Dans son traité De motu cordis.",
+         "source": {
+          "label": "Wikipédia : William Harvey",
+          "url": "https://fr.wikipedia.org/wiki/William_Harvey"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de fois le cœur bat-il environ par minute au repos ?",
+         "choices": [
+          "60 à 100 fois",
+          "10 à 20 fois",
+          "200 à 300 fois",
+          "1 000 fois"
+         ],
+         "answer": 0,
+         "explain": "Il bat plus vite pendant un effort.",
+         "source": {
+          "label": "Wikipédia : Cœur humain",
+          "url": "https://fr.wikipedia.org/wiki/Cœur_humain"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_-_RCIN_919087%2C_Verso_Studies_of_the_motion_of_the_heart_c._1511-13.jpg?width=960",
+         "caption": "Études du cœur, Léonard de Vinci, vers 1511-1513 (Royal Collection).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_919087%2C_Verso_Studies_of_the_motion_of_the_heart_c._1511-13.jpg"
+        }
+       ]
+      },
+      {
+       "id": "hb-3",
+       "title": "Le cerveau et les sens",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>cerveau</b> d'un adulte pèse environ <b>1,3 kg</b> et contient environ <b>86 milliards de neurones</b>. Il est divisé en deux <b>hémisphères</b> qui se partagent le travail de façon croisée : l'hémisphère <b>gauche</b> commande le côté <b>droit</b> du corps, et inversement.</p><p>Le <b>cervelet</b>, à l'arrière, gère l'équilibre et la coordination des mouvements. La <b>moelle épinière</b>, protégée par la colonne vertébrale, relaie les messages entre le cerveau et le reste du corps par les <b>nerfs</b>.</p><p>Nous avons traditionnellement <b>cinq sens</b> : la vue, l'ouïe, le toucher, le goût et l'odorat. Dans l'œil, la <b>rétine</b> contient des <b>cônes</b>, qui perçoivent les couleurs, et des <b>bâtonnets</b>, qui permettent de voir quand il fait sombre. L'<b>oreille interne</b> sert aussi à garder l'équilibre.</p><p>La langue reconnaît cinq saveurs : le sucré, le salé, l'acide, l'amer et l'<b>umami</b>, une saveur « savoureuse » identifiée au Japon. Quant au toucher, il passe par la <b>peau</b>, le plus grand organe du corps.</p><p class=\"key\">Environ 1,3 kg et 86 milliards de neurones. Commande croisée. Cervelet : équilibre. Rétine : cônes (couleurs), bâtonnets (pénombre). Cinq saveurs, dont l'umami.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Cerveau humain",
+         "url": "https://fr.wikipedia.org/wiki/Cerveau_humain"
+        },
+        {
+         "label": "Wikipédia : Sens (physiologie)",
+         "url": "https://fr.wikipedia.org/wiki/Sens_(physiologie)"
+        },
+        {
+         "label": "Wikipédia : Rétine",
+         "url": "https://fr.wikipedia.org/wiki/Rétine"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Combien pèse environ le cerveau d'un adulte ?",
+         "choices": [
+          "Environ 1,3 kg",
+          "Environ 300 g",
+          "Environ 5 kg",
+          "Environ 13 kg"
+         ],
+         "answer": 0,
+         "explain": "Environ 2 % du poids du corps.",
+         "source": {
+          "label": "Wikipédia : Cerveau humain",
+          "url": "https://fr.wikipedia.org/wiki/Cerveau_humain"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de neurones compte environ le cerveau humain ?",
+         "choices": [
+          "Environ 86 milliards",
+          "Environ 86 millions",
+          "Environ 86 000",
+          "Environ 86 billions"
+         ],
+         "answer": 0,
+         "explain": "Selon les estimations récentes.",
+         "source": {
+          "label": "Wikipédia : Cerveau humain",
+          "url": "https://fr.wikipedia.org/wiki/Cerveau_humain"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel hémisphère commande le côté droit du corps ?",
+         "choices": [
+          "L'hémisphère gauche",
+          "L'hémisphère droit",
+          "Les deux à égalité",
+          "Le cervelet"
+         ],
+         "answer": 0,
+         "explain": "La commande est croisée.",
+         "source": {
+          "label": "Wikipédia : Cerveau humain",
+          "url": "https://fr.wikipedia.org/wiki/Cerveau_humain"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle partie du cerveau gère l'équilibre et la coordination ?",
+         "answers": [
+          "Cervelet",
+          "le cervelet"
+         ],
+         "explain": "Il se trouve à l'arrière, sous le cerveau.",
+         "source": {
+          "label": "Wikipédia : Cervelet",
+          "url": "https://fr.wikipedia.org/wiki/Cervelet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles cellules de la rétine perçoivent les couleurs ?",
+         "choices": [
+          "Les cônes",
+          "Les bâtonnets",
+          "Les neurones moteurs",
+          "Les globules"
+         ],
+         "answer": 0,
+         "explain": "Les bâtonnets servent à voir dans la pénombre.",
+         "source": {
+          "label": "Wikipédia : Rétine",
+          "url": "https://fr.wikipedia.org/wiki/Rétine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel organe sert aussi à garder l'équilibre ?",
+         "choices": [
+          "L'oreille interne",
+          "Le nez",
+          "La langue",
+          "Le foie"
+         ],
+         "answer": 0,
+         "explain": "Le vestibule détecte les mouvements de la tête.",
+         "source": {
+          "label": "Wikipédia : Oreille interne",
+          "url": "https://fr.wikipedia.org/wiki/Oreille_interne"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle est la cinquième saveur, après sucré, salé, acide et amer ?",
+         "answers": [
+          "Umami"
+         ],
+         "explain": "Identifiée par le chimiste japonais Kikunae Ikeda en 1908.",
+         "source": {
+          "label": "Wikipédia : Umami",
+          "url": "https://fr.wikipedia.org/wiki/Umami"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le plus grand organe du corps humain ?",
+         "choices": [
+          "La peau",
+          "Le foie",
+          "Les poumons",
+          "L'intestin"
+         ],
+         "answer": 0,
+         "explain": "Environ 2 m² chez un adulte.",
+         "source": {
+          "label": "Wikipédia : Peau",
+          "url": "https://fr.wikipedia.org/wiki/Peau"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Andreas_Vesalius_De_Humani_Corporis_Fabrica%2C_Plate_7_of_Book_VII.jpg?width=960",
+         "caption": "Planche sur le cerveau, De humani corporis fabrica d'André Vésale, 1543.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Andreas_Vesalius_De_Humani_Corporis_Fabrica%2C_Plate_7_of_Book_VII.jpg"
+        }
+       ]
+      },
+      {
+       "id": "hb-4",
+       "title": "Digestion et respiration",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>La digestion transforme les aliments en nutriments. Ils passent par la <b>bouche</b>, l'<b>œsophage</b>, l'<b>estomac</b>, où un acide puissant les attaque, puis l'<b>intestin grêle</b>, long d'environ <b>6 mètres</b>, où les nutriments passent dans le sang. Le <b>gros intestin</b> (côlon) récupère l'eau avant l'évacuation des déchets.</p><p>D'autres organes aident : le <b>foie</b>, le plus gros organe interne, produit la <b>bile</b> qui aide à digérer les graisses ; le <b>pancréas</b> fabrique des sucs digestifs et l'<b>insuline</b>, qui régule le sucre dans le sang. Des milliards de bactéries vivent dans l'intestin : c'est le <b>microbiote</b>.</p><p>Pour respirer, le <b>diaphragme</b>, un muscle sous les poumons, s'abaisse et fait entrer l'air. Dans les poumons, des millions de petits sacs, les <b>alvéoles</b>, font passer l'<b>oxygène</b> dans le sang et en retirent le <b>dioxyde de carbone</b>, que l'on expire.</p><p class=\"key\">Bouche, œsophage, estomac, intestin grêle (environ 6 m), gros intestin. Foie (bile), pancréas (insuline). Respiration : diaphragme et alvéoles.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Système digestif",
+         "url": "https://fr.wikipedia.org/wiki/Système_digestif"
+        },
+        {
+         "label": "Wikipédia : Appareil respiratoire",
+         "url": "https://fr.wikipedia.org/wiki/Appareil_respiratoire"
+        }
+       ],
+       "questions": [
+        {
+         "type": "order",
+         "q": "Remets dans l'ordre le trajet des aliments.",
+         "items": [
+          "Bouche",
+          "Œsophage",
+          "Estomac",
+          "Intestin grêle",
+          "Gros intestin"
+         ],
+         "explain": "Bouche, œsophage, estomac, intestin grêle, gros intestin.",
+         "source": {
+          "label": "Wikipédia : Système digestif",
+          "url": "https://fr.wikipedia.org/wiki/Système_digestif"
+         },
+         "hint": "Du début (en haut) à la fin (en bas) du trajet."
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la longueur approximative de l'intestin grêle ?",
+         "choices": [
+          "Environ 6 mètres",
+          "Environ 60 cm",
+          "Environ 60 mètres",
+          "Environ 1 mètre"
+         ],
+         "answer": 0,
+         "explain": "Replié dans l'abdomen.",
+         "source": {
+          "label": "Wikipédia : Intestin grêle",
+          "url": "https://fr.wikipedia.org/wiki/Intestin_grêle"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le plus gros organe interne du corps ?",
+         "answers": [
+          "Foie",
+          "le foie"
+         ],
+         "explain": "Il pèse environ 1,5 kg.",
+         "source": {
+          "label": "Wikipédia : Foie",
+          "url": "https://fr.wikipedia.org/wiki/Foie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel organe produit l'insuline ?",
+         "choices": [
+          "Le pancréas",
+          "Le foie",
+          "L'estomac",
+          "La rate"
+         ],
+         "answer": 0,
+         "explain": "Son manque provoque le diabète de type 1.",
+         "source": {
+          "label": "Wikipédia : Pancréas",
+          "url": "https://fr.wikipedia.org/wiki/Pancréas"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où les nutriments passent-ils principalement dans le sang ?",
+         "choices": [
+          "Dans l'intestin grêle",
+          "Dans l'estomac",
+          "Dans la bouche",
+          "Dans le gros intestin"
+         ],
+         "answer": 0,
+         "explain": "Grâce à ses millions de villosités.",
+         "source": {
+          "label": "Wikipédia : Intestin grêle",
+          "url": "https://fr.wikipedia.org/wiki/Intestin_grêle"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel muscle permet de respirer ?",
+         "choices": [
+          "Le diaphragme",
+          "Le cœur",
+          "Le pectoral",
+          "L'abdominal"
+         ],
+         "answer": 0,
+         "explain": "Il s'abaisse à l'inspiration.",
+         "source": {
+          "label": "Wikipédia : Diaphragme (anatomie)",
+          "url": "https://fr.wikipedia.org/wiki/Diaphragme_(anatomie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelles structures se font les échanges de gaz dans les poumons ?",
+         "choices": [
+          "Les alvéoles",
+          "Les bronches",
+          "La trachée",
+          "Les villosités"
+         ],
+         "answer": 0,
+         "explain": "Il y en a des centaines de millions.",
+         "source": {
+          "label": "Wikipédia : Alvéole pulmonaire",
+          "url": "https://fr.wikipedia.org/wiki/Alvéole_pulmonaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel gaz rejette-t-on en expirant ?",
+         "choices": [
+          "Le dioxyde de carbone",
+          "L'oxygène",
+          "L'azote pur",
+          "L'hélium"
+         ],
+         "answer": 0,
+         "explain": "Produit par nos cellules.",
+         "source": {
+          "label": "Wikipédia : Appareil respiratoire",
+          "url": "https://fr.wikipedia.org/wiki/Appareil_respiratoire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on l'ensemble des bactéries de l'intestin ?",
+         "choices": [
+          "Le microbiote",
+          "Le microbe",
+          "Le métabolisme",
+          "Le système immunitaire"
+         ],
+         "answer": 0,
+         "explain": "Il joue un rôle dans la digestion et l'immunité.",
+         "source": {
+          "label": "Wikipédia : Microbiote intestinal humain",
+          "url": "https://fr.wikipedia.org/wiki/Microbiote_intestinal_humain"
+         }
         }
        ]
       }
@@ -3337,6 +5256,661 @@
          "caption": "Pandore, John William Waterhouse, 1896.",
          "credit": "Domaine public, Wikimedia Commons",
          "page": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Pandora%2C_1896.jpg"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ecrivains-xixe",
+     "title": "Les grands écrivains du XIXᵉ siècle",
+     "emoji": "🖋️",
+     "bonus": 20,
+     "description": "Hugo, Balzac, Flaubert, Baudelaire, Zola : le siècle d'or du roman français.",
+     "lessons": [
+      {
+       "id": "lit-1",
+       "title": "Victor Hugo, le géant du siècle",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Victor Hugo</b> naît en <b>1802</b> à Besançon et meurt en <b>1885</b> : sa vie traverse tout le siècle. Il est le chef de file du <b>romantisme</b>. En 1830, la première de sa pièce <i>Hernani</i> provoque une véritable bagarre entre classiques et romantiques : la « <b>bataille d'Hernani</b> ».<p>En 1831, il publie <b>Notre-Dame de Paris</b>, avec le sonneur bossu <b>Quasimodo</b> et la belle <b>Esmeralda</b>. Le roman contribue à sauver la cathédrale, alors en mauvais état.</p><p>Opposé au coup d'État de Louis-Napoléon Bonaparte en 1851, il part en <b>exil</b> pendant près de vingt ans, à Jersey puis à <b>Guernesey</b>. Il y écrit <i>Les Contemplations</i>, où figure « Demain, dès l'aube… », écrit pour sa fille <b>Léopoldine</b>, noyée dans la Seine, et <b>Les Misérables</b> (1862) : l'ancien forçat <b>Jean Valjean</b>, la petite <b>Cosette</b>, l'inspecteur <b>Javert</b>, les <b>Thénardier</b> et le gamin <b>Gavroche</b>.</p><p>À sa mort, plus d'un million de personnes suivent ses funérailles nationales. Il repose au <b>Panthéon</b>.</p><p class=\"key\">Hugo (1802-1885), romantisme, Hernani (1830), Notre-Dame de Paris (1831), exil à Guernesey, Les Misérables (1862), Panthéon.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Victor Hugo",
+         "url": "https://fr.wikipedia.org/wiki/Victor_Hugo"
+        },
+        {
+         "label": "Wikipédia : Les Misérables",
+         "url": "https://fr.wikipedia.org/wiki/Les_Misérables"
+        },
+        {
+         "label": "Wikipédia : Notre-Dame de Paris (roman)",
+         "url": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_(roman)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année Victor Hugo publie-t-il Les Misérables ?",
+         "answer": 1862,
+         "tolerance": 0,
+         "explain": "Pendant son exil à Guernesey.",
+         "source": {
+          "label": "Wikipédia : Les Misérables",
+          "url": "https://fr.wikipedia.org/wiki/Les_Misérables"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle l'ancien forçat héros des Misérables ?",
+         "answers": [
+          "Jean Valjean",
+          "Valjean"
+         ],
+         "explain": "Condamné pour avoir volé du pain.",
+         "source": {
+          "label": "Wikipédia : Les Misérables",
+          "url": "https://fr.wikipedia.org/wiki/Les_Misérables"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel personnage des Misérables est l'inspecteur qui traque Valjean ?",
+         "choices": [
+          "Javert",
+          "Gavroche",
+          "Thénardier",
+          "Marius"
+         ],
+         "answer": 0,
+         "explain": "Il incarne la loi implacable.",
+         "source": {
+          "label": "Wikipédia : Les Misérables",
+          "url": "https://fr.wikipedia.org/wiki/Les_Misérables"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le nom du sonneur bossu de Notre-Dame de Paris ?",
+         "answers": [
+          "Quasimodo"
+         ],
+         "explain": "Amoureux d'Esmeralda.",
+         "source": {
+          "label": "Wikipédia : Notre-Dame de Paris (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quel mouvement littéraire Victor Hugo appartient-il ?",
+         "choices": [
+          "Le romantisme",
+          "Le réalisme",
+          "Le naturalisme",
+          "Le surréalisme"
+         ],
+         "answer": 0,
+         "explain": "Il en est le chef de file en France.",
+         "source": {
+          "label": "Wikipédia : Romantisme",
+          "url": "https://fr.wikipedia.org/wiki/Romantisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle pièce provoque une « bataille » à sa création en 1830 ?",
+         "choices": [
+          "Hernani",
+          "Ruy Blas",
+          "Le Cid",
+          "Tartuffe"
+         ],
+         "answer": 0,
+         "explain": "Classiques et romantiques s'affrontent dans la salle.",
+         "source": {
+          "label": "Wikipédia : Bataille d'Hernani",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_d'Hernani"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quelle île Hugo passe-t-il l'essentiel de son exil ?",
+         "choices": [
+          "Guernesey",
+          "La Corse",
+          "Sainte-Hélène",
+          "Malte"
+         ],
+         "answer": 0,
+         "explain": "Après un passage à Jersey.",
+         "source": {
+          "label": "Wikipédia : Victor Hugo",
+          "url": "https://fr.wikipedia.org/wiki/Victor_Hugo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pour qui Hugo écrit-il « Demain, dès l'aube… » ?",
+         "choices": [
+          "Sa fille Léopoldine",
+          "Sa femme Adèle",
+          "Juliette Drouet",
+          "Cosette"
+         ],
+         "answer": 0,
+         "explain": "Léopoldine s'est noyée en 1843.",
+         "source": {
+          "label": "Wikipédia : Demain, dès l'aube…",
+          "url": "https://fr.wikipedia.org/wiki/Demain,_dès_l'aube…"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces œuvres de Hugo dans l'ordre.",
+         "items": [
+          "Hernani",
+          "Notre-Dame de Paris",
+          "Les Contemplations",
+          "Les Misérables"
+         ],
+         "explain": "1830, 1831, 1856, 1862.",
+         "source": {
+          "label": "Wikipédia : Victor Hugo",
+          "url": "https://fr.wikipedia.org/wiki/Victor_Hugo"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cosette-sweeping-les-miserables-emile-bayard-1862.jpg?width=960",
+         "caption": "Cosette balayant, illustration d'Émile Bayard pour Les Misérables, 1862.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Cosette-sweeping-les-miserables-emile-bayard-1862.jpg"
+        }
+       ]
+      },
+      {
+       "id": "lit-2",
+       "title": "Balzac, Stendhal et Dumas",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Honoré de Balzac</b> (1799-1850) veut peindre toute la société française dans un immense ensemble de près de cent romans, <b>La Comédie humaine</b>. Les personnages passent d'un livre à l'autre, comme l'ambitieux <b>Rastignac</b> qui, à la fin du <i>Père Goriot</i> (1835), lance à Paris : « À nous deux maintenant ! ». Balzac écrivait la nuit, à grand renfort de café.<b>Stendhal</b>, de son vrai nom Henri Beyle, raconte dans <b>Le Rouge et le Noir</b> (1830) l'ascension et la chute de <b>Julien Sorel</b>, fils de charpentier ambitieux. Dans <i>La Chartreuse de Parme</i>, son héros Fabrice assiste, sans rien y comprendre, à la bataille de Waterloo. Avec Balzac, il ouvre la voie au <b>réalisme</b>.<b>Alexandre Dumas</b> écrit des romans d'aventures historiques publiés en feuilleton dans les journaux : <b>Les Trois Mousquetaires</b> (1844), avec <b>d'Artagnan</b>, Athos, Porthos et Aramis, et <b>Le Comte de Monte-Cristo</b>, où Edmond Dantès, injustement emprisonné au château d'If, prépare sa vengeance.<p class=\"key\">Balzac : La Comédie humaine, Rastignac, Le Père Goriot. Stendhal : Le Rouge et le Noir, Julien Sorel. Dumas : Les Trois Mousquetaires, Monte-Cristo.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Honoré de Balzac",
+         "url": "https://fr.wikipedia.org/wiki/Honoré_de_Balzac"
+        },
+        {
+         "label": "Wikipédia : Stendhal",
+         "url": "https://fr.wikipedia.org/wiki/Stendhal"
+        },
+        {
+         "label": "Wikipédia : Alexandre Dumas",
+         "url": "https://fr.wikipedia.org/wiki/Alexandre_Dumas"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle l'ensemble des romans de Balzac ?",
+         "choices": [
+          "La Comédie humaine",
+          "Les Rougon-Macquart",
+          "À la recherche du temps perdu",
+          "Les Voyages extraordinaires"
+         ],
+         "answer": 0,
+         "explain": "Près de cent romans et nouvelles.",
+         "source": {
+          "label": "Wikipédia : La Comédie humaine",
+          "url": "https://fr.wikipedia.org/wiki/La_Comédie_humaine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel personnage de Balzac lance « À nous deux maintenant ! » à Paris ?",
+         "choices": [
+          "Rastignac",
+          "Julien Sorel",
+          "D'Artagnan",
+          "Jean Valjean"
+         ],
+         "answer": 0,
+         "explain": "À la fin du Père Goriot.",
+         "source": {
+          "label": "Wikipédia : Eugène de Rastignac",
+          "url": "https://fr.wikipedia.org/wiki/Eugène_de_Rastignac"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le vrai nom de famille de Stendhal ?",
+         "answers": [
+          "Beyle",
+          "Henri Beyle"
+         ],
+         "explain": "Henri Beyle, né à Grenoble en 1783.",
+         "source": {
+          "label": "Wikipédia : Stendhal",
+          "url": "https://fr.wikipedia.org/wiki/Stendhal"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est le héros du Rouge et le Noir ?",
+         "choices": [
+          "Julien Sorel",
+          "Fabrice del Dongo",
+          "Eugène de Rastignac",
+          "Frédéric Moreau"
+         ],
+         "answer": 0,
+         "explain": "Un jeune ambitieux d'origine modeste.",
+         "source": {
+          "label": "Wikipédia : Le Rouge et le Noir",
+          "url": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a écrit Les Trois Mousquetaires ?",
+         "choices": [
+          "Alexandre Dumas",
+          "Victor Hugo",
+          "Balzac",
+          "Jules Verne"
+         ],
+         "answer": 0,
+         "explain": "Publié en feuilleton en 1844.",
+         "source": {
+          "label": "Wikipédia : Les Trois Mousquetaires",
+          "url": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle le jeune Gascon qui rejoint les mousquetaires ?",
+         "answers": [
+          "d'Artagnan",
+          "Artagnan",
+          "dArtagnan"
+         ],
+         "explain": "Athos, Porthos et Aramis sont les trois mousquetaires.",
+         "source": {
+          "label": "Wikipédia : Les Trois Mousquetaires",
+          "url": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle prison Edmond Dantès est-il enfermé ?",
+         "choices": [
+          "Le château d'If",
+          "La Bastille",
+          "Le fort de Joux",
+          "La Conciergerie"
+         ],
+         "answer": 0,
+         "explain": "Au large de Marseille.",
+         "source": {
+          "label": "Wikipédia : Le Comte de Monte-Cristo",
+          "url": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle boisson Balzac consommait-il en grande quantité pour écrire ?",
+         "choices": [
+          "Le café",
+          "Le thé",
+          "L'absinthe",
+          "Le vin"
+         ],
+         "answer": 0,
+         "explain": "Il en a même écrit un « Traité des excitants modernes ».",
+         "source": {
+          "label": "Wikipédia : Honoré de Balzac",
+          "url": "https://fr.wikipedia.org/wiki/Honoré_de_Balzac"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Balzac_by_Bisson_daguerrotype_original.jpg?width=960",
+         "caption": "Honoré de Balzac, daguerréotype de Louis-Auguste Bisson, 1842.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Balzac_by_Bisson_daguerrotype_original.jpg"
+        }
+       ]
+      },
+      {
+       "id": "lit-3",
+       "title": "1857 : Flaubert et Baudelaire au tribunal",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>1857</b> est une année de scandales littéraires. Deux chefs-d'œuvre sont poursuivis en justice pour « outrage à la morale publique ».<b>Gustave Flaubert</b> (1821-1880), né à <b>Rouen</b>, publie <b>Madame Bovary</b>. <b>Emma Bovary</b>, épouse d'un médecin de campagne, s'ennuie et rêve d'une vie romanesque : ses rêves la mènent à l'adultère, aux dettes, puis au suicide. Flaubert est <b>acquitté</b>. Le roman a donné le mot <b>bovarysme</b>. Perfectionniste, Flaubert testait ses phrases en les criant à voix haute : c'est son « gueuloir ».<p>La même année, <b>Charles Baudelaire</b> publie <b>Les Fleurs du mal</b>. Il est <b>condamné</b> et six poèmes sont censurés ; il faudra attendre 1949 pour que cette condamnation soit annulée. Dans le recueil, on trouve « L'Albatros », où le poète est comparé à un oiseau superbe en vol mais maladroit sur le pont d'un navire, et le thème du <b>spleen</b>, une mélancolie profonde.</p><p>Baudelaire a aussi traduit en français les nouvelles de l'Américain <b>Edgar Allan Poe</b> et inventé le <b>poème en prose</b> avec <i>Le Spleen de Paris</i>.</p><p class=\"key\">1857 : Madame Bovary (Flaubert, acquitté) et Les Fleurs du mal (Baudelaire, condamné). Bovarysme, gueuloir, spleen, L'Albatros.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Gustave Flaubert",
+         "url": "https://fr.wikipedia.org/wiki/Gustave_Flaubert"
+        },
+        {
+         "label": "Wikipédia : Charles Baudelaire",
+         "url": "https://fr.wikipedia.org/wiki/Charles_Baudelaire"
+        },
+        {
+         "label": "Wikipédia : Madame Bovary",
+         "url": "https://fr.wikipedia.org/wiki/Madame_Bovary"
+        },
+        {
+         "label": "Wikipédia : Les Fleurs du mal",
+         "url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année Madame Bovary et Les Fleurs du mal sont-ils jugés ?",
+         "answer": 1857,
+         "tolerance": 0,
+         "explain": "Les deux procès ont lieu la même année.",
+         "source": {
+          "label": "Wikipédia : Les Fleurs du mal",
+          "url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle l'héroïne de Madame Bovary ?",
+         "answers": [
+          "Emma",
+          "Emma Bovary"
+         ],
+         "explain": "Épouse de Charles Bovary, officier de santé.",
+         "source": {
+          "label": "Wikipédia : Madame Bovary",
+          "url": "https://fr.wikipedia.org/wiki/Madame_Bovary"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est l'issue du procès de Flaubert ?",
+         "choices": [
+          "Il est acquitté",
+          "Il est condamné à la prison",
+          "Il doit s'exiler",
+          "Son livre est interdit"
+         ],
+         "answer": 0,
+         "explain": "Contrairement à Baudelaire.",
+         "source": {
+          "label": "Wikipédia : Gustave Flaubert",
+          "url": "https://fr.wikipedia.org/wiki/Gustave_Flaubert"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a écrit Les Fleurs du mal ?",
+         "choices": [
+          "Charles Baudelaire",
+          "Arthur Rimbaud",
+          "Paul Verlaine",
+          "Victor Hugo"
+         ],
+         "answer": 0,
+         "explain": "Publié en 1857.",
+         "source": {
+          "label": "Wikipédia : Charles Baudelaire",
+          "url": "https://fr.wikipedia.org/wiki/Charles_Baudelaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de poèmes des Fleurs du mal sont censurés en 1857 ?",
+         "choices": [
+          "Six",
+          "Un",
+          "Douze",
+          "Tous"
+         ],
+         "answer": 0,
+         "explain": "La condamnation n'est annulée qu'en 1949.",
+         "source": {
+          "label": "Wikipédia : Les Fleurs du mal",
+          "url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville est né Flaubert ?",
+         "choices": [
+          "Rouen",
+          "Paris",
+          "Le Havre",
+          "Caen"
+         ],
+         "answer": 0,
+         "explain": "Le roman se passe en Normandie.",
+         "source": {
+          "label": "Wikipédia : Gustave Flaubert",
+          "url": "https://fr.wikipedia.org/wiki/Gustave_Flaubert"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel mot désigne la mélancolie profonde chez Baudelaire ?",
+         "answers": [
+          "Spleen"
+         ],
+         "explain": "Un mot anglais qui désignait la rate.",
+         "source": {
+          "label": "Wikipédia : Spleen",
+          "url": "https://fr.wikipedia.org/wiki/Spleen"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel écrivain américain Baudelaire a-t-il traduit ?",
+         "choices": [
+          "Edgar Allan Poe",
+          "Mark Twain",
+          "Herman Melville",
+          "Walt Whitman"
+         ],
+         "answer": 0,
+         "explain": "Ses Histoires extraordinaires.",
+         "source": {
+          "label": "Wikipédia : Charles Baudelaire",
+          "url": "https://fr.wikipedia.org/wiki/Charles_Baudelaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Flaubert appelait-il sa façon de tester ses phrases en les criant ?",
+         "choices": [
+          "Le gueuloir",
+          "Le parloir",
+          "Le crieur",
+          "Le hurloir"
+         ],
+         "answer": 0,
+         "explain": "Il voulait que la phrase « sonne » juste.",
+         "source": {
+          "label": "Wikipédia : Gustave Flaubert",
+          "url": "https://fr.wikipedia.org/wiki/Gustave_Flaubert"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?width=960",
+         "caption": "Charles Baudelaire photographié par Étienne Carjat, vers 1862.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg"
+        }
+       ]
+      },
+      {
+       "id": "lit-4",
+       "title": "Zola, le naturalisme et leurs contemporains",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Émile Zola</b> (1840-1902) est le chef de file du <b>naturalisme</b> : il veut décrire la société avec la rigueur d'un scientifique, en enquêtant sur le terrain. Son grand cycle, <b>Les Rougon-Macquart</b>, compte <b>20 romans</b> qui suivent une famille sous le Second Empire.<p>Parmi eux : <b>L'Assommoir</b> (1877), sur les ravages de l'alcool chez la blanchisseuse Gervaise, et <b>Germinal</b> (1885), sur une grève de mineurs dans le Nord, avec le héros <b>Étienne Lantier</b>. En 1898, Zola s'engage dans l'<b>affaire Dreyfus</b> avec son article « <b>J'accuse…!</b> », publié dans le journal <i>L'Aurore</i>, pour défendre le capitaine accusé à tort.</p><p>Son contemporain <b>Guy de Maupassant</b>, disciple de Flaubert, est un maître de la nouvelle (<i>Boule de suif</i>, <i>Le Horla</i>) et du roman (<i>Bel-Ami</i>).</p><p>Dans un tout autre registre, <b>Jules Verne</b> invente le roman d'anticipation scientifique avec ses <i>Voyages extraordinaires</i> : <b>Vingt Mille Lieues sous les mers</b>, avec le capitaine <b>Nemo</b> et son sous-marin le <b>Nautilus</b>, ou <b>Le Tour du monde en quatre-vingts jours</b>, avec Phileas Fogg.</p><p class=\"key\">Zola : naturalisme, 20 Rougon-Macquart, L'Assommoir, Germinal, « J'accuse…! » (1898). Maupassant : nouvelles. Jules Verne : Nemo, Nautilus, le tour du monde.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Émile Zola",
+         "url": "https://fr.wikipedia.org/wiki/Émile_Zola"
+        },
+        {
+         "label": "Wikipédia : Guy de Maupassant",
+         "url": "https://fr.wikipedia.org/wiki/Guy_de_Maupassant"
+        },
+        {
+         "label": "Wikipédia : Jules Verne",
+         "url": "https://fr.wikipedia.org/wiki/Jules_Verne"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "De quel mouvement Zola est-il le chef de file ?",
+         "choices": [
+          "Le naturalisme",
+          "Le romantisme",
+          "Le symbolisme",
+          "Le classicisme"
+         ],
+         "answer": 0,
+         "explain": "Inspiré des méthodes scientifiques.",
+         "source": {
+          "label": "Wikipédia : Naturalisme (littérature)",
+          "url": "https://fr.wikipedia.org/wiki/Naturalisme_(littérature)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de romans compte le cycle des Rougon-Macquart ?",
+         "answer": 20,
+         "tolerance": 0,
+         "explain": "Publiés de 1871 à 1893.",
+         "source": {
+          "label": "Wikipédia : Les Rougon-Macquart",
+          "url": "https://fr.wikipedia.org/wiki/Les_Rougon-Macquart"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel roman de Zola raconte une grève de mineurs ?",
+         "answers": [
+          "Germinal"
+         ],
+         "explain": "Publié en 1885.",
+         "source": {
+          "label": "Wikipédia : Germinal (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Germinal_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle affaire Zola publie-t-il « J'accuse…! » ?",
+         "choices": [
+          "L'affaire Dreyfus",
+          "L'affaire Calas",
+          "L'affaire du collier",
+          "L'affaire Stavisky"
+         ],
+         "answer": 0,
+         "explain": "Le 13 janvier 1898, dans L'Aurore.",
+         "source": {
+          "label": "Wikipédia : J'accuse…!",
+          "url": "https://fr.wikipedia.org/wiki/J'accuse…!"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le thème principal de L'Assommoir ?",
+         "choices": [
+          "Les ravages de l'alcool",
+          "La guerre",
+          "La vie paysanne",
+          "La mine"
+         ],
+         "answer": 0,
+         "explain": "À travers la vie de Gervaise.",
+         "source": {
+          "label": "Wikipédia : L'Assommoir",
+          "url": "https://fr.wikipedia.org/wiki/L'Assommoir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel écrivain est un maître de la nouvelle, auteur de Boule de suif ?",
+         "choices": [
+          "Maupassant",
+          "Zola",
+          "Balzac",
+          "Stendhal"
+         ],
+         "answer": 0,
+         "explain": "Guy de Maupassant, disciple de Flaubert.",
+         "source": {
+          "label": "Wikipédia : Guy de Maupassant",
+          "url": "https://fr.wikipedia.org/wiki/Guy_de_Maupassant"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle le capitaine du Nautilus ?",
+         "answers": [
+          "Nemo",
+          "capitaine Nemo"
+         ],
+         "explain": "« Nemo » signifie « personne » en latin.",
+         "source": {
+          "label": "Wikipédia : Capitaine Nemo",
+          "url": "https://fr.wikipedia.org/wiki/Capitaine_Nemo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a écrit Le Tour du monde en quatre-vingts jours ?",
+         "choices": [
+          "Jules Verne",
+          "Alexandre Dumas",
+          "H. G. Wells",
+          "Victor Hugo"
+         ],
+         "answer": 0,
+         "explain": "Publié en 1872, avec Phileas Fogg et Passepartout.",
+         "source": {
+          "label": "Wikipédia : Jules Verne",
+          "url": "https://fr.wikipedia.org/wiki/Jules_Verne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel journal paraît « J'accuse…! » ?",
+         "choices": [
+          "L'Aurore",
+          "Le Figaro",
+          "Le Monde",
+          "Libération"
+         ],
+         "answer": 0,
+         "explain": "Le titre a été trouvé par Georges Clemenceau, éditorialiste du journal.",
+         "source": {
+          "label": "Wikipédia : J'accuse…!",
+          "url": "https://fr.wikipedia.org/wiki/J'accuse…!"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89mile_Zola_Nadar.jpg?width=960",
+         "caption": "Émile Zola photographié par Nadar.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Zola_Nadar.jpg"
         }
        ]
       }

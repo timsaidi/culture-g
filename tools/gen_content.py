@@ -3,6 +3,7 @@ import os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gen_helpers import *
 from packs_lot2 import nap, myth, geo, NAP_IMG, MYTH_IMG, GEO_IMG
+from packs_lot3 import ww, eg, hb, lit, WW_IMG, EG_IMG, HB_IMG, LIT_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
 sRev = W("Révolution française"); sEG = W("États généraux de 1789"); sAR=W("Ancien Régime")
@@ -258,24 +259,28 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo:
+IMAGES.update(NAP_IMG); IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 content = {
- "version": 3,
+ "version": 4,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
   {"id":"histoire","title":"Histoire","themes":[
     {"id":"revolution","title":"La Révolution française","emoji":"⚔️","bonus":20,"description":"De la crise de 1788 à la chute de Robespierre : comment la France passe de la monarchie absolue à la République.","lessons":rev},
-    {"id":"napoleon","title":"Napoléon et l'Empire","emoji":"🦅","bonus":20,"description":"De la Corse à Sainte-Hélène : l'ascension et la chute de Napoléon Bonaparte.","lessons":nap}]},
-  {"id":"geopolitique","title":"Géopolitique","themes":[]},
+    {"id":"napoleon","title":"Napoléon et l'Empire","emoji":"🦅","bonus":20,"description":"De la Corse à Sainte-Hélène : l'ascension et la chute de Napoléon Bonaparte.","lessons":nap},
+    {"id":"egypte","title":"L'Égypte antique","emoji":"🏺","bonus":20,"description":"Trois mille ans de pharaons, de pyramides et de dieux, jusqu'au déchiffrement des hiéroglyphes.","lessons":eg}]},
+  {"id":"geopolitique","title":"Géopolitique","themes":[
+    {"id":"premiere-guerre","title":"La Première Guerre mondiale","emoji":"🎖️","bonus":20,"description":"De Sarajevo au traité de Versailles : la guerre qui a fait basculer le XXᵉ siècle.","lessons":ww}]},
   {"id":"sciences","title":"Sciences","themes":[
-    {"id":"systeme-solaire","title":"Le Système solaire","emoji":"🪐","bonus":20,"description":"Le Soleil, les huit planètes et tout ce qui gravite autour.","lessons":sol}]},
+    {"id":"systeme-solaire","title":"Le Système solaire","emoji":"🪐","bonus":20,"description":"Le Soleil, les huit planètes et tout ce qui gravite autour.","lessons":sol},
+    {"id":"corps-humain","title":"Le corps humain","emoji":"🫀","bonus":20,"description":"Os, muscles, cœur, cerveau et digestion : la machine que l'on habite.","lessons":hb}]},
   {"id":"geographie","title":"Géographie","themes":[
     {"id":"capitales-europe","title":"Pays et capitales d'Europe","emoji":"🗺️","bonus":20,"description":"Quatre tours d'Europe pour ne plus confondre Riga et Vilnius, ni Slovénie et Slovaquie.","lessons":geo}]},
   {"id":"litterature","title":"Littérature","themes":[
-    {"id":"mythologie","title":"La mythologie grecque","emoji":"🏛️","bonus":20,"description":"Dieux, héros et épopées d'Homère : les histoires qui irriguent encore notre langue.","lessons":myth}]},
+    {"id":"mythologie","title":"La mythologie grecque","emoji":"🏛️","bonus":20,"description":"Dieux, héros et épopées d'Homère : les histoires qui irriguent encore notre langue.","lessons":myth},
+    {"id":"ecrivains-xixe","title":"Les grands écrivains du XIXᵉ siècle","emoji":"🖋️","bonus":20,"description":"Hugo, Balzac, Flaubert, Baudelaire, Zola : le siècle d'or du roman français.","lessons":lit}]},
   {"id":"beaux-arts","title":"Beaux-arts","themes":[
     {"id":"impressionnisme","title":"L'impressionnisme","emoji":"🎨","bonus":20,"description":"Le mouvement qui a fait sortir la peinture de l'atelier pour capter la lumière.","lessons":imp}]},
   {"id":"cinema","title":"Cinéma","themes":[]},
