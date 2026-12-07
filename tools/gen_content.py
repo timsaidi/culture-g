@@ -264,7 +264,7 @@ IMAGES = {
           IMG("Edouard Manet - Luncheon on the Grass - Google Art Project.jpg","Le Déjeuner sur l'herbe, Édouard Manet, 1863. Le scandale du Salon des refusés.")],
  "imp-2":[IMG("Pierre-Auguste Renoir, Le Moulin de la Galette.jpg","Bal du moulin de la Galette, Pierre-Auguste Renoir, 1876.")],
  "imp-3":[IMG("Claude Monet - The Saint-Lazare Station - Google Art Project.jpg","La Gare Saint-Lazare, Claude Monet, 1877 : fumée, vapeur et lumière.")],
- "imp-4":[IMG("Van Gogh - Starry Night - Google Art Project.jpg","La Nuit étoilée, Vincent van Gogh, 1889.")],
+ "imp-4":[IMG("VanGogh-starry night ballance1.jpg","La Nuit étoilée, Vincent van Gogh, 1889.")],
 }
 for le in rev+imp:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
