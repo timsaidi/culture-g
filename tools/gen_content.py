@@ -1,0 +1,273 @@
+import json, sys
+W = lambda t: {"label": "Wikipédia : " + t, "url": "https://fr.wikipedia.org/wiki/" + t.replace(" ", "_")}
+def Q(q, choices, answer, explain, src): return {"type":"qcm","q":q,"choices":choices,"answer":answer,"explain":explain,"source":src}
+def N(q, answer, explain, src, tol=0, unit=None):
+    d={"type":"number","q":q,"answer":answer,"tolerance":tol,"explain":explain,"source":src}
+    if unit: d["unit"]=unit
+    return d
+def T(q, answers, explain, src): return {"type":"text","q":q,"answers":answers,"explain":explain,"source":src}
+def O(q, items, explain, src, hint=None):
+    d={"type":"order","q":q,"items":items,"explain":explain,"source":src}
+    if hint: d["hint"]=hint
+    return d
+def P(*paras): return "".join(p if p.startswith("<") else f"<p>{p}</p>" for p in paras)
+def K(t): return f'<p class="key">{t}</p>'
+def L(id, title, html, sources, questions, points=20, pick=5):
+    return {"id":id,"title":title,"points":points,"pick":pick,"html":html,"sources":sources,"questions":questions}
+
+# ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
+sRev = W("Révolution française"); sEG = W("États généraux de 1789"); sAR=W("Ancien Régime")
+sBast = W("Prise de la Bastille"); sDDHC = W("Déclaration des droits de l'homme et du citoyen de 1789")
+sVar = W("Fuite à Varennes"); sMars=W("La Marseillaise"); s10=W("Journée du 10 août 1792")
+sValmy=W("Bataille de Valmy"); sTer=W("Terreur (Révolution française)"); sTherm=W("Réaction thermidorienne")
+sL16=W("Louis XVI"); sMarat=W("Jean-Paul Marat"); sMA=W("Marie-Antoinette d'Autriche")
+
+rev = [
+L("rev-1","La France de 1788 : la crise qui mène à la Révolution", P(
+ "En 1788, la France est une monarchie absolue : <b>Louis XVI</b>, roi depuis <b>1774</b>, détient en principe tous les pouvoirs. La société est divisée en <b>trois ordres</b> : le clergé, la noblesse et le <b>tiers état</b>, qui regroupe l'immense majorité de la population (paysans, artisans, bourgeois) et paie l'essentiel des impôts.",
+ "Le royaume est au bord de la faillite. Les dépenses de la cour et surtout l'aide à la <b>guerre d'indépendance américaine</b> (1775-1783) ont creusé la dette. Les ministres successifs (Turgot, Necker, Calonne, Loménie de Brienne) proposent de faire payer les privilégiés, mais la noblesse et les parlements s'y opposent.",
+ "La tension monte : à Grenoble, le 7 juin 1788, la population soutient son parlement contre le pouvoir royal en lançant des tuiles sur les soldats (la <b>journée des Tuiles</b>). En août 1788, le roi rappelle <b>Necker</b> et convoque les <b>États généraux</b>, une assemblée des trois ordres qui ne s'était plus réunie depuis <b>1614</b>.",
+ "À cela s'ajoute une crise économique : de mauvaises récoltes en 1788 et un hiver très rude font flamber le prix du pain. Partout, on rédige des <b>cahiers de doléances</b> pour faire remonter les plaintes au roi. En janvier 1789, l'abbé <b>Sieyès</b> publie un pamphlet célèbre : <i>Qu'est-ce que le tiers état ? Tout.</i>",
+ K("À retenir : trois ordres, une dette énorme aggravée par la guerre américaine, et des États généraux convoqués pour 1789, une première depuis 1614.")),
+ [sAR, sEG, sRev],
+ [N("Combien d'ordres composent la société française d'Ancien Régime ?",3,"Clergé, noblesse et tiers état.",sAR),
+  T("Quel roi règne sur la France en 1788 ?",["Louis XVI","Louis 16"],"Louis XVI règne de 1774 à 1792.",sL16),
+  N("En quelle année Louis XVI devient-il roi ?",1774,"Il succède à son grand-père Louis XV en 1774.",sL16),
+  Q("Quelle guerre a fortement aggravé la dette du royaume ?",["La guerre d'indépendance américaine","La guerre de Cent Ans","La guerre de Trente Ans","La guerre de Crimée"],0,"La France a soutenu les insurgés américains de 1778 à 1783, à grands frais.",sRev),
+  Q("Dans quelle ville a lieu la journée des Tuiles (juin 1788) ?",["Grenoble","Lyon","Marseille","Bordeaux"],0,"Les Grenoblois ont lancé des tuiles sur les soldats venus exiler leur parlement.",W("Journée des Tuiles")),
+  N("Depuis quelle année les États généraux ne s'étaient-ils plus réunis ?",1614,"Leur dernière réunion datait de 1614, sous Louis XIII.",sEG),
+  Q("Quel ministre Louis XVI rappelle-t-il en août 1788 ?",["Necker","Colbert","Richelieu","Mazarin"],0,"Jacques Necker, banquier genevois, était populaire auprès du tiers état.",W("Jacques Necker")),
+  Q("Qui publie en 1789 « Qu'est-ce que le tiers état ? » ?",["L'abbé Sieyès","Voltaire","Robespierre","Rousseau"],0,"Emmanuel-Joseph Sieyès y répond : « Tout. »",W("Qu'est-ce que le tiers état ?")),
+  Q("Comment s'appellent les registres de plaintes rédigés en 1789 ?",["Les cahiers de doléances","Les lettres de cachet","Les remontrances royales","Les registres paroissiaux"],0,"Chaque paroisse et chaque ordre en a rédigé pour les États généraux.",W("Cahiers de doléances de 1789")),
+ ]),
+L("rev-2","1789 : des États généraux à la prise de la Bastille", P(
+ "Les États généraux s'ouvrent le <b>5 mai 1789</b> à <b>Versailles</b>. Le tiers état, qui a obtenu autant de députés que les deux autres ordres réunis, réclame le vote par tête plutôt que par ordre. Bloqué, il se proclame <b>Assemblée nationale</b> le 17 juin.",
+ "Le <b>20 juin</b>, trouvant leur salle fermée, les députés se réunissent dans la salle du <b>Jeu de paume</b> et jurent de ne pas se séparer avant d'avoir donné une constitution à la France. Le 9 juillet, l'Assemblée se déclare <b>constituante</b>.",
+ "Le roi concentre des troupes autour de Paris et renvoie Necker le 11 juillet. Les Parisiens s'arment : le <b>14 juillet 1789</b>, ils prennent la <b>Bastille</b>, forteresse-prison symbole de l'arbitraire royal.",
+ "Dans les campagnes, c'est la <b>Grande Peur</b>. Pour calmer la situation, l'Assemblée abolit les privilèges lors de la <b>nuit du 4 août</b>, puis adopte le <b>26 août</b> la <b>Déclaration des droits de l'homme et du citoyen</b>. Les 5 et 6 octobre, des Parisiennes marchent sur Versailles et ramènent la famille royale à <b>Paris</b>.",
+ K("Ordre clé : 5 mai (États généraux), 20 juin (Jeu de paume), 14 juillet (Bastille), 4 août (privilèges), 26 août (Déclaration).")),
+ [sEG, sBast, sDDHC],
+ [O("Remets ces événements de 1789 dans l'ordre.",["Ouverture des États généraux","Serment du Jeu de paume","Prise de la Bastille","Abolition des privilèges","Déclaration des droits de l'homme"],"5 mai, 20 juin, 14 juillet, 4 août, 26 août 1789.",sRev),
+  Q("Où s'ouvrent les États généraux le 5 mai 1789 ?",["À Versailles","Au Louvre","À Reims","Aux Tuileries"],0,"Ils se réunissent à Versailles, dans la salle des Menus-Plaisirs.",sEG),
+  T("Dans quelle salle les députés prêtent-ils serment le 20 juin 1789 ? (la salle du …)",["Jeu de paume","jeu de paume"],"C'est le serment du Jeu de paume.",W("Serment du Jeu de paume")),
+  Q("Quel jour de juillet 1789 la Bastille est-elle prise ?",["Le 14 juillet","Le 4 juillet","Le 21 juillet","Le 1er juillet"],0,"Le 14 juillet 1789 ; c'est la fête de la Fédération de 1790 qui est commémorée aujourd'hui.",sBast),
+  Q("Que décide l'Assemblée lors de la nuit du 4 août 1789 ?",["L'abolition des privilèges","L'exécution du roi","La déclaration de guerre à l'Autriche","La proclamation de la République"],0,"Les droits féodaux et les privilèges sont abolis.",W("Nuit du 4 août 1789")),
+  N("En quelle année est adoptée la Déclaration des droits de l'homme et du citoyen ?",1789,"Le 26 août 1789.",sDDHC),
+  Q("Le 17 juin 1789, en quoi le tiers état se proclame-t-il ?",["Assemblée nationale","Convention nationale","Comité de salut public","Commune de Paris"],0,"Il affirme représenter la nation tout entière.",sEG),
+  Q("Après les journées des 5 et 6 octobre 1789, où s'installe la famille royale ?",["À Paris, aux Tuileries","À Varennes","À Saint-Cloud","Elle reste à Versailles"],0,"Le peuple ramène « le boulanger, la boulangère et le petit mitron » à Paris.",W("Journées des 5 et 6 octobre 1789")),
+ ]),
+L("rev-3","De la monarchie constitutionnelle à la République (1791-1792)", P(
+ "Dans la nuit du 20 au 21 juin 1791, Louis XVI tente de fuir avec sa famille. Il est reconnu et arrêté à <b>Varennes</b>. La confiance entre le roi et le peuple est brisée ; le 17 juillet, une manifestation qui réclame sa déchéance est réprimée au Champ-de-Mars.",
+ "La <b>Constitution de 1791</b> instaure pourtant une <b>monarchie constitutionnelle</b> : le roi garde le pouvoir exécutif, une Assemblée législative vote les lois.",
+ "Le 20 avril 1792, la France déclare la guerre au roi de Bohême et de Hongrie, c'est-à-dire à l'<b>Autriche</b>. Quelques jours plus tard, à <b>Strasbourg</b>, <b>Rouget de Lisle</b> compose le <i>Chant de guerre pour l'armée du Rhin</i>, qui deviendra <b>La Marseillaise</b> après avoir été chanté par les fédérés marseillais.",
+ "Les défaites et la méfiance envers le roi provoquent l'insurrection du <b>10 août 1792</b> : le palais des <b>Tuileries</b> est pris et le roi suspendu. Le 20 septembre, l'armée française l'emporte à <b>Valmy</b>. Le 21 septembre, la nouvelle assemblée, la <b>Convention</b>, abolit la royauté : c'est le début de la <b>Première République</b>.",
+ K("Varennes (1791) ruine l'autorité du roi ; la guerre et le 10 août 1792 font tomber la monarchie ; la République naît en septembre 1792.")),
+ [sVar, sMars, s10, sValmy],
+ [T("Dans quelle ville Louis XVI est-il arrêté lors de sa fuite en juin 1791 ?",["Varennes","Varennes-en-Argonne"],"À Varennes-en-Argonne, dans la Meuse.",sVar),
+  Q("Quel régime instaure la Constitution de 1791 ?",["Une monarchie constitutionnelle","Une république","Un empire","Une monarchie absolue"],0,"Le roi partage le pouvoir avec une assemblée élue.",W("Constitution française du 3 septembre 1791")),
+  Q("À quel pays la France déclare-t-elle la guerre en avril 1792 ?",["L'Autriche","L'Angleterre","L'Espagne","La Russie"],0,"Plus précisément au « roi de Bohême et de Hongrie », François II.",sRev),
+  T("Qui compose La Marseillaise en 1792 ?",["Rouget de Lisle","Claude Joseph Rouget de Lisle","Rouget de l'Isle"],"Claude Joseph Rouget de Lisle, officier du génie.",sMars),
+  Q("Dans quelle ville La Marseillaise est-elle composée ?",["Strasbourg","Marseille","Paris","Lyon"],0,"À Strasbourg ; son nom vient des fédérés marseillais qui la chantaient à Paris.",sMars),
+  Q("Quel palais est pris par les insurgés le 10 août 1792 ?",["Les Tuileries","Versailles","Le Louvre","Fontainebleau"],0,"La prise des Tuileries entraîne la suspension du roi.",s10),
+  Q("Quelle bataille, le 20 septembre 1792, sauve la Révolution ?",["Valmy","Austerlitz","Waterloo","Fleurus"],0,"La victoire de Valmy arrête l'invasion prussienne.",sValmy),
+  N("En quelle année naît la Première République ?",1792,"La Convention abolit la royauté le 21 septembre 1792.",W("Première République (France)")),
+  O("Remets ces événements dans l'ordre.",["Fuite à Varennes","Déclaration de guerre à l'Autriche","Prise des Tuileries","Bataille de Valmy","Abolition de la royauté"],"Juin 1791, avril 1792, 10 août, 20 septembre, 21 septembre 1792.",sRev),
+ ]),
+L("rev-4","La Terreur et la chute de Robespierre (1793-1794)", P(
+ "Jugé par la Convention, <b>Louis XVI</b> est guillotiné le <b>21 janvier 1793</b>. La République affronte alors la guerre contre une coalition européenne et des révoltes intérieures, comme en Vendée.",
+ "Pour faire face, la Convention crée un <b>Tribunal révolutionnaire</b> (mars 1793) et le <b>Comité de salut public</b> (avril 1793), qui devient le vrai gouvernement. <b>Robespierre</b> y entre en juillet. Le 13 juillet 1793, le journaliste <b>Marat</b> est assassiné dans sa baignoire par <b>Charlotte Corday</b>.",
+ "La <b>loi des suspects</b> (17 septembre 1793) permet d'arrêter quiconque est soupçonné d'être ennemi de la Révolution. La reine <b>Marie-Antoinette</b> est exécutée le 16 octobre 1793. Les révolutionnaires s'éliminent aussi entre eux : <b>Danton</b> est guillotiné en avril 1794. On estime à environ <b>17 000</b> le nombre de condamnations à mort officielles, sans compter les exécutions sommaires.",
+ "En juillet 1794, inquiets pour leur propre vie, des députés font arrêter Robespierre le <b>9 thermidor an II</b> (27 juillet 1794). Il est guillotiné le lendemain. C'est la fin de la Terreur.",
+ K("Exécution du roi (janvier 1793), Comité de salut public, loi des suspects, puis chute de Robespierre le 9 thermidor (juillet 1794).")),
+ [sTer, sL16, sTherm],
+ [N("En quelle année Louis XVI est-il exécuté ?",1793,"Le 21 janvier 1793, place de la Révolution (aujourd'hui place de la Concorde).",sL16),
+  Q("Quel organe devient le véritable gouvernement pendant la Terreur ?",["Le Comité de salut public","Le Directoire","Le Consulat","Le Sénat"],0,"Créé en avril 1793, il concentre le pouvoir exécutif.",W("Comité de salut public")),
+  T("Qui assassine Marat en juillet 1793 ?",["Charlotte Corday","Corday"],"Charlotte Corday, proche des Girondins, est guillotinée quatre jours plus tard.",sMarat),
+  Q("Quelle loi de septembre 1793 permet d'arrêter toute personne jugée hostile ?",["La loi des suspects","La loi Le Chapelier","Le Code civil","La loi du maximum"],0,"Votée le 17 septembre 1793.",W("Loi des suspects")),
+  Q("Quelle reine est guillotinée le 16 octobre 1793 ?",["Marie-Antoinette","Catherine de Médicis","Joséphine de Beauharnais","Marie Leszczynska"],0,"Elle était l'épouse de Louis XVI.",sMA),
+  Q("Quel révolutionnaire, rival de Robespierre, est guillotiné en avril 1794 ?",["Danton","Marat","Napoléon Bonaparte","Sieyès"],0,"Georges Danton est exécuté le 5 avril 1794.",W("Georges Jacques Danton")),
+  Q("Comment appelle-t-on le jour de la chute de Robespierre ?",["Le 9 thermidor","Le 18 brumaire","Le 10 août","Le 14 juillet"],0,"9 thermidor an II, soit le 27 juillet 1794 dans le calendrier grégorien.",sTherm),
+  Q("Combien de condamnations à mort officielles estime-t-on pendant la Terreur ?",["Environ 17 000","Environ 1 700","Environ 170 000","Environ 1,7 million"],0,"Environ 17 000 condamnations officielles, sans compter les exécutions sommaires et les morts en prison.",sTer),
+  O("Remets ces événements dans l'ordre.",["Exécution de Louis XVI","Assassinat de Marat","Loi des suspects","Exécution de Danton","Chute de Robespierre"],"Janvier 1793, juillet 1793, septembre 1793, avril 1794, juillet 1794.",sTer),
+ ]),
+]
+
+# ===================== SCIENCES : SYSTÈME SOLAIRE =====================
+sSS=W("Système solaire"); sSol=W("Soleil"); sUA=W("Unité astronomique"); sPluton=W("Pluton (planète naine)")
+sMer=W("Mercure (planète)"); sVen=W("Vénus (planète)"); sMars2=W("Mars (planète)"); sOly=W("Olympus Mons")
+sJup=W("Jupiter (planète)"); sSat=W("Saturne (planète)"); sUra=W("Uranus (planète)"); sNep=W("Neptune (planète)")
+sLune=W("Lune"); sGany=W("Ganymède (lune)"); sHal=W("Comète de Halley"); sCeinture=W("Ceinture d'astéroïdes"); sCom=W("Comète")
+nasa={"label":"NASA : Solar System Exploration","url":"https://science.nasa.gov/solar-system/"}
+
+sol = [
+L("sol-1","Le Soleil et la formation du Système solaire", P(
+ "Le Système solaire s'est formé il y a environ <b>4,6 milliards d'années</b> à partir de l'effondrement d'un nuage de gaz et de poussières, la <b>nébuleuse solaire</b>. Au centre est né le Soleil ; autour, un disque de matière a donné les planètes.",
+ "Le <b>Soleil</b> est une étoile ordinaire, une <b>naine jaune</b>. Il concentre à lui seul environ <b>99,86 %</b> de la masse du Système solaire. Il est composé surtout d'<b>hydrogène</b> et d'<b>hélium</b> ; en son cœur, la <b>fusion nucléaire</b> transforme l'hydrogène en hélium et libère l'énergie qui nous éclaire. Sa surface atteint environ 5 500 °C.",
+ "La Terre en est éloignée d'environ <b>150 millions de kilomètres</b> : c'est l'<b>unité astronomique</b> (UA). Sa lumière met environ <b>8 minutes et 20 secondes</b> pour nous parvenir.",
+ "Le Système solaire compte <b>8 planètes</b>. Depuis 2006, l'Union astronomique internationale classe <b>Pluton</b> parmi les <b>planètes naines</b>.",
+ K("4,6 milliards d'années, 99,86 % de la masse dans le Soleil, 150 millions de km (1 UA), 8 minutes-lumière, 8 planètes.")),
+ [sSS, sSol, sUA],
+ [Q("Quel âge a environ le Système solaire ?",["4,6 milliards d'années","13,8 milliards d'années","460 millions d'années","46 milliards d'années"],0,"13,8 milliards d'années, c'est l'âge de l'Univers.",sSS),
+  Q("Quel type d'étoile est le Soleil ?",["Une naine jaune","Une géante rouge","Une naine blanche","Une étoile à neutrons"],0,"Une étoile de type G, en milieu de vie.",sSol),
+  Q("Quelle part de la masse du Système solaire le Soleil représente-t-il ?",["Environ 99,9 %","Environ 50 %","Environ 75 %","Environ 10 %"],0,"Environ 99,86 % ; Jupiter représente l'essentiel du reste.",sSol),
+  T("Quel élément chimique est le plus abondant dans le Soleil ?",["Hydrogène","l'hydrogène"],"Environ les trois quarts de sa masse, le reste étant surtout de l'hélium.",sSol),
+  N("À combien de millions de km se trouve la Terre du Soleil, en moyenne ?",150,"Environ 149,6 millions de km : c'est l'unité astronomique.",sUA,tol=5,unit="millions de km"),
+  N("Combien de minutes environ la lumière du Soleil met-elle pour atteindre la Terre ?",8,"Environ 8 minutes et 20 secondes.",sUA,tol=1,unit="minutes"),
+  N("Combien de planètes compte le Système solaire ?",8,"Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune.",sSS),
+  N("En quelle année Pluton a-t-elle été reclassée en planète naine ?",2006,"Décision de l'Union astronomique internationale en août 2006.",sPluton),
+  Q("Quel processus produit l'énergie du Soleil ?",["La fusion nucléaire","La fission nucléaire","La combustion","Les réactions chimiques"],0,"Des noyaux d'hydrogène fusionnent en hélium.",sSol),
+ ]),
+L("sol-2","Les planètes telluriques", P(
+ "Les quatre planètes les plus proches du Soleil sont <b>telluriques</b> : rocheuses, petites et denses.",
+ "<b>Mercure</b> est la plus proche du Soleil et la plus petite planète. Elle n'a pas de lune et fait le tour du Soleil en seulement <b>88 jours</b>.",
+ "<b>Vénus</b>, presque de la taille de la Terre, est la <b>planète la plus chaude</b> (environ 460 °C) à cause d'un effet de serre extrême dû à son atmosphère de <b>dioxyde de carbone</b>. Elle tourne sur elle-même à l'envers et si lentement que son jour (243 jours terrestres) dure plus longtemps que son année (225 jours).",
+ "La <b>Terre</b> est la seule planète connue à abriter de l'eau liquide en surface et la vie. <b>Mars</b>, la <b>planète rouge</b>, doit sa couleur à l'oxyde de fer (la rouille) de son sol. Elle possède le plus haut volcan du Système solaire, <b>Olympus Mons</b> (environ 22 km de haut), et deux petites lunes, <b>Phobos</b> et <b>Deimos</b>.",
+ K("Mercure : la plus proche et la plus petite. Vénus : la plus chaude. Mars : rouge, Olympus Mons, Phobos et Deimos.")),
+ [sMer, sVen, sMars2],
+ [O("Range ces planètes de la plus proche à la plus éloignée du Soleil.",["Mercure","Vénus","Terre","Mars"],"Mercure, Vénus, Terre, Mars.",sSS,hint="De la plus proche du Soleil (en haut) à la plus éloignée (en bas)."),
+  Q("Quelle est la planète la plus chaude du Système solaire ?",["Vénus","Mercure","Mars","Jupiter"],0,"Plus chaude que Mercure, pourtant plus proche du Soleil, à cause de son effet de serre.",sVen),
+  T("Quelle est la plus petite planète du Système solaire ?",["Mercure"],"Mercure est à peine plus grande que la Lune.",sMer),
+  N("En combien de jours Mercure fait-elle le tour du Soleil ?",88,"Environ 88 jours terrestres.",sMer,tol=2,unit="jours"),
+  Q("Quel gaz compose surtout l'atmosphère de Vénus ?",["Le dioxyde de carbone","L'oxygène","L'azote","L'hélium"],0,"Environ 96 % de CO₂.",sVen),
+  Q("Pourquoi Mars est-elle rouge ?",["À cause de l'oxyde de fer de son sol","À cause de volcans en éruption","À cause de son atmosphère de méthane","À cause de sa température"],0,"Sa poussière est riche en oxyde de fer.",sMars2),
+  T("Comment s'appelle le plus haut volcan du Système solaire, sur Mars ?",["Olympus Mons","Olympus"],"Il culmine à environ 22 km au-dessus de la plaine.",sOly),
+  Q("Quelles sont les deux lunes de Mars ?",["Phobos et Deimos","Io et Europe","Titan et Rhéa","Triton et Néréide"],0,"Deux petits corps irréguliers.",sMars2),
+  Q("Sur Vénus, qu'est-ce qui est vrai ?",["Un jour dure plus longtemps qu'une année","Il y a des océans","Elle a deux lunes","C'est la plus grosse planète tellurique"],0,"Jour sidéral de 243 jours contre une année de 225 jours.",sVen),
+ ]),
+L("sol-3","Les géantes gazeuses et glacées", P(
+ "Au-delà de Mars se trouvent quatre planètes géantes. <b>Jupiter</b> et <b>Saturne</b> sont des <b>géantes gazeuses</b>, faites surtout d'hydrogène et d'hélium. <b>Uranus</b> et <b>Neptune</b> sont des <b>géantes glacées</b>, riches en eau, ammoniac et méthane.",
+ "<b>Jupiter</b> est la plus grande planète : plus de deux fois plus massive que toutes les autres réunies. Elle est célèbre pour la <b>Grande Tache rouge</b>, une tempête plus large que la Terre observée depuis des siècles.",
+ "<b>Saturne</b> est connue pour ses <b>anneaux</b> spectaculaires, faits de glace et de roches. Elle est si peu dense qu'elle pourrait flotter sur l'eau (densité d'environ 0,7).",
+ "<b>Uranus</b>, découverte en <b>1781</b> par <b>William Herschel</b>, est couchée sur le côté : son axe est incliné d'environ 98°. <b>Neptune</b> a été découverte en <b>1846</b> grâce aux calculs du Français <b>Urbain Le Verrier</b>, avant même d'être observée. On y mesure les vents les plus rapides du Système solaire, plus de 2 000 km/h.",
+ K("Jupiter : la plus grande, Grande Tache rouge. Saturne : anneaux, flotterait. Uranus : couchée, Herschel 1781. Neptune : trouvée par le calcul, Le Verrier 1846.")),
+ [sJup, sSat, sUra, sNep],
+ [T("Quelle est la plus grande planète du Système solaire ?",["Jupiter"],"Son diamètre fait environ 11 fois celui de la Terre.",sJup),
+  Q("Qu'est-ce que la Grande Tache rouge de Jupiter ?",["Une tempête géante","Un volcan","Un cratère d'impact","Une lune"],0,"Un anticyclone plus large que la Terre.",sJup),
+  Q("Quelle planète pourrait, en théorie, flotter sur l'eau ?",["Saturne","Jupiter","Neptune","Mars"],0,"Sa densité moyenne est d'environ 0,69, inférieure à celle de l'eau.",sSat),
+  Q("Quelles planètes sont des géantes glacées ?",["Uranus et Neptune","Jupiter et Saturne","Mars et Vénus","Saturne et Uranus"],0,"Elles contiennent beaucoup d'eau, d'ammoniac et de méthane.",sSS),
+  N("En quelle année William Herschel découvre-t-il Uranus ?",1781,"Première planète découverte au télescope.",sUra),
+  T("Quel astronome français a prédit par le calcul la position de Neptune ?",["Le Verrier","Urbain Le Verrier","Leverrier"],"Johann Galle l'observe à Berlin en 1846 grâce à ses calculs.",sNep),
+  Q("Quelle planète est « couchée » sur le côté (axe incliné d'environ 98°) ?",["Uranus","Neptune","Saturne","Jupiter"],0,"Ses pôles font face au Soleil à tour de rôle.",sUra),
+  Q("Sur quelle planète souffle-t-on les vents les plus rapides du Système solaire ?",["Neptune","Jupiter","Vénus","Terre"],0,"Plus de 2 000 km/h.",sNep),
+  O("Range ces géantes de la plus proche à la plus éloignée du Soleil.",["Jupiter","Saturne","Uranus","Neptune"],"Jupiter, Saturne, Uranus, Neptune.",sSS,hint="De la plus proche du Soleil (en haut) à la plus éloignée (en bas)."),
+ ]),
+L("sol-4","Lunes, astéroïdes et comètes", P(
+ "La <b>Lune</b> est le seul satellite naturel de la Terre, à environ <b>384 000 km</b>. Des humains y ont marché pour la première fois en <b>1969</b> (mission <b>Apollo 11</b>).",
+ "D'autres planètes ont des lunes remarquables : <b>Ganymède</b> (Jupiter) est la plus grande lune du Système solaire, plus grande que Mercure ; <b>Titan</b> (Saturne) possède une atmosphère épaisse ; <b>Europe</b> (Jupiter) cache un océan sous sa glace ; <b>Io</b> (Jupiter) est le corps le plus volcanique connu.",
+ "Entre Mars et Jupiter s'étend la <b>ceinture d'astéroïdes</b>, où se trouve la planète naine <b>Cérès</b>. Au-delà de Neptune, la <b>ceinture de Kuiper</b> abrite Pluton et d'autres corps glacés.",
+ "Les <b>comètes</b> sont des boules de glace et de poussière. En s'approchant du Soleil, elles dégagent une chevelure et une queue qui pointe toujours à l'opposé du Soleil. La plus célèbre, la <b>comète de Halley</b>, revient environ tous les <b>76 ans</b> : vue en 1986, elle reviendra en 2061.",
+ K("Lune à 384 000 km, Apollo 11 en 1969. Ganymède : plus grande lune. Ceinture d'astéroïdes entre Mars et Jupiter. Halley : environ 76 ans.")),
+ [sLune, sCeinture, sCom, sHal],
+ [Q("À quelle distance moyenne la Lune se trouve-t-elle de la Terre ?",["Environ 384 000 km","Environ 38 400 km","Environ 3,8 millions de km","Environ 150 millions de km"],0,"Environ 384 400 km en moyenne.",sLune),
+  N("En quelle année l'être humain marche-t-il pour la première fois sur la Lune ?",1969,"Neil Armstrong et Buzz Aldrin, mission Apollo 11, juillet 1969.",W("Apollo 11")),
+  Q("Quelle est la plus grande lune du Système solaire ?",["Ganymède","Titan","La Lune","Europe"],0,"Ganymède, satellite de Jupiter, dépasse Mercure en diamètre.",sGany),
+  Q("Quelle lune de Saturne possède une atmosphère épaisse ?",["Titan","Phobos","Io","Callisto"],0,"Son atmosphère est surtout composée d'azote.",W("Titan (lune)")),
+  Q("Où se trouve la ceinture principale d'astéroïdes ?",["Entre Mars et Jupiter","Entre la Terre et Mars","Au-delà de Neptune","Entre Vénus et la Terre"],0,"Elle contient notamment la planète naine Cérès.",sCeinture),
+  Q("Dans quelle direction pointe la queue d'une comète ?",["À l'opposé du Soleil","Vers le Soleil","Dans le sens de son déplacement","Vers la Terre"],0,"Elle est poussée par le vent solaire et la pression du rayonnement.",sCom),
+  N("Tous les combien d'années environ revient la comète de Halley ?",76,"Sa période est d'environ 75-76 ans.",sHal,tol=2,unit="ans"),
+  T("Quelle planète naine se trouve dans la ceinture d'astéroïdes ?",["Cérès","Ceres"],"Cérès est le plus gros objet de la ceinture.",W("Cérès (planète naine)")),
+  Q("Quelle lune de Jupiter est le corps le plus volcanique connu ?",["Io","Ganymède","Europe","Callisto"],0,"Les marées de Jupiter chauffent son intérieur.",W("Io (lune)")),
+ ]),
+]
+
+# ===================== ARTS : IMPRESSIONNISME =====================
+sImp=W("Impressionnisme"); sExpo=W("Première exposition des peintres impressionnistes"); sRef=W("Salon des refusés")
+sISL=W("Impression, soleil levant"); sMon=W("Claude Monet"); sMor=W("Berthe Morisot"); sDeg=W("Edgar Degas")
+sRen=W("Pierre-Auguste Renoir"); sPis=W("Camille Pissarro"); sCai=W("Gustave Caillebotte"); sPost=W("Postimpressionnisme")
+cult={"label":"Ministère de la Culture : la première exposition (1874)","url":"https://www.culture.gouv.fr/Thematiques/Musees/Les-musees-en-France/Les-collections-des-musees-de-France/Decouvrir-les-collections/Les-huit-expositions-impressionnistes-1874-1886/1874-Premiere-exposition"}
+orsay={"label":"Musée d'Orsay","url":"https://www.musee-orsay.fr/"}
+
+imp = [
+L("imp-1","Naissance du mouvement : du Salon des refusés à 1874", P(
+ "Au XIXᵉ siècle, un peintre se fait connaître en exposant au <b>Salon</b> officiel, dont le jury favorise la peinture académique. En <b>1863</b>, tant d'œuvres sont refusées que <b>Napoléon III</b> autorise un <b>Salon des refusés</b>. On y voit <i>Le Déjeuner sur l'herbe</i> d'<b>Édouard Manet</b>, qui fait scandale.",
+ "De jeunes peintres (Monet, Renoir, Degas, Pissarro, Sisley, Morisot, Cézanne…) décident d'exposer sans passer par le jury. Le <b>15 avril 1874</b>, ils ouvrent leur propre exposition dans l'ancien atelier du photographe <b>Nadar</b>, boulevard des Capucines à Paris.",
+ "Parmi les toiles figure <i>Impression, soleil levant</i> de <b>Claude Monet</b>, une vue du port du <b>Havre</b>. Le critique <b>Louis Leroy</b>, dans le journal satirique <i>Le Charivari</i>, se moque des exposants en les appelant « impressionnistes ». Le nom reste.",
+ "Le groupe organise <b>huit expositions</b> de 1874 à 1886.",
+ K("1863 : Salon des refusés. 1874 : première exposition chez Nadar. Le nom vient d'Impression, soleil levant de Monet, via une moquerie de Louis Leroy.")),
+ [sImp, sRef, cult, sISL],
+ [N("En quelle année se tient le Salon des refusés ?",1863,"Autorisé par Napoléon III en 1863.",sRef),
+  Q("Quelle œuvre de Manet fait scandale au Salon des refusés ?",["Le Déjeuner sur l'herbe","Olympia","Le Fifre","Un bar aux Folies Bergère"],0,"Une femme nue entourée d'hommes habillés choque le public.",sRef),
+  N("En quelle année a lieu la première exposition impressionniste ?",1874,"Du 15 avril au 15 mai 1874.",cult),
+  Q("Chez qui se tient la première exposition impressionniste ?",["Dans l'ancien atelier du photographe Nadar","Au Louvre","Au Salon officiel","Chez Manet"],0,"Au 35, boulevard des Capucines, à Paris.",cult),
+  Q("Quel tableau a donné son nom au mouvement ?",["Impression, soleil levant","Les Nymphéas","Le Déjeuner sur l'herbe","La Classe de danse"],0,"Une œuvre de Claude Monet.",sISL),
+  T("Qui a peint Impression, soleil levant ?",["Monet","Claude Monet"],"Claude Monet, en 1872.",sISL),
+  Q("Quel port est représenté dans Impression, soleil levant ?",["Le Havre","Marseille","Honfleur","Brest"],0,"Monet a grandi au Havre.",sISL),
+  Q("Qui a employé le mot « impressionnistes » pour se moquer du groupe ?",["Le critique Louis Leroy","Napoléon III","Émile Zola","Charles Baudelaire"],0,"Dans Le Charivari, le 25 avril 1874.",sISL),
+  N("Combien d'expositions impressionnistes ont eu lieu entre 1874 et 1886 ?",8,"Huit expositions de groupe.",sImp),
+ ]),
+L("imp-2","Les grands peintres impressionnistes", P(
+ "<b>Claude Monet</b> (1840-1926) est la figure centrale. Installé à <b>Giverny</b>, il y peint pendant des années son jardin et ses <b>Nymphéas</b>.",
+ "<b>Pierre-Auguste Renoir</b> aime les scènes de fête et de vie parisienne, comme le <i>Bal du moulin de la Galette</i> (1876). <b>Edgar Degas</b> est célèbre pour ses <b>danseuses</b> de l'Opéra, saisies en répétition ou en coulisses.",
+ "<b>Berthe Morisot</b> est la seule femme à exposer lors de la première exposition de 1874 ; elle peint l'intimité familiale, comme <i>Le Berceau</i>. L'Américaine <b>Mary Cassatt</b> rejoint le groupe plus tard.",
+ "<b>Camille Pissarro</b>, aîné bienveillant du groupe, est le seul à avoir participé aux <b>huit expositions</b>. <b>Alfred Sisley</b> peint surtout des paysages d'Île-de-France. <b>Gustave Caillebotte</b>, peintre et riche collectionneur, soutient ses amis et peint <i>Les Raboteurs de parquet</i>.",
+ "<b>Édouard Manet</b>, souvent associé au groupe, n'a pourtant jamais exposé avec eux.",
+ K("Monet : Giverny, Nymphéas. Renoir : Moulin de la Galette. Degas : danseuses. Morisot : seule femme en 1874. Pissarro : présent aux huit expositions.")),
+ [sMon, sRen, sDeg, sMor, sPis],
+ [Q("Quel peintre est célèbre pour ses danseuses ?",["Edgar Degas","Claude Monet","Alfred Sisley","Camille Pissarro"],0,"Il a consacré des centaines d'œuvres aux danseuses de l'Opéra.",sDeg),
+  T("Dans quel village Monet a-t-il peint ses Nymphéas ?",["Giverny"],"Dans l'Eure, où se trouvent sa maison et son jardin.",sMon),
+  Q("Qui a peint le Bal du moulin de la Galette (1876) ?",["Renoir","Degas","Manet","Caillebotte"],0,"Pierre-Auguste Renoir ; le tableau est au musée d'Orsay.",sRen),
+  Q("Quelle femme peintre a exposé dès la première exposition de 1874 ?",["Berthe Morisot","Mary Cassatt","Camille Claudel","Rosa Bonheur"],0,"Elle était la seule femme parmi les exposants.",sMor),
+  Q("Quel peintre a participé aux huit expositions impressionnistes ?",["Camille Pissarro","Claude Monet","Édouard Manet","Paul Cézanne"],0,"Le seul à les avoir toutes faites.",sPis),
+  Q("Quel peintre proche du groupe n'a jamais exposé avec les impressionnistes ?",["Édouard Manet","Alfred Sisley","Berthe Morisot","Edgar Degas"],0,"Manet voulait réussir au Salon officiel.",W("Édouard Manet")),
+  Q("Qui a peint Les Raboteurs de parquet ?",["Gustave Caillebotte","Edgar Degas","Renoir","Pissarro"],0,"Caillebotte était aussi un grand collectionneur de ses amis.",sCai),
+  N("En quelle année meurt Claude Monet ?",1926,"Il meurt à Giverny le 5 décembre 1926.",sMon),
+  Q("De quelle nationalité est Mary Cassatt ?",["Américaine","Anglaise","Belge","Suisse"],0,"Née en Pennsylvanie, elle vit surtout en France.",W("Mary Cassatt")),
+ ]),
+L("imp-3","Techniques : la lumière, le plein air, la touche", P(
+ "Les impressionnistes veulent saisir une <b>impression</b> fugitive : l'effet de la <b>lumière</b> à un instant donné. Ils peignent souvent <b>en plein air</b>, face au motif, plutôt qu'en atelier.",
+ "Deux inventions les aident : le <b>tube de peinture</b> souple, breveté en 1841 par l'Américain John Goffe Rand, qui permet d'emporter ses couleurs, et le <b>chemin de fer</b>, qui mène vite aux bords de Seine ou à la mer.",
+ "Leur touche est <b>rapide et fragmentée</b> : de petites touches de couleurs pures sont posées côte à côte, et c'est l'œil du spectateur qui les mélange à distance. Ils utilisent peu le noir et peignent des <b>ombres colorées</b> (bleues, violettes).",
+ "Pour montrer que la lumière change tout, Monet peint le même sujet à différentes heures : ce sont les <b>séries</b>, comme les <i>Meules</i>, les <i>Peupliers</i> ou les <i>Cathédrales de Rouen</i>. Leurs sujets sont modernes : loisirs, cafés, gares (<i>La Gare Saint-Lazare</i> de Monet, 1877).",
+ K("Plein air, lumière de l'instant, touches juxtaposées, ombres colorées, séries. Le tube de peinture (1841) rend le plein air pratique.")),
+ [sImp, W("John Goffe Rand"), sMon],
+ [T("Comment appelle-t-on le fait de peindre dehors, face au motif ?",["Plein air","peinture en plein air","en plein air"],"Les impressionnistes peignent souvent sur le motif.",sImp),
+  Q("Quelle invention a facilité la peinture en plein air ?",["Le tube de peinture souple","La photographie couleur","L'ampoule électrique","Le pinceau en nylon"],0,"Breveté en 1841 par John Goffe Rand.",W("John Goffe Rand")),
+  N("En quelle année le tube de peinture souple est-il breveté ?",1841,"Par le peintre américain John Goffe Rand.",W("John Goffe Rand")),
+  Q("Comment les impressionnistes peignent-ils souvent les ombres ?",["Avec des couleurs, comme le bleu ou le violet","En noir pur","En gris uniforme","Ils ne peignent pas d'ombres"],0,"Ils évitent le noir.",sImp),
+  Q("Quelle série Monet a-t-il consacrée à un monument normand ?",["Les Cathédrales de Rouen","Les Tours de Bayeux","Le Mont-Saint-Michel","Les Falaises d'Étretat"],0,"Plus de trente vues de la façade à différentes heures.",W("Série des Cathédrales de Rouen")),
+  Q("Quelle gare parisienne Monet a-t-il peinte en série en 1877 ?",["La gare Saint-Lazare","La gare de Lyon","La gare du Nord","La gare d'Orsay"],0,"Il obtient l'autorisation de peindre dans la gare.",sMon),
+  Q("Pourquoi Monet peint-il plusieurs fois le même sujet ?",["Pour montrer les changements de lumière","Pour vendre plus de copies","Parce que le Salon l'exige","Pour apprendre la perspective"],0,"Chaque toile capte une heure et une météo différentes.",sMon),
+  Q("Comment se fait le mélange des couleurs dans une toile impressionniste ?",["Dans l'œil du spectateur, à distance","Longuement sur la palette","Avec de l'eau","Par superposition de vernis"],0,"Les touches pures juxtaposées se mélangent optiquement.",sImp),
+ ]),
+L("imp-4","Héritage : post-impressionnisme et au-delà", P(
+ "Dans les années 1880, des peintres partent de l'impressionnisme pour aller ailleurs : on les appelle <b>post-impressionnistes</b>.",
+ "<b>Georges Seurat</b> pousse la touche divisée jusqu'au <b>pointillisme</b>, avec <i>Un dimanche après-midi à l'Île de la Grande Jatte</i>. <b>Paul Cézanne</b> construit ses paysages (comme la <b>montagne Sainte-Victoire</b>) avec des formes géométriques ; il est souvent présenté comme un père de l'art moderne.",
+ "<b>Vincent van Gogh</b> utilise la couleur et la touche pour exprimer ses émotions (<i>La Nuit étoilée</i>, 1889). <b>Paul Gauguin</b> part pour <b>Tahiti</b> et peint en grands aplats de couleurs vives.",
+ "Ces recherches ouvrent la voie au <b>fauvisme</b> de Matisse (1905) et au <b>cubisme</b> de Picasso et Braque. Aujourd'hui, la plus grande collection impressionniste au monde se trouve au <b>musée d'Orsay</b>, ouvert en <b>1986</b> dans une ancienne gare. Les grands <i>Nymphéas</i> de Monet sont exposés au <b>musée de l'Orangerie</b>.",
+ K("Seurat : pointillisme. Cézanne : Sainte-Victoire. Van Gogh : Nuit étoilée. Gauguin : Tahiti. Orsay : ancienne gare, ouvert en 1986.")),
+ [sPost, W("Musée d'Orsay"), orsay],
+ [T("Quel peintre est associé au pointillisme ?",["Seurat","Georges Seurat"],"Avec Paul Signac.",W("Pointillisme")),
+  Q("Quelle montagne Cézanne a-t-il peinte des dizaines de fois ?",["La montagne Sainte-Victoire","Le mont Blanc","Le mont Ventoux","Le puy de Dôme"],0,"Près d'Aix-en-Provence, sa ville natale.",W("Paul Cézanne")),
+  Q("Qui a peint La Nuit étoilée (1889) ?",["Vincent van Gogh","Paul Gauguin","Claude Monet","Georges Seurat"],0,"Peinte à Saint-Rémy-de-Provence.",W("La Nuit étoilée")),
+  T("Sur quelle île du Pacifique Gauguin est-il parti peindre ?",["Tahiti"],"Il s'y installe en 1891.",W("Paul Gauguin")),
+  Q("Quel musée parisien abrite la plus grande collection impressionniste ?",["Le musée d'Orsay","Le Louvre","Le Centre Pompidou","Le musée Rodin"],0,"Il est installé dans l'ancienne gare d'Orsay.",W("Musée d'Orsay")),
+  N("En quelle année le musée d'Orsay ouvre-t-il ?",1986,"Inauguré en décembre 1986.",W("Musée d'Orsay")),
+  Q("Quel musée expose les grands Nymphéas de Monet ?",["Le musée de l'Orangerie","Le musée Marmottan","Le Louvre","Le Petit Palais"],0,"Dans deux salles ovales conçues avec Monet.",W("Musée de l'Orangerie")),
+  Q("Quel mouvement, lancé par Matisse en 1905, suit le post-impressionnisme ?",["Le fauvisme","Le romantisme","Le baroque","Le néoclassicisme"],0,"Couleurs pures et violentes.",W("Fauvisme")),
+  O("Remets dans l'ordre chronologique.",["Salon des refusés","Première exposition impressionniste","La Nuit étoilée de Van Gogh","Naissance du fauvisme","Ouverture du musée d'Orsay"],"1863, 1874, 1889, 1905, 1986.",sImp),
+ ]),
+]
+
+content = {
+ "version": 1,
+ "settings": {"passRatio": 0.8, "retryDelayMinutes": 10},
+ "chapters": [
+  {"id":"histoire","title":"Histoire","themes":[{"id":"revolution","title":"La Révolution française","emoji":"⚔️","bonus":20,
+    "description":"De la crise de 1788 à la chute de Robespierre : comment la France passe de la monarchie absolue à la République.","lessons":rev}]},
+  {"id":"sciences","title":"Sciences","themes":[{"id":"systeme-solaire","title":"Le Système solaire","emoji":"🪐","bonus":20,
+    "description":"Le Soleil, les huit planètes et tout ce qui gravite autour.","lessons":sol}]},
+  {"id":"arts","title":"Arts","themes":[{"id":"impressionnisme","title":"L'impressionnisme","emoji":"🎨","bonus":20,
+    "description":"Le mouvement qui a fait sortir la peinture de l'atelier pour capter la lumière.","lessons":imp}]},
+ ]
+}
+# contrôles
+for ch in content["chapters"]:
+  for th in ch["themes"]:
+    for le in th["lessons"]:
+      assert len(le["questions"]) >= le["pick"]+3, le["id"]
+      for q in le["questions"]:
+        assert q["source"]["url"].startswith("https://"), q
+        if q["type"]=="qcm": assert len(q["choices"])==4 and q["answer"]==0
+json.dump(content, open(sys.argv[1],"w"), ensure_ascii=False, indent=1)
+n=sum(len(l["questions"]) for c in content["chapters"] for t in c["themes"] for l in t["lessons"])
+print("ok", n, "questions")

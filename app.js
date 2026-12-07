@@ -1,0 +1,295 @@
+'use strict';
+/* Culture G — bêta. Aucune dépendance, aucun serveur : le contenu est dans data/content.json,
+   la progression dans le localStorage du navigateur. */
+
+const STORE_KEY = 'cg-state-v1';
+const RANKS = [
+  { min: 0,    name: 'Curieux' },
+  { min: 50,   name: 'Apprenti' },
+  { min: 150,  name: 'Lettré' },
+  { min: 300,  name: 'Érudit' },
+  { min: 500,  name: 'Savant' },
+  { min: 800,  name: 'Encyclopédiste' },
+  { min: 1200, name: 'Sage' },
+];
+
+let content = null;
+let state = loadState();
+let quiz = null; // quiz en cours (en mémoire seulement)
+
+const $app = document.getElementById('app');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+/* ---------- état ---------- */
+function loadState() {
+  try { return Object.assign({ points: 0, lessons: {}, locks: {} }, JSON.parse(localStorage.getItem(STORE_KEY))); }
+  catch { return { points: 0, lessons: {}, locks: {} }; }
+}
+function saveState() { localStorage.setItem(STORE_KEY, JSON.stringify(state)); }
+
+function rankOf(points) {
+  let i = 0;
+  RANKS.forEach((r, k) => { if (points >= r.min) i = k; });
+  return { current: RANKS[i], next: RANKS[i + 1] || null };
+}
+
+/* ---------- index du contenu ---------- */
+const idx = { theme: {}, lesson: {}, themeOfLesson: {}, chapterOfTheme: {} };
+function indexContent() {
+  for (const ch of content.chapters) for (const th of ch.themes) {
+    idx.theme[th.id] = th; idx.chapterOfTheme[th.id] = ch;
+    for (const le of th.lessons) { idx.lesson[le.id] = le; idx.themeOfLesson[le.id] = th; }
+  }
+}
+const lessonPassed = id => !!state.lessons[id]?.passed;
+const themeDone = th => th.lessons.every(l => lessonPassed(l.id));
+const lockRemaining = id => Math.max(0, (state.locks[id] || 0) - Date.now());
+
+/* ---------- utilitaires ---------- */
+function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function norm(s) {
+  return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+    .replace(/[^a-z0-9 ]/g, ' ').replace(/\b(le|la|les|l|de|du|des|d|un|une)\b/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function lev(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length];
+}
+function textMatches(input, accepted) {
+  const x = norm(input);
+  if (!x) return false;
+  return accepted.some(a => { const y = norm(a); const tol = y.length >= 9 ? 2 : y.length >= 5 ? 1 : 0; return lev(x, y) <= tol; });
+}
+function fmtDelay(ms) { const m = Math.ceil(ms / 60000); return m >= 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m} min`; }
+
+/* ---------- rendu ---------- */
+function renderRank() {
+  const { current } = rankOf(state.points);
+  document.getElementById('rank-badge').innerHTML = `<b>${esc(current.name)}</b><br>${state.points} pts`;
+}
+
+function viewHome() {
+  const { current, next } = rankOf(state.points);
+  const pct = next ? Math.round(100 * (state.points - current.min) / (next.min - current.min)) : 100;
+  let h = `<div class="card"><div class="muted">Ton rang</div><div class="big">${esc(current.name)}</div>
+    <div class="progress"><div style="width:${pct}%"></div></div>
+    <div class="muted">${next ? `${next.min - state.points} pts avant <b>${esc(next.name)}</b>` : 'Rang maximal atteint'}</div>
+    <button class="btn secondary" onclick="go('#/collection')">Ma collection</button></div>`;
+  for (const ch of content.chapters) {
+    h += `<h2>${esc(ch.title)}</h2>`;
+    for (const th of ch.themes) {
+      const n = th.lessons.filter(l => lessonPassed(l.id)).length;
+      h += `<button class="tile" onclick="go('#/theme/${th.id}')"><span>${th.emoji || ''} <b>${esc(th.title)}</b>
+        <small>${n}/${th.lessons.length} leçons</small></span>
+        <span class="tag ${themeDone(th) ? 'done' : ''}">${themeDone(th) ? 'Acquis' : themePoints(th) + ' pts'}</span></button>`;
+    }
+  }
+  $app.innerHTML = h;
+}
+const themePoints = th => th.lessons.reduce((s, l) => s + l.points, 0) + (th.bonus || 0);
+
+function viewTheme(id) {
+  const th = idx.theme[id]; if (!th) return go('#/');
+  let h = `<p class="muted">${esc(idx.chapterOfTheme[id].title)}</p><h1>${th.emoji || ''} ${esc(th.title)}</h1>
+    <p>${esc(th.description || '')}</p>`;
+  th.lessons.forEach((l, i) => {
+    const lock = lockRemaining(l.id);
+    const tag = lessonPassed(l.id) ? '<span class="tag done">Réussie</span>'
+      : lock ? `<span class="tag wait">Quiz dans ${fmtDelay(lock)}</span>` : `<span class="tag">${l.points} pts</span>`;
+    h += `<button class="tile" onclick="go('#/lesson/${l.id}')"><span><small>Leçon ${i + 1}</small><b>${esc(l.title)}</b></span>${tag}</button>`;
+  });
+  if (th.bonus) h += `<p class="muted">Bonus de ${th.bonus} pts quand toutes les leçons sont réussies : le thème rejoint ta collection.</p>`;
+  $app.innerHTML = h;
+}
+
+function viewLesson(id) {
+  const le = idx.lesson[id]; if (!le) return go('#/');
+  const th = idx.themeOfLesson[id];
+  const lock = lockRemaining(id);
+  const passed = lessonPassed(id);
+  $app.innerHTML = `<p class="muted"><a href="#/theme/${th.id}">${esc(th.title)}</a></p><h1>${esc(le.title)}</h1>
+    <article class="lesson">${le.html}</article>
+    ${le.sources?.length ? `<p class="muted">Sources : ${le.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(' · ')}</p>` : ''}
+    <div class="card"><b>Quiz : ${le.pick} questions</b>, une seule réponse par question.
+      Il faut ${passMark(le)}/${le.pick} pour réussir${passed ? ' (déjà réussie : tu peux t\'entraîner, sans points)' : ` et gagner ${le.points} pts`}.
+      ${lock && !passed ? `<p>Prochain essai possible dans ${fmtDelay(lock)}. Relis la leçon en attendant.</p>` : ''}
+      <br><button class="btn" ${lock && !passed ? 'disabled' : ''} onclick="startQuiz('${id}')">Commencer le quiz</button></div>`;
+  window.scrollTo(0, 0);
+}
+const passMark = le => Math.ceil(le.pick * (content.settings.passRatio || 0.8));
+
+/* ---------- quiz ---------- */
+function startQuiz(id) {
+  const le = idx.lesson[id];
+  const practice = lessonPassed(id);
+  if (!practice && lockRemaining(id)) return viewLesson(id);
+  // Anti-triche : l'essai compte dès le début. Quitter ou recharger la page = essai raté.
+  if (!practice) { state.locks[id] = Date.now() + content.settings.retryDelayMinutes * 60000; saveState(); }
+  const qs = shuffle(le.questions).slice(0, le.pick).map(q => {
+    const c = Object.assign({}, q);
+    if (q.type === 'qcm') { c.order = shuffle(q.choices.map((_, i) => i)); }
+    if (q.type === 'order') { c.current = shuffle(q.items.map((_, i) => i)); }
+    return c;
+  });
+  quiz = { id, practice, qs, i: 0, score: 0, answered: false, picked: null };
+  location.hash = `#/quiz/${id}`;
+  viewQuiz();
+}
+
+function viewQuiz() {
+  if (!quiz) return go('#/');
+  const q = quiz.qs[quiz.i];
+  let body = '';
+  if (q.type === 'qcm') {
+    body = q.order.map(k => `<button class="choice" data-k="${k}" onclick="pick(${k})">${esc(q.choices[k])}</button>`).join('');
+  } else if (q.type === 'number') {
+    body = `<input class="answer" id="ans" inputmode="numeric" autocomplete="off" placeholder="Un nombre${q.unit ? ' (' + esc(q.unit) + ')' : ''}">`;
+  } else if (q.type === 'text') {
+    body = `<input class="answer" id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ta réponse">`;
+  } else if (q.type === 'order') {
+    body = `<p class="muted">${esc(q.hint || 'Du plus ancien (en haut) au plus récent (en bas).')}</p><div id="order">${orderHtml(q)}</div>`;
+  }
+  $app.innerHTML = `<p class="muted">${quiz.practice ? 'Entraînement · ' : ''}Question ${quiz.i + 1}/${quiz.qs.length}</p>
+    <div class="card"><h3>${esc(q.q)}</h3>${body}<div id="fb"></div>
+    <button class="btn" id="validate" onclick="validate()">Valider</button></div>`;
+  const inp = document.getElementById('ans');
+  if (inp) { inp.focus(); inp.addEventListener('keydown', e => { if (e.key === 'Enter') validate(); }); }
+}
+function orderHtml(q) {
+  return q.current.map((k, pos) => `<div class="order-item"><span>${esc(q.items[k])}</span>
+    <button aria-label="Monter" onclick="moveItem(${pos},-1)" ${pos === 0 || quiz.answered ? 'disabled' : ''}>↑</button>
+    <button aria-label="Descendre" onclick="moveItem(${pos},1)" ${pos === q.current.length - 1 || quiz.answered ? 'disabled' : ''}>↓</button></div>`).join('');
+}
+function moveItem(pos, d) {
+  const q = quiz.qs[quiz.i]; const a = q.current; const t = pos + d;
+  if (t < 0 || t >= a.length || quiz.answered) return;
+  [a[pos], a[t]] = [a[t], a[pos]];
+  document.getElementById('order').innerHTML = orderHtml(q);
+}
+function pick(k) {
+  if (quiz.answered) return;
+  quiz.picked = k;
+  document.querySelectorAll('.choice').forEach(b => b.classList.toggle('picked', +b.dataset.k === k));
+}
+
+function validate() {
+  if (quiz.answered) return next();
+  const q = quiz.qs[quiz.i];
+  let ok = false, expected = '';
+  if (q.type === 'qcm') {
+    if (quiz.picked === null) return;
+    ok = quiz.picked === q.answer;
+    document.querySelectorAll('.choice').forEach(b => {
+      const k = +b.dataset.k; b.disabled = true;
+      if (k === q.answer) b.classList.add('right'); else if (k === quiz.picked) b.classList.add('wrong');
+    });
+  } else if (q.type === 'number') {
+    const raw = document.getElementById('ans').value.replace(/\s/g, '').replace(',', '.');
+    if (raw === '' || isNaN(+raw)) return;
+    ok = Math.abs(+raw - q.answer) <= (q.tolerance || 0);
+    expected = `${q.answer.toLocaleString('fr-FR')}${q.unit ? ' ' + q.unit : ''}`;
+    document.getElementById('ans').disabled = true;
+  } else if (q.type === 'text') {
+    const v = document.getElementById('ans').value;
+    if (!v.trim()) return;
+    ok = textMatches(v, q.answers);
+    expected = q.answers[0];
+    document.getElementById('ans').disabled = true;
+  } else if (q.type === 'order') {
+    ok = q.current.every((k, i) => k === i);
+    expected = q.items.join(' → ');
+  }
+  quiz.answered = true;
+  if (ok) quiz.score++;
+  if (q.type === 'order') document.getElementById('order').innerHTML = orderHtml(q);
+  document.getElementById('fb').innerHTML = `<div class="feedback ${ok ? '' : 'ko'}">
+    <b>${ok ? 'Bonne réponse !' : 'Raté.'}</b> ${!ok && expected ? `Réponse : <b>${esc(expected)}</b>. ` : ''}${esc(q.explain || '')}
+    ${q.source ? `<br><small>Source : <a href="${esc(q.source.url)}" target="_blank" rel="noopener">${esc(q.source.label)}</a></small>` : ''}</div>`;
+  document.getElementById('validate').textContent = quiz.i + 1 < quiz.qs.length ? 'Question suivante' : 'Voir le résultat';
+}
+
+function next() {
+  quiz.i++; quiz.answered = false; quiz.picked = null;
+  if (quiz.i < quiz.qs.length) return viewQuiz();
+  finishQuiz();
+}
+
+function finishQuiz() {
+  const le = idx.lesson[quiz.id], th = idx.themeOfLesson[quiz.id];
+  const need = passMark(le), passed = quiz.score >= need;
+  let msg = '';
+  if (quiz.practice) {
+    msg = `Entraînement : ${quiz.score}/${quiz.qs.length}. Pas de points en jeu (leçon déjà réussie).`;
+  } else if (passed) {
+    const wasDone = themeDone(th);
+    state.lessons[quiz.id] = { passed: true, at: new Date().toISOString(), score: quiz.score };
+    delete state.locks[quiz.id];
+    state.points += le.points;
+    msg = `<div class="big">+${le.points} pts</div>Leçon réussie avec ${quiz.score}/${quiz.qs.length}.`;
+    if (!wasDone && themeDone(th)) {
+      state.points += th.bonus || 0;
+      msg += `<p>🏆 Thème <b>${esc(th.title)}</b> terminé : il rejoint ta collection${th.bonus ? ` (+${th.bonus} pts bonus)` : ''} !</p>`;
+    }
+    saveState();
+  } else {
+    msg = `${quiz.score}/${quiz.qs.length} : il fallait ${need}. Relis la leçon ; prochain essai dans ${fmtDelay(lockRemaining(quiz.id))}.`;
+  }
+  const before = rankOf(state.points - (passed && !quiz.practice ? le.points : 0)).current.name;
+  const after = rankOf(state.points).current.name;
+  if (before !== after) msg += `<p>⭐ Nouveau rang : <b>${esc(after)}</b></p>`;
+  quiz = null;
+  renderRank();
+  $app.innerHTML = `<div class="card"><h1>${passed ? 'Bravo' : 'Pas encore'}</h1>${msg}<br>
+    <button class="btn" onclick="go('#/theme/${th.id}')">Retour au thème</button>
+    <button class="btn secondary" onclick="go('#/lesson/${le.id}')">Relire la leçon</button></div>`;
+}
+
+/* ---------- collection & profil ---------- */
+function viewCollection() {
+  const all = content.chapters.flatMap(c => c.themes);
+  const owned = all.filter(themeDone).length;
+  let h = `<h1>Ma collection</h1><p class="muted">${owned}/${all.length} thèmes acquis · ${state.points} pts gagnés à vie</p><div class="collection">`;
+  for (const th of all) h += `<div class="badge ${themeDone(th) ? 'owned' : ''}"><span class="emoji">${themeDone(th) ? th.emoji || '📘' : '🔒'}</span>${esc(th.title)}</div>`;
+  h += `</div><h2>Les rangs</h2>`;
+  for (const r of RANKS) h += `<div class="tile" style="cursor:default"><span>${esc(r.name)}</span><span class="tag ${state.points >= r.min ? 'done' : ''}">${r.min} pts</span></div>`;
+  h += `<h2>Données</h2><p class="muted">Ta progression est gardée dans ce navigateur, sur cet appareil.</p>
+    <button class="btn secondary" onclick="resetAll()">Tout effacer (bêta)</button>`;
+  $app.innerHTML = h;
+}
+function resetAll() {
+  if (prompt('Tape EFFACER pour remettre la progression à zéro') !== 'EFFACER') return;
+  state = { points: 0, lessons: {}, locks: {} }; saveState(); renderRank(); go('#/');
+}
+
+/* ---------- routage ---------- */
+function go(hash) { if (location.hash === hash) route(); else location.hash = hash; }
+function route() {
+  const [, view, id] = location.hash.split('/');
+  if (view !== 'quiz') quiz = null; // quitter un quiz = essai consommé (le verrou est déjà posé)
+  renderRank();
+  if (view === 'theme') return viewTheme(id);
+  if (view === 'lesson') return viewLesson(id);
+  if (view === 'quiz') return quiz ? viewQuiz() : viewLesson(id);
+  if (view === 'collection') return viewCollection();
+  viewHome();
+  window.scrollTo(0, 0);
+}
+document.getElementById('home-btn').onclick = () => go('#/');
+// Raccourcis clavier sur ordinateur : 1-4 pour choisir une réponse, Entrée pour valider.
+document.addEventListener('keydown', e => {
+  if (!quiz || e.target.tagName === 'INPUT') return;
+  const q = quiz.qs[quiz.i];
+  if (q.type === 'qcm' && /^[1-9]$/.test(e.key) && +e.key <= q.order.length) pick(q.order[+e.key - 1]);
+  else if (e.key === 'Enter' && document.activeElement?.tagName !== 'BUTTON') { e.preventDefault(); validate(); }
+});
+window.addEventListener('hashchange', route);
+
+fetch('data/content.json', { cache: 'no-cache' })
+  .then(r => r.json())
+  .then(c => { content = c; indexContent(); route(); })
+  .catch(e => { $app.innerHTML = `<div class="card">Impossible de charger le contenu : ${esc(e.message)}</div>`; });
+
+if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js');
