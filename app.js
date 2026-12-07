@@ -151,7 +151,7 @@ function viewQuiz() {
   const q = quiz.qs[quiz.i];
   let body = '';
   if (q.type === 'qcm') {
-    body = q.order.map(k => `<button class="choice" data-k="${k}" onclick="pick(${k})">${esc(q.choices[k])}</button>`).join('');
+    body = q.order.map(k => `<button class="choice${k === quiz.picked ? ' picked' : ''}" data-k="${k}" onclick="pick(${k})">${esc(q.choices[k])}</button>`).join('');
   } else if (q.type === 'number') {
     body = `<input class="answer" id="ans" inputmode="numeric" autocomplete="off" placeholder="Un nombre${q.unit ? ' (' + esc(q.unit) + ')' : ''}">`;
   } else if (q.type === 'text') {
