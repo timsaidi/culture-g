@@ -1,5 +1,5 @@
 {
- "version": 11,
+ "version": 12,
  "settings": {
   "passRatio": 0.8,
   "retryDelayMinutes": 1
@@ -9,7 +9,7 @@
    "id": "histoire",
    "title": "Histoire",
    "emoji": "📜",
-   "description": "De l'Égypte des pharaons à 1914.",
+   "description": "De l'Égypte des pharaons à la révolution industrielle, jusqu'en 1914.",
    "themes": [
     {
      "id": "egypte",
@@ -654,6 +654,678 @@
          "caption": "Jean-François Champollion, portrait par Léon Cogniet, 1831.",
          "credit": "Domaine public, Wikimedia Commons",
          "page": "https://commons.wikimedia.org/wiki/File:Leon_Cogniet_-_Jean-Francois_Champollion.jpg"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "grece-antique",
+     "title": "La Grèce antique",
+     "emoji": "🦉",
+     "bonus": 20,
+     "description": "Cités, démocratie athénienne, Sparte, philosophes et Alexandre le Grand.",
+     "lessons": [
+      {
+       "id": "gre-1",
+       "title": "Le monde des cités grecques",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Avant la Grèce classique, deux civilisations brillent : celle des <b>Minoens</b>, en <b>Crète</b>, autour du palais de <b>Cnossos</b>, puis celle des <b>Mycéniens</b>, sur le continent, dont les rois auraient inspiré les héros de l'<i>Iliade</i>.</p><p>La Grèce antique n'est pas un pays unifié mais un ensemble de <b>cités</b> indépendantes, les <b>poleis</b> (au singulier <i>polis</i>) : une ville et son territoire, avec ses lois, ses dieux protecteurs et son armée. Les deux plus célèbres sont <b>Athènes</b> et <b>Sparte</b>. Les Grecs partagent pourtant une langue, des dieux et un <b>alphabet</b>, emprunté aux Phéniciens et complété par les voyelles.</p><p>À l'étroit dans leurs vallées, les Grecs fondent des <b>colonies</b> tout autour de la Méditerranée. Vers <b>600 av. J.-C.</b>, des Grecs de Phocée fondent <b>Massalia</b>, l'actuelle <b>Marseille</b>. Tous les quatre ans, ils se retrouvent à <b>Olympie</b> pour des <b>Jeux</b> en l'honneur de <b>Zeus</b>, dont la tradition fixe les premiers en <b>776 av. J.-C.</b> Une <b>trêve sacrée</b> permet aux athlètes de voyager en sécurité.</p><p class=\"key\">Minoens (Crète, Cnossos), Mycéniens. Cités indépendantes (poleis) : Athènes, Sparte. Alphabet emprunté aux Phéniciens, avec voyelles. Colonies : Massalia (Marseille) vers 600 av. J.-C. Jeux olympiques à Olympie, pour Zeus, dès 776 av. J.-C. selon la tradition, avec trêve sacrée.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Grèce antique",
+         "url": "https://fr.wikipedia.org/wiki/Grèce_antique"
+        },
+        {
+         "label": "Wikipédia : Cité grecque",
+         "url": "https://fr.wikipedia.org/wiki/Cité_grecque"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Sur quelle île se développe la civilisation minoenne ?",
+         "choices": [
+          "La Crète",
+          "Chypre",
+          "Rhodes",
+          "La Sicile"
+         ],
+         "answer": 0,
+         "explain": "Autour du palais de Cnossos.",
+         "source": {
+          "label": "Wikipédia : Civilisation minoenne",
+          "url": "https://fr.wikipedia.org/wiki/Civilisation_minoenne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on une cité grecque ?",
+         "choices": [
+          "Une polis",
+          "Un forum",
+          "Une villa",
+          "Un nome"
+         ],
+         "answer": 0,
+         "explain": "Au pluriel, poleis.",
+         "source": {
+          "label": "Wikipédia : Cité grecque",
+          "url": "https://fr.wikipedia.org/wiki/Cité_grecque"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "La Grèce antique forme-t-elle un État unifié ?",
+         "choices": [
+          "Non, c'est un ensemble de cités indépendantes",
+          "Oui, un royaume",
+          "Oui, une république fédérale",
+          "Oui, un empire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Cité grecque",
+          "url": "https://fr.wikipedia.org/wiki/Cité_grecque"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quel peuple les Grecs empruntent-ils leur alphabet ?",
+         "choices": [
+          "Les Phéniciens",
+          "Les Égyptiens",
+          "Les Romains",
+          "Les Perses"
+         ],
+         "answer": 0,
+         "explain": "Ils y ajoutent les voyelles.",
+         "source": {
+          "label": "Wikipédia : Alphabet grec",
+          "url": "https://fr.wikipedia.org/wiki/Alphabet_grec"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ville française est une ancienne colonie grecque ?",
+         "choices": [
+          "Marseille",
+          "Lyon",
+          "Bordeaux",
+          "Paris"
+         ],
+         "answer": 0,
+         "explain": "Massalia, fondée vers 600 av. J.-C. par des Phocéens.",
+         "source": {
+          "label": "Wikipédia : Massalia",
+          "url": "https://fr.wikipedia.org/wiki/Massalia"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "En l'honneur de quel dieu sont organisés les Jeux olympiques antiques ?",
+         "choices": [
+          "Zeus",
+          "Apollon",
+          "Athéna",
+          "Poséidon"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jeux olympiques antiques",
+          "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_antiques"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année av. J.-C. la tradition place-t-elle les premiers Jeux olympiques ?",
+         "answer": 776,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jeux olympiques antiques",
+          "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_antiques"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quoi sert la trêve sacrée des Jeux ?",
+         "choices": [
+          "Permettre aux athlètes et spectateurs de voyager en sécurité",
+          "Interdire le commerce",
+          "Fermer les temples",
+          "Libérer les esclaves"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jeux olympiques antiques",
+          "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_antiques"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : les Jeux ont lieu tous les quatre ans. Comment les Grecs appellent-ils cet intervalle, qui sert aussi à compter le temps ?",
+         "choices": [
+          "Une olympiade",
+          "Un lustre",
+          "Un siècle",
+          "Une décennie"
+         ],
+         "answer": 0,
+         "explain": "Le lustre (cinq ans) est romain.",
+         "source": {
+          "label": "Wikipédia : Olympiade",
+          "url": "https://fr.wikipedia.org/wiki/Olympiade"
+         }
+        }
+       ]
+      },
+      {
+       "id": "gre-2",
+       "title": "Athènes et l'invention de la démocratie",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Vers <b>508-507 av. J.-C.</b>, l'Athénien <b>Clisthène</b> réforme la cité et pose les bases de la <b>démocratie</b>, mot qui signifie « pouvoir du peuple ». Les citoyens votent les lois et décident de la guerre et de la paix à l'<b>Ecclésia</b>, l'assemblée réunie sur la colline de la Pnyx. Beaucoup de magistrats sont <b>tirés au sort</b>.</p><p>Mais tout le monde n'est pas citoyen : seuls le sont les <b>hommes libres</b>, majeurs, nés de parents athéniens. Les <b>femmes</b>, les <b>esclaves</b>, très nombreux, et les étrangers domiciliés, les <b>métèques</b>, en sont exclus. Les citoyens peuvent exiler pour dix ans un homme jugé dangereux en écrivant son nom sur un tesson de poterie, un <i>ostrakon</i> : c'est l'<b>ostracisme</b>.</p><p>Au Vᵉ siècle av. J.-C., sous l'influence de <b>Périclès</b>, Athènes est à son apogée : on parle du « <b>siècle de Périclès</b> ». Sur l'<b>Acropole</b>, on construit le <b>Parthénon</b> (447-432 av. J.-C.), temple dédié à <b>Athéna</b>, protectrice de la cité, décoré sous la direction du sculpteur <b>Phidias</b>.</p><p class=\"key\">Clisthène (508-507 av. J.-C.) : démocratie = pouvoir du peuple. Ecclésia (assemblée), tirage au sort. Citoyens : hommes libres nés de parents athéniens ; exclus : femmes, esclaves, métèques. Ostracisme (ostrakon). Siècle de Périclès. Parthénon (447-432 av. J.-C.), pour Athéna, Phidias.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Démocratie athénienne",
+         "url": "https://fr.wikipedia.org/wiki/Démocratie_athénienne"
+        },
+        {
+         "label": "Wikipédia : Parthénon",
+         "url": "https://fr.wikipedia.org/wiki/Parthénon"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qui pose les bases de la démocratie athénienne vers 508 av. J.-C. ?",
+         "choices": [
+          "Clisthène",
+          "Périclès",
+          "Solon",
+          "Socrate"
+         ],
+         "answer": 0,
+         "explain": "Solon avait fait des réformes plus tôt, vers 594.",
+         "source": {
+          "label": "Wikipédia : Clisthène",
+          "url": "https://fr.wikipedia.org/wiki/Clisthène"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que signifie « démocratie » ?",
+         "choices": [
+          "Le pouvoir du peuple",
+          "Le pouvoir des meilleurs",
+          "Le pouvoir d'un seul",
+          "Le pouvoir des riches"
+         ],
+         "answer": 0,
+         "explain": "Du grec dêmos (peuple) et kratos (pouvoir).",
+         "source": {
+          "label": "Wikipédia : Démocratie",
+          "url": "https://fr.wikipedia.org/wiki/Démocratie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle l'assemblée des citoyens athéniens ?",
+         "choices": [
+          "L'Ecclésia",
+          "Le Sénat",
+          "L'Agora",
+          "L'Aréopage"
+         ],
+         "answer": 0,
+         "explain": "L'agora est la place publique.",
+         "source": {
+          "label": "Wikipédia : Ecclésia",
+          "url": "https://fr.wikipedia.org/wiki/Ecclésia"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est exclu de la citoyenneté athénienne ?",
+         "choices": [
+          "Les femmes, les esclaves et les métèques",
+          "Les hommes libres",
+          "Les soldats",
+          "Les paysans athéniens"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Démocratie athénienne",
+          "url": "https://fr.wikipedia.org/wiki/Démocratie_athénienne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'un métèque à Athènes ?",
+         "choices": [
+          "Un étranger domicilié dans la cité",
+          "Un esclave affranchi",
+          "Un prêtre",
+          "Un magistrat"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Métèque",
+          "url": "https://fr.wikipedia.org/wiki/Métèque"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quoi écrit-on le nom d'un homme à exiler lors d'un ostracisme ?",
+         "choices": [
+          "Un tesson de poterie",
+          "Un papyrus",
+          "Une tablette de cire",
+          "Une feuille d'olivier"
+         ],
+         "answer": 0,
+         "explain": "L'ostrakon.",
+         "source": {
+          "label": "Wikipédia : Ostracisme",
+          "url": "https://fr.wikipedia.org/wiki/Ostracisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle déesse est dédié le Parthénon ?",
+         "choices": [
+          "Athéna",
+          "Héra",
+          "Aphrodite",
+          "Artémis"
+         ],
+         "answer": 0,
+         "explain": "Protectrice d'Athènes.",
+         "source": {
+          "label": "Wikipédia : Parthénon",
+          "url": "https://fr.wikipedia.org/wiki/Parthénon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel sculpteur dirige la décoration du Parthénon ?",
+         "choices": [
+          "Phidias",
+          "Praxitèle",
+          "Michel-Ange",
+          "Myron"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Phidias",
+          "url": "https://fr.wikipedia.org/wiki/Phidias"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : comparée à nos démocraties, quelle différence majeure présente la démocratie athénienne ?",
+         "choices": [
+          "Elle est directe mais réservée à une minorité d'hommes libres",
+          "Elle accorde le vote à tous les habitants",
+          "Elle n'a pas d'assemblée",
+          "Elle est dirigée par un roi élu"
+         ],
+         "answer": 0,
+         "explain": "Les citoyens votent eux-mêmes les lois, mais femmes, esclaves et étrangers en sont exclus.",
+         "source": {
+          "label": "Wikipédia : Démocratie athénienne",
+          "url": "https://fr.wikipedia.org/wiki/Démocratie_athénienne"
+         }
+        }
+       ]
+      },
+      {
+       "id": "gre-3",
+       "title": "Guerres médiques et guerre du Péloponnèse",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Au début du Vᵉ siècle av. J.-C., l'immense <b>Empire perse</b> veut soumettre les Grecs : ce sont les <b>guerres médiques</b>. En <b>490 av. J.-C.</b>, les Athéniens battent les Perses à <b>Marathon</b>. Selon une légende tardive, un messager aurait couru jusqu'à Athènes annoncer la victoire avant de mourir d'épuisement : c'est l'origine de l'épreuve du <b>marathon</b>.</p><p>En <b>480 av. J.-C.</b>, le roi perse <b>Xerxès</b> envahit la Grèce. Au défilé des <b>Thermopyles</b>, le roi de Sparte <b>Léonidas</b> et ses <b>300</b> Spartiates, avec quelques milliers d'alliés, se sacrifient pour retarder l'ennemi. Peu après, la flotte grecque, menée par l'Athénien <b>Thémistocle</b>, écrase la flotte perse à <b>Salamine</b>.</p><p>Sparte est une cité de guerriers : dès sept ans, les garçons reçoivent une éducation militaire très dure, l'<b>agôgè</b>. Après les guerres médiques, la rivalité entre Athènes et Sparte dégénère en <b>guerre du Péloponnèse</b> (<b>431-404 av. J.-C.</b>), racontée par l'historien <b>Thucydide</b>. <b>Sparte</b> l'emporte, mais les cités grecques sortent affaiblies.</p><p class=\"key\">Guerres médiques contre les Perses. Marathon (490 av. J.-C.), légende du coureur. Xerxès (480) : Thermopyles, Léonidas et ses 300 Spartiates ; Salamine, Thémistocle. Sparte : éducation militaire (agôgè). Guerre du Péloponnèse (431-404 av. J.-C.), racontée par Thucydide : victoire de Sparte.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Guerres médiques",
+         "url": "https://fr.wikipedia.org/wiki/Guerres_médiques"
+        },
+        {
+         "label": "Wikipédia : Guerre du Péloponnèse",
+         "url": "https://fr.wikipedia.org/wiki/Guerre_du_Péloponnèse"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Contre quel empire les Grecs combattent-ils lors des guerres médiques ?",
+         "choices": [
+          "L'Empire perse",
+          "L'Empire romain",
+          "L'Égypte",
+          "Carthage"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Guerres médiques",
+          "url": "https://fr.wikipedia.org/wiki/Guerres_médiques"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année av. J.-C. a lieu la bataille de Marathon ?",
+         "answer": 490,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille de Marathon",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Marathon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle épreuve sportive vient de la légende de Marathon ?",
+         "choices": [
+          "Le marathon",
+          "Le décathlon",
+          "Le 100 mètres",
+          "Le triathlon"
+         ],
+         "answer": 0,
+         "explain": "Une légende tardive.",
+         "source": {
+          "label": "Wikipédia : Marathon (sport)",
+          "url": "https://fr.wikipedia.org/wiki/Marathon_(sport)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel roi de Sparte se sacrifie aux Thermopyles ?",
+         "choices": [
+          "Léonidas",
+          "Xerxès",
+          "Périclès",
+          "Agamemnon"
+         ],
+         "answer": 0,
+         "explain": "Xerxès est le roi perse.",
+         "source": {
+          "label": "Wikipédia : Léonidas Ier",
+          "url": "https://fr.wikipedia.org/wiki/Léonidas_Ier"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de Spartiates accompagnent Léonidas, selon la tradition ?",
+         "answer": 300,
+         "tolerance": 0,
+         "explain": "Avec quelques milliers d'alliés grecs.",
+         "source": {
+          "label": "Wikipédia : Bataille des Thermopyles",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_des_Thermopyles"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle bataille navale de 480 av. J.-C. voit la défaite de la flotte perse ?",
+         "choices": [
+          "Salamine",
+          "Actium",
+          "Lépante",
+          "Trafalgar"
+         ],
+         "answer": 0,
+         "explain": "Menée par Thémistocle.",
+         "source": {
+          "label": "Wikipédia : Bataille de Salamine",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Salamine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle l'éducation militaire des jeunes Spartiates ?",
+         "choices": [
+          "L'agôgè",
+          "La paideia",
+          "Le gymnase",
+          "L'éphébie athénienne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Agôgè",
+          "url": "https://fr.wikipedia.org/wiki/Agôgè"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle cité remporte la guerre du Péloponnèse ?",
+         "choices": [
+          "Sparte",
+          "Athènes",
+          "Corinthe",
+          "Thèbes"
+         ],
+         "answer": 0,
+         "explain": "En 404 av. J.-C.",
+         "source": {
+          "label": "Wikipédia : Guerre du Péloponnèse",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_du_Péloponnèse"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel historien raconte la guerre du Péloponnèse ?",
+         "choices": [
+          "Thucydide",
+          "Hérodote",
+          "Homère",
+          "Plutarque"
+         ],
+         "answer": 0,
+         "explain": "Hérodote raconte, lui, les guerres médiques.",
+         "source": {
+          "label": "Wikipédia : Thucydide",
+          "url": "https://fr.wikipedia.org/wiki/Thucydide"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Range ces événements dans l'ordre.",
+         "items": [
+          "Marathon",
+          "Thermopyles et Salamine",
+          "Début de la guerre du Péloponnèse",
+          "Victoire de Sparte"
+         ],
+         "explain": "490, 480, 431, 404 av. J.-C.",
+         "source": {
+          "label": "Wikipédia : Grèce antique",
+          "url": "https://fr.wikipedia.org/wiki/Grèce_antique"
+         }
+        }
+       ]
+      },
+      {
+       "id": "gre-4",
+       "title": "Philosophes, savants et Alexandre le Grand",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Athènes est le berceau de la <b>philosophie</b>. <b>Socrate</b> interroge ses concitoyens dans les rues sans rien écrire ; accusé de corrompre la jeunesse, il est condamné à boire la <b>ciguë</b>, un poison, en <b>399 av. J.-C.</b> Son élève <b>Platon</b> fonde l'<b>Académie</b>, et l'élève de Platon, <b>Aristote</b>, fonde le Lycée. <b>Hérodote</b> est considéré comme le « <b>père de l'Histoire</b> ». Au théâtre, <b>Eschyle</b>, <b>Sophocle</b> (<i>Œdipe roi</i>) et <b>Euripide</b> écrivent les grandes tragédies.</p><p>Aristote est le précepteur d'un prince de Macédoine : <b>Alexandre le Grand</b> (356-323 av. J.-C.). Devenu roi à 20 ans, Alexandre conquiert en une dizaine d'années tout l'<b>Empire perse</b>, l'Égypte, et pousse jusqu'à l'<b>Indus</b>. Il fonde de nombreuses villes, dont <b>Alexandrie</b> en Égypte (331 av. J.-C.), et meurt à <b>Babylone</b> à <b>32 ans</b>.</p><p>Commence alors la période <b>hellénistique</b>, où la culture grecque se répand de la Méditerranée à l'Asie. Alexandrie devient la capitale du savoir, avec sa <b>bibliothèque</b> et son <b>phare</b>, l'une des Sept Merveilles du monde. Les savants grecs y brillent : <b>Euclide</b> en géométrie, <b>Archimède</b> (qui se serait écrié « <b>Eurêka !</b> »), ou Ératosthène, qui calcule la circonférence de la Terre.</p><p class=\"key\">Socrate, condamné à la ciguë (399 av. J.-C.) ; Platon (Académie) ; Aristote (Lycée). Hérodote, père de l'Histoire. Tragédies : Eschyle, Sophocle, Euripide. Alexandre le Grand (356-323), élève d'Aristote : conquiert l'Empire perse jusqu'à l'Indus, fonde Alexandrie (331), meurt à 32 ans à Babylone. Période hellénistique : bibliothèque et phare d'Alexandrie, Euclide, Archimède, Ératosthène.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Alexandre le Grand",
+         "url": "https://fr.wikipedia.org/wiki/Alexandre_le_Grand"
+        },
+        {
+         "label": "Wikipédia : Philosophie antique",
+         "url": "https://fr.wikipedia.org/wiki/Philosophie_antique"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment meurt Socrate ?",
+         "choices": [
+          "Condamné à boire la ciguë",
+          "À la guerre",
+          "Assassiné en pleine rue",
+          "De vieillesse dans son lit"
+         ],
+         "answer": 0,
+         "explain": "En 399 av. J.-C.",
+         "source": {
+          "label": "Wikipédia : Socrate",
+          "url": "https://fr.wikipedia.org/wiki/Socrate"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle école fonde Platon ?",
+         "choices": [
+          "L'Académie",
+          "Le Lycée",
+          "Le Portique",
+          "Le Jardin"
+         ],
+         "answer": 0,
+         "explain": "Le Lycée est celle d'Aristote.",
+         "source": {
+          "label": "Wikipédia : Académie de Platon",
+          "url": "https://fr.wikipedia.org/wiki/Académie_de_Platon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est le précepteur d'Alexandre le Grand ?",
+         "choices": [
+          "Aristote",
+          "Platon",
+          "Socrate",
+          "Diogène"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Aristote",
+          "url": "https://fr.wikipedia.org/wiki/Aristote"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est surnommé le « père de l'Histoire » ?",
+         "choices": [
+          "Hérodote",
+          "Thucydide",
+          "Homère",
+          "Plutarque"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Hérodote",
+          "url": "https://fr.wikipedia.org/wiki/Hérodote"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel auteur tragique a écrit Œdipe roi ?",
+         "choices": [
+          "Sophocle",
+          "Eschyle",
+          "Euripide",
+          "Aristophane"
+         ],
+         "answer": 0,
+         "explain": "Aristophane écrit des comédies.",
+         "source": {
+          "label": "Wikipédia : Œdipe roi",
+          "url": "https://fr.wikipedia.org/wiki/Œdipe_roi"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Jusqu'à quel fleuve Alexandre pousse-t-il ses conquêtes ?",
+         "choices": [
+          "L'Indus",
+          "Le Gange",
+          "Le Nil",
+          "Le Danube"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Alexandre le Grand",
+          "url": "https://fr.wikipedia.org/wiki/Alexandre_le_Grand"
+         }
+        },
+        {
+         "type": "number",
+         "q": "À quel âge meurt Alexandre le Grand ?",
+         "answer": 32,
+         "tolerance": 0,
+         "explain": "À Babylone, en 323 av. J.-C.",
+         "source": {
+          "label": "Wikipédia : Alexandre le Grand",
+          "url": "https://fr.wikipedia.org/wiki/Alexandre_le_Grand"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ville fondée par Alexandre devient la capitale du savoir ?",
+         "choices": [
+          "Alexandrie",
+          "Athènes",
+          "Babylone",
+          "Persépolis"
+         ],
+         "answer": 0,
+         "explain": "Avec sa bibliothèque et son phare.",
+         "source": {
+          "label": "Wikipédia : Alexandrie",
+          "url": "https://fr.wikipedia.org/wiki/Alexandrie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel savant se serait écrié « Eurêka ! » ?",
+         "choices": [
+          "Archimède",
+          "Euclide",
+          "Pythagore",
+          "Thalès"
+         ],
+         "answer": 0,
+         "explain": "En découvrant la poussée qui porte son nom.",
+         "source": {
+          "label": "Wikipédia : Archimède",
+          "url": "https://fr.wikipedia.org/wiki/Archimède"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : Ératosthène mesure l'ombre du Soleil à la même heure dans deux villes éloignées et trouve des angles différents. Qu'en déduit-il ?",
+         "choices": [
+          "Que la Terre est ronde, et il calcule sa circonférence",
+          "Que le Soleil tourne autour de la Terre",
+          "Que la Terre est plate",
+          "Que le Soleil est tout proche"
+         ],
+         "answer": 0,
+         "explain": "Son résultat est étonnamment proche de la réalité.",
+         "source": {
+          "label": "Wikipédia : Ératosthène",
+          "url": "https://fr.wikipedia.org/wiki/Ératosthène"
+         }
         }
        ]
       }
@@ -4155,6 +4827,658 @@
        ]
       }
      ]
+    },
+    {
+     "id": "revolution-industrielle",
+     "title": "La révolution industrielle",
+     "emoji": "🏭",
+     "bonus": 20,
+     "description": "Vapeur, charbon, rail et usines : le monde se transforme au XIXᵉ siècle.",
+     "lessons": [
+      {
+       "id": "rin-1",
+       "title": "Machines à vapeur et filatures anglaises",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>La <b>révolution industrielle</b> commence en <b>Angleterre</b> au XVIIIᵉ siècle. Le pays réunit plusieurs atouts : beaucoup de <b>charbon</b> et de fer, des capitaux tirés du commerce et de son empire, une agriculture modernisée qui libère de la main-d'œuvre (les <b>enclosures</b> clôturent les champs), et un goût pour l'innovation.</p><p>Tout part du <b>textile</b>, et surtout du coton. La <b>navette volante</b> de John Kay (1733) accélère le tissage ; la <b>spinning jenny</b> de James Hargreaves (vers 1765) permet à une seule ouvrière de filer plusieurs fils à la fois. Les machines se regroupent dans de grandes <b>usines</b>. <b>Manchester</b>, capitale du coton, est surnommée « Cottonopolis ».</p><p>La <b>machine à vapeur</b> fournit l'énergie. Thomas <b>Newcomen</b> en construit une en <b>1712</b> pour pomper l'eau des mines. L'Écossais <b>James Watt</b> l'améliore beaucoup à partir de <b>1769</b>, en réduisant sa consommation de charbon : elle peut désormais actionner toutes sortes de machines. L'unité de puissance, le <b>watt</b>, porte son nom.</p><p class=\"key\">Commence en Angleterre au XVIIIᵉ siècle : charbon, capitaux, enclosures, innovation. Textile : navette volante (Kay, 1733), spinning jenny (Hargreaves, vers 1765), usines ; Manchester « Cottonopolis ». Machine à vapeur : Newcomen (1712, mines), James Watt (à partir de 1769). Le watt.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Révolution industrielle",
+         "url": "https://fr.wikipedia.org/wiki/Révolution_industrielle"
+        },
+        {
+         "label": "Wikipédia : Machine à vapeur",
+         "url": "https://fr.wikipedia.org/wiki/Machine_à_vapeur"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quel pays commence la révolution industrielle ?",
+         "choices": [
+          "L'Angleterre",
+          "La France",
+          "L'Allemagne",
+          "Les États-Unis"
+         ],
+         "answer": 0,
+         "explain": "Au XVIIIᵉ siècle.",
+         "source": {
+          "label": "Wikipédia : Révolution industrielle",
+          "url": "https://fr.wikipedia.org/wiki/Révolution_industrielle"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ressource énergétique est au cœur de la révolution industrielle ?",
+         "choices": [
+          "Le charbon",
+          "Le pétrole",
+          "L'électricité",
+          "Le bois"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Révolution industrielle",
+          "url": "https://fr.wikipedia.org/wiki/Révolution_industrielle"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel secteur se mécanise en premier ?",
+         "choices": [
+          "Le textile",
+          "L'automobile",
+          "L'informatique",
+          "L'aviation"
+         ],
+         "answer": 0,
+         "explain": "Surtout le coton.",
+         "source": {
+          "label": "Wikipédia : Révolution industrielle",
+          "url": "https://fr.wikipedia.org/wiki/Révolution_industrielle"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle machine permet de filer plusieurs fils à la fois ?",
+         "choices": [
+          "La spinning jenny",
+          "La navette volante",
+          "Le métier Jacquard",
+          "La machine à coudre"
+         ],
+         "answer": 0,
+         "explain": "De James Hargreaves, vers 1765.",
+         "source": {
+          "label": "Wikipédia : Spinning jenny",
+          "url": "https://fr.wikipedia.org/wiki/Spinning_jenny"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ville anglaise est surnommée « Cottonopolis » ?",
+         "choices": [
+          "Manchester",
+          "Londres",
+          "Liverpool",
+          "Birmingham"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Manchester",
+          "url": "https://fr.wikipedia.org/wiki/Manchester"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quoi sert d'abord la machine de Newcomen (1712) ?",
+         "choices": [
+          "Pomper l'eau des mines",
+          "Tirer des trains",
+          "Faire tourner des bateaux",
+          "Produire de l'électricité"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Machine de Newcomen",
+          "url": "https://fr.wikipedia.org/wiki/Machine_de_Newcomen"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel ingénieur améliore la machine à vapeur à partir de 1769 ?",
+         "choices": [
+          "James Watt",
+          "George Stephenson",
+          "Denis Papin",
+          "Thomas Edison"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : James Watt",
+          "url": "https://fr.wikipedia.org/wiki/James_Watt"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle unité porte le nom de James Watt ?",
+         "choices": [
+          "L'unité de puissance",
+          "L'unité de longueur",
+          "L'unité de température",
+          "L'unité de masse"
+         ],
+         "answer": 0,
+         "explain": "Le watt.",
+         "source": {
+          "label": "Wikipédia : Watt",
+          "url": "https://fr.wikipedia.org/wiki/Watt"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : les enclosures clôturent les champs et chassent beaucoup de petits paysans. Comment cela aide-t-il l'industrie naissante ?",
+         "choices": [
+          "Ces paysans partent en ville et fournissent de la main-d'œuvre aux usines",
+          "Ils deviennent tous propriétaires d'usines",
+          "Ils produisent du charbon",
+          "Cela n'a aucun lien"
+         ],
+         "answer": 0,
+         "explain": "C'est l'exode rural.",
+         "source": {
+          "label": "Wikipédia : Enclosure",
+          "url": "https://fr.wikipedia.org/wiki/Enclosure"
+         }
+        }
+       ]
+      },
+      {
+       "id": "rin-2",
+       "title": "Le chemin de fer et l'acier",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>La vapeur révolutionne les <b>transports</b>. En <b>1825</b>, la ligne <b>Stockton-Darlington</b>, en Angleterre, est la première à utiliser une locomotive à vapeur pour transporter des marchandises et quelques voyageurs. En <b>1829</b>, la locomotive <b>Rocket</b> de George et Robert <b>Stephenson</b> remporte un concours de vitesse, et en <b>1830</b> s'ouvre la ligne <b>Liverpool-Manchester</b>, la première ligne de voyageurs entièrement exploitée à la vapeur.</p><p>En France, la première ligne, <b>Saint-Étienne-Andrézieux</b> (1827), est d'abord tirée par des <b>chevaux</b> pour transporter du charbon. La ligne <b>Paris-Saint-Germain</b> (1837) est la première ligne de voyageurs à vapeur près de la capitale. Le réseau français dépasse 40 000 km à la fin du siècle. Sur mer, les <b>bateaux à vapeur</b> remplacent peu à peu la voile.</p><p>Le rail réclame du <b>fer</b> puis de l'<b>acier</b>. En <b>1856</b>, le procédé <b>Bessemer</b> permet de produire de l'acier en grande quantité et à bas prix. De grandes dynasties industrielles naissent : les <b>Schneider</b> au <b>Creusot</b>, les <b>Wendel</b> en Lorraine, <b>Krupp</b> en Allemagne. La <b>tour Eiffel</b> (1889), en fer puddlé, devient le symbole de cet âge du métal.</p><p class=\"key\">Stockton-Darlington (1825). Rocket des Stephenson (1829). Liverpool-Manchester (1830), première ligne voyageurs tout vapeur. France : Saint-Étienne-Andrézieux (1827, chevaux), Paris-Saint-Germain (1837). Procédé Bessemer (1856), acier bon marché. Schneider au Creusot, Wendel, Krupp. Tour Eiffel (1889).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Histoire du chemin de fer",
+         "url": "https://fr.wikipedia.org/wiki/Histoire_du_chemin_de_fer"
+        },
+        {
+         "label": "Wikipédia : Procédé Bessemer",
+         "url": "https://fr.wikipedia.org/wiki/Procédé_Bessemer"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année ouvre la ligne Stockton-Darlington ?",
+         "answer": 1825,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Stockton and Darlington Railway",
+          "url": "https://fr.wikipedia.org/wiki/Stockton_and_Darlington_Railway"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle la locomotive des Stephenson qui gagne un concours en 1829 ?",
+         "choices": [
+          "La Rocket",
+          "La Crampton",
+          "La Mallard",
+          "La Pacific"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Rocket (locomotive)",
+          "url": "https://fr.wikipedia.org/wiki/Rocket_(locomotive)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la première ligne de voyageurs entièrement exploitée à la vapeur (1830) ?",
+         "choices": [
+          "Liverpool-Manchester",
+          "Londres-Brighton",
+          "Paris-Lyon",
+          "Stockton-Darlington"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Liverpool and Manchester Railway",
+          "url": "https://fr.wikipedia.org/wiki/Liverpool_and_Manchester_Railway"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui tire les premiers convois de la ligne Saint-Étienne-Andrézieux ?",
+         "choices": [
+          "Des chevaux",
+          "Des locomotives à vapeur",
+          "Des moteurs électriques",
+          "Des bœufs"
+         ],
+         "answer": 0,
+         "explain": "En 1827, pour du charbon.",
+         "source": {
+          "label": "Wikipédia : Ligne de Saint-Étienne à Andrézieux",
+          "url": "https://fr.wikipedia.org/wiki/Ligne_de_Saint-Étienne_à_Andrézieux"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ligne ouvre en 1837 près de Paris ?",
+         "choices": [
+          "Paris-Saint-Germain",
+          "Paris-Versailles",
+          "Paris-Lille",
+          "Paris-Orléans"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Ligne de Paris-Saint-Lazare à Saint-Germain-en-Laye",
+          "url": "https://fr.wikipedia.org/wiki/Ligne_de_Paris-Saint-Lazare_à_Saint-Germain-en-Laye"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel procédé de 1856 rend l'acier bon marché ?",
+         "choices": [
+          "Le procédé Bessemer",
+          "Le procédé Haber",
+          "Le procédé Solvay",
+          "Le procédé Martin seul"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Procédé Bessemer",
+          "url": "https://fr.wikipedia.org/wiki/Procédé_Bessemer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville s'installe la dynastie Schneider ?",
+         "choices": [
+          "Le Creusot",
+          "Lille",
+          "Saint-Étienne",
+          "Metz"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Schneider et Cie",
+          "url": "https://fr.wikipedia.org/wiki/Schneider_et_Cie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle dynastie industrielle est allemande ?",
+         "choices": [
+          "Krupp",
+          "Schneider",
+          "Wendel",
+          "Peugeot"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Krupp",
+          "url": "https://fr.wikipedia.org/wiki/Krupp"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi le chemin de fer stimule-t-il à son tour la sidérurgie et les mines ?",
+         "choices": [
+          "Il consomme énormément de fer, d'acier et de charbon",
+          "Il transporte uniquement des voyageurs",
+          "Il remplace le charbon par l'électricité",
+          "Il est construit en bois"
+         ],
+         "answer": 0,
+         "explain": "Rails, locomotives et combustible : un effet d'entraînement.",
+         "source": {
+          "label": "Wikipédia : Révolution industrielle",
+          "url": "https://fr.wikipedia.org/wiki/Révolution_industrielle"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Range ces étapes du rail dans l'ordre.",
+         "items": [
+          "Saint-Étienne-Andrézieux",
+          "Rocket",
+          "Liverpool-Manchester",
+          "Paris-Saint-Germain"
+         ],
+         "explain": "1827, 1829, 1830, 1837.",
+         "source": {
+          "label": "Wikipédia : Histoire du chemin de fer",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_du_chemin_de_fer"
+         }
+        }
+       ]
+      },
+      {
+       "id": "rin-3",
+       "title": "Ouvriers, usines et luttes sociales",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>L'industrie attire les paysans vers les villes : c'est l'<b>exode rural</b>. Les villes industrielles grandissent très vite, avec des quartiers ouvriers insalubres. Dans les usines et les mines, les journées dépassent souvent 12 heures, et les <b>enfants</b> travaillent dès le plus jeune âge. En France, la loi de <b>1841</b> interdit pour la première fois le travail des enfants de moins de <b>8 ans</b> dans les grandes entreprises.</p><p>Certains ouvriers anglais, les <b>luddites</b>, détruisent les machines qu'ils accusent de leur voler leur travail (1811-1816). Peu à peu, les ouvriers s'organisent. En France, le <b>droit de grève</b> est reconnu en <b>1864</b>, et les <b>syndicats</b> sont autorisés par la loi <b>Waldeck-Rousseau</b> de <b>1884</b>.</p><p>Les écrivains témoignent : <b>Charles Dickens</b> décrit la misère de Londres, et <b>Émile Zola</b> raconte une grève de mineurs dans <b>Germinal</b> (<b>1885</b>). <b>Karl Marx</b> fait de la condition ouvrière le cœur de sa critique du capitalisme.</p><p class=\"key\">Exode rural, villes ouvrières insalubres. Journées de plus de 12 heures, travail des enfants ; loi de 1841 (pas avant 8 ans). Luddites briseurs de machines (1811-1816). France : droit de grève (1864), syndicats (loi Waldeck-Rousseau, 1884). Dickens, Germinal de Zola (1885), Marx.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Révolution industrielle",
+         "url": "https://fr.wikipedia.org/wiki/Révolution_industrielle"
+        },
+        {
+         "label": "Wikipédia : Mouvement ouvrier",
+         "url": "https://fr.wikipedia.org/wiki/Mouvement_ouvrier"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on le départ massif des paysans vers les villes ?",
+         "choices": [
+          "L'exode rural",
+          "La colonisation",
+          "La transhumance",
+          "L'émigration"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Exode rural",
+          "url": "https://fr.wikipedia.org/wiki/Exode_rural"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année une loi française limite-t-elle pour la première fois le travail des enfants ?",
+         "answer": 1841,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Loi du 22 mars 1841",
+          "url": "https://fr.wikipedia.org/wiki/Loi_du_22_mars_1841"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En dessous de quel âge la loi de 1841 interdit-elle le travail des enfants ?",
+         "answer": 8,
+         "tolerance": 0,
+         "explain": "Dans les entreprises de plus de 20 ouvriers.",
+         "source": {
+          "label": "Wikipédia : Loi du 22 mars 1841",
+          "url": "https://fr.wikipedia.org/wiki/Loi_du_22_mars_1841"
+         },
+         "unit": "ans"
+        },
+        {
+         "type": "qcm",
+         "q": "Qui étaient les luddites ?",
+         "choices": [
+          "Des ouvriers anglais qui détruisaient les machines",
+          "Des inventeurs de machines",
+          "Des patrons d'usine",
+          "Des économistes"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Luddisme",
+          "url": "https://fr.wikipedia.org/wiki/Luddisme"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année le droit de grève est-il reconnu en France ?",
+         "answer": 1864,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Droit de grève en France",
+          "url": "https://fr.wikipedia.org/wiki/Droit_de_grève_en_France"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle loi de 1884 autorise les syndicats en France ?",
+         "choices": [
+          "La loi Waldeck-Rousseau",
+          "La loi Le Chapelier",
+          "La loi Ferry",
+          "La loi Falloux"
+         ],
+         "answer": 0,
+         "explain": "La loi Le Chapelier (1791) les avait au contraire interdits.",
+         "source": {
+          "label": "Wikipédia : Loi Waldeck-Rousseau",
+          "url": "https://fr.wikipedia.org/wiki/Loi_Waldeck-Rousseau"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel roman de Zola raconte une grève de mineurs ?",
+         "choices": [
+          "Germinal",
+          "L'Assommoir",
+          "Nana",
+          "Au Bonheur des Dames"
+         ],
+         "answer": 0,
+         "explain": "En 1885.",
+         "source": {
+          "label": "Wikipédia : Germinal (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Germinal_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel écrivain anglais décrit la misère des enfants pauvres de Londres ?",
+         "choices": [
+          "Charles Dickens",
+          "Shakespeare",
+          "Jane Austen",
+          "Lewis Carroll"
+         ],
+         "answer": 0,
+         "explain": "Oliver Twist, par exemple.",
+         "source": {
+          "label": "Wikipédia : Charles Dickens",
+          "url": "https://fr.wikipedia.org/wiki/Charles_Dickens"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi les luddites s'en prennent-ils aux machines plutôt qu'aux patrons ?",
+         "choices": [
+          "Ils voient dans les machines la cause directe de la perte de leur travail",
+          "Ils veulent voler le métal",
+          "Les machines sont dangereuses pour les patrons",
+          "Ils sont payés pour le faire"
+         ],
+         "answer": 0,
+         "explain": "Le débat sur les machines qui remplacent le travail continue aujourd'hui avec l'automatisation.",
+         "source": {
+          "label": "Wikipédia : Luddisme",
+          "url": "https://fr.wikipedia.org/wiki/Luddisme"
+         }
+        }
+       ]
+      },
+      {
+       "id": "rin-4",
+       "title": "La seconde révolution industrielle",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>À la fin du XIXᵉ siècle commence une <b>seconde révolution industrielle</b>, fondée sur de nouvelles énergies : l'<b>électricité</b> et le <b>pétrole</b>. En <b>1879</b>, <b>Thomas Edison</b> met au point une ampoule à incandescence durable ; <b>Nikola Tesla</b> développe le courant alternatif, qui permet de transporter l'électricité loin. En <b>1876</b>, <b>Graham Bell</b> fait breveter le téléphone.</p><p>Le <b>moteur à explosion</b> donne naissance à l'<b>automobile</b> : en <b>1886</b>, l'Allemand <b>Carl Benz</b> fait breveter sa voiture à moteur. La <b>chimie</b> et l'<b>acier</b> se développent, et de grandes entreprises dominent des marchés entiers.</p><p>Le travail est réorganisé. L'ingénieur américain <b>Frederick Taylor</b> découpe chaque tâche en gestes chronométrés : c'est le <b>taylorisme</b>. <b>Henry Ford</b> l'applique à la <b>Ford T</b> (1908) en installant en <b>1913</b> une <b>chaîne de montage</b> mobile, qui fait chuter le temps de fabrication et le prix. En 1914, il double presque les salaires avec le « <b>five dollars day</b> », pour que ses ouvriers restent et puissent acheter des voitures : c'est le <b>fordisme</b>.</p><p class=\"key\">Seconde révolution industrielle : électricité et pétrole. Edison, ampoule (1879) ; Tesla, courant alternatif ; Bell, téléphone (1876). Benz, automobile (1886). Taylorisme : tâches découpées et chronométrées. Ford T (1908), chaîne de montage (1913), five dollars day (1914) : fordisme.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Deuxième révolution industrielle",
+         "url": "https://fr.wikipedia.org/wiki/Deuxième_révolution_industrielle"
+        },
+        {
+         "label": "Wikipédia : Fordisme",
+         "url": "https://fr.wikipedia.org/wiki/Fordisme"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelles énergies portent la seconde révolution industrielle ?",
+         "choices": [
+          "L'électricité et le pétrole",
+          "Le charbon et le bois",
+          "Le nucléaire et le solaire",
+          "Le vent et l'eau"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Deuxième révolution industrielle",
+          "url": "https://fr.wikipedia.org/wiki/Deuxième_révolution_industrielle"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Edison met-il au point son ampoule durable ?",
+         "answer": 1879,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Thomas Edison",
+          "url": "https://fr.wikipedia.org/wiki/Thomas_Edison"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel inventeur développe le courant alternatif ?",
+         "choices": [
+          "Nikola Tesla",
+          "Thomas Edison",
+          "Graham Bell",
+          "Louis Pasteur"
+         ],
+         "answer": 0,
+         "explain": "Edison défendait, lui, le courant continu.",
+         "source": {
+          "label": "Wikipédia : Nikola Tesla",
+          "url": "https://fr.wikipedia.org/wiki/Nikola_Tesla"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui fait breveter le téléphone en 1876 ?",
+         "choices": [
+          "Graham Bell",
+          "Thomas Edison",
+          "Guglielmo Marconi",
+          "Samuel Morse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Alexander Graham Bell",
+          "url": "https://fr.wikipedia.org/wiki/Alexander_Graham_Bell"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui fait breveter une voiture à moteur en 1886 ?",
+         "choices": [
+          "Carl Benz",
+          "Henry Ford",
+          "Louis Renault",
+          "Gottlieb Daimler seul"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Carl Benz",
+          "url": "https://fr.wikipedia.org/wiki/Carl_Benz"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que le taylorisme ?",
+         "choices": [
+          "Le découpage du travail en gestes simples et chronométrés",
+          "Le travail à domicile",
+          "Le travail en équipes autonomes",
+          "L'artisanat de luxe"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Taylorisme",
+          "url": "https://fr.wikipedia.org/wiki/Taylorisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "En quelle année Ford installe-t-il sa chaîne de montage mobile ?",
+         "choices": [
+          "1913",
+          "1908",
+          "1929",
+          "1886"
+         ],
+         "answer": 0,
+         "explain": "La Ford T, elle, date de 1908.",
+         "source": {
+          "label": "Wikipédia : Ford T",
+          "url": "https://fr.wikipedia.org/wiki/Ford_T"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Ford augmente-t-il fortement les salaires en 1914 ?",
+         "choices": [
+          "Pour garder ses ouvriers et qu'ils puissent acheter des voitures",
+          "Parce que la loi l'y oblige",
+          "Pour fêter la guerre",
+          "Parce que ses voitures sont trop chères à produire"
+         ],
+         "answer": 0,
+         "explain": "Production de masse et consommation de masse vont ensemble.",
+         "source": {
+          "label": "Wikipédia : Fordisme",
+          "url": "https://fr.wikipedia.org/wiki/Fordisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon la logique de la chaîne de montage, que devient le prix d'une voiture quand on en produit beaucoup plus, beaucoup plus vite ?",
+         "choices": [
+          "Il baisse",
+          "Il augmente",
+          "Il reste identique",
+          "Il double"
+         ],
+         "answer": 0,
+         "explain": "Le prix de la Ford T est divisé par plus de deux entre 1908 et le milieu des années 1920.",
+         "source": {
+          "label": "Wikipédia : Ford T",
+          "url": "https://fr.wikipedia.org/wiki/Ford_T"
+         }
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -4796,6 +6120,1353 @@
          "caption": "La Signature de la paix dans la galerie des Glaces, William Orpen, 1919.",
          "credit": "Domaine public, Wikimedia Commons",
          "page": "https://commons.wikimedia.org/wiki/File:Orpen%2C_William_%28Sir%29_%28RA%29_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors%2C_Versailles%2C_28th_June_1919_-_Google_Art_Project.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Guerres mondiales"
+    },
+    {
+     "id": "14-18-batailles",
+     "title": "14-18 : les grandes batailles",
+     "emoji": "💥",
+     "bonus": 20,
+     "description": "De la Marne à l'offensive des Cent-Jours, année par année.",
+     "lessons": [
+      {
+       "id": "gb1-1",
+       "title": "1914 : de la guerre de mouvement aux tranchées",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Pour éviter de combattre sur deux fronts, l'Allemagne applique le <b>plan Schlieffen</b> : écraser la France en quelques semaines en passant par la <b>Belgique</b>, puis se retourner contre la Russie. De son côté, la France lance ses troupes en pantalon rouge vers l'Alsace-Lorraine. Le <b>22 août 1914</b>, lors de la bataille des Frontières, environ <b>27 000 soldats français</b> sont tués en une seule journée, la plus meurtrière de l'histoire de l'armée française.</p><p>Début septembre, les Allemands approchent de Paris. Le général <b>Joffre</b> lance la contre-offensive de la <b>Marne</b> (6-12 septembre). Le général <b>Gallieni</b>, gouverneur de Paris, réquisitionne des centaines de <b>taxis parisiens</b> pour transporter des renforts : les « taxis de la Marne » deviennent une légende, même si leur rôle militaire fut modeste. Les Allemands reculent.</p><p>Chaque camp tente alors de contourner l'autre par le nord : c'est la « <b>course à la mer</b> », qui s'achève sur la mer du Nord. Fin 1914, le front se fige dans les tranchées. À l'Est, les Allemands <b>Hindenburg</b> et <b>Ludendorff</b> écrasent l'armée russe à <b>Tannenberg</b> fin août 1914. Pendant la nuit de Noël 1914, des soldats des deux camps fraternisent spontanément par endroits : c'est la <b>trêve de Noël</b>.</p><p class=\"key\">Plan Schlieffen : battre la France vite en passant par la Belgique. 22 août 1914 : environ 27 000 Français tués en un jour. Marne (6-12 septembre) : Joffre, Gallieni, taxis de la Marne. Course à la mer, puis tranchées. Tannenberg (fin août) : Hindenburg et Ludendorff battent les Russes. Trêve de Noël 1914.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Bataille de la Marne (1914)",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Marne_(1914)"
+        },
+        {
+         "label": "Wikipédia : Plan Schlieffen",
+         "url": "https://fr.wikipedia.org/wiki/Plan_Schlieffen"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Par quel pays le plan Schlieffen prévoit-il d'envahir la France ?",
+         "choices": [
+          "La Belgique",
+          "La Suisse",
+          "L'Italie",
+          "Le Luxembourg seul"
+         ],
+         "answer": 0,
+         "explain": "Pour contourner les défenses françaises de l'Est.",
+         "source": {
+          "label": "Wikipédia : Plan Schlieffen",
+          "url": "https://fr.wikipedia.org/wiki/Plan_Schlieffen"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi le plan Schlieffen veut-il battre la France très vite ?",
+         "choices": [
+          "Pour éviter de combattre longtemps sur deux fronts, la Russie mobilisant plus lentement",
+          "Parce que l'hiver approchait",
+          "Parce que la France était alliée à l'Allemagne",
+          "Pour attaquer ensuite l'Angleterre par la mer"
+         ],
+         "answer": 0,
+         "explain": "L'Allemagne est prise entre la France et la Russie.",
+         "source": {
+          "label": "Wikipédia : Plan Schlieffen",
+          "url": "https://fr.wikipedia.org/wiki/Plan_Schlieffen"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de soldats français environ sont tués le 22 août 1914 ?",
+         "choices": [
+          "Environ 27 000",
+          "Environ 2 700",
+          "Environ 270 000",
+          "Environ 270"
+         ],
+         "answer": 0,
+         "explain": "La journée la plus meurtrière de l'histoire de l'armée française.",
+         "source": {
+          "label": "Wikipédia : Bataille des Frontières",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_des_Frontières"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel général français commande la contre-offensive de la Marne ?",
+         "choices": [
+          "Joffre",
+          "Pétain",
+          "Foch",
+          "Nivelle"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Joseph Joffre",
+          "url": "https://fr.wikipedia.org/wiki/Joseph_Joffre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel moyen de transport insolite Gallieni utilise-t-il pour envoyer des renforts ?",
+         "choices": [
+          "Les taxis parisiens",
+          "Les bateaux-mouches",
+          "Les tramways",
+          "Les ballons dirigeables"
+         ],
+         "answer": 0,
+         "explain": "Les « taxis de la Marne ».",
+         "source": {
+          "label": "Wikipédia : Taxis de la Marne",
+          "url": "https://fr.wikipedia.org/wiki/Taxis_de_la_Marne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on la série de manœuvres de contournement vers le nord à l'automne 1914 ?",
+         "choices": [
+          "La course à la mer",
+          "La guerre éclair",
+          "La drôle de guerre",
+          "La grande retraite"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Course à la mer",
+          "url": "https://fr.wikipedia.org/wiki/Course_à_la_mer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle bataille de 1914 voit les Allemands écraser l'armée russe ?",
+         "choices": [
+          "Tannenberg",
+          "Verdun",
+          "La Somme",
+          "Caporetto"
+         ],
+         "answer": 0,
+         "explain": "Fin août 1914, en Prusse-Orientale.",
+         "source": {
+          "label": "Wikipédia : Bataille de Tannenberg (1914)",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Tannenberg_(1914)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels généraux allemands remportent Tannenberg ?",
+         "choices": [
+          "Hindenburg et Ludendorff",
+          "Rommel et Guderian",
+          "Moltke et Schlieffen",
+          "Bismarck et Guillaume II"
+         ],
+         "answer": 0,
+         "explain": "Ils dirigeront plus tard l'armée allemande.",
+         "source": {
+          "label": "Wikipédia : Bataille de Tannenberg (1914)",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Tannenberg_(1914)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que la trêve de Noël 1914 ?",
+         "choices": [
+          "Des fraternisations spontanées entre soldats ennemis",
+          "Un armistice officiel d'une semaine",
+          "Un échange de prisonniers",
+          "Une offensive surprise"
+         ],
+         "answer": 0,
+         "explain": "Surtout entre Britanniques et Allemands.",
+         "source": {
+          "label": "Wikipédia : Trêve de Noël",
+          "url": "https://fr.wikipedia.org/wiki/Trêve_de_Noël"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle couleur avait le pantalon des soldats français en 1914 ?",
+         "choices": [
+          "Rouge garance",
+          "Bleu horizon",
+          "Kaki",
+          "Noir"
+         ],
+         "answer": 0,
+         "explain": "Trop visible, il est remplacé par le bleu horizon en 1915.",
+         "source": {
+          "label": "Wikipédia : Pantalon rouge garance",
+          "url": "https://fr.wikipedia.org/wiki/Pantalon_rouge_garance"
+         }
+        }
+       ]
+      },
+      {
+       "id": "gb1-2",
+       "title": "1915 : les gaz, les Dardanelles et l'Italie",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>22 avril 1915</b>, près d'<b>Ypres</b>, en Belgique, l'armée allemande lâche un nuage de <b>chlore</b> sur les lignes alliées : c'est la première grande attaque au <b>gaz de combat</b>. En 1917, au même endroit, elle utilisera le <b>gaz moutarde</b>, surnommé « <b>ypérite</b> » d'après le nom de la ville.</p><p>Pour ouvrir une route vers la Russie et frapper l'Empire ottoman, <b>Winston Churchill</b>, alors chef de la marine britannique, pousse à une expédition dans le détroit des <b>Dardanelles</b>. Les Alliés débarquent dans la péninsule de <b>Gallipoli</b> le <b>25 avril 1915</b>. C'est un échec sanglant ; ils évacuent en janvier 1916. Pour les soldats australiens et néo-zélandais de l'<b>ANZAC</b>, cette date est devenue une journée nationale de commémoration. Côté ottoman, un officier s'y illustre : <b>Mustafa Kemal</b>, futur Atatürk.</p><p>En <b>mai 1915</b>, l'<b>Italie</b>, qui faisait partie de la Triple-Alliance, entre en guerre aux côtés de l'Entente, attirée par la promesse de territoires autrichiens. En France, des offensives coûteuses en <b>Artois</b> et en <b>Champagne</b> n'arrivent pas à percer le front.</p><p class=\"key\">22 avril 1915, Ypres : première grande attaque au gaz (chlore) ; ypérite = gaz moutarde (1917). Dardanelles et Gallipoli (25 avril 1915 - janvier 1916), voulues par Churchill : échec ; journée de l'ANZAC ; Mustafa Kemal. Mai 1915 : l'Italie entre en guerre avec l'Entente. Offensives vaines en Artois et Champagne.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Bataille de Gallipoli",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_de_Gallipoli"
+        },
+        {
+         "label": "Wikipédia : Arme chimique",
+         "url": "https://fr.wikipedia.org/wiki/Arme_chimique"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Près de quelle ville belge a lieu la première grande attaque au gaz ?",
+         "choices": [
+          "Ypres",
+          "Liège",
+          "Anvers",
+          "Bruxelles"
+         ],
+         "answer": 0,
+         "explain": "Le 22 avril 1915.",
+         "source": {
+          "label": "Wikipédia : Deuxième bataille d'Ypres",
+          "url": "https://fr.wikipedia.org/wiki/Deuxième_bataille_d'Ypres"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel gaz est utilisé lors de cette première attaque ?",
+         "choices": [
+          "Le chlore",
+          "Le gaz moutarde",
+          "Le gaz sarin",
+          "Le gaz carbonique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Deuxième bataille d'Ypres",
+          "url": "https://fr.wikipedia.org/wiki/Deuxième_bataille_d'Ypres"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "D'où vient le nom « ypérite » donné au gaz moutarde ?",
+         "choices": [
+          "De la ville d'Ypres",
+          "De son inventeur",
+          "De sa couleur",
+          "D'un mot grec signifiant « brûler »"
+         ],
+         "answer": 0,
+         "explain": "Utilisé là en 1917.",
+         "source": {
+          "label": "Wikipédia : Gaz moutarde",
+          "url": "https://fr.wikipedia.org/wiki/Gaz_moutarde"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel responsable britannique pousse à l'expédition des Dardanelles ?",
+         "choices": [
+          "Winston Churchill",
+          "Lloyd George",
+          "Lord Kitchener seul",
+          "Lawrence d'Arabie"
+         ],
+         "answer": 0,
+         "explain": "Alors premier lord de l'Amirauté.",
+         "source": {
+          "label": "Wikipédia : Bataille des Dardanelles",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_des_Dardanelles"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel empire les Alliés attaquent-ils à Gallipoli ?",
+         "choices": [
+          "L'Empire ottoman",
+          "L'Empire austro-hongrois",
+          "L'Empire allemand",
+          "L'Empire russe"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille de Gallipoli",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Gallipoli"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels soldats commémorent chaque 25 avril le débarquement de Gallipoli ?",
+         "choices": [
+          "Les Australiens et Néo-Zélandais (ANZAC)",
+          "Les Canadiens",
+          "Les Indiens",
+          "Les Sénégalais"
+         ],
+         "answer": 0,
+         "explain": "L'Anzac Day.",
+         "source": {
+          "label": "Wikipédia : Anzac Day",
+          "url": "https://fr.wikipedia.org/wiki/Anzac_Day"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel futur chef d'État s'illustre côté ottoman à Gallipoli ?",
+         "choices": [
+          "Mustafa Kemal (Atatürk)",
+          "Nasser",
+          "Lénine",
+          "Mussolini"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Mustafa Kemal Atatürk",
+          "url": "https://fr.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Aux côtés de qui l'Italie entre-t-elle en guerre en mai 1915 ?",
+         "choices": [
+          "L'Entente (France, Royaume-Uni, Russie)",
+          "L'Allemagne et l'Autriche-Hongrie",
+          "Personne, elle reste neutre",
+          "L'Empire ottoman"
+         ],
+         "answer": 0,
+         "explain": "Elle change de camp contre des promesses de territoires.",
+         "source": {
+          "label": "Wikipédia : Italie dans la Première Guerre mondiale",
+          "url": "https://fr.wikipedia.org/wiki/Italie_dans_la_Première_Guerre_mondiale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : en 1915, pourquoi les offensives en Artois et en Champagne échouent-elles malgré des moyens énormes ?",
+         "choices": [
+          "Les mitrailleuses et l'artillerie favorisent la défense des tranchées",
+          "Les soldats refusent de combattre",
+          "Il n'y a pas d'ennemis en face",
+          "Les gaz empêchent toute attaque"
+         ],
+         "answer": 0,
+         "explain": "La puissance de feu rend les assauts frontaux très coûteux.",
+         "source": {
+          "label": "Wikipédia : Guerre de tranchées",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_de_tranchées"
+         }
+        }
+       ]
+      },
+      {
+       "id": "gb1-3",
+       "title": "1916 : la Somme et le Jutland",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>1ᵉʳ juillet 1916</b>, les Britanniques et les Français lancent l'offensive de la <b>Somme</b>, en partie pour soulager Verdun. Ce premier jour est le plus meurtrier de l'histoire de l'armée britannique : environ <b>20 000 morts</b> et près de <b>60 000</b> pertes au total. La bataille dure jusqu'en novembre et fait plus d'un million de victimes (tués, blessés, disparus) dans les deux camps, pour quelques kilomètres gagnés.</p><p>Le <b>15 septembre 1916</b>, les Britanniques y engagent pour la première fois des <b>chars d'assaut</b> (<i>tanks</i>), encore lents et peu fiables. Le nom « tank » (réservoir) servait à cacher leur nature.</p><p>En mer, la seule grande bataille entre la flotte britannique et la flotte allemande a lieu au large du <b>Jutland</b>, au Danemark, les 31 mai et 1ᵉʳ juin 1916. Les Britanniques perdent plus de navires, mais la flotte allemande ne ressortira plus vraiment de ses ports. À l'Est, l'offensive du général russe <b>Broussilov</b> enfonce les lignes austro-hongroises.</p><p class=\"key\">Somme : début le 1ᵉʳ juillet 1916 ; premier jour, environ 20 000 morts britanniques ; plus d'un million de victimes au total pour quelques kilomètres. Premiers chars le 15 septembre 1916 (« tank » pour cacher leur nature). Jutland (31 mai - 1ᵉʳ juin 1916), seule grande bataille navale. Offensive Broussilov.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Bataille de la Somme",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme"
+        },
+        {
+         "label": "Wikipédia : Bataille du Jutland",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_du_Jutland"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année a lieu la bataille de la Somme ?",
+         "answer": 1916,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille de la Somme",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels pays mènent l'offensive de la Somme ?",
+         "choices": [
+          "Le Royaume-Uni et la France",
+          "La France seule",
+          "Les États-Unis",
+          "L'Allemagne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille de la Somme",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de soldats britanniques environ meurent le premier jour de la Somme ?",
+         "choices": [
+          "Environ 20 000",
+          "Environ 200",
+          "Environ 200 000",
+          "Environ 2 000"
+         ],
+         "answer": 0,
+         "explain": "Le jour le plus meurtrier de l'histoire de l'armée britannique.",
+         "source": {
+          "label": "Wikipédia : Premier jour de la bataille de la Somme",
+          "url": "https://fr.wikipedia.org/wiki/Premier_jour_de_la_bataille_de_la_Somme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle arme nouvelle apparaît sur la Somme le 15 septembre 1916 ?",
+         "choices": [
+          "Le char d'assaut",
+          "Le gaz",
+          "L'avion",
+          "Le sous-marin"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Char d'assaut",
+          "url": "https://fr.wikipedia.org/wiki/Char_d'assaut"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi appelle-t-on les chars « tanks » ?",
+         "choices": [
+          "Pour cacher leur nature en les faisant passer pour des réservoirs",
+          "À cause de leur inventeur, M. Tank",
+          "Parce qu'ils transportaient de l'eau",
+          "Parce qu'ils étaient fabriqués en Russie"
+         ],
+         "answer": 0,
+         "explain": "« Tank » signifie réservoir.",
+         "source": {
+          "label": "Wikipédia : Char d'assaut",
+          "url": "https://fr.wikipedia.org/wiki/Char_d'assaut"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où a lieu la grande bataille navale de 1916 ?",
+         "choices": [
+          "Au large du Jutland (Danemark)",
+          "Au large de Gibraltar",
+          "Dans la Manche",
+          "Dans le golfe de Gascogne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille du Jutland",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_du_Jutland"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : au Jutland, les Britanniques perdent plus de navires que les Allemands. Pourquoi considère-t-on pourtant qu'ils gardent l'avantage ?",
+         "choices": [
+          "La flotte allemande ne ressort plus vraiment de ses ports",
+          "Ils capturent l'amiral allemand",
+          "L'Allemagne capitule aussitôt",
+          "Ils coulent toute la flotte allemande"
+         ],
+         "answer": 0,
+         "explain": "Le blocus britannique de l'Allemagne continue.",
+         "source": {
+          "label": "Wikipédia : Bataille du Jutland",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_du_Jutland"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel général russe lance une grande offensive en 1916 ?",
+         "choices": [
+          "Broussilov",
+          "Koutouzov",
+          "Joukov",
+          "Raspoutine"
+         ],
+         "answer": 0,
+         "explain": "Contre l'Autriche-Hongrie.",
+         "source": {
+          "label": "Wikipédia : Offensive Broussilov",
+          "url": "https://fr.wikipedia.org/wiki/Offensive_Broussilov"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : en partie, pourquoi l'offensive de la Somme est-elle lancée le 1ᵉʳ juillet 1916 ?",
+         "choices": [
+          "Pour obliger les Allemands à retirer des troupes de Verdun",
+          "Pour fêter la fête nationale britannique",
+          "Pour protéger Paris d'un débarquement",
+          "Pour rejoindre les Russes"
+         ],
+         "answer": 0,
+         "explain": "Verdun est attaqué depuis février.",
+         "source": {
+          "label": "Wikipédia : Bataille de la Somme",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme"
+         }
+        }
+       ]
+      },
+      {
+       "id": "gb1-4",
+       "title": "1917-1918 : crise, tournant et victoire",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>avril 1917</b>, le général <b>Nivelle</b> promet une percée décisive au <b>Chemin des Dames</b>, dans l'Aisne. C'est un massacre. Épuisés, des dizaines de milliers de soldats refusent de monter à l'assaut : ce sont les <b>mutineries</b> de 1917. <b>Pétain</b>, qui remplace Nivelle, les réprime (quelques dizaines d'exécutions) mais améliore les permissions et l'ordinaire, et décide d'attendre « les Américains et les chars ». Le même mois, les <b>Canadiens</b> prennent la crête de <b>Vimy</b>. En octobre, les Italiens sont écrasés à <b>Caporetto</b>.</p><p>Au printemps <b>1918</b>, libérée du front russe, l'Allemagne lance de grandes offensives. Un canon géant bombarde même Paris à plus de 100 km. Le <b>26 mars 1918</b>, à Doullens, le général <b>Foch</b> reçoit le commandement unique des armées alliées. En juillet, la <b>seconde bataille de la Marne</b> arrête les Allemands.</p><p>Le <b>8 août 1918</b>, l'offensive alliée près d'Amiens enfonce le front : Ludendorff parle du « jour de deuil de l'armée allemande ». Pendant les « Cent-Jours », les Alliés avancent sans arrêt, avec des chars Renault FT et le renfort de plus d'un million de soldats américains. Les alliés de l'Allemagne capitulent l'un après l'autre, et l'empereur <b>Guillaume II</b> abdique le <b>9 novembre 1918</b>, deux jours avant l'armistice.</p><p class=\"key\">Avril 1917 : échec de Nivelle au Chemin des Dames, mutineries ; Pétain réprime et améliore la vie des soldats. Vimy (Canadiens). Caporetto (octobre 1917). Printemps 1918 : offensives allemandes, canon géant sur Paris. Foch, commandant unique (26 mars 1918). Seconde Marne (juillet). 8 août 1918 : « jour de deuil de l'armée allemande ». Guillaume II abdique le 9 novembre.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Bataille du Chemin des Dames",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_du_Chemin_des_Dames"
+        },
+        {
+         "label": "Wikipédia : Mutineries de 1917",
+         "url": "https://fr.wikipedia.org/wiki/Mutineries_de_1917"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel général lance l'offensive du Chemin des Dames en avril 1917 ?",
+         "choices": [
+          "Nivelle",
+          "Pétain",
+          "Foch",
+          "Joffre"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Robert Nivelle",
+          "url": "https://fr.wikipedia.org/wiki/Robert_Nivelle"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que se passe-t-il dans l'armée française après le Chemin des Dames ?",
+         "choices": [
+          "Des mutineries",
+          "Une victoire décisive",
+          "Un coup d'État",
+          "Une capitulation"
+         ],
+         "answer": 0,
+         "explain": "Des soldats refusent de monter à l'assaut.",
+         "source": {
+          "label": "Wikipédia : Mutineries de 1917",
+          "url": "https://fr.wikipedia.org/wiki/Mutineries_de_1917"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui remplace Nivelle et gère la crise des mutineries ?",
+         "choices": [
+          "Pétain",
+          "Foch",
+          "Clemenceau",
+          "Joffre"
+         ],
+         "answer": 0,
+         "explain": "Il attend « les Américains et les chars ».",
+         "source": {
+          "label": "Wikipédia : Philippe Pétain",
+          "url": "https://fr.wikipedia.org/wiki/Philippe_Pétain"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels soldats prennent la crête de Vimy en avril 1917 ?",
+         "choices": [
+          "Les Canadiens",
+          "Les Américains",
+          "Les Australiens",
+          "Les Écossais"
+         ],
+         "answer": 0,
+         "explain": "Un événement fondateur pour le Canada.",
+         "source": {
+          "label": "Wikipédia : Bataille de la crête de Vimy",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_crête_de_Vimy"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle armée est écrasée à Caporetto en octobre 1917 ?",
+         "choices": [
+          "L'armée italienne",
+          "L'armée russe",
+          "L'armée britannique",
+          "L'armée serbe"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille de Caporetto",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Caporetto"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel général reçoit le commandement unique des armées alliées en mars 1918 ?",
+         "choices": [
+          "Foch",
+          "Pétain",
+          "Haig",
+          "Pershing"
+         ],
+         "answer": 0,
+         "explain": "Le 26 mars, à Doullens.",
+         "source": {
+          "label": "Wikipédia : Ferdinand Foch",
+          "url": "https://fr.wikipedia.org/wiki/Ferdinand_Foch"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi l'Allemagne peut-elle lancer de grandes offensives à l'Ouest au printemps 1918 ?",
+         "choices": [
+          "La paix avec la Russie bolchevique libère des troupes de l'Est",
+          "Les États-Unis sont devenus ses alliés",
+          "La France a signé une paix séparée",
+          "L'Italie a rejoint l'Allemagne"
+         ],
+         "answer": 0,
+         "explain": "Traité de Brest-Litovsk, mars 1918.",
+         "source": {
+          "label": "Wikipédia : Offensive du printemps",
+          "url": "https://fr.wikipedia.org/wiki/Offensive_du_printemps"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Ludendorff appelle-t-il le 8 août 1918 ?",
+         "choices": [
+          "Le jour de deuil de l'armée allemande",
+          "Le jour de gloire",
+          "Le jour J",
+          "Le jour de la revanche"
+         ],
+         "answer": 0,
+         "explain": "Début de l'offensive des Cent-Jours.",
+         "source": {
+          "label": "Wikipédia : Bataille d'Amiens (1918)",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_d'Amiens_(1918)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quand l'empereur Guillaume II abdique-t-il ?",
+         "choices": [
+          "Le 9 novembre 1918",
+          "Le 11 novembre 1918",
+          "En 1914",
+          "En 1919"
+         ],
+         "answer": 0,
+         "explain": "Deux jours avant l'armistice.",
+         "source": {
+          "label": "Wikipédia : Guillaume II (empereur allemand)",
+          "url": "https://fr.wikipedia.org/wiki/Guillaume_II_(empereur_allemand)"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Range ces événements de 1917-1918 dans l'ordre.",
+         "items": [
+          "Chemin des Dames",
+          "Caporetto",
+          "Foch commandant unique",
+          "Abdication de Guillaume II"
+         ],
+         "explain": "Avril 1917, octobre 1917, mars 1918, novembre 1918.",
+         "source": {
+          "label": "Wikipédia : Première Guerre mondiale",
+          "url": "https://fr.wikipedia.org/wiki/Première_Guerre_mondiale"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Guerres mondiales"
+    },
+    {
+     "id": "14-18-hommes",
+     "title": "14-18 : soldats, armes et figures",
+     "emoji": "🎖️",
+     "bonus": 20,
+     "description": "La vie des poilus, les armes nouvelles, Clemenceau, Foch, Wilson et l'après-guerre.",
+     "lessons": [
+      {
+       "id": "fp1-1",
+       "title": "La vie des poilus",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Les soldats français sont surnommés les <b>poilus</b>, un vieux mot d'argot qui désigne les hommes courageux. Ils ne restent pas en permanence en première ligne : ils <b>alternent</b> entre la tranchée de première ligne, les lignes de soutien et le repos à l'arrière. À partir de 1915, ils ont droit à des <b>permissions</b> pour rentrer chez eux quelques jours.</p><p>Le quotidien, c'est la <b>boue</b>, les <b>rats</b>, les <b>poux</b>, le froid, l'attente et la peur des obus. On mange froid, souvent, et le vin, le « <b>pinard</b> », est distribué en quantité. Les soldats écrivent beaucoup : des milliards de lettres circulent pendant la guerre. Des femmes deviennent « <b>marraines de guerre</b> » de soldats isolés, à qui elles écrivent et envoient des colis.</p><p>La discipline est dure : environ <b>600 soldats français</b> sont fusillés après condamnation par un conseil de guerre, dont certains « pour l'exemple ». Plusieurs ont été réhabilités depuis. L'écrivain <b>Henri Barbusse</b> raconte cette vie dans <b>Le Feu</b>, prix Goncourt <b>1916</b>.</p><p class=\"key\">Poilus. Rotation : première ligne, soutien, repos. Permissions dès 1915. Boue, rats, poux, peur. Le pinard. Des milliards de lettres. Marraines de guerre. Environ 600 fusillés, certains pour l'exemple. Le Feu de Barbusse, Goncourt 1916.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Poilu",
+         "url": "https://fr.wikipedia.org/wiki/Poilu"
+        },
+        {
+         "label": "Wikipédia : Le Feu (Barbusse)",
+         "url": "https://fr.wikipedia.org/wiki/Le_Feu_(Barbusse)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment surnomme-t-on les soldats français de 14-18 ?",
+         "choices": [
+          "Les poilus",
+          "Les grognards",
+          "Les tommies",
+          "Les G.I."
+         ],
+         "answer": 0,
+         "explain": "Les tommies sont britanniques, les G.I. américains, les grognards ceux de Napoléon.",
+         "source": {
+          "label": "Wikipédia : Poilu",
+          "url": "https://fr.wikipedia.org/wiki/Poilu"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Les poilus restent-ils en permanence en première ligne ?",
+         "choices": [
+          "Non, ils alternent avec le soutien et le repos",
+          "Oui, pendant toute la guerre",
+          "Oui, jusqu'à leur mort",
+          "Non, ils n'y vont jamais"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Poilu",
+          "url": "https://fr.wikipedia.org/wiki/Poilu"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À partir de quelle année les soldats ont-ils droit à des permissions ?",
+         "choices": [
+          "1915",
+          "1914",
+          "1918",
+          "1916"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Poilu",
+          "url": "https://fr.wikipedia.org/wiki/Poilu"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on le vin distribué aux soldats ?",
+         "choices": [
+          "Le pinard",
+          "Le gros rouge",
+          "Le nectar",
+          "Le gnôle"
+         ],
+         "answer": 0,
+         "explain": "La gnôle désigne plutôt l'eau-de-vie.",
+         "source": {
+          "label": "Wikipédia : Pinard",
+          "url": "https://fr.wikipedia.org/wiki/Pinard"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'une marraine de guerre ?",
+         "choices": [
+          "Une femme qui écrit et envoie des colis à un soldat isolé",
+          "Une infirmière",
+          "Une espionne",
+          "La mère d'un soldat"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Marraine de guerre",
+          "url": "https://fr.wikipedia.org/wiki/Marraine_de_guerre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Environ combien de soldats français sont fusillés après condamnation ?",
+         "choices": [
+          "Environ 600",
+          "Environ 60 000",
+          "Aucun",
+          "Environ 6"
+         ],
+         "answer": 0,
+         "explain": "Certains ont été réhabilités depuis.",
+         "source": {
+          "label": "Wikipédia : Fusillé pour l'exemple",
+          "url": "https://fr.wikipedia.org/wiki/Fusillé_pour_l'exemple"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel livre de Barbusse obtient le Goncourt en 1916 ?",
+         "choices": [
+          "Le Feu",
+          "Les Croix de bois",
+          "À l'Ouest, rien de nouveau",
+          "Voyage au bout de la nuit"
+         ],
+         "answer": 0,
+         "explain": "Les Croix de bois est de Dorgelès ; À l'Ouest, rien de nouveau de Remarque.",
+         "source": {
+          "label": "Wikipédia : Le Feu (Barbusse)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Feu_(Barbusse)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel livre allemand raconte la guerre du point de vue d'un jeune soldat allemand ?",
+         "choices": [
+          "À l'Ouest, rien de nouveau",
+          "Le Feu",
+          "Orages d'acier de Barbusse",
+          "Le Grand Meaulnes"
+         ],
+         "answer": 0,
+         "explain": "D'Erich Maria Remarque (1929). Orages d'acier est d'Ernst Jünger.",
+         "source": {
+          "label": "Wikipédia : À l'Ouest, rien de nouveau",
+          "url": "https://fr.wikipedia.org/wiki/À_l'Ouest,_rien_de_nouveau"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi les lettres des poilus sont-elles une source précieuse pour les historiens ?",
+         "choices": [
+          "Elles montrent la vie quotidienne et l'état d'esprit des soldats",
+          "Ce sont des rapports officiels",
+          "Elles donnent les plans de bataille",
+          "Elles sont écrites par les généraux"
+         ],
+         "answer": 0,
+         "explain": "Même si la censure en contrôle une partie.",
+         "source": {
+          "label": "Wikipédia : Poilu",
+          "url": "https://fr.wikipedia.org/wiki/Poilu"
+         }
+        }
+       ]
+      },
+      {
+       "id": "fp1-2",
+       "title": "Armes et techniques nouvelles",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>La Grande Guerre est une guerre industrielle. L'<b>artillerie</b> cause la majorité des blessures et des morts ; le canon français de <b>75 mm</b> est célèbre pour sa cadence de tir. La <b>mitrailleuse</b> rend les assauts frontaux meurtriers. Pour se protéger, les soldats reçoivent en 1915 un casque d'acier, le <b>casque Adrian</b>, et un uniforme <b>bleu horizon</b>, moins visible que le pantalon rouge.</p><p>L'<b>aviation</b>, d'abord utilisée pour observer, devient une arme. Un pilote qui abat au moins <b>cinq</b> avions ennemis est appelé un <b>as</b>. Le Français <b>Georges Guynemer</b> et l'Allemand <b>Manfred von Richthofen</b>, le « <b>Baron rouge</b> », qui pilote un avion peint en rouge et totalise 80 victoires, en sont les plus célèbres.</p><p>Sous la mer, les <b>sous-marins</b> allemands (<b>U-Boote</b>) coulent les navires de commerce pour affamer le Royaume-Uni ; la guerre sous-marine à outrance de <b>1917</b> pousse les États-Unis à entrer en guerre. Sur terre, les chars se perfectionnent : le <b>Renault FT</b> français (1918), avec sa tourelle pivotante, est l'ancêtre de tous les chars modernes.</p><p class=\"key\">Artillerie (canon de 75) : la plupart des pertes. Mitrailleuse. Casque Adrian et bleu horizon (1915). Aviation : un as = 5 victoires ; Guynemer, le Baron rouge (Richthofen, 80 victoires). U-Boote ; guerre sous-marine à outrance (1917) : entrée en guerre des États-Unis. Renault FT, tourelle pivotante.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Armes de la Première Guerre mondiale",
+         "url": "https://fr.wikipedia.org/wiki/Armes_de_la_Première_Guerre_mondiale"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle arme cause la majorité des pertes en 14-18 ?",
+         "choices": [
+          "L'artillerie",
+          "La baïonnette",
+          "Le gaz",
+          "Le char"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Artillerie",
+          "url": "https://fr.wikipedia.org/wiki/Artillerie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel canon français est célèbre pour sa cadence de tir ?",
+         "choices": [
+          "Le canon de 75",
+          "La Grosse Bertha",
+          "Le canon de Paris",
+          "Le mortier de 58"
+         ],
+         "answer": 0,
+         "explain": "La Grosse Bertha est un obusier allemand.",
+         "source": {
+          "label": "Wikipédia : Canon de 75 mm modèle 1897",
+          "url": "https://fr.wikipedia.org/wiki/Canon_de_75_mm_modèle_1897"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel casque reçoivent les soldats français en 1915 ?",
+         "choices": [
+          "Le casque Adrian",
+          "Le casque à pointe",
+          "Le casque Brodie",
+          "Le képi"
+         ],
+         "answer": 0,
+         "explain": "Le casque à pointe est allemand, le Brodie britannique.",
+         "source": {
+          "label": "Wikipédia : Casque Adrian",
+          "url": "https://fr.wikipedia.org/wiki/Casque_Adrian"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de victoires aériennes faut-il pour être appelé « as » ?",
+         "answer": 5,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : As (aviation)",
+          "url": "https://fr.wikipedia.org/wiki/As_(aviation)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le surnom de Manfred von Richthofen ?",
+         "choices": [
+          "Le Baron rouge",
+          "Le Renard du désert",
+          "Le Tigre",
+          "Le Vainqueur de Verdun"
+         ],
+         "answer": 0,
+         "explain": "Le Renard du désert est Rommel (1939-1945).",
+         "source": {
+          "label": "Wikipédia : Manfred von Richthofen",
+          "url": "https://fr.wikipedia.org/wiki/Manfred_von_Richthofen"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel as français est resté célèbre ?",
+         "choices": [
+          "Georges Guynemer",
+          "Roland Garros seul",
+          "Charles Lindbergh",
+          "Louis Blériot"
+         ],
+         "answer": 0,
+         "explain": "Roland Garros fut aussi aviateur de guerre ; Lindbergh et Blériot ne sont pas des as.",
+         "source": {
+          "label": "Wikipédia : Georges Guynemer",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Guynemer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appellent les sous-marins allemands ?",
+         "choices": [
+          "Les U-Boote",
+          "Les Zeppelins",
+          "Les Panzers",
+          "Les Stukas"
+         ],
+         "answer": 0,
+         "explain": "Les Zeppelins sont des dirigeables.",
+         "source": {
+          "label": "Wikipédia : U-Boot",
+          "url": "https://fr.wikipedia.org/wiki/U-Boot"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : en 1917, l'Allemagne coule tous les navires qui approchent du Royaume-Uni, même neutres. Quelle conséquence majeure en découle ?",
+         "choices": [
+          "L'entrée en guerre des États-Unis",
+          "La paix immédiate",
+          "La victoire allemande",
+          "La neutralité définitive de l'Amérique"
+         ],
+         "answer": 0,
+         "explain": "Avril 1917.",
+         "source": {
+          "label": "Wikipédia : Guerre sous-marine à outrance",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_sous-marine_à_outrance"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel char français de 1918 est l'ancêtre des chars modernes ?",
+         "choices": [
+          "Le Renault FT",
+          "Le Mark I",
+          "Le Tigre",
+          "Le Saint-Chamond"
+         ],
+         "answer": 0,
+         "explain": "Grâce à sa tourelle pivotante.",
+         "source": {
+          "label": "Wikipédia : Renault FT",
+          "url": "https://fr.wikipedia.org/wiki/Renault_FT"
+         }
+        }
+       ]
+      },
+      {
+       "id": "fp1-3",
+       "title": "Les grandes figures",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Côté français, <b>Joffre</b> est le vainqueur de la Marne, mais il est écarté fin 1916. <b>Pétain</b> devient le « vainqueur de Verdun », avant de devenir, en 1940, le chef du régime de Vichy. <b>Foch</b> est le généralissime des armées alliées en 1918. En politique, <b>Georges Clemenceau</b>, surnommé « <b>le Tigre</b> », devient président du Conseil en novembre 1917 et mène une guerre sans concession : on l'appellera le « <b>Père la Victoire</b> ».</p><p>Au Royaume-Uni, <b>David Lloyd George</b> dirige le gouvernement à partir de fin 1916. En Allemagne, l'empereur <b>Guillaume II</b> laisse peu à peu le pouvoir réel aux généraux <b>Hindenburg</b> et <b>Ludendorff</b>.</p><p>Le président américain <b>Woodrow Wilson</b> présente en janvier 1918 ses <b>Quatorze Points</b> pour une paix juste : droit des peuples à disposer d'eux-mêmes, liberté des mers, et une <b>Société des Nations</b> (SDN) pour garantir la paix. Ironie de l'histoire : le Sénat américain refuse ensuite que les États-Unis y entrent. Au Proche-Orient, l'officier britannique <b>T. E. Lawrence</b>, « <b>Lawrence d'Arabie</b> », soutient la révolte arabe contre les Ottomans.</p><p class=\"key\">Joffre (Marne), Pétain (Verdun, puis Vichy en 1940), Foch (généralissime en 1918). Clemenceau, « le Tigre », président du Conseil en novembre 1917, « Père la Victoire ». Lloyd George. Guillaume II, Hindenburg et Ludendorff. Wilson : Quatorze Points (janvier 1918), SDN, mais le Sénat américain refuse d'y entrer. Lawrence d'Arabie.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Georges Clemenceau",
+         "url": "https://fr.wikipedia.org/wiki/Georges_Clemenceau"
+        },
+        {
+         "label": "Wikipédia : Quatorze points de Wilson",
+         "url": "https://fr.wikipedia.org/wiki/Quatorze_points_de_Wilson"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel est le surnom de Georges Clemenceau ?",
+         "choices": [
+          "Le Tigre",
+          "Le Lion",
+          "Le Renard",
+          "L'Aigle"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Georges Clemenceau",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Clemenceau"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel autre surnom gagne Clemenceau à la fin de la guerre ?",
+         "choices": [
+          "Le Père la Victoire",
+          "Le Père de la Nation",
+          "Le Libérateur",
+          "Le Grand Homme"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Georges Clemenceau",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Clemenceau"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quand Clemenceau devient-il président du Conseil ?",
+         "choices": [
+          "En novembre 1917",
+          "En août 1914",
+          "En 1919",
+          "En 1916"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Georges Clemenceau",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Clemenceau"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel général est surnommé le « vainqueur de Verdun » ?",
+         "choices": [
+          "Pétain",
+          "Foch",
+          "Joffre",
+          "Nivelle"
+         ],
+         "answer": 0,
+         "explain": "Il dirigera le régime de Vichy en 1940.",
+         "source": {
+          "label": "Wikipédia : Philippe Pétain",
+          "url": "https://fr.wikipedia.org/wiki/Philippe_Pétain"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel président américain présente les Quatorze Points ?",
+         "choices": [
+          "Woodrow Wilson",
+          "Theodore Roosevelt",
+          "Franklin D. Roosevelt",
+          "Herbert Hoover"
+         ],
+         "answer": 0,
+         "explain": "En janvier 1918.",
+         "source": {
+          "label": "Wikipédia : Woodrow Wilson",
+          "url": "https://fr.wikipedia.org/wiki/Woodrow_Wilson"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle organisation propose Wilson pour garantir la paix ?",
+         "choices": [
+          "La Société des Nations",
+          "L'ONU",
+          "L'OTAN",
+          "L'Union européenne"
+         ],
+         "answer": 0,
+         "explain": "L'ONU la remplacera en 1945.",
+         "source": {
+          "label": "Wikipédia : Société des Nations",
+          "url": "https://fr.wikipedia.org/wiki/Société_des_Nations"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : Wilson inspire la SDN, mais les États-Unis n'y entrent pas. Quelle conséquence cela a-t-il ?",
+         "choices": [
+          "La SDN est affaiblie dès sa naissance",
+          "La SDN devient toute-puissante",
+          "L'Allemagne prend la tête de la SDN",
+          "La SDN est dissoute en 1920"
+         ],
+         "answer": 0,
+         "explain": "Le Sénat américain refuse de ratifier le traité.",
+         "source": {
+          "label": "Wikipédia : Société des Nations",
+          "url": "https://fr.wikipedia.org/wiki/Société_des_Nations"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel officier britannique soutient la révolte arabe contre les Ottomans ?",
+         "choices": [
+          "Lawrence d'Arabie",
+          "Lord Kitchener",
+          "Montgomery",
+          "Churchill"
+         ],
+         "answer": 0,
+         "explain": "T. E. Lawrence.",
+         "source": {
+          "label": "Wikipédia : Thomas Edward Lawrence",
+          "url": "https://fr.wikipedia.org/wiki/Thomas_Edward_Lawrence"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui dirige le gouvernement britannique à partir de fin 1916 ?",
+         "choices": [
+          "David Lloyd George",
+          "Winston Churchill",
+          "Neville Chamberlain",
+          "Herbert Asquith"
+         ],
+         "answer": 0,
+         "explain": "Il succède à Asquith.",
+         "source": {
+          "label": "Wikipédia : David Lloyd George",
+          "url": "https://fr.wikipedia.org/wiki/David_Lloyd_George"
+         }
+        }
+       ]
+      },
+      {
+       "id": "fp1-4",
+       "title": "Après la guerre : mémoire, grippe et traités",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>À la fin de la guerre, une pandémie de <b>grippe</b> dite « <b>espagnole</b> » (1918-1919) fait des dizaines de millions de morts dans le monde, sans doute plus que la guerre elle-même. Elle doit son nom à l'Espagne, pays neutre, dont la presse non censurée en parlait librement.</p><p>La France honore ses morts. Le <b>11 novembre 1920</b>, le cercueil d'un <b>soldat inconnu</b> est conduit à l'<b>Arc de triomphe</b>, sous lequel il est inhumé en janvier 1921 ; la <b>flamme</b> qui y brûle est allumée en <b>1923</b> et ravivée chaque soir. Le 11 novembre devient un jour férié en <b>1922</b>. Près de 36 000 monuments aux morts sont érigés.</p><p>Le traité de Versailles ne concerne que l'Allemagne. Chaque vaincu signe son propre traité, dans les environs de Paris : <b>Saint-Germain-en-Laye</b> (1919) avec l'Autriche, <b>Neuilly</b> (1919) avec la Bulgarie, <b>Trianon</b> (1920) avec la Hongrie, qui perd les deux tiers de son territoire, et <b>Sèvres</b> (1920) avec l'Empire ottoman, remplacé en <b>1923</b> par le traité de <b>Lausanne</b> après la victoire de Mustafa Kemal. Au Proche-Orient, la France et le Royaume-Uni se partagent l'influence, selon des accords secrets de 1916 dits <b>Sykes-Picot</b>.</p><p class=\"key\">Grippe « espagnole » (1918-1919) : des dizaines de millions de morts. Soldat inconnu conduit à l'Arc de triomphe le 11 novembre 1920 (inhumé en janvier 1921), flamme (1923). 11 novembre férié (1922). Traités : Versailles (Allemagne), Saint-Germain (Autriche), Neuilly (Bulgarie), Trianon (Hongrie), Sèvres puis Lausanne (1923, Turquie). Sykes-Picot (1916).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Grippe de 1918",
+         "url": "https://fr.wikipedia.org/wiki/Grippe_de_1918"
+        },
+        {
+         "label": "Wikipédia : Tombe du Soldat inconnu (France)",
+         "url": "https://fr.wikipedia.org/wiki/Tombe_du_Soldat_inconnu_(France)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Pourquoi la grippe de 1918 est-elle appelée « espagnole » ?",
+         "choices": [
+          "La presse espagnole, non censurée, en parlait librement",
+          "Elle est née en Espagne",
+          "Le roi d'Espagne en est mort",
+          "Elle a surtout touché l'Espagne"
+         ],
+         "answer": 0,
+         "explain": "L'Espagne était neutre.",
+         "source": {
+          "label": "Wikipédia : Grippe de 1918",
+          "url": "https://fr.wikipedia.org/wiki/Grippe_de_1918"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de morts environ fait la grippe espagnole ?",
+         "choices": [
+          "Des dizaines de millions",
+          "Quelques milliers",
+          "Environ 100 000",
+          "Plus d'un milliard"
+         ],
+         "answer": 0,
+         "explain": "Sans doute plus que la guerre elle-même.",
+         "source": {
+          "label": "Wikipédia : Grippe de 1918",
+          "url": "https://fr.wikipedia.org/wiki/Grippe_de_1918"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où est inhumé le Soldat inconnu en France ?",
+         "choices": [
+          "Sous l'Arc de triomphe",
+          "Aux Invalides",
+          "Au Panthéon",
+          "À Verdun"
+         ],
+         "answer": 0,
+         "explain": "Conduit là le 11 novembre 1920, inhumé en janvier 1921.",
+         "source": {
+          "label": "Wikipédia : Tombe du Soldat inconnu (France)",
+          "url": "https://fr.wikipedia.org/wiki/Tombe_du_Soldat_inconnu_(France)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année la flamme du Soldat inconnu est-elle allumée ?",
+         "answer": 1923,
+         "tolerance": 0,
+         "explain": "Elle est ravivée chaque soir.",
+         "source": {
+          "label": "Wikipédia : Flamme sous l'Arc de triomphe",
+          "url": "https://fr.wikipedia.org/wiki/Flamme_sous_l'Arc_de_triomphe"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année le 11 novembre devient-il un jour férié ?",
+         "answer": 1922,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Armistice du 11 novembre 1918",
+          "url": "https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec quel pays est signé le traité de Trianon ?",
+         "choices": [
+          "La Hongrie",
+          "L'Autriche",
+          "La Bulgarie",
+          "L'Allemagne"
+         ],
+         "answer": 0,
+         "explain": "En 1920 ; elle perd les deux tiers de son territoire.",
+         "source": {
+          "label": "Wikipédia : Traité de Trianon",
+          "url": "https://fr.wikipedia.org/wiki/Traité_de_Trianon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec quel pays est signé le traité de Saint-Germain-en-Laye ?",
+         "choices": [
+          "L'Autriche",
+          "La Hongrie",
+          "La Turquie",
+          "L'Allemagne"
+         ],
+         "answer": 0,
+         "explain": "En 1919.",
+         "source": {
+          "label": "Wikipédia : Traité de Saint-Germain-en-Laye (1919)",
+          "url": "https://fr.wikipedia.org/wiki/Traité_de_Saint-Germain-en-Laye_(1919)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel traité de 1923 remplace celui de Sèvres ?",
+         "choices": [
+          "Le traité de Lausanne",
+          "Le traité de Locarno",
+          "Le traité de Rapallo",
+          "Le traité de Neuilly"
+         ],
+         "answer": 0,
+         "explain": "Après la victoire de Mustafa Kemal.",
+         "source": {
+          "label": "Wikipédia : Traité de Lausanne (1923)",
+          "url": "https://fr.wikipedia.org/wiki/Traité_de_Lausanne_(1923)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appellent les accords secrets franco-britanniques de 1916 sur le Proche-Orient ?",
+         "choices": [
+          "Sykes-Picot",
+          "Balfour",
+          "Munich",
+          "Locarno"
+         ],
+         "answer": 0,
+         "explain": "La déclaration Balfour (1917) concerne un foyer national juif en Palestine.",
+         "source": {
+          "label": "Wikipédia : Accords Sykes-Picot",
+          "url": "https://fr.wikipedia.org/wiki/Accords_Sykes-Picot"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi la Hongrie garde-t-elle un souvenir particulièrement amer du traité de Trianon ?",
+         "choices": [
+          "Elle y perd les deux tiers de son territoire",
+          "Elle y gagne des territoires",
+          "Elle n'y était pas invitée",
+          "Il lui impose une monarchie"
+         ],
+         "answer": 0,
+         "explain": "Des millions de Hongrois se retrouvent dans d'autres pays.",
+         "source": {
+          "label": "Wikipédia : Traité de Trianon",
+          "url": "https://fr.wikipedia.org/wiki/Traité_de_Trianon"
+         }
         }
        ]
       }
@@ -5644,6 +8315,1359 @@
          "caption": "Les champignons atomiques au-dessus d'Hiroshima (à gauche) et de Nagasaki (à droite), août 1945.",
          "credit": "Domaine public, Wikimedia Commons",
          "page": "https://commons.wikimedia.org/wiki/File:Atomic_bombing_of_Japan.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Guerres mondiales"
+    },
+    {
+     "id": "39-45-batailles",
+     "title": "39-45 : les grandes batailles",
+     "emoji": "✈️",
+     "bonus": 20,
+     "description": "Dunkerque, Stalingrad, l'Atlantique, Bastogne : les combats décisifs.",
+     "lessons": [
+      {
+       "id": "gb2-1",
+       "title": "1940-1942 : Dunkerque, l'Angleterre et le désert",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Fin mai <b>1940</b>, encerclés par la percée allemande, plus de <b>330 000</b> soldats alliés, surtout britanniques mais aussi français, sont évacués depuis la plage de <b>Dunkerque</b> par des navires de guerre et des centaines de petits bateaux civils : c'est l'opération <b>Dynamo</b>.</p><p>De juillet à octobre 1940, la <b>Luftwaffe</b> allemande tente de détruire la <b>Royal Air Force</b> pour préparer une invasion. Grâce à ses chasseurs <b>Spitfire</b> et Hurricane et à son réseau de <b>radars</b>, la RAF tient bon : c'est la <b>bataille d'Angleterre</b>, la première défaite d'Hitler. Churchill rend hommage aux pilotes : jamais tant de gens n'ont dû autant à si peu. Les bombardements des villes britanniques, le <b>Blitz</b>, se poursuivent jusqu'en 1941.</p><p>En Afrique du Nord, le général allemand <b>Erwin Rommel</b>, le « <b>Renard du désert</b> », mène l'Afrikakorps. En <b>juin 1942</b>, à <b>Bir Hakeim</b>, en Libye, les <b>Français libres</b> du général <b>Kœnig</b> résistent deux semaines à ses assauts, un symbole pour la France libre. À l'automne 1942, les Britanniques de <b>Montgomery</b> battent Rommel à <b>El-Alamein</b>, en Égypte.</p><p class=\"key\">Dunkerque (mai-juin 1940), opération Dynamo : plus de 330 000 évacués. Bataille d'Angleterre (juillet-octobre 1940) : RAF, Spitfire, radar ; première défaite d'Hitler. Le Blitz. Rommel, le Renard du désert. Bir Hakeim (juin 1942), Français libres de Kœnig. El-Alamein (automne 1942) : Montgomery bat Rommel.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Opération Dynamo",
+         "url": "https://fr.wikipedia.org/wiki/Opération_Dynamo"
+        },
+        {
+         "label": "Wikipédia : Bataille d'Angleterre",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_d'Angleterre"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle l'évacuation de Dunkerque ?",
+         "choices": [
+          "L'opération Dynamo",
+          "L'opération Overlord",
+          "L'opération Barbarossa",
+          "L'opération Torch"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Opération Dynamo",
+          "url": "https://fr.wikipedia.org/wiki/Opération_Dynamo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de soldats environ sont évacués de Dunkerque ?",
+         "choices": [
+          "Plus de 330 000",
+          "Environ 3 000",
+          "Environ 30 000",
+          "Plus de 3 millions"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Opération Dynamo",
+          "url": "https://fr.wikipedia.org/wiki/Opération_Dynamo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui participe à l'évacuation de Dunkerque, en plus des navires de guerre ?",
+         "choices": [
+          "Des centaines de petits bateaux civils",
+          "Des sous-marins américains",
+          "Des avions de transport",
+          "La flotte allemande"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Opération Dynamo",
+          "url": "https://fr.wikipedia.org/wiki/Opération_Dynamo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel avion britannique symbolise la bataille d'Angleterre ?",
+         "choices": [
+          "Le Spitfire",
+          "Le Messerschmitt",
+          "Le Stuka",
+          "Le B-17"
+         ],
+         "answer": 0,
+         "explain": "Le Messerschmitt et le Stuka sont allemands, le B-17 américain.",
+         "source": {
+          "label": "Wikipédia : Supermarine Spitfire",
+          "url": "https://fr.wikipedia.org/wiki/Supermarine_Spitfire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : en 1940, quel avantage technique permet à la RAF de savoir où envoyer ses chasseurs ?",
+         "choices": [
+          "Un réseau de radars",
+          "Les satellites",
+          "Les drones",
+          "Le GPS"
+         ],
+         "answer": 0,
+         "explain": "Le système de détection britannique était le plus avancé.",
+         "source": {
+          "label": "Wikipédia : Bataille d'Angleterre",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_d'Angleterre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on les bombardements allemands sur les villes britanniques en 1940-1941 ?",
+         "choices": [
+          "Le Blitz",
+          "La Blitzkrieg",
+          "Le Barrage",
+          "La Nuit de cristal"
+         ],
+         "answer": 0,
+         "explain": "La Blitzkrieg est la guerre éclair sur terre.",
+         "source": {
+          "label": "Wikipédia : Blitz",
+          "url": "https://fr.wikipedia.org/wiki/Blitz"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le surnom de Rommel ?",
+         "choices": [
+          "Le Renard du désert",
+          "Le Baron rouge",
+          "Le Tigre",
+          "Le Boucher"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Erwin Rommel",
+          "url": "https://fr.wikipedia.org/wiki/Erwin_Rommel"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui commande les Français libres à Bir Hakeim ?",
+         "choices": [
+          "Le général Kœnig",
+          "Le général Leclerc",
+          "Le général de Gaulle",
+          "Le général Juin"
+         ],
+         "answer": 0,
+         "explain": "En juin 1942.",
+         "source": {
+          "label": "Wikipédia : Bataille de Bir Hakeim",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Bir_Hakeim"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel général britannique bat Rommel à El-Alamein ?",
+         "choices": [
+          "Montgomery",
+          "Alexander",
+          "Wavell",
+          "Mountbatten"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bernard Montgomery",
+          "url": "https://fr.wikipedia.org/wiki/Bernard_Montgomery"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Range ces événements dans l'ordre.",
+         "items": [
+          "Dunkerque",
+          "Bataille d'Angleterre",
+          "Bir Hakeim",
+          "El-Alamein"
+         ],
+         "explain": "Mai-juin 1940, été-automne 1940, juin 1942, automne 1942.",
+         "source": {
+          "label": "Wikipédia : Seconde Guerre mondiale",
+          "url": "https://fr.wikipedia.org/wiki/Seconde_Guerre_mondiale"
+         }
+        }
+       ]
+      },
+      {
+       "id": "gb2-2",
+       "title": "Le front de l'Est",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Après l'invasion du <b>22 juin 1941</b>, la Wehrmacht avance très vite. <b>Leningrad</b> (Saint-Pétersbourg) est encerclée : le <b>siège</b> dure près de <b>900 jours</b>, jusqu'en janvier 1944, et environ un million de civils y meurent, surtout de faim. Devant <b>Moscou</b>, l'offensive allemande est arrêtée en décembre 1941 par la contre-attaque soviétique et l'hiver.</p><p>À <b>Stalingrad</b>, sur la Volga, de l'été 1942 à février 1943, on se bat maison par maison. Encerclée, la VIᵉ armée du maréchal <b>Paulus</b> capitule le <b>2 février 1943</b>. En juillet 1943, à <b>Koursk</b>, se déroule l'une des plus grandes batailles de chars de l'histoire : l'Allemagne perd définitivement l'initiative.</p><p>En juin 1944, l'offensive soviétique <b>Bagration</b> détruit un groupe d'armées allemand entier. L'Armée rouge, menée notamment par le maréchal <b>Joukov</b>, prend <b>Berlin</b> fin avril-début mai 1945. Le front de l'Est est le plus meurtrier de la guerre : l'URSS y perd environ <b>27 millions</b> de personnes, militaires et civils.</p><p class=\"key\">Barbarossa (22 juin 1941). Siège de Leningrad : près de 900 jours, environ un million de civils morts. Moscou sauvée (décembre 1941). Stalingrad (été 1942 - 2 février 1943), capitulation de Paulus. Koursk (juillet 1943), bataille de chars. Bagration (juin 1944). Joukov prend Berlin (avril-mai 1945). URSS : environ 27 millions de morts.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Front de l'Est (Seconde Guerre mondiale)",
+         "url": "https://fr.wikipedia.org/wiki/Front_de_l'Est_(Seconde_Guerre_mondiale)"
+        },
+        {
+         "label": "Wikipédia : Bataille de Stalingrad",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_de_Stalingrad"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Combien de temps dure environ le siège de Leningrad ?",
+         "choices": [
+          "Près de 900 jours",
+          "Trois semaines",
+          "Dix ans",
+          "Six mois"
+         ],
+         "answer": 0,
+         "explain": "De septembre 1941 à janvier 1944.",
+         "source": {
+          "label": "Wikipédia : Siège de Léningrad",
+          "url": "https://fr.wikipedia.org/wiki/Siège_de_Léningrad"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quoi meurent surtout les civils de Leningrad ?",
+         "choices": [
+          "De faim",
+          "De la peste",
+          "Des gaz",
+          "De noyade"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Siège de Léningrad",
+          "url": "https://fr.wikipedia.org/wiki/Siège_de_Léningrad"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quel fleuve se trouve Stalingrad ?",
+         "choices": [
+          "La Volga",
+          "Le Dniepr",
+          "Le Don",
+          "La Moskova"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille de Stalingrad",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Stalingrad"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel maréchal allemand capitule à Stalingrad ?",
+         "choices": [
+          "Paulus",
+          "Rommel",
+          "Manstein",
+          "Guderian"
+         ],
+         "answer": 0,
+         "explain": "Le 2 février 1943.",
+         "source": {
+          "label": "Wikipédia : Friedrich Paulus",
+          "url": "https://fr.wikipedia.org/wiki/Friedrich_Paulus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle bataille de juillet 1943 est l'une des plus grandes batailles de chars de l'histoire ?",
+         "choices": [
+          "Koursk",
+          "Stalingrad",
+          "El-Alamein",
+          "Les Ardennes"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille de Koursk",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Koursk"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel maréchal soviétique est associé à la prise de Berlin ?",
+         "choices": [
+          "Joukov",
+          "Staline",
+          "Trotski",
+          "Koutouzov"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Gueorgui Joukov",
+          "url": "https://fr.wikipedia.org/wiki/Gueorgui_Joukov"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Environ combien de morts compte l'URSS pendant la guerre ?",
+         "choices": [
+          "Environ 27 millions",
+          "Environ 2 millions",
+          "Environ 270 000",
+          "Environ 100 millions"
+         ],
+         "answer": 0,
+         "explain": "Le pays le plus touché.",
+         "source": {
+          "label": "Wikipédia : Pertes humaines de la Seconde Guerre mondiale",
+          "url": "https://fr.wikipedia.org/wiki/Pertes_humaines_de_la_Seconde_Guerre_mondiale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi l'hiver 1941 aide-t-il les Soviétiques devant Moscou ?",
+         "choices": [
+          "L'armée allemande, qui comptait sur une victoire rapide, n'est pas équipée pour le froid",
+          "Les Allemands refusent de combattre en hiver",
+          "Les Soviétiques ont inventé le chauffage",
+          "La neige empêche les Soviétiques d'attaquer"
+         ],
+         "answer": 0,
+         "explain": "Le même problème avait frappé Napoléon en 1812.",
+         "source": {
+          "label": "Wikipédia : Bataille de Moscou",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Moscou"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Range ces batailles du front de l'Est dans l'ordre.",
+         "items": [
+          "Moscou",
+          "Stalingrad",
+          "Koursk",
+          "Berlin"
+         ],
+         "explain": "1941, 1942-1943, juillet 1943, 1945.",
+         "source": {
+          "label": "Wikipédia : Front de l'Est (Seconde Guerre mondiale)",
+          "url": "https://fr.wikipedia.org/wiki/Front_de_l'Est_(Seconde_Guerre_mondiale)"
+         }
+        }
+       ]
+      },
+      {
+       "id": "gb2-3",
+       "title": "L'Atlantique et la Méditerranée",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Pendant toute la guerre, les sous-marins allemands, les <b>U-Boote</b>, attaquent en meute les <b>convois</b> qui ravitaillent le Royaume-Uni depuis l'Amérique : c'est la <b>bataille de l'Atlantique</b>. Les Alliés finissent par l'emporter en 1943 grâce aux escortes, aux avions à long rayon d'action, aux radars et au <b>décryptage</b> des messages codés par la machine allemande <b>Enigma</b>, réalisé notamment à <b>Bletchley Park</b> par une équipe où travaille le mathématicien <b>Alan Turing</b>, sur la base de travaux polonais.</p><p>En <b>novembre 1942</b>, les Américains et les Britanniques débarquent au <b>Maroc</b> et en <b>Algérie</b> : c'est l'opération <b>Torch</b>. En réaction, les Allemands envahissent la zone libre en France. En <b>juillet 1943</b>, les Alliés débarquent en <b>Sicile</b>. Le <b>25 juillet</b>, <b>Mussolini</b> est renversé par ses propres partisans et arrêté ; l'Italie signe l'armistice en septembre, mais les Allemands occupent le pays.</p><p>La remontée de l'Italie est très dure. Au printemps <b>1944</b>, à <b>Monte Cassino</b>, le corps expéditionnaire français du général <b>Juin</b>, avec de nombreux soldats d'Afrique du Nord, joue un rôle décisif pour percer les lignes allemandes. Rome est libérée le 4 juin 1944.</p><p class=\"key\">Bataille de l'Atlantique : U-Boote contre convois, gagnée par les Alliés en 1943. Enigma décryptée à Bletchley Park (Alan Turing, travaux polonais). Torch (novembre 1942) : Maroc et Algérie ; invasion de la zone libre. Sicile (juillet 1943). Mussolini renversé le 25 juillet 1943. Monte Cassino (1944), général Juin. Rome libérée le 4 juin 1944.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Bataille de l'Atlantique (1939-1945)",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_de_l'Atlantique_(1939-1945)"
+        },
+        {
+         "label": "Wikipédia : Enigma (machine)",
+         "url": "https://fr.wikipedia.org/wiki/Enigma_(machine)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qu'attaquent les U-Boote dans l'Atlantique ?",
+         "choices": [
+          "Les convois qui ravitaillent le Royaume-Uni",
+          "Les ports américains",
+          "Les côtes françaises",
+          "Les sous-marins japonais"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille de l'Atlantique (1939-1945)",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_l'Atlantique_(1939-1945)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle la machine allemande à chiffrer les messages ?",
+         "choices": [
+          "Enigma",
+          "Colossus",
+          "Turing",
+          "Ultra"
+         ],
+         "answer": 0,
+         "explain": "Ultra désigne les renseignements tirés de son décryptage.",
+         "source": {
+          "label": "Wikipédia : Enigma (machine)",
+          "url": "https://fr.wikipedia.org/wiki/Enigma_(machine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où les Britanniques décryptent-ils Enigma ?",
+         "choices": [
+          "À Bletchley Park",
+          "À Oxford",
+          "À Londres, au 10 Downing Street",
+          "À Cambridge"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bletchley Park",
+          "url": "https://fr.wikipedia.org/wiki/Bletchley_Park"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel mathématicien britannique contribue au décryptage d'Enigma ?",
+         "choices": [
+          "Alan Turing",
+          "Isaac Newton",
+          "Stephen Hawking",
+          "Charles Babbage"
+         ],
+         "answer": 0,
+         "explain": "S'appuyant sur des travaux de cryptologues polonais.",
+         "source": {
+          "label": "Wikipédia : Alan Turing",
+          "url": "https://fr.wikipedia.org/wiki/Alan_Turing"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où débarquent les Alliés lors de l'opération Torch ?",
+         "choices": [
+          "Au Maroc et en Algérie",
+          "En Normandie",
+          "En Sicile",
+          "En Provence"
+         ],
+         "answer": 0,
+         "explain": "En novembre 1942.",
+         "source": {
+          "label": "Wikipédia : Opération Torch",
+          "url": "https://fr.wikipedia.org/wiki/Opération_Torch"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : quelle est la réaction allemande au débarquement en Afrique du Nord de novembre 1942 ?",
+         "choices": [
+          "L'invasion de la zone libre en France",
+          "La paix avec les Alliés",
+          "Le retrait d'Italie",
+          "L'attaque de l'Espagne"
+         ],
+         "answer": 0,
+         "explain": "Toute la France est désormais occupée.",
+         "source": {
+          "label": "Wikipédia : Opération Torch",
+          "url": "https://fr.wikipedia.org/wiki/Opération_Torch"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quand Mussolini est-il renversé ?",
+         "choices": [
+          "Le 25 juillet 1943",
+          "Le 8 mai 1945",
+          "En 1940",
+          "Le 6 juin 1944"
+         ],
+         "answer": 0,
+         "explain": "Par ses propres partisans du Grand Conseil fasciste.",
+         "source": {
+          "label": "Wikipédia : Benito Mussolini",
+          "url": "https://fr.wikipedia.org/wiki/Benito_Mussolini"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel général français s'illustre à Monte Cassino ?",
+         "choices": [
+          "Le général Juin",
+          "Le général Leclerc",
+          "Le général Giraud",
+          "Le général Kœnig"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Alphonse Juin",
+          "url": "https://fr.wikipedia.org/wiki/Alphonse_Juin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle capitale est libérée le 4 juin 1944, deux jours avant le Débarquement ?",
+         "choices": [
+          "Rome",
+          "Paris",
+          "Athènes",
+          "Bruxelles"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Campagne d'Italie (1943-1945)",
+          "url": "https://fr.wikipedia.org/wiki/Campagne_d'Italie_(1943-1945)"
+         }
+        }
+       ]
+      },
+      {
+       "id": "gb2-4",
+       "title": "1944-1945 : de la Normandie au Rhin",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans la nuit du <b>6 juin 1944</b>, avant les débarquements sur les plages, des parachutistes britanniques prennent le pont de Bénouville, rebaptisé <b>Pegasus Bridge</b>, et des parachutistes américains tombent sur <b>Sainte-Mère-Église</b>. Sur la plage d'<b>Omaha</b>, les Américains subissent les plus lourdes pertes de la journée. Les 177 Français du commando <b>Kieffer</b> débarquent sur Sword.</p><p>Après de durs combats dans le bocage normand, les Alliés percent en août. La <b>2ᵉ division blindée</b> du général <b>Leclerc</b> entre dans Paris le 24-25 août, puis libère <b>Strasbourg</b> le <b>23 novembre 1944</b>, tenant le <b>serment de Koufra</b> prononcé en 1941 dans le désert libyen : ne déposer les armes que lorsque le drapeau flotterait sur la cathédrale de Strasbourg.</p><p>En septembre, l'opération aéroportée <b>Market Garden</b>, aux Pays-Bas, échoue à <b>Arnhem</b>, « un pont trop loin ». En <b>décembre 1944</b>, Hitler lance une dernière offensive dans les <b>Ardennes</b>. Encerclé à <b>Bastogne</b>, le général américain McAuliffe répond à la demande de reddition allemande d'un seul mot : <b>« Nuts! »</b> (« Des noix ! »). En mars 1945, les Alliés franchissent le <b>Rhin</b>.</p><p class=\"key\">6 juin 1944 : Pegasus Bridge, Sainte-Mère-Église, Omaha la plus sanglante, commando Kieffer (177 Français). Leclerc et la 2ᵉ DB : Paris (25 août), Strasbourg (23 novembre 1944), serment de Koufra (1941). Market Garden, Arnhem, « un pont trop loin » (septembre 1944). Ardennes (décembre 1944), Bastogne, « Nuts! ». Rhin franchi en mars 1945.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Bataille de Normandie",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_de_Normandie"
+        },
+        {
+         "label": "Wikipédia : Bataille des Ardennes",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_des_Ardennes"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel pont est pris par des parachutistes britanniques dans la nuit du 6 juin 1944 ?",
+         "choices": [
+          "Pegasus Bridge",
+          "Le pont d'Arnhem",
+          "Le pont de Remagen",
+          "Le pont de Normandie"
+         ],
+         "answer": 0,
+         "explain": "Le pont de Bénouville.",
+         "source": {
+          "label": "Wikipédia : Pegasus Bridge",
+          "url": "https://fr.wikipedia.org/wiki/Pegasus_Bridge"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel village normand est célèbre pour ses parachutistes américains ?",
+         "choices": [
+          "Sainte-Mère-Église",
+          "Arromanches",
+          "Bayeux",
+          "Caen"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Sainte-Mère-Église",
+          "url": "https://fr.wikipedia.org/wiki/Sainte-Mère-Église"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quelle plage les Américains subissent-ils les plus lourdes pertes le 6 juin ?",
+         "choices": [
+          "Omaha",
+          "Utah",
+          "Sword",
+          "Gold"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Omaha Beach",
+          "url": "https://fr.wikipedia.org/wiki/Omaha_Beach"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de Français du commando Kieffer débarquent le 6 juin ?",
+         "choices": [
+          "177",
+          "1 770",
+          "17",
+          "17 000"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Commando Kieffer",
+          "url": "https://fr.wikipedia.org/wiki/Commando_Kieffer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel général libère Strasbourg le 23 novembre 1944 ?",
+         "choices": [
+          "Leclerc",
+          "De Lattre",
+          "Juin",
+          "Kœnig"
+         ],
+         "answer": 0,
+         "explain": "Avec la 2ᵉ DB.",
+         "source": {
+          "label": "Wikipédia : Philippe Leclerc de Hauteclocque",
+          "url": "https://fr.wikipedia.org/wiki/Philippe_Leclerc_de_Hauteclocque"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que promet le serment de Koufra (1941) ?",
+         "choices": [
+          "Ne déposer les armes que lorsque le drapeau flottera sur la cathédrale de Strasbourg",
+          "Libérer Paris avant Noël",
+          "Ne jamais se rendre aux Italiens",
+          "Venger Dunkerque"
+         ],
+         "answer": 0,
+         "explain": "Prononcé dans le désert libyen.",
+         "source": {
+          "label": "Wikipédia : Serment de Koufra",
+          "url": "https://fr.wikipedia.org/wiki/Serment_de_Koufra"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où échoue l'opération Market Garden ?",
+         "choices": [
+          "À Arnhem, aux Pays-Bas",
+          "À Bastogne",
+          "À Caen",
+          "À Dunkerque"
+         ],
+         "answer": 0,
+         "explain": "« Un pont trop loin ».",
+         "source": {
+          "label": "Wikipédia : Opération Market Garden",
+          "url": "https://fr.wikipedia.org/wiki/Opération_Market_Garden"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel mot le général McAuliffe répond-il à la demande de reddition allemande à Bastogne ?",
+         "choices": [
+          "« Nuts! »",
+          "« Never! »",
+          "« Merde ! »",
+          "« Go home! »"
+         ],
+         "answer": 0,
+         "explain": "« Des noix ! »",
+         "source": {
+          "label": "Wikipédia : Siège de Bastogne",
+          "url": "https://fr.wikipedia.org/wiki/Siège_de_Bastogne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi l'offensive allemande des Ardennes de décembre 1944 profite-t-elle d'abord de la météo ?",
+         "choices": [
+          "Le mauvais temps cloue au sol l'aviation alliée",
+          "La neige gêne les chars allemands",
+          "La pluie arrête les Allemands",
+          "Le brouillard aide la radio alliée"
+         ],
+         "answer": 0,
+         "explain": "Dès que le ciel se dégage, l'aviation alliée reprend l'avantage.",
+         "source": {
+          "label": "Wikipédia : Bataille des Ardennes",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_des_Ardennes"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Range ces événements dans l'ordre.",
+         "items": [
+          "Pegasus Bridge",
+          "Libération de Paris",
+          "Market Garden",
+          "Libération de Strasbourg",
+          "Bastogne"
+         ],
+         "explain": "Juin, août, septembre, novembre, décembre 1944.",
+         "source": {
+          "label": "Wikipédia : Seconde Guerre mondiale",
+          "url": "https://fr.wikipedia.org/wiki/Seconde_Guerre_mondiale"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Guerres mondiales"
+    },
+    {
+     "id": "guerre-pacifique",
+     "title": "39-45 : la guerre du Pacifique",
+     "emoji": "🌊",
+     "bonus": 20,
+     "description": "De Pearl Harbor à Hiroshima : la guerre contre le Japon.",
+     "lessons": [
+      {
+       "id": "pac-1",
+       "title": "L'expansion japonaise et Pearl Harbor",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Pour le Japon, la guerre commence bien avant 1939. En <b>1931</b>, il envahit la <b>Mandchourie</b>, au nord-est de la Chine. En <b>1937</b>, il attaque toute la Chine : à <b>Nankin</b>, en décembre 1937, ses troupes massacrent des dizaines, voire des centaines de milliers de civils et de prisonniers. Pauvre en matières premières, le Japon veut un empire en Asie.</p><p>Quand les États-Unis décrètent un <b>embargo sur le pétrole</b> en 1941, le Japon décide de frapper. Le <b>7 décembre 1941</b>, ses avions, lancés depuis six porte-avions selon un plan de l'amiral <b>Yamamoto</b>, attaquent la flotte américaine à <b>Pearl Harbor</b>, à Hawaï : environ <b>2 400 Américains</b> sont tués. Mais les porte-avions américains, absents ce jour-là, sont épargnés.</p><p>Le Japon conquiert ensuite en quelques mois les Philippines, l'Indonésie, la Malaisie et la Birmanie. La chute de <b>Singapour</b>, en <b>février 1942</b>, où capitulent des dizaines de milliers de soldats britanniques et alliés, est un choc pour le Royaume-Uni. Le général américain <b>MacArthur</b> quitte les Philippines en promettant : « Je reviendrai ».</p><p class=\"key\">Mandchourie (1931), invasion de la Chine (1937), massacre de Nankin (décembre 1937). Embargo américain sur le pétrole. Pearl Harbor (7 décembre 1941), plan de Yamamoto : environ 2 400 Américains tués, mais porte-avions épargnés. Conquêtes éclair ; chute de Singapour (février 1942). MacArthur : « Je reviendrai ».</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Attaque de Pearl Harbor",
+         "url": "https://fr.wikipedia.org/wiki/Attaque_de_Pearl_Harbor"
+        },
+        {
+         "label": "Wikipédia : Guerre du Pacifique",
+         "url": "https://fr.wikipedia.org/wiki/Guerre_du_Pacifique"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année le Japon envahit-il la Mandchourie ?",
+         "answer": 1931,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Invasion japonaise de la Mandchourie",
+          "url": "https://fr.wikipedia.org/wiki/Invasion_japonaise_de_la_Mandchourie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ville chinoise est le théâtre d'un massacre en décembre 1937 ?",
+         "choices": [
+          "Nankin",
+          "Pékin",
+          "Shanghai",
+          "Canton"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Massacre de Nankin",
+          "url": "https://fr.wikipedia.org/wiki/Massacre_de_Nankin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle décision américaine pousse le Japon à attaquer ?",
+         "choices": [
+          "Un embargo sur le pétrole",
+          "Une déclaration de guerre",
+          "L'invasion du Japon",
+          "L'achat de Hawaï"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Attaque de Pearl Harbor",
+          "url": "https://fr.wikipedia.org/wiki/Attaque_de_Pearl_Harbor"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quelle île se trouve Pearl Harbor ?",
+         "choices": [
+          "Hawaï (Oahu)",
+          "Guam",
+          "Midway",
+          "Les Philippines"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Pearl Harbor",
+          "url": "https://fr.wikipedia.org/wiki/Pearl_Harbor"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel amiral japonais conçoit l'attaque de Pearl Harbor ?",
+         "choices": [
+          "Yamamoto",
+          "Tojo",
+          "Hirohito",
+          "Nagumo seul"
+         ],
+         "answer": 0,
+         "explain": "Nagumo commande la flotte, Tojo est Premier ministre, Hirohito empereur.",
+         "source": {
+          "label": "Wikipédia : Isoroku Yamamoto",
+          "url": "https://fr.wikipedia.org/wiki/Isoroku_Yamamoto"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Environ combien d'Américains sont tués à Pearl Harbor ?",
+         "choices": [
+          "Environ 2 400",
+          "Environ 240",
+          "Environ 24 000",
+          "Environ 240 000"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Attaque de Pearl Harbor",
+          "url": "https://fr.wikipedia.org/wiki/Attaque_de_Pearl_Harbor"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi l'attaque de Pearl Harbor est-elle un succès incomplet pour le Japon ?",
+         "choices": [
+          "Les porte-avions américains, absents, sont épargnés",
+          "Aucun navire n'est touché",
+          "Les avions japonais se perdent",
+          "Les Américains avaient évacué la base"
+         ],
+         "answer": 0,
+         "explain": "Or le porte-avions sera l'arme décisive du Pacifique.",
+         "source": {
+          "label": "Wikipédia : Attaque de Pearl Harbor",
+          "url": "https://fr.wikipedia.org/wiki/Attaque_de_Pearl_Harbor"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle base britannique tombe en février 1942 ?",
+         "choices": [
+          "Singapour",
+          "Hong Kong",
+          "Bombay",
+          "Sydney"
+         ],
+         "answer": 0,
+         "explain": "Un choc pour le Royaume-Uni.",
+         "source": {
+          "label": "Wikipédia : Bataille de Singapour",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Singapour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel général américain promet « Je reviendrai » en quittant les Philippines ?",
+         "choices": [
+          "MacArthur",
+          "Eisenhower",
+          "Patton",
+          "Nimitz"
+         ],
+         "answer": 0,
+         "explain": "Il tiendra parole en 1944.",
+         "source": {
+          "label": "Wikipédia : Douglas MacArthur",
+          "url": "https://fr.wikipedia.org/wiki/Douglas_MacArthur"
+         }
+        }
+       ]
+      },
+      {
+       "id": "pac-2",
+       "title": "Le tournant : Midway et Guadalcanal",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>mai 1942</b>, la <b>bataille de la mer de Corail</b> est la première bataille navale de l'histoire où les flottes ne se voient jamais : ce sont les avions des porte-avions qui s'affrontent. Elle stoppe l'avance japonaise vers l'Australie.</p><p>Un mois plus tard, du <b>4 au 7 juin 1942</b>, le Japon veut attirer et détruire les porte-avions américains près de l'atoll de <b>Midway</b>. Mais les Américains ont <b>décrypté</b> une partie des codes japonais et connaissent le plan. Leurs avions coulent <b>quatre porte-avions japonais</b>. Le Japon ne s'en remettra pas : c'est le grand <b>tournant</b> de la guerre du Pacifique.</p><p>D'<b>août 1942</b> à <b>février 1943</b>, Américains et Japonais se disputent l'île de <b>Guadalcanal</b>, dans les îles Salomon, sur terre, sur mer et dans les airs. La victoire américaine marque le passage à l'offensive. Les États-Unis, avec leur puissance industrielle, construisent désormais bien plus de navires et d'avions que le Japon.</p><p class=\"key\">Mer de Corail (mai 1942) : première bataille navale où les flottes ne se voient pas. Midway (4-7 juin 1942) : codes japonais décryptés, quatre porte-avions japonais coulés, le tournant. Guadalcanal (août 1942 - février 1943) : les Américains passent à l'offensive. Puissance industrielle américaine.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Bataille de Midway",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_de_Midway"
+        },
+        {
+         "label": "Wikipédia : Bataille de Guadalcanal",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_de_Guadalcanal"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle est l'originalité de la bataille de la mer de Corail ?",
+         "choices": [
+          "Les flottes ne se voient jamais : ce sont les avions qui combattent",
+          "Elle se déroule sous la mer",
+          "Elle oppose des cuirassés à bout portant",
+          "Elle se termine sans un coup de feu"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille de la mer de Corail",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_mer_de_Corail"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quand a lieu la bataille de Midway ?",
+         "choices": [
+          "Du 4 au 7 juin 1942",
+          "Le 7 décembre 1941",
+          "En août 1945",
+          "En 1944"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille de Midway",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Midway"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel avantage décisif ont les Américains à Midway ?",
+         "choices": [
+          "Ils ont décrypté une partie des codes japonais",
+          "Ils ont la bombe atomique",
+          "Ils ont plus de cuirassés",
+          "Ils combattent sur leur sol"
+         ],
+         "answer": 0,
+         "explain": "Ils connaissent le plan japonais.",
+         "source": {
+          "label": "Wikipédia : Bataille de Midway",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Midway"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de porte-avions japonais sont coulés à Midway ?",
+         "answer": 4,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille de Midway",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Midway"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel archipel se trouve Guadalcanal ?",
+         "choices": [
+          "Les îles Salomon",
+          "Les Philippines",
+          "Les Mariannes",
+          "Hawaï"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille de Guadalcanal",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Guadalcanal"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que marque la victoire de Guadalcanal ?",
+         "choices": [
+          "Le passage des Américains à l'offensive",
+          "La fin de la guerre",
+          "L'entrée en guerre de l'URSS",
+          "La chute de Singapour"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille de Guadalcanal",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Guadalcanal"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi la perte de quatre porte-avions à Midway est-elle irrémédiable pour le Japon ?",
+         "choices": [
+          "Il ne peut pas les remplacer aussi vite que les États-Unis construisent les leurs",
+          "Il n'avait que quatre navires",
+          "Les porte-avions étaient inutiles",
+          "Les pilotes sont tous rentrés"
+         ],
+         "answer": 0,
+         "explain": "Et il perd aussi des pilotes expérimentés.",
+         "source": {
+          "label": "Wikipédia : Bataille de Midway",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Midway"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Range ces batailles dans l'ordre.",
+         "items": [
+          "Pearl Harbor",
+          "Mer de Corail",
+          "Midway",
+          "Fin de Guadalcanal"
+         ],
+         "explain": "Décembre 1941, mai 1942, juin 1942, février 1943.",
+         "source": {
+          "label": "Wikipédia : Guerre du Pacifique",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_du_Pacifique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel type de navire devient l'arme décisive de la guerre du Pacifique ?",
+         "choices": [
+          "Le porte-avions",
+          "Le cuirassé",
+          "Le sous-marin de poche",
+          "La frégate à voile"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Porte-avions",
+          "url": "https://fr.wikipedia.org/wiki/Porte-avions"
+         }
+        }
+       ]
+      },
+      {
+       "id": "pac-3",
+       "title": "D'île en île : Leyte, Iwo Jima, Okinawa",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Plutôt que de reprendre chaque île, les Américains pratiquent le « <b>saut d'île en île</b> » : ils s'emparent de certaines îles stratégiques et contournent les autres garnisons japonaises, isolées. En octobre 1944, la bataille du <b>golfe de Leyte</b>, aux Philippines, est souvent considérée comme la plus grande bataille navale de l'histoire. MacArthur revient aux Philippines, comme promis.</p><p>Le Japon lance alors des <b>kamikazes</b> : des pilotes qui précipitent volontairement leur avion chargé d'explosifs sur les navires américains. Le mot signifie « <b>vent divin</b> », en souvenir des typhons qui, selon la tradition, avaient dispersé les flottes mongoles venues envahir le Japon au XIIIᵉ siècle.</p><p>En <b>février-mars 1945</b>, la prise de la petite île d'<b>Iwo Jima</b> coûte très cher. La photo de soldats américains plantant le drapeau au sommet du <b>mont Suribachi</b>, prise par <b>Joe Rosenthal</b> le 23 février, devient célèbre. D'<b>avril à juin 1945</b>, la bataille d'<b>Okinawa</b> fait plus de 100 000 morts, dont de très nombreux civils. Cette résistance acharnée laisse craindre un massacre en cas d'invasion du Japon.</p><p class=\"key\">Saut d'île en île. Golfe de Leyte (octobre 1944), souvent vue comme la plus grande bataille navale ; retour de MacArthur. Kamikazes, « vent divin » (typhons contre les Mongols au XIIIᵉ siècle). Iwo Jima (février-mars 1945), drapeau du mont Suribachi (Joe Rosenthal). Okinawa (avril-juin 1945), plus de 100 000 morts.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Bataille d'Iwo Jima",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_d'Iwo_Jima"
+        },
+        {
+         "label": "Wikipédia : Bataille d'Okinawa",
+         "url": "https://fr.wikipedia.org/wiki/Bataille_d'Okinawa"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle la stratégie américaine de reconquête du Pacifique ?",
+         "choices": [
+          "Le saut d'île en île",
+          "La guerre éclair",
+          "La terre brûlée",
+          "Le blocus continental"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Saut d'île en île",
+          "url": "https://fr.wikipedia.org/wiki/Saut_d'île_en_île"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle bataille d'octobre 1944 est souvent considérée comme la plus grande bataille navale de l'histoire ?",
+         "choices": [
+          "Le golfe de Leyte",
+          "Midway",
+          "Le Jutland",
+          "Trafalgar"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille du golfe de Leyte",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_du_golfe_de_Leyte"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que signifie « kamikaze » ?",
+         "choices": [
+          "Vent divin",
+          "Soldat de l'empereur",
+          "Avion suicide",
+          "Fleur de cerisier"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Kamikaze",
+          "url": "https://fr.wikipedia.org/wiki/Kamikaze"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quel événement historique le mot kamikaze fait-il référence ?",
+         "choices": [
+          "Aux typhons qui dispersèrent les flottes mongoles au XIIIᵉ siècle",
+          "À la naissance de l'empereur",
+          "À une victoire contre la Chine",
+          "À un tremblement de terre"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Invasions mongoles du Japon",
+          "url": "https://fr.wikipedia.org/wiki/Invasions_mongoles_du_Japon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quel mont est planté le drapeau américain à Iwo Jima ?",
+         "choices": [
+          "Le mont Suribachi",
+          "Le mont Fuji",
+          "Le mont Tapochau",
+          "Le mont Okinawa"
+         ],
+         "answer": 0,
+         "explain": "Le 23 février 1945.",
+         "source": {
+          "label": "Wikipédia : Raising the Flag on Iwo Jima",
+          "url": "https://fr.wikipedia.org/wiki/Raising_the_Flag_on_Iwo_Jima"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a pris la célèbre photo du drapeau d'Iwo Jima ?",
+         "choices": [
+          "Joe Rosenthal",
+          "Robert Capa",
+          "Henri Cartier-Bresson",
+          "Ansel Adams"
+         ],
+         "answer": 0,
+         "explain": "Robert Capa a photographié le 6 juin 1944 à Omaha.",
+         "source": {
+          "label": "Wikipédia : Raising the Flag on Iwo Jima",
+          "url": "https://fr.wikipedia.org/wiki/Raising_the_Flag_on_Iwo_Jima"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quand se déroule la bataille d'Okinawa ?",
+         "choices": [
+          "D'avril à juin 1945",
+          "En 1942",
+          "En décembre 1941",
+          "En septembre 1945"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille d'Okinawa",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_d'Okinawa"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi les terribles pertes d'Okinawa pèsent-elles sur la décision d'utiliser la bombe atomique ?",
+         "choices": [
+          "Elles laissent craindre un massacre encore pire en cas d'invasion du Japon",
+          "Elles prouvent que le Japon va se rendre",
+          "Elles épuisent les stocks de bombes classiques",
+          "Elles n'ont aucun lien"
+         ],
+         "answer": 0,
+         "explain": "C'est l'un des arguments avancés par les dirigeants américains, encore débattu par les historiens.",
+         "source": {
+          "label": "Wikipédia : Bombardements atomiques d'Hiroshima et Nagasaki",
+          "url": "https://fr.wikipedia.org/wiki/Bombardements_atomiques_d'Hiroshima_et_Nagasaki"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : avec la stratégie du saut d'île en île, que deviennent les garnisons japonaises contournées ?",
+         "choices": [
+          "Isolées, privées de ravitaillement",
+          "Elles attaquent les États-Unis",
+          "Elles sont toutes rapatriées",
+          "Elles rejoignent les Alliés"
+         ],
+         "answer": 0,
+         "explain": "Elles ne servent plus à rien militairement.",
+         "source": {
+          "label": "Wikipédia : Saut d'île en île",
+          "url": "https://fr.wikipedia.org/wiki/Saut_d'île_en_île"
+         }
+        }
+       ]
+      },
+      {
+       "id": "pac-4",
+       "title": "La bombe et la capitulation du Japon",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans le plus grand secret, les États-Unis lancent le <b>projet Manhattan</b> pour fabriquer une <b>bombe atomique</b>, sous la direction scientifique de <b>Robert Oppenheimer</b>, au laboratoire de <b>Los Alamos</b>, au Nouveau-Mexique. Le premier essai, <b>Trinity</b>, a lieu dans le désert le <b>16 juillet 1945</b>.</p><p>Le <b>6 août 1945</b>, le bombardier <b>Enola Gay</b> largue la bombe <b>Little Boy</b> sur <b>Hiroshima</b>. Le <b>8 août</b>, l'<b>URSS</b> déclare la guerre au Japon et envahit la Mandchourie. Le <b>9 août</b>, une seconde bombe, <b>Fat Man</b>, frappe <b>Nagasaki</b>. Les deux bombes tuent plus de 100 000 personnes sur le coup, et des dizaines de milliers d'autres dans les mois suivants.</p><p>Le <b>15 août 1945</b>, l'empereur <b>Hirohito</b> annonce la capitulation à la radio : c'est la première fois que les Japonais entendent sa voix. La capitulation est signée le <b>2 septembre 1945</b> à bord du cuirassé américain <b>Missouri</b>, en baie de Tokyo. Certains soldats isolés ne l'apprendront jamais : le lieutenant <b>Hirō Onoda</b> continue la guerre dans la jungle d'une île des Philippines jusqu'en <b>1974</b>.</p><p class=\"key\">Projet Manhattan : Oppenheimer, Los Alamos. Essai Trinity (16 juillet 1945). Hiroshima (6 août, Enola Gay, Little Boy). L'URSS déclare la guerre au Japon (8 août). Nagasaki (9 août, Fat Man). Hirohito à la radio (15 août). Capitulation sur le Missouri (2 septembre 1945). Onoda dans la jungle jusqu'en 1974.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Projet Manhattan",
+         "url": "https://fr.wikipedia.org/wiki/Projet_Manhattan"
+        },
+        {
+         "label": "Wikipédia : Capitulation du Japon",
+         "url": "https://fr.wikipedia.org/wiki/Capitulation_du_Japon"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le programme américain de fabrication de la bombe atomique ?",
+         "choices": [
+          "Le projet Manhattan",
+          "Le projet Apollo",
+          "L'opération Overlord",
+          "Le plan Marshall"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Projet Manhattan",
+          "url": "https://fr.wikipedia.org/wiki/Projet_Manhattan"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui dirige scientifiquement le projet Manhattan ?",
+         "choices": [
+          "Robert Oppenheimer",
+          "Albert Einstein",
+          "Enrico Fermi",
+          "Niels Bohr"
+         ],
+         "answer": 0,
+         "explain": "Einstein avait alerté Roosevelt dès 1939 mais n'y a pas participé.",
+         "source": {
+          "label": "Wikipédia : Robert Oppenheimer",
+          "url": "https://fr.wikipedia.org/wiki/Robert_Oppenheimer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le premier essai nucléaire, le 16 juillet 1945 ?",
+         "choices": [
+          "Trinity",
+          "Little Boy",
+          "Fat Man",
+          "Enola Gay"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Trinity (essai atomique)",
+          "url": "https://fr.wikipedia.org/wiki/Trinity_(essai_atomique)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel avion largue la bombe sur Hiroshima ?",
+         "choices": [
+          "L'Enola Gay",
+          "Le Spirit of St. Louis",
+          "Le Memphis Belle",
+          "L'Air Force One"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Enola Gay",
+          "url": "https://fr.wikipedia.org/wiki/Enola_Gay"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ville est frappée par la bombe Fat Man le 9 août 1945 ?",
+         "choices": [
+          "Nagasaki",
+          "Hiroshima",
+          "Tokyo",
+          "Kyoto"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bombardements atomiques d'Hiroshima et Nagasaki",
+          "url": "https://fr.wikipedia.org/wiki/Bombardements_atomiques_d'Hiroshima_et_Nagasaki"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pays déclare la guerre au Japon le 8 août 1945 ?",
+         "choices": [
+          "L'URSS",
+          "La Chine",
+          "La France",
+          "Le Royaume-Uni"
+         ],
+         "answer": 0,
+         "explain": "Et envahit la Mandchourie.",
+         "source": {
+          "label": "Wikipédia : Invasion soviétique de la Mandchourie",
+          "url": "https://fr.wikipedia.org/wiki/Invasion_soviétique_de_la_Mandchourie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi le discours d'Hirohito du 15 août 1945 est-il historique ?",
+         "choices": [
+          "C'est la première fois que les Japonais entendent la voix de l'empereur",
+          "Il déclare la guerre aux États-Unis",
+          "Il abdique",
+          "Il annonce sa mort"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Hirohito",
+          "url": "https://fr.wikipedia.org/wiki/Hirohito"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quel navire est signée la capitulation japonaise ?",
+         "choices": [
+          "Le cuirassé Missouri",
+          "Le Yamato",
+          "L'Enterprise",
+          "Le Titanic"
+         ],
+         "answer": 0,
+         "explain": "Le 2 septembre 1945, en baie de Tokyo.",
+         "source": {
+          "label": "Wikipédia : Capitulation du Japon",
+          "url": "https://fr.wikipedia.org/wiki/Capitulation_du_Japon"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Jusqu'en quelle année le lieutenant Onoda continue-t-il la guerre dans la jungle ?",
+         "answer": 1974,
+         "tolerance": 0,
+         "explain": "Sur l'île de Lubang, aux Philippines.",
+         "source": {
+          "label": "Wikipédia : Hirō Onoda",
+          "url": "https://fr.wikipedia.org/wiki/Hirō_Onoda"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Range ces événements d'août 1945 dans l'ordre.",
+         "items": [
+          "Hiroshima",
+          "Déclaration de guerre de l'URSS",
+          "Nagasaki",
+          "Discours d'Hirohito"
+         ],
+         "explain": "6, 8, 9 et 15 août.",
+         "source": {
+          "label": "Wikipédia : Capitulation du Japon",
+          "url": "https://fr.wikipedia.org/wiki/Capitulation_du_Japon"
+         }
         }
        ]
       }

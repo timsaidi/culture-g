@@ -18,6 +18,8 @@ from packs_musique2 import viv, cho, tch, deb, ope, MUS2_IMG
 from packs_musique3 import roc, btl, stn, que, pfl, mj, MUS3_IMG
 from packs_musique4 import piaf, brel, brassens, gainsbourg, MUS4_IMG
 from packs_eco import ecn, ecm, ecc, ecb, ecw, ecf, ECO_IMG
+from packs_guerres import gb1, fp1, gb2, pac, GUERRES_IMG
+from packs_hist3 import gre, rin, HIST3_IMG
 from packs_cinema4 import sco, tar, nol, miy, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
@@ -274,24 +276,30 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG, GUERRES_IMG, HIST3_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf+gb1+fp1+gb2+pac+gre+rin:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 content = {
- "version": 11,
+ "version": 12,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
-  {"id":"histoire","title":"Histoire","emoji":"📜","description":"De l'Égypte des pharaons à 1914.","themes":[
+  {"id":"histoire","title":"Histoire","emoji":"📜","description":"De l'Égypte des pharaons à la révolution industrielle, jusqu'en 1914.","themes":[
     {"id":"egypte","title":"L'Égypte antique","emoji":"🏺","bonus":20,"description":"Trois mille ans de pharaons, de pyramides et de dieux, jusqu'au déchiffrement des hiéroglyphes.","lessons":eg},
+    {"id":"grece-antique","title":"La Grèce antique","emoji":"🦉","bonus":20,"description":"Cités, démocratie athénienne, Sparte, philosophes et Alexandre le Grand.","lessons":gre},
     {"id":"rome","title":"La Rome antique","emoji":"🏛️","bonus":20,"description":"De Romulus à la chute de l'Empire : mille ans d'histoire romaine.","lessons":rome},
     {"id":"moyen-age","title":"Le Moyen Âge","emoji":"🏰","bonus":20,"description":"Clovis, Charlemagne, châteaux forts, croisades et Jeanne d'Arc.","lessons":ma},
     {"id":"renaissance-decouvertes","title":"Renaissance et grandes découvertes","emoji":"⛵","bonus":20,"description":"Gutenberg, Colomb, Magellan, les conquistadors et la Réforme.","lessons":ren},
     {"id":"revolution","title":"La Révolution française","emoji":"⚔️","bonus":20,"description":"De la crise de 1788 à la chute de Robespierre : comment la France passe de la monarchie absolue à la République.","lessons":rev},
-    {"id":"napoleon","title":"Napoléon et l'Empire","emoji":"🦅","bonus":20,"description":"De la Corse à Sainte-Hélène : l'ascension et la chute de Napoléon Bonaparte.","lessons":nap}]},
+    {"id":"napoleon","title":"Napoléon et l'Empire","emoji":"🦅","bonus":20,"description":"De la Corse à Sainte-Hélène : l'ascension et la chute de Napoléon Bonaparte.","lessons":nap},
+    {"id":"revolution-industrielle","title":"La révolution industrielle","emoji":"🏭","bonus":20,"description":"Vapeur, charbon, rail et usines : le monde se transforme au XIXᵉ siècle.","lessons":rin}]},
   {"id":"geopolitique","title":"Géopolitique","emoji":"🌐","description":"Le monde de 1914 à nos jours : guerres, blocs et construction européenne.","themes":[
     {"id":"premiere-guerre","title":"La Première Guerre mondiale","emoji":"🎖️","bonus":20,"description":"De Sarajevo au traité de Versailles : la guerre qui a fait basculer le XXᵉ siècle.","lessons":ww,"group":"Guerres mondiales"},
+    {"id":"14-18-batailles","title":"14-18 : les grandes batailles","emoji":"💥","bonus":20,"description":"De la Marne à l'offensive des Cent-Jours, année par année.","lessons":gb1,"group":"Guerres mondiales"},
+    {"id":"14-18-hommes","title":"14-18 : soldats, armes et figures","emoji":"🎖️","bonus":20,"description":"La vie des poilus, les armes nouvelles, Clemenceau, Foch, Wilson et l'après-guerre.","lessons":fp1,"group":"Guerres mondiales"},
     {"id":"seconde-guerre","title":"La Seconde Guerre mondiale","emoji":"🪖","bonus":20,"description":"De l'invasion de la Pologne à Hiroshima : la guerre la plus meurtrière de l'Histoire.","lessons":gm,"group":"Guerres mondiales"},
+    {"id":"39-45-batailles","title":"39-45 : les grandes batailles","emoji":"✈️","bonus":20,"description":"Dunkerque, Stalingrad, l'Atlantique, Bastogne : les combats décisifs.","lessons":gb2,"group":"Guerres mondiales"},
+    {"id":"guerre-pacifique","title":"39-45 : la guerre du Pacifique","emoji":"🌊","bonus":20,"description":"De Pearl Harbor à Hiroshima : la guerre contre le Japon.","lessons":pac,"group":"Guerres mondiales"},
     {"id":"guerre-froide","title":"La guerre froide","emoji":"🧱","bonus":20,"description":"États-Unis contre URSS : Berlin, Cuba, la Lune, jusqu'à la chute de l'URSS.","lessons":gf,"group":"Après 1945"},
     {"id":"decolonisation","title":"La décolonisation","emoji":"🌍","bonus":20,"description":"Gandhi, l'Indochine, l'Algérie et les indépendances africaines.","lessons":dec,"group":"Après 1945"},
     {"id":"construction-europeenne","title":"La construction européenne","emoji":"🇪🇺","bonus":20,"description":"De la déclaration Schuman à l'Union à 27 : comment l'Europe s'est unie.","lessons":ue,"group":"Après 1945"}]},
