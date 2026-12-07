@@ -13,6 +13,7 @@ from packs_sci2 import inv, tp, dar, dino, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG
 from packs_geo2 import cm, fm, reg, CM_IMG, FM_IMG, REG_IMG
 from packs_lit2 import tc, rom, poe, TC_IMG, ROM_IMG, POE_IMG
 from packs_art2 import ri, pic, RI_IMG, PIC_IMG
+from packs_musique1 import bach, moz, bee, MUS1_IMG
 from packs_cinema4 import sco, tar, nol, miy, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
@@ -269,12 +270,12 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 content = {
- "version": 9,
+ "version": 10,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
   {"id":"histoire","title":"Histoire","themes":[
@@ -325,6 +326,10 @@ content = {
     {"id":"tarantino","title":"Quentin Tarantino","emoji":"🗡️","bonus":20,"description":"Dialogues cultes, chapitres et vengeances, film par film.","lessons":tar},
     {"id":"nolan","title":"Christopher Nolan","emoji":"🌀","bonus":20,"description":"Le réalisateur qui joue avec le temps, de Memento à Oppenheimer.","lessons":nol},
     {"id":"miyazaki","title":"Hayao Miyazaki","emoji":"🌳","bonus":20,"description":"Totoro, Chihiro et le studio Ghibli, film par film.","lessons":miy}]},
+  {"id":"musique","title":"Musique","themes":[
+    {"id":"bach","title":"Jean-Sébastien Bach","emoji":"🎹","bonus":20,"description":"Le maître du baroque, de l'orgue aux Variations Goldberg.","lessons":bach},
+    {"id":"mozart","title":"Wolfgang Amadeus Mozart","emoji":"🎻","bonus":20,"description":"L'enfant prodige, ses opéras et son Requiem, œuvre par œuvre.","lessons":moz},
+    {"id":"beethoven","title":"Ludwig van Beethoven","emoji":"🎼","bonus":20,"description":"Le génie sourd, de la Lettre à Élise à l'Ode à la joie.","lessons":bee}]},
  ]
 }
 # contrôles

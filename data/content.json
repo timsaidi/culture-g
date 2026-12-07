@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "settings": {
   "passRatio": 0.8,
   "retryDelayMinutes": 1
@@ -29217,6 +29217,1819 @@
          "source": {
           "label": "Wikipédia : Hayao Miyazaki",
           "url": "https://fr.wikipedia.org/wiki/Hayao_Miyazaki"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "musique",
+   "title": "Musique",
+   "themes": [
+    {
+     "id": "bach",
+     "title": "Jean-Sébastien Bach",
+     "emoji": "🎹",
+     "bonus": 20,
+     "description": "Le maître du baroque, de l'orgue aux Variations Goldberg.",
+     "lessons": [
+      {
+       "id": "bach-0",
+       "title": "Bach, le maître du baroque",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Jean-Sébastien Bach</b> naît en <b>1685</b> à <b>Eisenach</b>, en Allemagne, dans une famille où l'on est musicien de père en fils depuis des générations. Orphelin à 10 ans, il est élevé par son frère aîné, organiste. Jeune homme, il parcourt à pied environ 400 km pour aller écouter le grand organiste Buxtehude à Lübeck.<p>Organiste virtuose, il travaille à Weimar, puis à la cour de Köthen, et enfin, de <b>1723</b> à sa mort en <b>1750</b>, à <b>Leipzig</b>, comme <b>cantor</b> de l'église <b>Saint-Thomas</b> : il doit composer chaque semaine une cantate pour l'office du dimanche. Il a eu <b>vingt enfants</b> de deux épouses, dont plusieurs deviendront compositeurs.</p><p>Bach est le sommet de la musique <b>baroque</b> et le maître du <b>contrepoint</b>, l'art de superposer plusieurs mélodies indépendantes. On lui doit plus de mille œuvres, dont l'<i>Air</i> de la Suite pour orchestre n° 3 et le choral <i>Jésus, que ma joie demeure</i>. Un peu oublié après sa mort, il est remis à l'honneur en 1829 par le jeune <b>Mendelssohn</b>.</p><p class=\"key\">Né à Eisenach en 1685, famille de musiciens. Organiste. Cantor de Saint-Thomas à Leipzig (1723-1750). Vingt enfants. Sommet du baroque, maître du contrepoint. Redécouvert par Mendelssohn en 1829.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Jean-Sébastien Bach",
+         "url": "https://fr.wikipedia.org/wiki/Jean-Sébastien_Bach"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année naît Jean-Sébastien Bach ?",
+         "answer": 1685,
+         "tolerance": 0,
+         "explain": "La même année que Haendel.",
+         "source": {
+          "label": "Wikipédia : Jean-Sébastien Bach",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Sébastien_Bach"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville Bach passe-t-il la fin de sa vie ?",
+         "choices": [
+          "Leipzig",
+          "Vienne",
+          "Berlin",
+          "Salzbourg"
+         ],
+         "answer": 0,
+         "explain": "De 1723 à 1750.",
+         "source": {
+          "label": "Wikipédia : Jean-Sébastien Bach",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Sébastien_Bach"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quelle église de Leipzig Bach est-il le cantor ?",
+         "choices": [
+          "Saint-Thomas",
+          "Saint-Pierre",
+          "Notre-Dame",
+          "Saint-Étienne"
+         ],
+         "answer": 0,
+         "explain": "La Thomaskirche, où il est enterré.",
+         "source": {
+          "label": "Wikipédia : Église Saint-Thomas de Leipzig",
+          "url": "https://fr.wikipedia.org/wiki/Église_Saint-Thomas_de_Leipzig"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle période musicale Bach appartient-il ?",
+         "choices": [
+          "Le baroque",
+          "Le classicisme",
+          "Le romantisme",
+          "La Renaissance"
+         ],
+         "answer": 0,
+         "explain": "Il en est le sommet.",
+         "source": {
+          "label": "Wikipédia : Musique baroque",
+          "url": "https://fr.wikipedia.org/wiki/Musique_baroque"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que le contrepoint ?",
+         "choices": [
+          "L'art de superposer plusieurs mélodies indépendantes",
+          "Un instrument à vent",
+          "Une danse ancienne",
+          "Une note fausse"
+         ],
+         "answer": 0,
+         "explain": "Bach en est le maître.",
+         "source": {
+          "label": "Wikipédia : Contrepoint",
+          "url": "https://fr.wikipedia.org/wiki/Contrepoint"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien d'enfants Bach a-t-il eus ?",
+         "answer": 20,
+         "tolerance": 0,
+         "explain": "Avec ses deux épouses ; une dizaine atteignent l'âge adulte.",
+         "source": {
+          "label": "Wikipédia : Jean-Sébastien Bach",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Sébastien_Bach"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel instrument Bach maîtrise-t-il en virtuose ?",
+         "choices": [
+          "L'orgue",
+          "Le violon",
+          "La flûte",
+          "La trompette"
+         ],
+         "answer": 0,
+         "explain": "Il est expert en construction d'orgues.",
+         "source": {
+          "label": "Wikipédia : Jean-Sébastien Bach",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Sébastien_Bach"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel compositeur relance la musique de Bach en 1829 ?",
+         "choices": [
+          "Mendelssohn",
+          "Mozart",
+          "Beethoven",
+          "Wagner"
+         ],
+         "answer": 0,
+         "explain": "En dirigeant la Passion selon saint Matthieu.",
+         "source": {
+          "label": "Wikipédia : Felix Mendelssohn",
+          "url": "https://fr.wikipedia.org/wiki/Felix_Mendelssohn"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année meurt Bach ?",
+         "answer": 1750,
+         "tolerance": 0,
+         "explain": "À Leipzig. Cette date marque souvent la fin du baroque.",
+         "source": {
+          "label": "Wikipédia : Jean-Sébastien Bach",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Sébastien_Bach"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=960",
+         "caption": "Jean-Sébastien Bach, portrait par Elias Gottlob Haussmann, 1748.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomaskirche_Leipzig_Westseite_2013.jpg?width=960",
+         "caption": "L'église Saint-Thomas de Leipzig, où Bach fut cantor et où il repose.",
+         "credit": "CC BY-SA 3.0, Tuxyso, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Thomaskirche_Leipzig_Westseite_2013.jpg"
+        }
+       ]
+      },
+      {
+       "id": "bach-1",
+       "title": "Les Concertos brandebourgeois",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>À <b>Köthen</b>, où il est maître de chapelle d'un prince qui adore la musique, Bach compose beaucoup de musique instrumentale. En <b>1721</b>, il offre au <b>margrave de Brandebourg</b> un recueil de <b>six concertos</b>, sans doute pour obtenir un poste. Le margrave ne les aurait jamais fait jouer.</p><p>Chaque concerto réunit un groupe d'instruments différent : trompette aiguë, flûtes à bec, hautbois, violon, cordes… Dans le <b>cinquième</b>, le <b>clavecin</b>, jusque-là simple accompagnateur, se lance dans un long solo virtuose : c'est l'ancêtre du concerto pour clavier.</p><p>Le <b>concerto</b> baroque oppose souvent un petit groupe de solistes à l'ensemble de l'orchestre, en <b>trois mouvements</b> : rapide, lent, rapide.</p><p class=\"key\">Six concertos offerts au margrave de Brandebourg (1721), composés à Köthen. Des instruments différents pour chacun. Le cinquième : grand solo de clavecin. Concerto : trois mouvements, rapide-lent-rapide.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Concertos brandebourgeois",
+         "url": "https://fr.wikipedia.org/wiki/Concertos_brandebourgeois"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "Combien y a-t-il de Concertos brandebourgeois ?",
+         "answer": 6,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Concertos brandebourgeois",
+          "url": "https://fr.wikipedia.org/wiki/Concertos_brandebourgeois"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À qui Bach dédie-t-il ces concertos ?",
+         "choices": [
+          "Au margrave de Brandebourg",
+          "Au roi de France",
+          "Au pape",
+          "À l'empereur d'Autriche"
+         ],
+         "answer": 0,
+         "explain": "D'où leur nom.",
+         "source": {
+          "label": "Wikipédia : Concertos brandebourgeois",
+          "url": "https://fr.wikipedia.org/wiki/Concertos_brandebourgeois"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Bach dédie-t-il ces concertos ?",
+         "answer": 1721,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Concertos brandebourgeois",
+          "url": "https://fr.wikipedia.org/wiki/Concertos_brandebourgeois"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville Bach compose-t-il beaucoup de musique instrumentale ?",
+         "choices": [
+          "Köthen",
+          "Leipzig",
+          "Vienne",
+          "Paris"
+         ],
+         "answer": 0,
+         "explain": "Auprès d'un prince mélomane.",
+         "source": {
+          "label": "Wikipédia : Jean-Sébastien Bach",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Sébastien_Bach"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel instrument brille dans le cinquième concerto ?",
+         "choices": [
+          "Le clavecin",
+          "L'orgue",
+          "Le piano",
+          "La harpe"
+         ],
+         "answer": 0,
+         "explain": "Un long solo virtuose.",
+         "source": {
+          "label": "Wikipédia : Concertos brandebourgeois",
+          "url": "https://fr.wikipedia.org/wiki/Concertos_brandebourgeois"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de mouvements compte généralement un concerto baroque ?",
+         "choices": [
+          "Trois",
+          "Un",
+          "Cinq",
+          "Neuf"
+         ],
+         "answer": 0,
+         "explain": "Rapide, lent, rapide.",
+         "source": {
+          "label": "Wikipédia : Concerto",
+          "url": "https://fr.wikipedia.org/wiki/Concerto"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Le margrave a-t-il fait jouer ces concertos ?",
+         "choices": [
+          "Probablement jamais",
+          "Chaque dimanche",
+          "Pour son mariage",
+          "Lors de sa mort"
+         ],
+         "answer": 0,
+         "explain": "Le manuscrit est resté dans sa bibliothèque.",
+         "source": {
+          "label": "Wikipédia : Concertos brandebourgeois",
+          "url": "https://fr.wikipedia.org/wiki/Concertos_brandebourgeois"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'un concerto ?",
+         "choices": [
+          "Une œuvre où un ou des solistes dialoguent avec l'orchestre",
+          "Une œuvre pour chœur seul",
+          "Un opéra court",
+          "Une pièce pour piano seul"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Concerto",
+          "url": "https://fr.wikipedia.org/wiki/Concerto"
+         }
+        }
+       ]
+      },
+      {
+       "id": "bach-2",
+       "title": "Toccata et fugue, cantates et Passions",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>La <b>Toccata et fugue en ré mineur</b>, pour <b>orgue</b>, est l'une des pages les plus célèbres de la musique, avec ses premières notes dramatiques. Walt Disney l'utilise en ouverture de <b>Fantasia</b> (1940). Une <b>toccata</b> est une pièce virtuose ; une <b>fugue</b> fait entrer un même thème successivement dans plusieurs voix, qui se poursuivent comme en écho.</p><p>Pour l'Église luthérienne, Bach écrit plus de 200 <b>cantates</b> et de grandes <b>Passions</b>, qui racontent les derniers jours du Christ. La <b>Passion selon saint Matthieu</b> (1727), jouée pour le Vendredi saint, demande <b>deux chœurs</b> et deux orchestres. C'est elle que Mendelssohn fait rejouer en 1829. Il écrit aussi la monumentale <b>Messe en si mineur</b>.</p><p>Pour le clavier, son <b>Clavier bien tempéré</b> réunit 48 préludes et fugues dans toutes les tonalités. Les <b>Variations Goldberg</b> (1741) déclinent un air en 30 variations : selon la légende, elles devaient distraire un comte insomniaque, à qui le jeune claveciniste Goldberg les jouait la nuit.</p><p class=\"key\">Toccata et fugue en ré mineur, pour orgue (Fantasia de Disney). Fugue : un thème repris par plusieurs voix. Plus de 200 cantates. Passion selon saint Matthieu (1727), deux chœurs. Messe en si mineur. Le Clavier bien tempéré (48 préludes et fugues). Variations Goldberg (1741).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Toccata et fugue en ré mineur",
+         "url": "https://fr.wikipedia.org/wiki/Toccata_et_fugue_en_ré_mineur"
+        },
+        {
+         "label": "Wikipédia : Passion selon saint Matthieu",
+         "url": "https://fr.wikipedia.org/wiki/Passion_selon_saint_Matthieu"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Pour quel instrument est écrite la Toccata et fugue en ré mineur ?",
+         "choices": [
+          "L'orgue",
+          "Le piano",
+          "Le violon",
+          "Le clavecin"
+         ],
+         "answer": 0,
+         "explain": "Avec une ouverture très dramatique.",
+         "source": {
+          "label": "Wikipédia : Toccata et fugue en ré mineur",
+          "url": "https://fr.wikipedia.org/wiki/Toccata_et_fugue_en_ré_mineur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film de Disney s'ouvre sur cette Toccata et fugue ?",
+         "choices": [
+          "Fantasia",
+          "Blanche-Neige",
+          "Pinocchio",
+          "Dumbo"
+         ],
+         "answer": 0,
+         "explain": "En 1940.",
+         "source": {
+          "label": "Wikipédia : Fantasia (film, 1940)",
+          "url": "https://fr.wikipedia.org/wiki/Fantasia_(film,_1940)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'une fugue en musique ?",
+         "choices": [
+          "Un thème repris successivement par plusieurs voix",
+          "Une pièce très rapide",
+          "Un air d'opéra",
+          "Une improvisation"
+         ],
+         "answer": 0,
+         "explain": "Les voix se poursuivent comme en écho.",
+         "source": {
+          "label": "Wikipédia : Fugue",
+          "url": "https://fr.wikipedia.org/wiki/Fugue"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que raconte une Passion ?",
+         "choices": [
+          "Les derniers jours du Christ",
+          "La vie d'un saint",
+          "Une histoire d'amour",
+          "La création du monde"
+         ],
+         "answer": 0,
+         "explain": "Jouée pour la semaine sainte.",
+         "source": {
+          "label": "Wikipédia : Passion selon saint Matthieu",
+          "url": "https://fr.wikipedia.org/wiki/Passion_selon_saint_Matthieu"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de chœurs demande la Passion selon saint Matthieu ?",
+         "choices": [
+          "Deux",
+          "Un",
+          "Quatre",
+          "Aucun"
+         ],
+         "answer": 0,
+         "explain": "Et deux orchestres.",
+         "source": {
+          "label": "Wikipédia : Passion selon saint Matthieu",
+          "url": "https://fr.wikipedia.org/wiki/Passion_selon_saint_Matthieu"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de préludes et fugues compte Le Clavier bien tempéré ?",
+         "answer": 48,
+         "tolerance": 0,
+         "explain": "En deux livres, dans toutes les tonalités.",
+         "source": {
+          "label": "Wikipédia : Le Clavier bien tempéré",
+          "url": "https://fr.wikipedia.org/wiki/Le_Clavier_bien_tempéré"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de variations comptent les Variations Goldberg ?",
+         "answer": 30,
+         "tolerance": 0,
+         "explain": "Encadrées par un air.",
+         "source": {
+          "label": "Wikipédia : Variations Goldberg",
+          "url": "https://fr.wikipedia.org/wiki/Variations_Goldberg"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Selon la légende, pour qui les Variations Goldberg ont-elles été écrites ?",
+         "choices": [
+          "Un comte insomniaque",
+          "Un roi malade",
+          "Un enfant",
+          "Un pape"
+         ],
+         "answer": 0,
+         "explain": "Goldberg les lui jouait la nuit.",
+         "source": {
+          "label": "Wikipédia : Variations Goldberg",
+          "url": "https://fr.wikipedia.org/wiki/Variations_Goldberg"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de cantates Bach a-t-il écrites environ ?",
+         "choices": [
+          "Plus de 200",
+          "Une dizaine",
+          "Plus de 5 000",
+          "Aucune"
+         ],
+         "answer": 0,
+         "explain": "Une par semaine à certaines périodes.",
+         "source": {
+          "label": "Wikipédia : Jean-Sébastien Bach",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Sébastien_Bach"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mozart",
+     "title": "Wolfgang Amadeus Mozart",
+     "emoji": "🎻",
+     "bonus": 20,
+     "description": "L'enfant prodige, ses opéras et son Requiem, œuvre par œuvre.",
+     "lessons": [
+      {
+       "id": "moz-0",
+       "title": "Mozart, l'enfant prodige",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Wolfgang Amadeus Mozart</b> naît le 27 janvier <b>1756</b> à <b>Salzbourg</b>, en Autriche. Son père <b>Leopold</b>, violoniste, découvre son génie : à <b>cinq ans</b>, l'enfant compose déjà de petites pièces. Avec sa sœur aînée <b>Nannerl</b>, il est exhibé dans toutes les cours d'Europe : Vienne, Munich, Paris, Londres.<p>À 14 ans, à Rome, il entend une seule fois le <i>Miserere</i> d'Allegri, que le Vatican interdisait de copier, et le retranscrit de mémoire.</p><p>Employé par l'archevêque de Salzbourg, qui le traite en domestique, il démissionne en 1781 et s'installe à <b>Vienne</b> comme musicien indépendant, l'un des premiers. Il épouse Constanze Weber. Il compose plus de 600 œuvres, numérotées dans le catalogue <b>Köchel</b> (« K. »). Il meurt à Vienne le 5 décembre <b>1791</b>, à <b>35 ans</b>, et est enterré dans une fosse commune. La rumeur d'un empoisonnement par son rival <b>Salieri</b>, reprise par le film <i>Amadeus</i> (1984), est sans fondement.</p><p class=\"key\">Né à Salzbourg en 1756. Compose dès 5 ans. Tournées avec son père Leopold et sa sœur Nannerl. Le Miserere retranscrit de mémoire. Indépendant à Vienne (1781). Catalogue Köchel. Mort à 35 ans en 1791. Salieri : une légende.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Wolfgang Amadeus Mozart",
+         "url": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville naît Mozart ?",
+         "choices": [
+          "Salzbourg",
+          "Vienne",
+          "Prague",
+          "Munich"
+         ],
+         "answer": 0,
+         "explain": "En Autriche, en 1756.",
+         "source": {
+          "label": "Wikipédia : Wolfgang Amadeus Mozart",
+          "url": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année naît Mozart ?",
+         "answer": 1756,
+         "tolerance": 0,
+         "explain": "Le 27 janvier.",
+         "source": {
+          "label": "Wikipédia : Wolfgang Amadeus Mozart",
+          "url": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+         }
+        },
+        {
+         "type": "number",
+         "q": "À quel âge Mozart compose-t-il ses premières pièces ?",
+         "answer": 5,
+         "tolerance": 1,
+         "explain": "Son père les note pour lui.",
+         "source": {
+          "label": "Wikipédia : Wolfgang Amadeus Mozart",
+          "url": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+         },
+         "unit": "ans"
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle la sœur de Mozart, elle aussi musicienne ?",
+         "choices": [
+          "Nannerl",
+          "Constanze",
+          "Leopoldine",
+          "Clara"
+         ],
+         "answer": 0,
+         "explain": "Maria Anna, dite Nannerl.",
+         "source": {
+          "label": "Wikipédia : Maria Anna Mozart",
+          "url": "https://fr.wikipedia.org/wiki/Maria_Anna_Mozart"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel exploit Mozart réalise-t-il à 14 ans à Rome ?",
+         "choices": [
+          "Il retranscrit de mémoire le Miserere d'Allegri",
+          "Il joue devant le pape les yeux bandés",
+          "Il compose un opéra en une nuit",
+          "Il dirige l'orchestre du Vatican"
+         ],
+         "answer": 0,
+         "explain": "Une œuvre interdite de copie.",
+         "source": {
+          "label": "Wikipédia : Miserere (Allegri)",
+          "url": "https://fr.wikipedia.org/wiki/Miserere_(Allegri)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le catalogue des œuvres de Mozart ?",
+         "choices": [
+          "Le catalogue Köchel",
+          "Le catalogue BWV",
+          "Le catalogue Hoboken",
+          "Le catalogue opus"
+         ],
+         "answer": 0,
+         "explain": "D'où les numéros « K. ».",
+         "source": {
+          "label": "Wikipédia : Catalogue Köchel",
+          "url": "https://fr.wikipedia.org/wiki/Catalogue_Köchel"
+         }
+        },
+        {
+         "type": "number",
+         "q": "À quel âge meurt Mozart ?",
+         "answer": 35,
+         "tolerance": 0,
+         "explain": "À Vienne, en décembre 1791.",
+         "source": {
+          "label": "Wikipédia : Wolfgang Amadeus Mozart",
+          "url": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+         },
+         "unit": "ans"
+        },
+        {
+         "type": "qcm",
+         "q": "Quel compositeur aurait, selon la légende, empoisonné Mozart ?",
+         "choices": [
+          "Salieri",
+          "Haydn",
+          "Beethoven",
+          "Gluck"
+         ],
+         "answer": 0,
+         "explain": "Une rumeur sans fondement.",
+         "source": {
+          "label": "Wikipédia : Antonio Salieri",
+          "url": "https://fr.wikipedia.org/wiki/Antonio_Salieri"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel film de 1984 raconte la rivalité Mozart-Salieri ?",
+         "choices": [
+          "Amadeus",
+          "Immortal Beloved",
+          "Farinelli",
+          "Le Pianiste"
+         ],
+         "answer": 0,
+         "explain": "De Miloš Forman, huit Oscars.",
+         "source": {
+          "label": "Wikipédia : Amadeus (film)",
+          "url": "https://fr.wikipedia.org/wiki/Amadeus_(film)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbara_Krafft_-_Portr%C3%A4t_Wolfgang_Amadeus_Mozart_%281819%29.jpg?width=960",
+         "caption": "Portrait posthume de Mozart par Barbara Krafft, 1819.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Barbara_Krafft_-_Portr%C3%A4t_Wolfgang_Amadeus_Mozart_%281819%29.jpg"
+        }
+       ]
+      },
+      {
+       "id": "moz-1",
+       "title": "Petite musique de nuit et Marche turque",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Une petite musique de nuit</b> (<i>Eine kleine Nachtmusik</i>, 1787) est une <b>sérénade</b> pour cordes en quatre mouvements. Son premier thème, énergique et joyeux, est l'un des plus connus de toute la musique classique. Curieusement, elle n'a été publiée qu'après la mort de Mozart.<p>La <b>Marche turque</b> est le dernier mouvement de la Sonate pour piano n° 11. Elle imite la musique des fanfares militaires turques, les janissaires, très à la mode à Vienne au XVIIIᵉ siècle.</p><p>Mozart est, avec <b>Haydn</b>, la grande figure du <b>classicisme</b> viennois : des formes claires et équilibrées, des mélodies élégantes. Il écrit 41 symphonies, dont la <b>Symphonie n° 40</b>, et 27 concertos pour piano.</p><p class=\"key\">Une petite musique de nuit (1787) : sérénade pour cordes. Marche turque : finale de la Sonate n° 11, imitant les fanfares turques. Mozart et Haydn : le classicisme viennois. 41 symphonies.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Une petite musique de nuit",
+         "url": "https://fr.wikipedia.org/wiki/Une_petite_musique_de_nuit"
+        },
+        {
+         "label": "Wikipédia : Musique de la période classique",
+         "url": "https://fr.wikipedia.org/wiki/Musique_de_la_période_classique"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Pour quels instruments est écrite Une petite musique de nuit ?",
+         "choices": [
+          "Des cordes",
+          "Un piano seul",
+          "Un orgue",
+          "Des cuivres"
+         ],
+         "answer": 0,
+         "explain": "Une sérénade.",
+         "source": {
+          "label": "Wikipédia : Une petite musique de nuit",
+          "url": "https://fr.wikipedia.org/wiki/Une_petite_musique_de_nuit"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le titre allemand d'Une petite musique de nuit ?",
+         "answers": [
+          "Eine kleine Nachtmusik",
+          "Kleine Nachtmusik"
+         ],
+         "explain": "Composée en 1787.",
+         "source": {
+          "label": "Wikipédia : Une petite musique de nuit",
+          "url": "https://fr.wikipedia.org/wiki/Une_petite_musique_de_nuit"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle musique la Marche turque imite-t-elle ?",
+         "choices": [
+          "Les fanfares militaires turques",
+          "Les chants des derviches",
+          "Les cloches de Vienne",
+          "Les berceuses orientales"
+         ],
+         "answer": 0,
+         "explain": "Très à la mode à l'époque.",
+         "source": {
+          "label": "Wikipédia : Sonate pour piano no 11 de Mozart",
+          "url": "https://fr.wikipedia.org/wiki/Sonate_pour_piano_no_11_de_Mozart"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quelle œuvre la Marche turque est-elle le dernier mouvement ?",
+         "choices": [
+          "Une sonate pour piano",
+          "Une symphonie",
+          "Un opéra",
+          "Un concerto pour violon"
+         ],
+         "answer": 0,
+         "explain": "La Sonate n° 11.",
+         "source": {
+          "label": "Wikipédia : Sonate pour piano no 11 de Mozart",
+          "url": "https://fr.wikipedia.org/wiki/Sonate_pour_piano_no_11_de_Mozart"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle période musicale appartient Mozart ?",
+         "choices": [
+          "Le classicisme",
+          "Le baroque",
+          "Le romantisme",
+          "L'impressionnisme"
+         ],
+         "answer": 0,
+         "explain": "Avec Haydn.",
+         "source": {
+          "label": "Wikipédia : Musique de la période classique",
+          "url": "https://fr.wikipedia.org/wiki/Musique_de_la_période_classique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel compositeur, ami de Mozart, incarne aussi le classicisme viennois ?",
+         "choices": [
+          "Haydn",
+          "Bach",
+          "Chopin",
+          "Vivaldi"
+         ],
+         "answer": 0,
+         "explain": "Surnommé le « père de la symphonie ».",
+         "source": {
+          "label": "Wikipédia : Joseph Haydn",
+          "url": "https://fr.wikipedia.org/wiki/Joseph_Haydn"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de symphonies Mozart a-t-il composées ?",
+         "answer": 41,
+         "tolerance": 0,
+         "explain": "Selon la numérotation traditionnelle.",
+         "source": {
+          "label": "Wikipédia : Wolfgang Amadeus Mozart",
+          "url": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quand Une petite musique de nuit a-t-elle été publiée ?",
+         "choices": [
+          "Après la mort de Mozart",
+          "Le jour de sa composition",
+          "Pendant son enfance",
+          "Jamais"
+         ],
+         "answer": 0,
+         "explain": "Vers 1827.",
+         "source": {
+          "label": "Wikipédia : Une petite musique de nuit",
+          "url": "https://fr.wikipedia.org/wiki/Une_petite_musique_de_nuit"
+         }
+        }
+       ]
+      },
+      {
+       "id": "moz-2",
+       "title": "Les Noces de Figaro et Don Giovanni",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Avec le librettiste <b>Lorenzo Da Ponte</b>, Mozart écrit trois opéras en italien. <b>Les Noces de Figaro</b> (<b>1786</b>) adaptent la pièce de <b>Beaumarchais</b>, jugée subversive : le valet <b>Figaro</b> et la servante <b>Suzanne</b> veulent se marier, mais leur maître, le <b>comte Almaviva</b>, convoite Suzanne. Les serviteurs finissent par ridiculiser l'aristocrate.</p><b>Don Giovanni</b> (<b>1787</b>), créé à <b>Prague</b>, reprend le mythe de <b>Don Juan</b>, comme Molière avant lui. Son valet <b>Leporello</b> tient la liste de ses conquêtes : rien qu'en Espagne, elles sont « <b>mille et trois</b> ». À la fin, la <b>statue du Commandeur</b>, qu'il a tué, vient l'entraîner en enfer.<p>Le troisième opéra du trio Mozart-Da Ponte est <i>Così fan tutte</i> (1790).</p><p class=\"key\">Librettiste : Lorenzo Da Ponte. Les Noces de Figaro (1786), d'après Beaumarchais : Figaro, Suzanne, le comte Almaviva. Don Giovanni (1787, Prague) : Leporello, les « mille et trois », la statue du Commandeur. Così fan tutte.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Les Noces de Figaro",
+         "url": "https://fr.wikipedia.org/wiki/Les_Noces_de_Figaro"
+        },
+        {
+         "label": "Wikipédia : Don Giovanni",
+         "url": "https://fr.wikipedia.org/wiki/Don_Giovanni"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quel librettiste écrit les textes des Noces de Figaro et de Don Giovanni ?",
+         "answers": [
+          "Da Ponte",
+          "Lorenzo Da Ponte"
+         ],
+         "explain": "Un aventurier italien.",
+         "source": {
+          "label": "Wikipédia : Lorenzo Da Ponte",
+          "url": "https://fr.wikipedia.org/wiki/Lorenzo_Da_Ponte"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel auteur français Les Noces de Figaro sont-elles adaptées ?",
+         "choices": [
+          "Beaumarchais",
+          "Molière",
+          "Marivaux",
+          "Voltaire"
+         ],
+         "answer": 0,
+         "explain": "Sa pièce Le Mariage de Figaro.",
+         "source": {
+          "label": "Wikipédia : Les Noces de Figaro",
+          "url": "https://fr.wikipedia.org/wiki/Les_Noces_de_Figaro"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui veut empêcher le mariage de Figaro et Suzanne ?",
+         "choices": [
+          "Le comte Almaviva",
+          "Don Giovanni",
+          "Leporello",
+          "Le Commandeur"
+         ],
+         "answer": 0,
+         "explain": "Il convoite Suzanne.",
+         "source": {
+          "label": "Wikipédia : Les Noces de Figaro",
+          "url": "https://fr.wikipedia.org/wiki/Les_Noces_de_Figaro"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel mythe Don Giovanni est-il tiré ?",
+         "choices": [
+          "Don Juan",
+          "Faust",
+          "Orphée",
+          "Tristan et Iseut"
+         ],
+         "answer": 0,
+         "explain": "Comme le Dom Juan de Molière.",
+         "source": {
+          "label": "Wikipédia : Don Giovanni",
+          "url": "https://fr.wikipedia.org/wiki/Don_Giovanni"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville est créé Don Giovanni ?",
+         "choices": [
+          "Prague",
+          "Vienne",
+          "Salzbourg",
+          "Milan"
+         ],
+         "answer": 0,
+         "explain": "En 1787.",
+         "source": {
+          "label": "Wikipédia : Don Giovanni",
+          "url": "https://fr.wikipedia.org/wiki/Don_Giovanni"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle le valet de Don Giovanni ?",
+         "answers": [
+          "Leporello"
+         ],
+         "explain": "Il tient la liste des conquêtes.",
+         "source": {
+          "label": "Wikipédia : Don Giovanni",
+          "url": "https://fr.wikipedia.org/wiki/Don_Giovanni"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de conquêtes Don Giovanni compte-t-il en Espagne ?",
+         "answer": 1003,
+         "tolerance": 0,
+         "explain": "« Mille e tre ».",
+         "source": {
+          "label": "Wikipédia : Don Giovanni",
+          "url": "https://fr.wikipedia.org/wiki/Don_Giovanni"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui entraîne Don Giovanni en enfer ?",
+         "choices": [
+          "La statue du Commandeur",
+          "Le diable en personne",
+          "Leporello",
+          "Donna Elvira"
+         ],
+         "answer": 0,
+         "explain": "Le père d'une femme qu'il a séduite.",
+         "source": {
+          "label": "Wikipédia : Don Giovanni",
+          "url": "https://fr.wikipedia.org/wiki/Don_Giovanni"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "En quelle langue sont écrits ces opéras ?",
+         "choices": [
+          "En italien",
+          "En allemand",
+          "En français",
+          "En latin"
+         ],
+         "answer": 0,
+         "explain": "La langue de l'opéra au XVIIIᵉ siècle.",
+         "source": {
+          "label": "Wikipédia : Lorenzo Da Ponte",
+          "url": "https://fr.wikipedia.org/wiki/Lorenzo_Da_Ponte"
+         }
+        }
+       ]
+      },
+      {
+       "id": "moz-3",
+       "title": "La Flûte enchantée",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>La Flûte enchantée</b> (<b>1791</b>) est un opéra en <b>allemand</b>, avec des dialogues parlés, un <i>singspiel</i>, écrit pour un théâtre populaire de Vienne dirigé par <b>Emanuel Schikaneder</b>, auteur du livret.<p>Le prince <b>Tamino</b> doit délivrer <b>Pamina</b>, fille de la <b>Reine de la Nuit</b>, retenue par le sage <b>Sarastro</b>. Il reçoit une <b>flûte</b> magique. Il est accompagné de l'oiseleur <b>Papageno</b>, couvert de plumes, joyeux et peureux, que jouait Schikaneder lui-même.</p><p>L'air de la <b>Reine de la Nuit</b> est l'un des plus difficiles du répertoire : la soprano doit monter jusqu'à un contre-fa suraigu. L'œuvre est remplie de symboles <b>maçonniques</b>, comme le chiffre <b>trois</b> : Mozart était franc-maçon.</p><p class=\"key\">La Flûte enchantée (1791), en allemand, livret de Schikaneder. Tamino, Pamina, Sarastro, l'oiseleur Papageno. L'air suraigu de la Reine de la Nuit. Symboles maçonniques, le chiffre trois.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : La Flûte enchantée",
+         "url": "https://fr.wikipedia.org/wiki/La_Flûte_enchantée"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "En quelle langue est écrite La Flûte enchantée ?",
+         "choices": [
+          "En allemand",
+          "En italien",
+          "En français",
+          "En latin"
+         ],
+         "answer": 0,
+         "explain": "Avec des dialogues parlés.",
+         "source": {
+          "label": "Wikipédia : La Flûte enchantée",
+          "url": "https://fr.wikipedia.org/wiki/La_Flûte_enchantée"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle l'oiseleur couvert de plumes ?",
+         "answers": [
+          "Papageno"
+         ],
+         "explain": "Joué par Schikaneder lui-même.",
+         "source": {
+          "label": "Wikipédia : La Flûte enchantée",
+          "url": "https://fr.wikipedia.org/wiki/La_Flûte_enchantée"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel personnage chante un air célèbre pour sa difficulté suraiguë ?",
+         "choices": [
+          "La Reine de la Nuit",
+          "Pamina",
+          "Papagena",
+          "Sarastro"
+         ],
+         "answer": 0,
+         "explain": "Jusqu'à un contre-fa.",
+         "source": {
+          "label": "Wikipédia : La Flûte enchantée",
+          "url": "https://fr.wikipedia.org/wiki/La_Flûte_enchantée"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui retient Pamina ?",
+         "choices": [
+          "Le sage Sarastro",
+          "La Reine de la Nuit",
+          "Papageno",
+          "Un dragon"
+         ],
+         "answer": 0,
+         "explain": "Il se révèle bienveillant.",
+         "source": {
+          "label": "Wikipédia : La Flûte enchantée",
+          "url": "https://fr.wikipedia.org/wiki/La_Flûte_enchantée"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui a écrit le livret de La Flûte enchantée ?",
+         "answers": [
+          "Schikaneder",
+          "Emanuel Schikaneder"
+         ],
+         "explain": "Directeur d'un théâtre populaire de Vienne.",
+         "source": {
+          "label": "Wikipédia : Emanuel Schikaneder",
+          "url": "https://fr.wikipedia.org/wiki/Emanuel_Schikaneder"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel chiffre symbolique revient sans cesse dans l'œuvre ?",
+         "choices": [
+          "Trois",
+          "Sept",
+          "Treize",
+          "Dix"
+         ],
+         "answer": 0,
+         "explain": "Un symbole maçonnique.",
+         "source": {
+          "label": "Wikipédia : La Flûte enchantée",
+          "url": "https://fr.wikipedia.org/wiki/La_Flûte_enchantée"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle société Mozart appartenait-il ?",
+         "choices": [
+          "La franc-maçonnerie",
+          "L'ordre des Jésuites",
+          "L'Académie française",
+          "Les Templiers"
+         ],
+         "answer": 0,
+         "explain": "L'œuvre en est remplie de symboles.",
+         "source": {
+          "label": "Wikipédia : Mozart et la franc-maçonnerie",
+          "url": "https://fr.wikipedia.org/wiki/Mozart_et_la_franc-maçonnerie"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année est créée La Flûte enchantée ?",
+         "answer": 1791,
+         "tolerance": 0,
+         "explain": "Quelques semaines avant la mort de Mozart.",
+         "source": {
+          "label": "Wikipédia : La Flûte enchantée",
+          "url": "https://fr.wikipedia.org/wiki/La_Flûte_enchantée"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel objet magique reçoit Tamino ?",
+         "choices": [
+          "Une flûte",
+          "Une épée",
+          "Une bague",
+          "Un miroir"
+         ],
+         "answer": 0,
+         "explain": "Papageno reçoit un carillon.",
+         "source": {
+          "label": "Wikipédia : La Flûte enchantée",
+          "url": "https://fr.wikipedia.org/wiki/La_Flûte_enchantée"
+         }
+        }
+       ]
+      },
+      {
+       "id": "moz-4",
+       "title": "Le Requiem",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1791</b>, un mystérieux messager commande à Mozart une messe des morts, un <b>Requiem</b>, en lui demandant de rester anonyme. Le commanditaire était le <b>comte Walsegg</b>, qui voulait l'offrir à la mémoire de sa femme… et le faire passer pour sa propre œuvre.</p><p>Malade et épuisé, Mozart meurt en décembre 1791 sans l'avoir achevé. Sa veuve Constanze, qui a besoin de l'argent de la commande, fait terminer l'œuvre en secret, principalement par son élève <b>Franz Xaver Süssmayr</b>.</p><p>Le <b>Lacrimosa</b> (« jour de larmes ») est le passage le plus célèbre. Selon la tradition, Mozart n'en aurait écrit que les huit premières mesures. Le mystère du messager anonyme a nourri la légende d'un Mozart composant son propre requiem.</p><p class=\"key\">Requiem commandé anonymement en 1791 par le comte Walsegg. Inachevé à la mort de Mozart, complété par Süssmayr à la demande de Constanze. Le Lacrimosa. La légende du requiem pour lui-même.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Requiem (Mozart)",
+         "url": "https://fr.wikipedia.org/wiki/Requiem_(Mozart)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'un requiem ?",
+         "choices": [
+          "Une messe des morts",
+          "Un opéra comique",
+          "Une danse",
+          "Une symphonie joyeuse"
+         ],
+         "answer": 0,
+         "explain": "Du latin requiem, « repos ».",
+         "source": {
+          "label": "Wikipédia : Requiem",
+          "url": "https://fr.wikipedia.org/wiki/Requiem"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a commandé le Requiem de Mozart ?",
+         "choices": [
+          "Le comte Walsegg",
+          "L'empereur",
+          "Salieri",
+          "Le pape"
+         ],
+         "answer": 0,
+         "explain": "Anonymement, par un messager.",
+         "source": {
+          "label": "Wikipédia : Requiem (Mozart)",
+          "url": "https://fr.wikipedia.org/wiki/Requiem_(Mozart)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que voulait faire le commanditaire avec le Requiem ?",
+         "choices": [
+          "Le faire passer pour sa propre œuvre",
+          "Le jouer à son mariage",
+          "Le brûler",
+          "Le vendre à Londres"
+         ],
+         "answer": 0,
+         "explain": "En mémoire de sa femme.",
+         "source": {
+          "label": "Wikipédia : Requiem (Mozart)",
+          "url": "https://fr.wikipedia.org/wiki/Requiem_(Mozart)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Mozart a-t-il terminé son Requiem ?",
+         "choices": [
+          "Non, il meurt avant",
+          "Oui, la veille de sa mort",
+          "Oui, un an avant",
+          "Il ne l'a jamais commencé"
+         ],
+         "answer": 0,
+         "explain": "Il reste inachevé.",
+         "source": {
+          "label": "Wikipédia : Requiem (Mozart)",
+          "url": "https://fr.wikipedia.org/wiki/Requiem_(Mozart)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel élève de Mozart a surtout complété le Requiem ?",
+         "answers": [
+          "Süssmayr",
+          "Franz Xaver Süssmayr",
+          "Sussmayr"
+         ],
+         "explain": "À la demande de Constanze.",
+         "source": {
+          "label": "Wikipédia : Franz Xaver Süssmayr",
+          "url": "https://fr.wikipedia.org/wiki/Franz_Xaver_Süssmayr"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le passage le plus célèbre du Requiem ?",
+         "choices": [
+          "Le Lacrimosa",
+          "Le Gloria",
+          "L'Alléluia",
+          "Le Boléro"
+         ],
+         "answer": 0,
+         "explain": "« Jour de larmes ».",
+         "source": {
+          "label": "Wikipédia : Requiem (Mozart)",
+          "url": "https://fr.wikipedia.org/wiki/Requiem_(Mozart)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi Constanze fait-elle compléter l'œuvre ?",
+         "choices": [
+          "Pour toucher l'argent de la commande",
+          "Pour la gloire de Süssmayr",
+          "Sur ordre de l'empereur",
+          "Pour l'enterrement de Mozart"
+         ],
+         "answer": 0,
+         "explain": "Elle est sans ressources.",
+         "source": {
+          "label": "Wikipédia : Requiem (Mozart)",
+          "url": "https://fr.wikipedia.org/wiki/Requiem_(Mozart)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Mozart compose-t-il son Requiem ?",
+         "answer": 1791,
+         "tolerance": 0,
+         "explain": "L'année de sa mort.",
+         "source": {
+          "label": "Wikipédia : Requiem (Mozart)",
+          "url": "https://fr.wikipedia.org/wiki/Requiem_(Mozart)"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces œuvres de Mozart dans l'ordre.",
+         "items": [
+          "Les Noces de Figaro",
+          "Don Giovanni",
+          "Così fan tutte",
+          "La Flûte enchantée"
+         ],
+         "explain": "1786, 1787, 1790, 1791.",
+         "source": {
+          "label": "Wikipédia : Wolfgang Amadeus Mozart",
+          "url": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "beethoven",
+     "title": "Ludwig van Beethoven",
+     "emoji": "🎼",
+     "bonus": 20,
+     "description": "Le génie sourd, de la Lettre à Élise à l'Ode à la joie.",
+     "lessons": [
+      {
+       "id": "bee-0",
+       "title": "Beethoven, le génie sourd",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Ludwig van Beethoven</b> naît en décembre <b>1770</b> à <b>Bonn</b>, en Allemagne. Son père, alcoolique, le force à travailler le piano pour en faire un nouveau Mozart. En 1792, il s'installe à <b>Vienne</b>, où il prend des leçons avec <b>Haydn</b> et s'impose comme pianiste virtuose.<p>Vers 30 ans, il comprend qu'il devient <b>sourd</b>. Désespéré, il écrit en 1802 une lettre à ses frères, le <b>testament de Heiligenstadt</b>, où il évoque le suicide, mais choisit de vivre pour son art. À la fin de sa vie, totalement sourd, il communique avec ses visiteurs grâce à des <b>cahiers de conversation</b>.</p><p>Il fait le pont entre le <b>classicisme</b> de Mozart et de Haydn et le <b>romantisme</b>, où l'artiste exprime ses passions. Il compose <b>9 symphonies</b>, <b>32 sonates</b> pour piano, un seul opéra, <i>Fidelio</i>, et des quatuors à cordes. Il meurt à Vienne en <b>1827</b> ; des milliers de Viennois suivent son enterrement.</p><p class=\"key\">Né à Bonn en 1770. Vienne en 1792, leçons de Haydn. Surdité dès 30 ans, testament de Heiligenstadt (1802), cahiers de conversation. Pont entre classicisme et romantisme. 9 symphonies, 32 sonates, un opéra (Fidelio). Mort en 1827.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Ludwig van Beethoven",
+         "url": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville naît Beethoven ?",
+         "choices": [
+          "Bonn",
+          "Vienne",
+          "Salzbourg",
+          "Berlin"
+         ],
+         "answer": 0,
+         "explain": "En 1770.",
+         "source": {
+          "label": "Wikipédia : Ludwig van Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année naît Beethoven ?",
+         "answer": 1770,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Ludwig van Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel handicap Beethoven souffre-t-il ?",
+         "choices": [
+          "Il devient sourd",
+          "Il devient aveugle",
+          "Il perd l'usage d'une main",
+          "Il devient muet"
+         ],
+         "answer": 0,
+         "explain": "Dès l'âge de 30 ans environ.",
+         "source": {
+          "label": "Wikipédia : Ludwig van Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle la lettre désespérée écrite par Beethoven en 1802 ?",
+         "choices": [
+          "Le testament de Heiligenstadt",
+          "La Lettre à Élise",
+          "Le testament de Vienne",
+          "L'Ode à la joie"
+         ],
+         "answer": 0,
+         "explain": "Il y choisit de vivre pour son art.",
+         "source": {
+          "label": "Wikipédia : Testament de Heiligenstadt",
+          "url": "https://fr.wikipedia.org/wiki/Testament_de_Heiligenstadt"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Beethoven communique-t-il à la fin de sa vie ?",
+         "choices": [
+          "Par des cahiers de conversation",
+          "Par la langue des signes",
+          "En jouant du piano",
+          "Par des lettres uniquement"
+         ],
+         "answer": 0,
+         "explain": "Ses visiteurs y écrivaient leurs questions.",
+         "source": {
+          "label": "Wikipédia : Ludwig van Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de symphonies Beethoven a-t-il composées ?",
+         "answer": 9,
+         "tolerance": 0,
+         "explain": "La dernière avec chœur.",
+         "source": {
+          "label": "Wikipédia : Ludwig van Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de sonates pour piano Beethoven a-t-il écrites ?",
+         "answer": 32,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Sonates pour piano de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Sonates_pour_piano_de_Beethoven"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le seul opéra de Beethoven ?",
+         "answers": [
+          "Fidelio"
+         ],
+         "explain": "Un hymne à la liberté.",
+         "source": {
+          "label": "Wikipédia : Fidelio",
+          "url": "https://fr.wikipedia.org/wiki/Fidelio"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec quel compositeur Beethoven prend-il des leçons à Vienne ?",
+         "choices": [
+          "Haydn",
+          "Mozart",
+          "Bach",
+          "Salieri uniquement"
+         ],
+         "answer": 0,
+         "explain": "À partir de 1792.",
+         "source": {
+          "label": "Wikipédia : Ludwig van Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Entre quels mouvements Beethoven fait-il le pont ?",
+         "choices": [
+          "Classicisme et romantisme",
+          "Baroque et classicisme",
+          "Romantisme et impressionnisme",
+          "Renaissance et baroque"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Musique romantique",
+          "url": "https://fr.wikipedia.org/wiki/Musique_romantique"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg?width=960",
+         "caption": "Joseph Karl Stieler, Beethoven composant la Missa solemnis, 1820.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg"
+        }
+       ]
+      },
+      {
+       "id": "bee-1",
+       "title": "La Lettre à Élise et la sonate Clair de lune",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>La Lettre à Élise</b> (<i>Für Elise</i>), petite pièce pour piano écrite vers 1810, est sans doute le morceau le plus joué par les apprentis pianistes. Elle n'a été découverte et publiée qu'en <b>1867</b>, quarante ans après la mort de Beethoven. Le mystère d'<b>Élise</b> reste entier : on a proposé que ce soit Thérèse, une élève, dont le prénom aurait été mal déchiffré.<p>La <b>Sonate pour piano n° 14</b> (1801) est dédiée à une jeune élève, la comtesse Giulietta Guicciardi. Beethoven l'appelait « quasi una fantasia ». Son surnom de <b>Clair de lune</b> lui a été donné après sa mort par un critique, à qui le premier mouvement, lent et rêveur, évoquait le reflet de la lune sur un lac.</p><p>Une <b>sonate</b> est une œuvre pour un ou deux instruments, en plusieurs mouvements.</p><p class=\"key\">La Lettre à Élise (vers 1810), publiée en 1867, Élise mystérieuse. Sonate n° 14 « Clair de lune » (1801), dédiée à Giulietta Guicciardi ; surnom donné après sa mort par un critique.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Lettre à Élise",
+         "url": "https://fr.wikipedia.org/wiki/Lettre_à_Élise"
+        },
+        {
+         "label": "Wikipédia : Sonate pour piano no 14 de Beethoven",
+         "url": "https://fr.wikipedia.org/wiki/Sonate_pour_piano_no_14_de_Beethoven"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Pour quel instrument est écrite la Lettre à Élise ?",
+         "choices": [
+          "Le piano",
+          "Le violon",
+          "L'orgue",
+          "La flûte"
+         ],
+         "answer": 0,
+         "explain": "Un classique des apprentis pianistes.",
+         "source": {
+          "label": "Wikipédia : Lettre à Élise",
+          "url": "https://fr.wikipedia.org/wiki/Lettre_à_Élise"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année la Lettre à Élise est-elle publiée ?",
+         "answer": 1867,
+         "tolerance": 0,
+         "explain": "Quarante ans après la mort de Beethoven.",
+         "source": {
+          "label": "Wikipédia : Lettre à Élise",
+          "url": "https://fr.wikipedia.org/wiki/Lettre_à_Élise"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sait-on qui était Élise ?",
+         "choices": [
+          "Non, c'est un mystère",
+          "Oui, sa femme",
+          "Oui, sa sœur",
+          "Oui, une reine"
+         ],
+         "answer": 0,
+         "explain": "Peut-être Thérèse, une élève.",
+         "source": {
+          "label": "Wikipédia : Lettre à Élise",
+          "url": "https://fr.wikipedia.org/wiki/Lettre_à_Élise"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a donné le surnom « Clair de lune » à la Sonate n° 14 ?",
+         "choices": [
+          "Un critique, après la mort de Beethoven",
+          "Beethoven lui-même",
+          "Mozart",
+          "L'éditeur, de son vivant"
+         ],
+         "answer": 0,
+         "explain": "Il y voyait la lune sur un lac.",
+         "source": {
+          "label": "Wikipédia : Sonate pour piano no 14 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Sonate_pour_piano_no_14_de_Beethoven"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À qui est dédiée la sonate Clair de lune ?",
+         "choices": [
+          "À une jeune élève, la comtesse Giulietta Guicciardi",
+          "À Napoléon",
+          "À Haydn",
+          "À l'empereur"
+         ],
+         "answer": 0,
+         "explain": "Beethoven en était amoureux.",
+         "source": {
+          "label": "Wikipédia : Sonate pour piano no 14 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Sonate_pour_piano_no_14_de_Beethoven"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment est le premier mouvement de la sonate Clair de lune ?",
+         "choices": [
+          "Lent et rêveur",
+          "Très rapide et joyeux",
+          "Militaire",
+          "Dansant"
+         ],
+         "answer": 0,
+         "explain": "Les mouvements suivants sont plus vifs.",
+         "source": {
+          "label": "Wikipédia : Sonate pour piano no 14 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Sonate_pour_piano_no_14_de_Beethoven"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Quel est le numéro de la sonate Clair de lune ?",
+         "answer": 14,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Sonate pour piano no 14 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Sonate_pour_piano_no_14_de_Beethoven"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'une sonate ?",
+         "choices": [
+          "Une œuvre pour un ou deux instruments en plusieurs mouvements",
+          "Un opéra court",
+          "Une œuvre pour chœur",
+          "Une chanson populaire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Sonate",
+          "url": "https://fr.wikipedia.org/wiki/Sonate"
+         }
+        }
+       ]
+      },
+      {
+       "id": "bee-2",
+       "title": "L'Héroïque et la Cinquième",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Admirateur de la Révolution, Beethoven dédie sa <b>Symphonie n° 3</b> à <b>Bonaparte</b>. Mais quand il apprend en <b>1804</b> que celui-ci s'est fait <b>sacrer empereur</b>, il raye son nom de la page de titre avec fureur. L'œuvre est rebaptisée <b>Symphonie héroïque</b> (<i>Eroica</i>), « pour célébrer le souvenir d'un grand homme ».</p><p>La <b>Symphonie n° 5</b> (créée en 1808) s'ouvre sur le motif le plus célèbre de la musique : quatre notes, trois brèves et une longue, « ta-ta-ta-taaa ». Selon une anecdote douteuse, Beethoven aurait dit : « Ainsi le <b>destin</b> frappe à la porte. »</p><p>Pendant la Seconde Guerre mondiale, la <b>BBC</b> utilise ce motif pour ses émissions vers l'Europe occupée : trois brèves et une longue, c'est la lettre <b>V</b> en <b>morse</b>, comme <b>Victoire</b>.</p><p class=\"key\">Symphonie n° 3 « Héroïque » : dédiée à Bonaparte, nom rayé quand il devient empereur (1804). Symphonie n° 5 (1808) : quatre notes, « le destin frappe à la porte ». La BBC et le V de la victoire en morse.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Symphonie no 3 de Beethoven",
+         "url": "https://fr.wikipedia.org/wiki/Symphonie_no_3_de_Beethoven"
+        },
+        {
+         "label": "Wikipédia : Symphonie no 5 de Beethoven",
+         "url": "https://fr.wikipedia.org/wiki/Symphonie_no_5_de_Beethoven"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "À qui Beethoven dédie-t-il d'abord sa Symphonie n° 3 ?",
+         "choices": [
+          "Bonaparte",
+          "Louis XVI",
+          "L'empereur d'Autriche",
+          "Haydn"
+         ],
+         "answer": 0,
+         "explain": "Il raye ensuite son nom.",
+         "source": {
+          "label": "Wikipédia : Symphonie no 3 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Symphonie_no_3_de_Beethoven"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi Beethoven raye-t-il le nom de Bonaparte ?",
+         "choices": [
+          "Il s'est fait sacrer empereur",
+          "Il a perdu Waterloo",
+          "Il a refusé la dédicace",
+          "Il a interdit la symphonie"
+         ],
+         "answer": 0,
+         "explain": "En 1804.",
+         "source": {
+          "label": "Wikipédia : Symphonie no 3 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Symphonie_no_3_de_Beethoven"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel surnom porte la Symphonie n° 3 ?",
+         "answers": [
+          "Héroïque",
+          "Eroica",
+          "la Symphonie héroïque",
+          "l'Héroïque"
+         ],
+         "explain": "Eroica en italien.",
+         "source": {
+          "label": "Wikipédia : Symphonie no 3 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Symphonie_no_3_de_Beethoven"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de notes compte le motif d'ouverture de la Cinquième ?",
+         "answer": 4,
+         "tolerance": 0,
+         "explain": "Trois brèves et une longue.",
+         "source": {
+          "label": "Wikipédia : Symphonie no 5 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Symphonie_no_5_de_Beethoven"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui « frappe à la porte » selon l'anecdote ?",
+         "choices": [
+          "Le destin",
+          "La mort",
+          "L'amour",
+          "La guerre"
+         ],
+         "answer": 0,
+         "explain": "Une anecdote probablement inventée.",
+         "source": {
+          "label": "Wikipédia : Symphonie no 5 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Symphonie_no_5_de_Beethoven"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle lettre en morse correspond au rythme du motif ?",
+         "choices": [
+          "V",
+          "S",
+          "O",
+          "B"
+         ],
+         "answer": 0,
+         "explain": "Trois brèves et une longue.",
+         "source": {
+          "label": "Wikipédia : Symphonie no 5 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Symphonie_no_5_de_Beethoven"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle radio utilise ce motif pendant la Seconde Guerre mondiale ?",
+         "choices": [
+          "La BBC",
+          "Radio Paris",
+          "Radio Vatican",
+          "La radio allemande"
+         ],
+         "answer": 0,
+         "explain": "V comme Victoire.",
+         "source": {
+          "label": "Wikipédia : Symphonie no 5 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Symphonie_no_5_de_Beethoven"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année la Cinquième Symphonie est-elle créée ?",
+         "answer": 1808,
+         "tolerance": 0,
+         "explain": "À Vienne, en décembre.",
+         "source": {
+          "label": "Wikipédia : Symphonie no 5 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Symphonie_no_5_de_Beethoven"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_Hornemann.jpg?width=960",
+         "caption": "Beethoven en 1803, à l'époque de la Symphonie héroïque, miniature de Christian Horneman.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Beethoven_Hornemann.jpg"
+        }
+       ]
+      },
+      {
+       "id": "bee-3",
+       "title": "La Neuvième et l'Ode à la joie",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>La <b>Symphonie n° 9</b>, créée à Vienne le 7 mai <b>1824</b>, est la première grande symphonie à intégrer un <b>chœur</b> et des chanteurs solistes. Le dernier mouvement met en musique un poème de <b>Schiller</b>, l'<b>Ode à la joie</b>, qui célèbre la fraternité universelle.</p><p>Lors de la création, Beethoven, totalement <b>sourd</b>, est sur scène pour indiquer les tempos. À la fin, il ne se rend pas compte des acclamations : une chanteuse le fait se retourner pour qu'il voie le public applaudir.</p><p>Un arrangement de l'Ode à la joie, sans paroles, est devenu l'<b>hymne européen</b>. Le manuscrit de la Neuvième est inscrit au registre « Mémoire du monde » de l'Unesco. Selon une légende tenace, la durée des CD (environ 74 minutes) aurait été choisie pour qu'elle tienne sur un seul disque.</p><p class=\"key\">Symphonie n° 9 (1824) : première grande symphonie avec chœur. Ode à la joie, poème de Schiller. Beethoven sourd se retourne pour voir les applaudissements. Hymne européen. Mémoire du monde de l'Unesco.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Symphonie no 9 de Beethoven",
+         "url": "https://fr.wikipedia.org/wiki/Symphonie_no_9_de_Beethoven"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle est la grande nouveauté de la Neuvième Symphonie ?",
+         "choices": [
+          "Un chœur et des chanteurs",
+          "Un piano soliste",
+          "Une durée de cinq minutes",
+          "L'absence de cordes"
+         ],
+         "answer": 0,
+         "explain": "Dans le dernier mouvement.",
+         "source": {
+          "label": "Wikipédia : Symphonie no 9 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Symphonie_no_9_de_Beethoven"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel poète a écrit l'Ode à la joie ?",
+         "answers": [
+          "Schiller",
+          "Friedrich von Schiller",
+          "Friedrich Schiller"
+         ],
+         "explain": "Un hymne à la fraternité.",
+         "source": {
+          "label": "Wikipédia : Ode à la joie",
+          "url": "https://fr.wikipedia.org/wiki/Ode_à_la_joie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quelle institution l'Ode à la joie est-elle l'hymne ?",
+         "choices": [
+          "L'Union européenne",
+          "L'ONU",
+          "Les Jeux olympiques",
+          "L'OTAN"
+         ],
+         "answer": 0,
+         "explain": "Dans une version sans paroles.",
+         "source": {
+          "label": "Wikipédia : Hymne européen",
+          "url": "https://fr.wikipedia.org/wiki/Hymne_européen"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année est créée la Neuvième Symphonie ?",
+         "answer": 1824,
+         "tolerance": 0,
+         "explain": "Le 7 mai, à Vienne.",
+         "source": {
+          "label": "Wikipédia : Symphonie no 9 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Symphonie_no_9_de_Beethoven"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi Beethoven doit-il se retourner à la fin de la création ?",
+         "choices": [
+          "Il est sourd et n'entend pas les applaudissements",
+          "Il est aveugle",
+          "Pour saluer l'empereur",
+          "Pour diriger le chœur"
+         ],
+         "answer": 0,
+         "explain": "Une chanteuse le fait se retourner.",
+         "source": {
+          "label": "Wikipédia : Symphonie no 9 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Symphonie_no_9_de_Beethoven"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel thème célèbre l'Ode à la joie ?",
+         "choices": [
+          "La fraternité universelle",
+          "La guerre",
+          "Le printemps",
+          "La mort"
+         ],
+         "answer": 0,
+         "explain": "« Tous les hommes deviennent frères. »",
+         "source": {
+          "label": "Wikipédia : Ode à la joie",
+          "url": "https://fr.wikipedia.org/wiki/Ode_à_la_joie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où est inscrit le manuscrit de la Neuvième ?",
+         "choices": [
+          "Au registre Mémoire du monde de l'Unesco",
+          "Au Louvre",
+          "À la Bibliothèque du Vatican",
+          "Au Panthéon"
+         ],
+         "answer": 0,
+         "explain": "Depuis 2001.",
+         "source": {
+          "label": "Wikipédia : Symphonie no 9 de Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Symphonie_no_9_de_Beethoven"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces compositeurs dans l'ordre de naissance.",
+         "items": [
+          "Bach",
+          "Mozart",
+          "Beethoven"
+         ],
+         "explain": "1685, 1756, 1770.",
+         "source": {
+          "label": "Wikipédia : Musique classique",
+          "url": "https://fr.wikipedia.org/wiki/Musique_classique"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces œuvres de Beethoven dans l'ordre.",
+         "items": [
+          "Sonate Clair de lune",
+          "Symphonie héroïque",
+          "Cinquième Symphonie",
+          "Neuvième Symphonie"
+         ],
+         "explain": "1801, 1804, 1808, 1824.",
+         "source": {
+          "label": "Wikipédia : Ludwig van Beethoven",
+          "url": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven"
          }
         }
        ]
