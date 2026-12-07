@@ -124,7 +124,7 @@ function viewLesson(id) {
 }
 function figure(img) {
   if (!img) return '';
-  return `<figure class="illus"><img src="${esc(img.src)}" alt="${esc(img.caption)}" loading="lazy">
+  return `<figure class="illus"><img src="${esc(img.src)}" alt="${esc(img.caption)}" loading="lazy" onerror="this.closest('figure').remove()">
     <figcaption>${esc(img.caption)} <a href="${esc(img.page)}" target="_blank" rel="noopener">${esc(img.credit)}</a></figcaption></figure>`;
 }
 const passMark = le => Math.ceil(le.pick * (content.settings.passRatio || 0.8));
