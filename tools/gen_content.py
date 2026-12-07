@@ -7,6 +7,8 @@ from packs_lot3 import ww, eg, hb, lit, WW_IMG, EG_IMG, HB_IMG, LIT_IMG
 from packs_cinema1 import debuts, nv, DEB_IMG, NV_IMG
 from packs_cinema2 import hit, kub, spi, HIT_IMG, KUB_IMG, SPI_IMG
 from packs_cinema3 import cha, kur, cop, CHA_IMG, KUR_IMG, COP_IMG
+from packs_hist2 import rome, ma, ren, ROME_IMG, MA_IMG, REN_IMG
+from packs_geopol import gm, gf, dec, ue, GM_IMG, GF_IMG, DEC_IMG, UE_IMG
 from packs_cinema4 import sco, tar, nol, miy, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
@@ -263,20 +265,27 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 content = {
- "version": 6,
+ "version": 7,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
   {"id":"histoire","title":"Histoire","themes":[
+    {"id":"egypte","title":"L'Égypte antique","emoji":"🏺","bonus":20,"description":"Trois mille ans de pharaons, de pyramides et de dieux, jusqu'au déchiffrement des hiéroglyphes.","lessons":eg},
+    {"id":"rome","title":"La Rome antique","emoji":"🏛️","bonus":20,"description":"De Romulus à la chute de l'Empire : mille ans d'histoire romaine.","lessons":rome},
+    {"id":"moyen-age","title":"Le Moyen Âge","emoji":"🏰","bonus":20,"description":"Clovis, Charlemagne, châteaux forts, croisades et Jeanne d'Arc.","lessons":ma},
+    {"id":"renaissance-decouvertes","title":"Renaissance et grandes découvertes","emoji":"⛵","bonus":20,"description":"Gutenberg, Colomb, Magellan, les conquistadors et la Réforme.","lessons":ren},
     {"id":"revolution","title":"La Révolution française","emoji":"⚔️","bonus":20,"description":"De la crise de 1788 à la chute de Robespierre : comment la France passe de la monarchie absolue à la République.","lessons":rev},
-    {"id":"napoleon","title":"Napoléon et l'Empire","emoji":"🦅","bonus":20,"description":"De la Corse à Sainte-Hélène : l'ascension et la chute de Napoléon Bonaparte.","lessons":nap},
-    {"id":"egypte","title":"L'Égypte antique","emoji":"🏺","bonus":20,"description":"Trois mille ans de pharaons, de pyramides et de dieux, jusqu'au déchiffrement des hiéroglyphes.","lessons":eg}]},
+    {"id":"napoleon","title":"Napoléon et l'Empire","emoji":"🦅","bonus":20,"description":"De la Corse à Sainte-Hélène : l'ascension et la chute de Napoléon Bonaparte.","lessons":nap}]},
   {"id":"geopolitique","title":"Géopolitique","themes":[
-    {"id":"premiere-guerre","title":"La Première Guerre mondiale","emoji":"🎖️","bonus":20,"description":"De Sarajevo au traité de Versailles : la guerre qui a fait basculer le XXᵉ siècle.","lessons":ww}]},
+    {"id":"premiere-guerre","title":"La Première Guerre mondiale","emoji":"🎖️","bonus":20,"description":"De Sarajevo au traité de Versailles : la guerre qui a fait basculer le XXᵉ siècle.","lessons":ww},
+    {"id":"seconde-guerre","title":"La Seconde Guerre mondiale","emoji":"🪖","bonus":20,"description":"De l'invasion de la Pologne à Hiroshima : la guerre la plus meurtrière de l'Histoire.","lessons":gm},
+    {"id":"guerre-froide","title":"La guerre froide","emoji":"🧱","bonus":20,"description":"États-Unis contre URSS : Berlin, Cuba, la Lune, jusqu'à la chute de l'URSS.","lessons":gf},
+    {"id":"decolonisation","title":"La décolonisation","emoji":"🌍","bonus":20,"description":"Gandhi, l'Indochine, l'Algérie et les indépendances africaines.","lessons":dec},
+    {"id":"construction-europeenne","title":"La construction européenne","emoji":"🇪🇺","bonus":20,"description":"De la déclaration Schuman à l'Union à 27 : comment l'Europe s'est unie.","lessons":ue}]},
   {"id":"sciences","title":"Sciences","themes":[
     {"id":"systeme-solaire","title":"Le Système solaire","emoji":"🪐","bonus":20,"description":"Le Soleil, les huit planètes et tout ce qui gravite autour.","lessons":sol},
     {"id":"corps-humain","title":"Le corps humain","emoji":"🫀","bonus":20,"description":"Os, muscles, cœur, cerveau et digestion : la machine que l'on habite.","lessons":hb}]},
