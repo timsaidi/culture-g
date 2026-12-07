@@ -759,8 +759,8 @@
          "answer": 0,
          "explain": "Massalia, fondée vers 600 av. J.-C. par des Phocéens.",
          "source": {
-          "label": "Wikipédia : Massalia",
-          "url": "https://fr.wikipedia.org/wiki/Massalia"
+          "label": "Wikipédia : Marseille antique",
+          "url": "https://fr.wikipedia.org/wiki/Marseille_antique"
          }
         },
         {
@@ -853,8 +853,8 @@
          "answer": 0,
          "explain": "Solon avait fait des réformes plus tôt, vers 594.",
          "source": {
-          "label": "Wikipédia : Clisthène",
-          "url": "https://fr.wikipedia.org/wiki/Clisthène"
+          "label": "Wikipédia : Clisthène (Athènes)",
+          "url": "https://fr.wikipedia.org/wiki/Clisthène_(Athènes)"
          }
         },
         {
@@ -933,8 +933,8 @@
          "answer": 0,
          "explain": "L'ostrakon.",
          "source": {
-          "label": "Wikipédia : Ostracisme",
-          "url": "https://fr.wikipedia.org/wiki/Ostracisme"
+          "label": "Wikipédia : Ostracisme (Grèce antique)",
+          "url": "https://fr.wikipedia.org/wiki/Ostracisme_(Grèce_antique)"
          }
         },
         {
@@ -984,6 +984,14 @@
           "label": "Wikipédia : Démocratie athénienne",
           "url": "https://fr.wikipedia.org/wiki/Démocratie_athénienne"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Parthenon_from_west.jpg?width=960",
+         "caption": "Le Parthénon, sur l'Acropole d'Athènes, vu de l'ouest.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Parthenon_from_west.jpg"
         }
        ]
       },
@@ -1326,6 +1334,14 @@
           "label": "Wikipédia : Ératosthène",
           "url": "https://fr.wikipedia.org/wiki/Ératosthène"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_%28Battle_of_Issus%29_Mosaic.jpg?width=960",
+         "caption": "Alexandre le Grand à la bataille d'Issos : mosaïque de la maison du Faune à Pompéi, vers 100 av. J.-C.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Alexander_%28Battle_of_Issus%29_Mosaic.jpg"
         }
        ]
       }
@@ -4996,6 +5012,14 @@
           "url": "https://fr.wikipedia.org/wiki/Enclosure"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Boulton-Watt_steam_engine_%284803665337%29.jpg?width=960",
+         "caption": "Une machine à vapeur Boulton et Watt de 1785, au Powerhouse Museum de Sydney.",
+         "credit": "CC BY 2.0, Newtown grafitti, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:The_Boulton-Watt_steam_engine_%284803665337%29.jpg"
+        }
        ]
       },
       {
@@ -5134,8 +5158,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Krupp",
-          "url": "https://fr.wikipedia.org/wiki/Krupp"
+          "label": "Wikipédia : Krupp (entreprise)",
+          "url": "https://fr.wikipedia.org/wiki/Krupp_(entreprise)"
          }
         },
         {
@@ -5168,6 +5192,14 @@
           "label": "Wikipédia : Histoire du chemin de fer",
           "url": "https://fr.wikipedia.org/wiki/Histoire_du_chemin_de_fer"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephenson%27s_Rocket_drawing.jpg?width=960",
+         "caption": "La Rocket de George et Robert Stephenson (1829).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Stephenson%27s_Rocket_drawing.jpg"
         }
        ]
       },
@@ -5211,8 +5243,8 @@
          "tolerance": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Loi du 22 mars 1841",
-          "url": "https://fr.wikipedia.org/wiki/Loi_du_22_mars_1841"
+          "label": "Wikipédia : Loi relative au travail des enfants employés dans les manufactures, usines et ateliers",
+          "url": "https://fr.wikipedia.org/wiki/Loi_relative_au_travail_des_enfants_employés_dans_les_manufactures,_usines_et_ateliers"
          }
         },
         {
@@ -5222,8 +5254,8 @@
          "tolerance": 0,
          "explain": "Dans les entreprises de plus de 20 ouvriers.",
          "source": {
-          "label": "Wikipédia : Loi du 22 mars 1841",
-          "url": "https://fr.wikipedia.org/wiki/Loi_du_22_mars_1841"
+          "label": "Wikipédia : Loi relative au travail des enfants employés dans les manufactures, usines et ateliers",
+          "url": "https://fr.wikipedia.org/wiki/Loi_relative_au_travail_des_enfants_employés_dans_les_manufactures,_usines_et_ateliers"
          },
          "unit": "ans"
         },
@@ -5266,8 +5298,8 @@
          "answer": 0,
          "explain": "La loi Le Chapelier (1791) les avait au contraire interdits.",
          "source": {
-          "label": "Wikipédia : Loi Waldeck-Rousseau",
-          "url": "https://fr.wikipedia.org/wiki/Loi_Waldeck-Rousseau"
+          "label": "Wikipédia : Loi du 21 mars 1884 relative à la création des syndicats professionnels",
+          "url": "https://fr.wikipedia.org/wiki/Loi_du_21_mars_1884_relative_à_la_création_des_syndicats_professionnels"
          }
         },
         {
@@ -5475,6 +5507,14 @@
           "label": "Wikipédia : Ford T",
           "url": "https://fr.wikipedia.org/wiki/Ford_T"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ford_assembly_line_-_1913.jpg?width=960",
+         "caption": "La chaîne de montage de l'usine Ford de Highland Park, en 1913.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg"
         }
        ]
       }
@@ -6306,8 +6346,8 @@
          "answer": 0,
          "explain": "Trop visible, il est remplacé par le bleu horizon en 1915.",
          "source": {
-          "label": "Wikipédia : Pantalon rouge garance",
-          "url": "https://fr.wikipedia.org/wiki/Pantalon_rouge_garance"
+          "label": "Wikipédia : Uniformes de l'Armée française",
+          "url": "https://fr.wikipedia.org/wiki/Uniformes_de_l'Armée_française"
          }
         }
        ]
@@ -6631,6 +6671,14 @@
           "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/British_Mark_I_male_tank_Somme_25_September_1916.jpg?width=960",
+         "caption": "Un char britannique Mark I sur la Somme, le 25 septembre 1916, dix jours après la première apparition des chars.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:British_Mark_I_male_tank_Somme_25_September_1916.jpg"
+        }
        ]
       },
       {
@@ -6898,8 +6946,8 @@
          "answer": 0,
          "explain": "La gnôle désigne plutôt l'eau-de-vie.",
          "source": {
-          "label": "Wikipédia : Pinard",
-          "url": "https://fr.wikipedia.org/wiki/Pinard"
+          "label": "Wikipédia : Pinard (vin)",
+          "url": "https://fr.wikipedia.org/wiki/Pinard_(vin)"
          }
         },
         {
@@ -6982,6 +7030,14 @@
           "url": "https://fr.wikipedia.org/wiki/Poilu"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Abri_dans_une_tranch%C3%A9e_%281916%29_-_btv1b69466442.jpg?width=960",
+         "caption": "Un abri dans une tranchée, 1916 (BnF, Gallica).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Abri_dans_une_tranch%C3%A9e_%281916%29_-_btv1b69466442.jpg"
+        }
        ]
       },
       {
@@ -6992,8 +7048,8 @@
        "html": "<p>La Grande Guerre est une guerre industrielle. L'<b>artillerie</b> cause la majorité des blessures et des morts ; le canon français de <b>75 mm</b> est célèbre pour sa cadence de tir. La <b>mitrailleuse</b> rend les assauts frontaux meurtriers. Pour se protéger, les soldats reçoivent en 1915 un casque d'acier, le <b>casque Adrian</b>, et un uniforme <b>bleu horizon</b>, moins visible que le pantalon rouge.</p><p>L'<b>aviation</b>, d'abord utilisée pour observer, devient une arme. Un pilote qui abat au moins <b>cinq</b> avions ennemis est appelé un <b>as</b>. Le Français <b>Georges Guynemer</b> et l'Allemand <b>Manfred von Richthofen</b>, le « <b>Baron rouge</b> », qui pilote un avion peint en rouge et totalise 80 victoires, en sont les plus célèbres.</p><p>Sous la mer, les <b>sous-marins</b> allemands (<b>U-Boote</b>) coulent les navires de commerce pour affamer le Royaume-Uni ; la guerre sous-marine à outrance de <b>1917</b> pousse les États-Unis à entrer en guerre. Sur terre, les chars se perfectionnent : le <b>Renault FT</b> français (1918), avec sa tourelle pivotante, est l'ancêtre de tous les chars modernes.</p><p class=\"key\">Artillerie (canon de 75) : la plupart des pertes. Mitrailleuse. Casque Adrian et bleu horizon (1915). Aviation : un as = 5 victoires ; Guynemer, le Baron rouge (Richthofen, 80 victoires). U-Boote ; guerre sous-marine à outrance (1917) : entrée en guerre des États-Unis. Renault FT, tourelle pivotante.</p>",
        "sources": [
         {
-         "label": "Wikipédia : Armes de la Première Guerre mondiale",
-         "url": "https://fr.wikipedia.org/wiki/Armes_de_la_Première_Guerre_mondiale"
+         "label": "Wikipédia : Liste des armes de la Première Guerre mondiale",
+         "url": "https://fr.wikipedia.org/wiki/Liste_des_armes_de_la_Première_Guerre_mondiale"
         }
        ],
        "questions": [
@@ -7100,8 +7156,8 @@
          "answer": 0,
          "explain": "Les Zeppelins sont des dirigeables.",
          "source": {
-          "label": "Wikipédia : U-Boot",
-          "url": "https://fr.wikipedia.org/wiki/U-Boot"
+          "label": "Wikipédia : U-Boot (sous-marin)",
+          "url": "https://fr.wikipedia.org/wiki/U-Boot_(sous-marin)"
          }
         },
         {
@@ -7299,6 +7355,14 @@
           "url": "https://fr.wikipedia.org/wiki/David_Lloyd_George"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Clemenceau_Nadar.jpg?width=960",
+         "caption": "Georges Clemenceau photographié par Nadar.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Georges_Clemenceau_Nadar.jpg"
+        }
        ]
       },
       {
@@ -7373,8 +7437,8 @@
          "tolerance": 0,
          "explain": "Elle est ravivée chaque soir.",
          "source": {
-          "label": "Wikipédia : Flamme sous l'Arc de triomphe",
-          "url": "https://fr.wikipedia.org/wiki/Flamme_sous_l'Arc_de_triomphe"
+          "label": "Wikipédia : Tombe du Soldat inconnu (France)",
+          "url": "https://fr.wikipedia.org/wiki/Tombe_du_Soldat_inconnu_(France)"
          }
         },
         {
@@ -8504,6 +8568,14 @@
           "url": "https://fr.wikipedia.org/wiki/Seconde_Guerre_mondiale"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Troops_evacuated_from_Dunkirk_on_a_destroyer_about_to_berth_at_Dover%2C_31_May_1940._H1637.jpg?width=960",
+         "caption": "Des soldats évacués de Dunkerque arrivent à Douvres sur un destroyer, le 31 mai 1940 (Imperial War Museum).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Troops_evacuated_from_Dunkirk_on_a_destroyer_about_to_berth_at_Dover%2C_31_May_1940._H1637.jpg"
+        }
        ]
       },
       {
@@ -8908,8 +8980,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Commando Kieffer",
-          "url": "https://fr.wikipedia.org/wiki/Commando_Kieffer"
+          "label": "Wikipédia : Commandos Kieffer (France libre)",
+          "url": "https://fr.wikipedia.org/wiki/Commandos_Kieffer_(France_libre)"
          }
         },
         {
@@ -9007,6 +9079,14 @@
           "label": "Wikipédia : Seconde Guerre mondiale",
           "url": "https://fr.wikipedia.org/wiki/Seconde_Guerre_mondiale"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Into_the_Jaws_of_Death_23-0455M_edit.jpg?width=960",
+         "caption": "« Dans les mâchoires de la mort » : des soldats américains débarquent à Omaha Beach le 6 juin 1944.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg"
         }
        ]
       }
@@ -9175,6 +9255,14 @@
           "label": "Wikipédia : Douglas MacArthur",
           "url": "https://fr.wikipedia.org/wiki/Douglas_MacArthur"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/USS_Arizona_%28BB-39%29_burning_at_Pearl_Harbor_1941.jpg?width=960",
+         "caption": "Le cuirassé USS Arizona en flammes à Pearl Harbor, le 7 décembre 1941.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:USS_Arizona_%28BB-39%29_burning_at_Pearl_Harbor_1941.jpg"
         }
        ]
       },
@@ -9364,8 +9452,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Saut d'île en île",
-          "url": "https://fr.wikipedia.org/wiki/Saut_d'île_en_île"
+          "label": "Wikipédia : Guerre du Pacifique",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_du_Pacifique"
          }
         },
         {
@@ -9492,8 +9580,8 @@
          "answer": 0,
          "explain": "Elles ne servent plus à rien militairement.",
          "source": {
-          "label": "Wikipédia : Saut d'île en île",
-          "url": "https://fr.wikipedia.org/wiki/Saut_d'île_en_île"
+          "label": "Wikipédia : Guerre du Pacifique",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_du_Pacifique"
          }
         }
        ]
@@ -9668,6 +9756,14 @@
           "label": "Wikipédia : Capitulation du Japon",
           "url": "https://fr.wikipedia.org/wiki/Capitulation_du_Japon"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nagasakibomb.jpg?width=960",
+         "caption": "Le champignon atomique au-dessus de Nagasaki, le 9 août 1945.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg"
         }
        ]
       }
@@ -33293,8 +33389,8 @@
          "url": "https://fr.wikipedia.org/wiki/Antonio_Vivaldi"
         },
         {
-         "label": "Wikipédia : Ospedale della Pietà",
-         "url": "https://fr.wikipedia.org/wiki/Ospedale_della_Pietà"
+         "label": "Wikipédia : Pio Ospedale della Pietà",
+         "url": "https://fr.wikipedia.org/wiki/Pio_Ospedale_della_Pietà"
         }
        ],
        "questions": [
@@ -33369,8 +33465,8 @@
          "answer": 0,
          "explain": "Son orchestre féminin était réputé.",
          "source": {
-          "label": "Wikipédia : Ospedale della Pietà",
-          "url": "https://fr.wikipedia.org/wiki/Ospedale_della_Pietà"
+          "label": "Wikipédia : Pio Ospedale della Pietà",
+          "url": "https://fr.wikipedia.org/wiki/Pio_Ospedale_della_Pietà"
          }
         },
         {
@@ -33447,6 +33543,14 @@
           "label": "Wikipédia : Antonio Vivaldi",
           "url": "https://fr.wikipedia.org/wiki/Antonio_Vivaldi"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Vivaldi.jpg?width=960",
+         "caption": "Portrait présumé d'Antonio Vivaldi, anonyme, vers 1723 (Bologne).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Antonio_Vivaldi.jpg"
         }
        ]
       },
@@ -35740,6 +35844,14 @@
           "url": "https://fr.wikipedia.org/wiki/Frédéric_Chopin"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic_Chopin_photo.jpeg?width=960",
+         "caption": "Frédéric Chopin photographié en 1849, l'année de sa mort, par Louis-Auguste Bisson.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg"
+        }
        ]
       },
       {
@@ -35893,6 +36005,14 @@
           "url": "https://fr.wikipedia.org/wiki/Préludes_(Chopin)"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Sand_by_Nadar%2C_1864.jpg?width=960",
+         "caption": "George Sand photographiée par Nadar en 1864.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:George_Sand_by_Nadar%2C_1864.jpg"
+        }
        ]
       },
       {
@@ -35924,8 +36044,8 @@
          "answer": 0,
          "explain": "Il en écrit une vingtaine.",
          "source": {
-          "label": "Wikipédia : Nocturne",
-          "url": "https://fr.wikipedia.org/wiki/Nocturne"
+          "label": "Wikipédia : Nocturne (musique)",
+          "url": "https://fr.wikipedia.org/wiki/Nocturne_(musique)"
          }
         },
         {
@@ -35972,8 +36092,8 @@
          "answer": 0,
          "explain": "Elle dure en général un peu plus d'une minute et demie.",
          "source": {
-          "label": "Wikipédia : Valse op. 64 no 1 (Chopin)",
-          "url": "https://fr.wikipedia.org/wiki/Valse_op._64_no_1_(Chopin)"
+          "label": "Wikipédia : Valse minute",
+          "url": "https://fr.wikipedia.org/wiki/Valse_minute"
          }
         },
         {
@@ -36213,6 +36333,14 @@
           "label": "Wikipédia : Piotr Ilitch Tchaïkovski",
           "url": "https://fr.wikipedia.org/wiki/Piotr_Ilitch_Tchaïkovski"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tchaikovsky%2C_head-and-shoulders_portrait.jpg?width=960",
+         "caption": "Piotr Ilitch Tchaïkovski.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Tchaikovsky%2C_head-and-shoulders_portrait.jpg"
         }
        ]
       },
@@ -36708,6 +36836,14 @@
           "url": "https://fr.wikipedia.org/wiki/Claude_Debussy"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Debussy_ca_1908%2C_foto_av_F%C3%A9lix_Nadar.jpg?width=960",
+         "caption": "Claude Debussy vers 1908, atelier Nadar.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Claude_Debussy_ca_1908%2C_foto_av_F%C3%A9lix_Nadar.jpg"
+        }
        ]
       },
       {
@@ -36862,6 +36998,14 @@
           "label": "Wikipédia : Claude Debussy",
           "url": "https://fr.wikipedia.org/wiki/Claude_Debussy"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=960",
+         "caption": "Hokusai, La Grande Vague de Kanagawa (vers 1831), dont un détail orne la partition de La Mer.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
         }
        ]
       },
@@ -37104,8 +37248,8 @@
          "answer": 0,
          "explain": "Écrit par un librettiste.",
          "source": {
-          "label": "Wikipédia : Livret",
-          "url": "https://fr.wikipedia.org/wiki/Livret"
+          "label": "Wikipédia : Livret (musique)",
+          "url": "https://fr.wikipedia.org/wiki/Livret_(musique)"
          }
         },
         {
@@ -37200,8 +37344,8 @@
          "answer": 0,
          "explain": "L'air exprime les sentiments ; le récitatif fait avancer l'action.",
          "source": {
-          "label": "Wikipédia : Air (musique)",
-          "url": "https://fr.wikipedia.org/wiki/Air_(musique)"
+          "label": "Wikipédia : Aria",
+          "url": "https://fr.wikipedia.org/wiki/Aria"
          }
         }
        ]
@@ -37368,6 +37512,14 @@
           "url": "https://fr.wikipedia.org/wiki/Giuseppe_Verdi"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe_Verdi_by_Giovanni_Boldini.jpg?width=960",
+         "caption": "Giovanni Boldini, portrait de Giuseppe Verdi, 1886.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Giovanni_Boldini.jpg"
+        }
        ]
       },
       {
@@ -37523,8 +37675,8 @@
          "answer": 0,
          "explain": "Puccini en est le maître.",
          "source": {
-          "label": "Wikipédia : Vérisme (musique)",
-          "url": "https://fr.wikipedia.org/wiki/Vérisme_(musique)"
+          "label": "Wikipédia : Vérisme",
+          "url": "https://fr.wikipedia.org/wiki/Vérisme"
          }
         },
         {
@@ -37541,6 +37693,14 @@
           "label": "Wikipédia : Giacomo Puccini",
           "url": "https://fr.wikipedia.org/wiki/Giacomo_Puccini"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Giacomo_Puccini_1897_autograph.jpg?width=960",
+         "caption": "Giacomo Puccini en 1897, l'année après La Bohème.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Giacomo_Puccini_1897_autograph.jpg"
         }
        ]
       },
@@ -37716,6 +37876,14 @@
           "url": "https://fr.wikipedia.org/wiki/Carmen_(opéra)"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Bizet_-_btv1b84158420.jpg?width=960",
+         "caption": "Georges Bizet (BnF, Gallica).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Georges_Bizet_-_btv1b84158420.jpg"
+        }
        ]
       }
      ],
@@ -37821,8 +37989,8 @@
          "answer": 0,
          "explain": "Virtuose de la guitare électrique dès les années 1940.",
          "source": {
-          "label": "Wikipédia : Sister Rosetta Tharpe",
-          "url": "https://fr.wikipedia.org/wiki/Sister_Rosetta_Tharpe"
+          "label": "Wikipédia : Rosetta Tharpe",
+          "url": "https://fr.wikipedia.org/wiki/Rosetta_Tharpe"
          }
         },
         {
@@ -37888,6 +38056,14 @@
           "label": "Wikipédia : Rock 'n' roll",
           "url": "https://fr.wikipedia.org/wiki/Rock_'n'_roll"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sister_Rosetta_Tharpe_%281938_publicity_photo_with_guitar%29.jpg?width=960",
+         "caption": "Sister Rosetta Tharpe et sa guitare, photo publicitaire de 1938.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Sister_Rosetta_Tharpe_%281938_publicity_photo_with_guitar%29.jpg"
         }
        ]
       },
@@ -38046,6 +38222,14 @@
           "label": "Wikipédia : Buddy Holly",
           "url": "https://fr.wikipedia.org/wiki/Buddy_Holly"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chuck_Berry_1957.jpg?width=960",
+         "caption": "Chuck Berry en 1957, photo publicitaire.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Chuck_Berry_1957.jpg"
         }
        ]
       },
@@ -38212,6 +38396,14 @@
           "url": "https://fr.wikipedia.org/wiki/Elvis_Presley"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Elvis_Presley_promoting_Jailhouse_Rock.jpg?width=960",
+         "caption": "Elvis Presley en 1957, photo promotionnelle du film Le Rock du bagne (Jailhouse Rock).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg"
+        }
        ]
       },
       {
@@ -38286,8 +38478,8 @@
          "answer": 0,
          "explain": "En 1959.",
          "source": {
-          "label": "Wikipédia : Salut les copains",
-          "url": "https://fr.wikipedia.org/wiki/Salut_les_copains"
+          "label": "Wikipédia : Salut les copains (émission de radio)",
+          "url": "https://fr.wikipedia.org/wiki/Salut_les_copains_(émission_de_radio)"
          }
         },
         {
@@ -38302,8 +38494,8 @@
          "answer": 0,
          "explain": "Près de 150 000 jeunes.",
          "source": {
-          "label": "Wikipédia : Salut les copains",
-          "url": "https://fr.wikipedia.org/wiki/Salut_les_copains"
+          "label": "Wikipédia : Salut les copains (émission de radio)",
+          "url": "https://fr.wikipedia.org/wiki/Salut_les_copains_(émission_de_radio)"
          }
         },
         {
@@ -38477,8 +38669,8 @@
          "answer": 0,
          "explain": "Le Marquee est à Londres, lié aux Rolling Stones.",
          "source": {
-          "label": "Wikipédia : The Cavern Club",
-          "url": "https://fr.wikipedia.org/wiki/The_Cavern_Club"
+          "label": "Wikipédia : Cavern Club",
+          "url": "https://fr.wikipedia.org/wiki/Cavern_Club"
          }
         },
         {
@@ -38702,6 +38894,14 @@
           "url": "https://fr.wikipedia.org/wiki/The_Beatles"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Beatles_arrive_at_JFK_Airport.jpg?width=960",
+         "caption": "Les Beatles arrivent à l'aéroport JFK de New York, le 7 février 1964, deux jours avant le Ed Sullivan Show.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:The_Beatles_arrive_at_JFK_Airport.jpg"
+        }
        ]
       },
       {
@@ -38712,8 +38912,8 @@
        "html": "<p>Avec <b>Rubber Soul</b> (1965) et <b>Revolver</b> (1966), les Beatles deviennent plus ambitieux. George Harrison introduit le <b>sitar</b> indien, appris auprès de <b>Ravi Shankar</b>. Les concerts, où l'on n'entend rien à cause des cris, les lassent : le <b>29 août 1966</b>, à San Francisco, ils donnent leur <b>dernier concert payant</b>.</p><p>Ils se consacrent alors au studio, à <b>Abbey Road</b>, à Londres. En juin <b>1967</b> sort <b>Sgt. Pepper's Lonely Hearts Club Band</b>, souvent cité comme l'un des albums les plus importants de l'histoire du rock. Le groupe s'y invente un double imaginaire, une fanfare. Sa pochette, conçue notamment par l'artiste <b>Peter Blake</b>, montre les Beatles entourés d'une foule de célébrités.</p><p>Le <b>25 juin 1967</b>, ils chantent <b>All You Need Is Love</b> en direct dans <b>Our World</b>, la première émission diffusée en mondovision par satellite. En août 1967, <b>Brian Epstein</b> meurt. En 1968, les Beatles partent en Inde méditer auprès du Maharishi Mahesh Yogi.</p><p class=\"key\">Rubber Soul (1965), Revolver (1966). Sitar de Harrison (Ravi Shankar). Dernier concert payant le 29 août 1966. Studios d'Abbey Road. Sgt. Pepper (juin 1967), pochette de Peter Blake. All You Need Is Love dans Our World (25 juin 1967), en mondovision. Mort d'Epstein (août 1967). Inde (1968).</p>",
        "sources": [
         {
-         "label": "Wikipédia : Sgt. Pepper's Lonely Hearts Club Band",
-         "url": "https://fr.wikipedia.org/wiki/Sgt._Pepper's_Lonely_Hearts_Club_Band"
+         "label": "Wikipédia : Sgt. Pepper's Lonely Hearts Club Band (album)",
+         "url": "https://fr.wikipedia.org/wiki/Sgt._Pepper's_Lonely_Hearts_Club_Band_(album)"
         },
         {
          "label": "Wikipédia : The Beatles",
@@ -38787,8 +38987,8 @@
          "tolerance": 0,
          "explain": "En juin.",
          "source": {
-          "label": "Wikipédia : Sgt. Pepper's Lonely Hearts Club Band",
-          "url": "https://fr.wikipedia.org/wiki/Sgt._Pepper's_Lonely_Hearts_Club_Band"
+          "label": "Wikipédia : Sgt. Pepper's Lonely Hearts Club Band (album)",
+          "url": "https://fr.wikipedia.org/wiki/Sgt._Pepper's_Lonely_Hearts_Club_Band_(album)"
          }
         },
         {
@@ -38803,8 +39003,8 @@
          "answer": 0,
          "explain": "Warhol signe la pochette de Sticky Fingers des Rolling Stones.",
          "source": {
-          "label": "Wikipédia : Sgt. Pepper's Lonely Hearts Club Band",
-          "url": "https://fr.wikipedia.org/wiki/Sgt._Pepper's_Lonely_Hearts_Club_Band"
+          "label": "Wikipédia : Sgt. Pepper's Lonely Hearts Club Band (album)",
+          "url": "https://fr.wikipedia.org/wiki/Sgt._Pepper's_Lonely_Hearts_Club_Band_(album)"
          }
         },
         {
@@ -38819,8 +39019,8 @@
          "answer": 0,
          "explain": "Le 25 juin 1967, dans Our World.",
          "source": {
-          "label": "Wikipédia : Our World",
-          "url": "https://fr.wikipedia.org/wiki/Our_World"
+          "label": "Wikipédia : Mondovision",
+          "url": "https://fr.wikipedia.org/wiki/Mondovision"
          }
         },
         {
@@ -38880,8 +39080,8 @@
        "html": "<p>En <b>1968</b> sort un double album sans titre, à la pochette toute blanche : on l'appelle l'<b>Album blanc</b>. Les tensions montent, aggravées par les affaires de leur société <b>Apple</b> et la présence de <b>Yoko Ono</b>, compagne de Lennon, en studio. Le <b>30 janvier 1969</b>, ils donnent un concert improvisé <b>sur le toit</b> de l'immeuble Apple, à Londres : c'est leur dernière apparition publique.</p><b>Abbey Road</b> (septembre 1969) est le dernier album enregistré : sa pochette montre les quatre Beatles traversant un <b>passage piéton</b> devant le studio, l'une des photos les plus imitées au monde. <b>Let It Be</b>, enregistré avant, sort en dernier, en mai <b>1970</b>, juste après l'annonce par McCartney de son départ, en avril.<p>Chacun mène ensuite une carrière solo. Le <b>8 décembre 1980</b>, <b>John Lennon</b> est assassiné devant son immeuble de New York, le Dakota, par Mark David Chapman. George Harrison meurt d'un cancer en <b>2001</b>. En 2023, une dernière chanson, <b>Now and Then</b>, est publiée à partir d'une maquette de Lennon, dont la voix a été isolée grâce à l'intelligence artificielle.</p><p class=\"key\">Album blanc (1968). Tensions : Apple, Yoko Ono. Concert sur le toit d'Apple, 30 janvier 1969. Abbey Road (1969), dernier enregistré, pochette du passage piéton. Let It Be, sorti en dernier (mai 1970). McCartney annonce son départ en avril 1970. Lennon assassiné le 8 décembre 1980. Harrison mort en 2001. Now and Then (2023).</p>",
        "sources": [
         {
-         "label": "Wikipédia : Abbey Road",
-         "url": "https://fr.wikipedia.org/wiki/Abbey_Road"
+         "label": "Wikipédia : Abbey Road (album)",
+         "url": "https://fr.wikipedia.org/wiki/Abbey_Road_(album)"
         },
         {
          "label": "Wikipédia : The Beatles",
@@ -38933,8 +39133,8 @@
          "answer": 0,
          "explain": "Devant le studio.",
          "source": {
-          "label": "Wikipédia : Abbey Road",
-          "url": "https://fr.wikipedia.org/wiki/Abbey_Road"
+          "label": "Wikipédia : Abbey Road (album)",
+          "url": "https://fr.wikipedia.org/wiki/Abbey_Road_(album)"
          }
         },
         {
@@ -38949,8 +39149,8 @@
          "answer": 0,
          "explain": "Let It Be sort après mais a été enregistré avant.",
          "source": {
-          "label": "Wikipédia : Abbey Road",
-          "url": "https://fr.wikipedia.org/wiki/Abbey_Road"
+          "label": "Wikipédia : Abbey Road (album)",
+          "url": "https://fr.wikipedia.org/wiki/Abbey_Road_(album)"
          }
         },
         {
@@ -39040,8 +39240,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Now and Then (chanson)",
-          "url": "https://fr.wikipedia.org/wiki/Now_and_Then_(chanson)"
+          "label": "Wikipédia : Now and Then (chanson des Beatles)",
+          "url": "https://fr.wikipedia.org/wiki/Now_and_Then_(chanson_des_Beatles)"
          }
         }
        ]
@@ -39129,8 +39329,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Brian Jones",
-          "url": "https://fr.wikipedia.org/wiki/Brian_Jones"
+          "label": "Wikipédia : Brian Jones (musicien)",
+          "url": "https://fr.wikipedia.org/wiki/Brian_Jones_(musicien)"
          }
         },
         {
@@ -39267,8 +39467,8 @@
          "answer": 0,
          "explain": "À 27 ans.",
          "source": {
-          "label": "Wikipédia : Brian Jones",
-          "url": "https://fr.wikipedia.org/wiki/Brian_Jones"
+          "label": "Wikipédia : Brian Jones (musicien)",
+          "url": "https://fr.wikipedia.org/wiki/Brian_Jones_(musicien)"
          }
         },
         {
@@ -39704,6 +39904,14 @@
           "url": "https://fr.wikipedia.org/wiki/Brian_May"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen_-_Freddie_Mercury.jpg?width=960",
+         "caption": "Freddie Mercury sur scène en 1977.",
+         "credit": "CC BY 2.0, Carl Lender, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Queen_-_Freddie_Mercury.jpg"
+        }
        ]
       },
       {
@@ -39731,8 +39939,8 @@
          "answer": 0,
          "explain": "En 1975.",
          "source": {
-          "label": "Wikipédia : A Night at the Opera",
-          "url": "https://fr.wikipedia.org/wiki/A_Night_at_the_Opera"
+          "label": "Wikipédia : A Night at the Opera (album de Queen)",
+          "url": "https://fr.wikipedia.org/wiki/A_Night_at_the_Opera_(album_de_Queen)"
          }
         },
         {
@@ -39849,8 +40057,8 @@
          "answer": 0,
          "explain": "Le titre de l'album vient d'un film des Marx Brothers.",
          "source": {
-          "label": "Wikipédia : A Night at the Opera",
-          "url": "https://fr.wikipedia.org/wiki/A_Night_at_the_Opera"
+          "label": "Wikipédia : A Night at the Opera (album de Queen)",
+          "url": "https://fr.wikipedia.org/wiki/A_Night_at_the_Opera_(album_de_Queen)"
          }
         }
        ]
@@ -40092,8 +40300,8 @@
          "answer": 0,
          "explain": "Le 20 avril 1992.",
          "source": {
-          "label": "Wikipédia : Freddie Mercury Tribute Concert",
-          "url": "https://fr.wikipedia.org/wiki/Freddie_Mercury_Tribute_Concert"
+          "label": "Wikipédia : Freddie Mercury",
+          "url": "https://fr.wikipedia.org/wiki/Freddie_Mercury"
          }
         },
         {
@@ -40108,8 +40316,8 @@
          "answer": 0,
          "explain": "Sorti en 1995.",
          "source": {
-          "label": "Wikipédia : Made in Heaven",
-          "url": "https://fr.wikipedia.org/wiki/Made_in_Heaven"
+          "label": "Wikipédia : Made in Heaven (album de Queen)",
+          "url": "https://fr.wikipedia.org/wiki/Made_in_Heaven_(album_de_Queen)"
          }
         },
         {
@@ -40785,8 +40993,8 @@
          "answer": 0,
          "explain": "Le mur est tombé le 9 novembre 1989.",
          "source": {
-          "label": "Wikipédia : The Wall – Live in Berlin",
-          "url": "https://fr.wikipedia.org/wiki/The_Wall_–_Live_in_Berlin"
+          "label": "Wikipédia : The Wall Live in Berlin",
+          "url": "https://fr.wikipedia.org/wiki/The_Wall_Live_in_Berlin"
          }
         },
         {
@@ -40948,8 +41156,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Off the Wall",
-          "url": "https://fr.wikipedia.org/wiki/Off_the_Wall"
+          "label": "Wikipédia : Off the Wall (album)",
+          "url": "https://fr.wikipedia.org/wiki/Off_the_Wall_(album)"
          }
         },
         {
@@ -41049,8 +41257,8 @@
          "answer": 0,
          "explain": "Scorsese réalisera le clip de Bad.",
          "source": {
-          "label": "Wikipédia : Thriller (clip)",
-          "url": "https://fr.wikipedia.org/wiki/Thriller_(clip)"
+          "label": "Wikipédia : Thriller (clip de Michael Jackson)",
+          "url": "https://fr.wikipedia.org/wiki/Thriller_(clip_de_Michael_Jackson)"
          }
         },
         {
@@ -41065,8 +41273,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Thriller (clip)",
-          "url": "https://fr.wikipedia.org/wiki/Thriller_(clip)"
+          "label": "Wikipédia : Thriller (clip de Michael Jackson)",
+          "url": "https://fr.wikipedia.org/wiki/Thriller_(clip_de_Michael_Jackson)"
          }
         },
         {
@@ -41113,8 +41321,8 @@
          "answer": 0,
          "explain": "Un vrai court métrage.",
          "source": {
-          "label": "Wikipédia : Thriller (clip)",
-          "url": "https://fr.wikipedia.org/wiki/Thriller_(clip)"
+          "label": "Wikipédia : Thriller (clip de Michael Jackson)",
+          "url": "https://fr.wikipedia.org/wiki/Thriller_(clip_de_Michael_Jackson)"
          }
         },
         {
@@ -41160,8 +41368,8 @@
          "answer": 0,
          "explain": "Le 25 mars 1983.",
          "source": {
-          "label": "Wikipédia : Moonwalk (danse)",
-          "url": "https://fr.wikipedia.org/wiki/Moonwalk_(danse)"
+          "label": "Wikipédia : Moonwalk",
+          "url": "https://fr.wikipedia.org/wiki/Moonwalk"
          }
         },
         {
@@ -41176,8 +41384,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Moonwalk (danse)",
-          "url": "https://fr.wikipedia.org/wiki/Moonwalk_(danse)"
+          "label": "Wikipédia : Moonwalk",
+          "url": "https://fr.wikipedia.org/wiki/Moonwalk"
          }
         },
         {
@@ -41290,6 +41498,14 @@
           "label": "Wikipédia : Michael Jackson",
           "url": "https://fr.wikipedia.org/wiki/Michael_Jackson"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Ronald_Reagan_and_Nancy_Reagan_with_Michael_Jackson_at_The_Diplomatic_Entrance_During_Ceremony_to_Present_a_Plaque_to_Michael_Jackson_in_Recognition_of_His_Lifetime_of_Ach_-_DPLA_-_a413ebe778f9d0d95384ce2418eeb0e1.jpg?width=960",
+         "caption": "Michael Jackson reçu à la Maison-Blanche par Ronald et Nancy Reagan, mai 1984.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_and_Nancy_Reagan_with_Michael_Jackson_at_The_Diplomatic_Entrance_During_Ceremony_to_Present_a_Plaque_to_Michael_Jackson_in_Recognition_of_His_Lifetime_of_Ach_-_DPLA_-_a413ebe778f9d0d95384ce2418eeb0e1.jpg"
         }
        ]
       },
@@ -41556,8 +41772,8 @@
          "answer": 0,
          "explain": "La musique est de Louiguy.",
          "source": {
-          "label": "Wikipédia : La Vie en rose (chanson)",
-          "url": "https://fr.wikipedia.org/wiki/La_Vie_en_rose_(chanson)"
+          "label": "Wikipédia : La Vie en rose",
+          "url": "https://fr.wikipedia.org/wiki/La_Vie_en_rose"
          }
         },
         {
@@ -41683,8 +41899,8 @@
          "answer": 0,
          "explain": "En 1959.",
          "source": {
-          "label": "Wikipédia : Milord (chanson)",
-          "url": "https://fr.wikipedia.org/wiki/Milord_(chanson)"
+          "label": "Wikipédia : Milord",
+          "url": "https://fr.wikipedia.org/wiki/Milord"
          }
         },
         {
@@ -41761,6 +41977,14 @@
           "label": "Wikipédia : La Môme",
           "url": "https://fr.wikipedia.org/wiki/La_Môme"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edith_Piaf_zingt_in_ons_land%2C_Bestanddeelnr_914-6441.jpg?width=960",
+         "caption": "Édith Piaf en concert aux Pays-Bas, décembre 1962, un an avant sa mort.",
+         "credit": "CC0, Nationaal Archief, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Edith_Piaf_zingt_in_ons_land%2C_Bestanddeelnr_914-6441.jpg"
         }
        ]
       }
@@ -41921,6 +42145,14 @@
           "url": "https://fr.wikipedia.org/wiki/Jacques_Brel"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques_Brel_%281962%29.jpg?width=960",
+         "caption": "Jacques Brel en 1962.",
+         "credit": "CC BY-SA 3.0, Jack de Nijs (Anefo), Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Jacques_Brel_%281962%29.jpg"
+        }
        ]
       },
       {
@@ -41964,8 +42196,8 @@
          "answer": 0,
          "explain": "En 1968.",
          "source": {
-          "label": "Wikipédia : L'Homme de la Mancha",
-          "url": "https://fr.wikipedia.org/wiki/L'Homme_de_la_Mancha"
+          "label": "Wikipédia : L'Homme de la Mancha (comédie musicale)",
+          "url": "https://fr.wikipedia.org/wiki/L'Homme_de_la_Mancha_(comédie_musicale)"
          }
         },
         {
@@ -42028,8 +42260,8 @@
          "answer": 0,
          "explain": "En 1977.",
          "source": {
-          "label": "Wikipédia : Les Marquises (album)",
-          "url": "https://fr.wikipedia.org/wiki/Les_Marquises_(album)"
+          "label": "Wikipédia : Jacques Brel",
+          "url": "https://fr.wikipedia.org/wiki/Jacques_Brel"
          }
         },
         {
@@ -42139,8 +42371,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Service du travail obligatoire",
-          "url": "https://fr.wikipedia.org/wiki/Service_du_travail_obligatoire"
+          "label": "Wikipédia : Service du travail obligatoire (France)",
+          "url": "https://fr.wikipedia.org/wiki/Service_du_travail_obligatoire_(France)"
          }
         },
         {
@@ -42203,8 +42435,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Le Gorille",
-          "url": "https://fr.wikipedia.org/wiki/Le_Gorille"
+          "label": "Wikipédia : Le Gorille (chanson)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Gorille_(chanson)"
          }
         },
         {
@@ -42648,8 +42880,8 @@
          "answer": 0,
          "explain": "Aux armes et cætera, 1979.",
          "source": {
-          "label": "Wikipédia : Aux armes et cætera",
-          "url": "https://fr.wikipedia.org/wiki/Aux_armes_et_cætera"
+          "label": "Wikipédia : Aux armes et cætera (album)",
+          "url": "https://fr.wikipedia.org/wiki/Aux_armes_et_cætera_(album)"
          }
         },
         {
@@ -42664,8 +42896,8 @@
          "answer": 0,
          "explain": "Avec des musiciens de reggae jamaïcains.",
          "source": {
-          "label": "Wikipédia : Aux armes et cætera",
-          "url": "https://fr.wikipedia.org/wiki/Aux_armes_et_cætera"
+          "label": "Wikipédia : Aux armes et cætera (album)",
+          "url": "https://fr.wikipedia.org/wiki/Aux_armes_et_cætera_(album)"
          }
         },
         {
@@ -42726,6 +42958,14 @@
           "label": "Wikipédia : Serge Gainsbourg",
           "url": "https://fr.wikipedia.org/wiki/Serge_Gainsbourg"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Serge_Gainsbourg_par_Claude_Truong-Ngoc_1981_Upright.jpg?width=960",
+         "caption": "Serge Gainsbourg en 1981.",
+         "credit": "CC BY-SA 3.0, Claude Truong-Ngoc, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Serge_Gainsbourg_par_Claude_Truong-Ngoc_1981_Upright.jpg"
         }
        ]
       }
@@ -42852,8 +43092,8 @@
          "answer": 0,
          "explain": "Les consommateurs se reportent sur le substitut.",
          "source": {
-          "label": "Wikipédia : Bien substituable",
-          "url": "https://fr.wikipedia.org/wiki/Bien_substituable"
+          "label": "Wikipédia : Bien (économie)",
+          "url": "https://fr.wikipedia.org/wiki/Bien_(économie)"
          }
         },
         {
@@ -42868,8 +43108,8 @@
          "answer": 0,
          "explain": "Utiliser une voiture coûte plus cher.",
          "source": {
-          "label": "Wikipédia : Bien complémentaire",
-          "url": "https://fr.wikipedia.org/wiki/Bien_complémentaire"
+          "label": "Wikipédia : Bien (économie)",
+          "url": "https://fr.wikipedia.org/wiki/Bien_(économie)"
          }
         },
         {
@@ -42884,8 +43124,8 @@
          "answer": 0,
          "explain": "On dit que sa demande est peu élastique.",
          "source": {
-          "label": "Wikipédia : Élasticité-prix de la demande",
-          "url": "https://fr.wikipedia.org/wiki/Élasticité-prix_de_la_demande"
+          "label": "Wikipédia : Élasticité (économie)",
+          "url": "https://fr.wikipedia.org/wiki/Élasticité_(économie)"
          }
         },
         {
@@ -42999,8 +43239,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Récession",
-          "url": "https://fr.wikipedia.org/wiki/Récession"
+          "label": "Wikipédia : Récession (économie)",
+          "url": "https://fr.wikipedia.org/wiki/Récession_(économie)"
          }
         },
         {
@@ -43730,9 +43970,17 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : École classique (économie)",
-          "url": "https://fr.wikipedia.org/wiki/École_classique_(économie)"
+          "label": "Wikipédia : École classique",
+          "url": "https://fr.wikipedia.org/wiki/École_classique"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam_Smith_The_Muir_portrait.jpg?width=960",
+         "caption": "Adam Smith, portrait dit « Muir », vers 1800.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Adam_Smith_The_Muir_portrait.jpg"
         }
        ]
       },
@@ -43851,8 +44099,8 @@
          "answer": 0,
          "explain": "Captée par le capitaliste.",
          "source": {
-          "label": "Wikipédia : Plus-value (économie marxiste)",
-          "url": "https://fr.wikipedia.org/wiki/Plus-value_(économie_marxiste)"
+          "label": "Wikipédia : Plus-value (marxisme)",
+          "url": "https://fr.wikipedia.org/wiki/Plus-value_(marxisme)"
          }
         },
         {
@@ -43867,8 +44115,8 @@
          "answer": 0,
          "explain": "100 − 60 = 40, ce que Marx appelle l'exploitation.",
          "source": {
-          "label": "Wikipédia : Plus-value (économie marxiste)",
-          "url": "https://fr.wikipedia.org/wiki/Plus-value_(économie_marxiste)"
+          "label": "Wikipédia : Plus-value (marxisme)",
+          "url": "https://fr.wikipedia.org/wiki/Plus-value_(marxisme)"
          }
         },
         {
@@ -43886,6 +44134,14 @@
           "label": "Wikipédia : Communisme",
           "url": "https://fr.wikipedia.org/wiki/Communisme"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Marx_001.jpg?width=960",
+         "caption": "Karl Marx photographié vers 1875.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Karl_Marx_001.jpg"
         }
        ]
       },
@@ -44044,6 +44300,14 @@
           "label": "Wikipédia : John Maynard Keynes",
           "url": "https://fr.wikipedia.org/wiki/John_Maynard_Keynes"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Keynes_1933.jpg?width=960",
+         "caption": "John Maynard Keynes en 1933.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Keynes_1933.jpg"
         }
        ]
       },
@@ -44390,6 +44654,14 @@
           "url": "https://fr.wikipedia.org/wiki/Krach_de_1929"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Crowds_gathering_outside_New_York_Stock_Exchange.jpg?width=960",
+         "caption": "La foule devant la Bourse de New York, à Wall Street, au moment du krach d'octobre 1929.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Crowds_gathering_outside_New_York_Stock_Exchange.jpg"
+        }
        ]
       },
       {
@@ -44544,8 +44816,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Heure d'été en France",
-          "url": "https://fr.wikipedia.org/wiki/Heure_d'été_en_France"
+          "label": "Wikipédia : Heure d'été",
+          "url": "https://fr.wikipedia.org/wiki/Heure_d'été"
          }
         },
         {
@@ -44643,8 +44915,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Faillite de Lehman Brothers",
-          "url": "https://fr.wikipedia.org/wiki/Faillite_de_Lehman_Brothers"
+          "label": "Wikipédia : Lehman Brothers",
+          "url": "https://fr.wikipedia.org/wiki/Lehman_Brothers"
          }
         },
         {
@@ -44860,8 +45132,8 @@
          "answer": 0,
          "explain": "La plus forte baisse depuis la Seconde Guerre mondiale.",
          "source": {
-          "label": "Wikipédia : Conséquences économiques de la pandémie de Covid-19",
-          "url": "https://fr.wikipedia.org/wiki/Conséquences_économiques_de_la_pandémie_de_Covid-19"
+          "label": "Wikipédia : Conséquences de la pandémie de Covid-19",
+          "url": "https://fr.wikipedia.org/wiki/Conséquences_de_la_pandémie_de_Covid-19"
          }
         },
         {
@@ -44967,8 +45239,8 @@
          "answer": 0,
          "explain": "En Asie Mineure.",
          "source": {
-          "label": "Wikipédia : Monnaie lydienne",
-          "url": "https://fr.wikipedia.org/wiki/Monnaie_lydienne"
+          "label": "Wikipédia : Histoire de la monnaie",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_monnaie"
          }
         },
         {
@@ -45066,6 +45338,14 @@
           "label": "Wikipédia : Monnaie",
           "url": "https://fr.wikipedia.org/wiki/Monnaie"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Electrum_trite%2C_Alyattes%2C_Lydia%2C_620-563_BC.jpg?width=960",
+         "caption": "Pièce lydienne en électrum à tête de lion, VIIᵉ-VIᵉ siècle av. J.-C., parmi les plus anciennes monnaies connues.",
+         "credit": "CC BY-SA 3.0, CNG coins, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Electrum_trite%2C_Alyattes%2C_Lydia%2C_620-563_BC.jpg"
         }
        ]
       },
@@ -45436,8 +45716,8 @@
          "answer": 0,
          "explain": "Le 15 août 1971.",
          "source": {
-          "label": "Wikipédia : Choc Nixon",
-          "url": "https://fr.wikipedia.org/wiki/Choc_Nixon"
+          "label": "Wikipédia : Accords de Bretton Woods",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Bretton_Woods"
          }
         },
         {
@@ -45910,8 +46190,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Chaîne de valeur mondiale",
-          "url": "https://fr.wikipedia.org/wiki/Chaîne_de_valeur_mondiale"
+          "label": "Wikipédia : Chaîne de valeur",
+          "url": "https://fr.wikipedia.org/wiki/Chaîne_de_valeur"
          }
         },
         {
@@ -45985,8 +46265,8 @@
          "answer": 0,
          "explain": "Comme les pénuries de puces électroniques en 2021.",
          "source": {
-          "label": "Wikipédia : Pénurie de semi-conducteurs de 2020-2023",
-          "url": "https://fr.wikipedia.org/wiki/Pénurie_de_semi-conducteurs_de_2020-2023"
+          "label": "Wikipédia : Pénurie de composants électroniques de 2020-2023",
+          "url": "https://fr.wikipedia.org/wiki/Pénurie_de_composants_électroniques_de_2020-2023"
          }
         },
         {
@@ -46017,9 +46297,17 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Relocalisation",
-          "url": "https://fr.wikipedia.org/wiki/Relocalisation"
+          "label": "Wikipédia : Relocalisation économique",
+          "url": "https://fr.wikipedia.org/wiki/Relocalisation_économique"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_Ship_at_the_Hai_Phong_International_Container_Terminal_01.jpg?width=960",
+         "caption": "Un porte-conteneurs au terminal de Haïphong, au Viêt Nam.",
+         "credit": "CC BY-SA 4.0, Nathan.cima, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Container_Ship_at_the_Hai_Phong_International_Container_Terminal_01.jpg"
         }
        ]
       },
@@ -46052,8 +46340,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Tarif douanier Hawley-Smoot",
-          "url": "https://fr.wikipedia.org/wiki/Tarif_douanier_Hawley-Smoot"
+          "label": "Wikipédia : Loi Hawley-Smoot",
+          "url": "https://fr.wikipedia.org/wiki/Loi_Hawley-Smoot"
          }
         },
         {
@@ -46116,8 +46404,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Manifestations contre l'OMC à Seattle",
-          "url": "https://fr.wikipedia.org/wiki/Manifestations_contre_l'OMC_à_Seattle"
+          "label": "Wikipédia : Manifestations de 1999 à Seattle",
+          "url": "https://fr.wikipedia.org/wiki/Manifestations_de_1999_à_Seattle"
          }
         },
         {
