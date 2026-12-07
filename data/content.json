@@ -38709,6 +38709,3782 @@
      "group": "Chanson française"
     }
    ]
+  },
+  {
+   "id": "economie",
+   "title": "Économie",
+   "emoji": "📈",
+   "description": "Comprendre l'inflation, le chômage, la monnaie, les crises et la mondialisation.",
+   "themes": [
+    {
+     "id": "notions-economie",
+     "title": "Les notions de base",
+     "emoji": "⚖️",
+     "bonus": 20,
+     "description": "Offre et demande, PIB, inflation, chômage, impôts et dette.",
+     "lessons": [
+      {
+       "id": "ecn-1",
+       "title": "L'offre et la demande",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Un <b>marché</b> est le lieu, réel ou virtuel, où se rencontrent ceux qui vendent (l'<b>offre</b>) et ceux qui achètent (la <b>demande</b>). Dans le modèle de base, quand le prix d'un bien augmente, les acheteurs en demandent <b>moins</b> et les producteurs veulent en vendre <b>plus</b>.</p><p>Le prix qui égalise les quantités offertes et demandées s'appelle le <b>prix d'équilibre</b>. Si le prix est trop bas, il y a <b>pénurie</b> et le prix tend à monter ; s'il est trop haut, il reste des invendus (<b>excédent</b>) et le prix tend à baisser. Pour l'Écossais <b>Adam Smith</b>, cette coordination spontanée agit comme une <b>« main invisible »</b>.</p><p>Certains biens sont liés. Deux biens <b>substituables</b> (le beurre et la margarine) se remplacent : si l'un devient cher, on achète l'autre. Deux biens <b>complémentaires</b> (les voitures et l'essence) s'utilisent ensemble. Pour les produits de <b>première nécessité</b>, la demande réagit peu au prix : on dit qu'elle est peu <b>élastique</b>.</p><p class=\"key\">Marché = offre + demande. Prix ↑ : demande ↓, offre ↑. Prix d'équilibre. Prix trop bas : pénurie ; trop haut : excédent. « Main invisible » d'Adam Smith. Biens substituables et complémentaires. Demande peu élastique pour les biens de première nécessité.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Offre et demande",
+         "url": "https://fr.wikipedia.org/wiki/Offre_et_demande"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans le modèle de base, que fait la quantité demandée quand le prix augmente ?",
+         "choices": [
+          "Elle baisse",
+          "Elle augmente",
+          "Elle ne change pas",
+          "Elle double"
+         ],
+         "answer": 0,
+         "explain": "C'est la loi de la demande.",
+         "source": {
+          "label": "Wikipédia : Offre et demande",
+          "url": "https://fr.wikipedia.org/wiki/Offre_et_demande"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on le prix qui égalise l'offre et la demande ?",
+         "choices": [
+          "Le prix d'équilibre",
+          "Le prix plancher",
+          "Le prix de revient",
+          "Le prix de gros"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Offre et demande",
+          "url": "https://fr.wikipedia.org/wiki/Offre_et_demande"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel économiste parle de « main invisible » ?",
+         "choices": [
+          "Adam Smith",
+          "Karl Marx",
+          "Keynes",
+          "Milton Friedman"
+         ],
+         "answer": 0,
+         "explain": "En 1776.",
+         "source": {
+          "label": "Wikipédia : Main invisible",
+          "url": "https://fr.wikipedia.org/wiki/Main_invisible"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon le modèle de l'offre et de la demande, si une gelée détruit la moitié de la récolte mondiale de café, que devient le prix du café ?",
+         "choices": [
+          "Il augmente",
+          "Il baisse",
+          "Il ne bouge pas",
+          "Il devient nul"
+         ],
+         "answer": 0,
+         "explain": "L'offre diminue alors que la demande reste à peu près la même.",
+         "source": {
+          "label": "Wikipédia : Offre et demande",
+          "url": "https://fr.wikipedia.org/wiki/Offre_et_demande"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon le même modèle, si l'État impose un prix maximum inférieur au prix d'équilibre, que se passe-t-il ?",
+         "choices": [
+          "Une pénurie : la demande dépasse l'offre",
+          "Un excédent d'invendus",
+          "Rien du tout",
+          "Le prix monte au-dessus du maximum"
+         ],
+         "answer": 0,
+         "explain": "À ce prix, on veut acheter plus que ce qui est produit.",
+         "source": {
+          "label": "Wikipédia : Prix plafond",
+          "url": "https://fr.wikipedia.org/wiki/Prix_plafond"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : le beurre et la margarine sont substituables. Si le prix du beurre double, que devient la demande de margarine ?",
+         "choices": [
+          "Elle augmente",
+          "Elle baisse",
+          "Elle reste identique",
+          "Elle disparaît"
+         ],
+         "answer": 0,
+         "explain": "Les consommateurs se reportent sur le substitut.",
+         "source": {
+          "label": "Wikipédia : Bien substituable",
+          "url": "https://fr.wikipedia.org/wiki/Bien_substituable"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : les voitures et l'essence sont complémentaires. Si l'essence devient beaucoup plus chère, que devient la demande de grosses voitures gourmandes ?",
+         "choices": [
+          "Elle baisse",
+          "Elle augmente",
+          "Elle ne change pas",
+          "Elle double"
+         ],
+         "answer": 0,
+         "explain": "Utiliser une voiture coûte plus cher.",
+         "source": {
+          "label": "Wikipédia : Bien complémentaire",
+          "url": "https://fr.wikipedia.org/wiki/Bien_complémentaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi la demande de pain réagit-elle peu à une hausse de son prix ?",
+         "choices": [
+          "C'est un bien de première nécessité",
+          "C'est un produit de luxe",
+          "Il est gratuit",
+          "Il est importé"
+         ],
+         "answer": 0,
+         "explain": "On dit que sa demande est peu élastique.",
+         "source": {
+          "label": "Wikipédia : Élasticité-prix de la demande",
+          "url": "https://fr.wikipedia.org/wiki/Élasticité-prix_de_la_demande"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Si le prix est fixé au-dessus du prix d'équilibre, qu'observe-t-on ?",
+         "choices": [
+          "Des invendus (excédent)",
+          "Une pénurie",
+          "Des files d'attente",
+          "Un marché noir"
+         ],
+         "answer": 0,
+         "explain": "L'offre dépasse la demande.",
+         "source": {
+          "label": "Wikipédia : Offre et demande",
+          "url": "https://fr.wikipedia.org/wiki/Offre_et_demande"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecn-2",
+       "title": "PIB et croissance",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>produit intérieur brut</b> (<b>PIB</b>) mesure la richesse produite sur un territoire en un an. On l'obtient en additionnant les <b>valeurs ajoutées</b> de toutes les entreprises et administrations, c'est-à-dire ce que chacune produit moins ce qu'elle a acheté à d'autres pour produire. Le PIB de la France approche <b>3 000 milliards d'euros</b> par an.</p><p>La <b>croissance économique</b> est l'augmentation du PIB d'une année sur l'autre. Pour la mesurer, on retire l'effet de la hausse des prix : on parle de croissance <b>en volume</b>, ou réelle. Quand le PIB recule, on parle de <b>récession</b> ; par convention, souvent après deux trimestres de baisse consécutifs.</p><p>Le PIB a des limites : il ne compte ni le travail domestique ni le bénévolat, et la réparation d'une catastrophe l'augmente. Il ne dit rien des inégalités ni de la pollution. D'où d'autres indicateurs, comme l'<b>indice de développement humain</b> (<b>IDH</b>) des Nations unies, créé en <b>1990</b>, qui combine revenu, santé (espérance de vie) et éducation.</p><p class=\"key\">PIB = somme des valeurs ajoutées produites sur un territoire en un an (France : près de 3 000 milliards d'euros). Croissance = hausse du PIB, mesurée en volume (sans l'inflation). Récession = baisse. Limites : travail domestique, pollution, inégalités. IDH (1990) : revenu, santé, éducation.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Produit intérieur brut",
+         "url": "https://fr.wikipedia.org/wiki/Produit_intérieur_brut"
+        },
+        {
+         "label": "Wikipédia : Indice de développement humain",
+         "url": "https://fr.wikipedia.org/wiki/Indice_de_développement_humain"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Que signifie PIB ?",
+         "choices": [
+          "Produit intérieur brut",
+          "Prix indicatif de base",
+          "Produit international bancaire",
+          "Part des impôts bruts"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Produit intérieur brut",
+          "url": "https://fr.wikipedia.org/wiki/Produit_intérieur_brut"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment calcule-t-on le PIB ?",
+         "choices": [
+          "En additionnant les valeurs ajoutées",
+          "En additionnant les chiffres d'affaires",
+          "En comptant l'argent en circulation",
+          "En additionnant les salaires uniquement"
+         ],
+         "answer": 0,
+         "explain": "Additionner les chiffres d'affaires compterait plusieurs fois la même chose.",
+         "source": {
+          "label": "Wikipédia : Produit intérieur brut",
+          "url": "https://fr.wikipedia.org/wiki/Produit_intérieur_brut"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : un boulanger achète 30 € de farine et vend 100 € de pain. Quelle valeur ajoute-t-il ?",
+         "choices": [
+          "70 €",
+          "100 €",
+          "130 €",
+          "30 €"
+         ],
+         "answer": 0,
+         "explain": "Valeur ajoutée = production − consommations intermédiaires.",
+         "source": {
+          "label": "Wikipédia : Valeur ajoutée",
+          "url": "https://fr.wikipedia.org/wiki/Valeur_ajoutée"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : le PIB d'un pays augmente de 5 % en valeur, mais les prix ont augmenté de 3 %. Quelle est à peu près la croissance réelle ?",
+         "choices": [
+          "2 %",
+          "8 %",
+          "5 %",
+          "3 %"
+         ],
+         "answer": 0,
+         "explain": "On retire l'effet de la hausse des prix : 5 − 3 ≈ 2.",
+         "source": {
+          "label": "Wikipédia : Croissance économique",
+          "url": "https://fr.wikipedia.org/wiki/Croissance_économique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on une baisse du PIB ?",
+         "choices": [
+          "Une récession",
+          "Une inflation",
+          "Une relance",
+          "Une dévaluation"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Récession",
+          "url": "https://fr.wikipedia.org/wiki/Récession"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : après une tempête, des milliers de toits sont réparés. Selon la manière dont il est calculé, que fait le PIB ?",
+         "choices": [
+          "Il augmente, car les réparations sont une production",
+          "Il baisse forcément",
+          "Il ne change pas",
+          "Il devient négatif"
+         ],
+         "answer": 0,
+         "explain": "Une des limites du PIB comme mesure du bien-être.",
+         "source": {
+          "label": "Wikipédia : Produit intérieur brut",
+          "url": "https://fr.wikipedia.org/wiki/Produit_intérieur_brut"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels éléments combine l'IDH ?",
+         "choices": [
+          "Revenu, santé, éducation",
+          "Revenu, armée, territoire",
+          "Exportations, importations, dette",
+          "Population, superficie, climat"
+         ],
+         "answer": 0,
+         "explain": "Créé par le Programme des Nations unies pour le développement en 1990.",
+         "source": {
+          "label": "Wikipédia : Indice de développement humain",
+          "url": "https://fr.wikipedia.org/wiki/Indice_de_développement_humain"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle activité le PIB ne compte-t-il pas ?",
+         "choices": [
+          "Le travail domestique non rémunéré",
+          "La construction de routes",
+          "Les services des coiffeurs",
+          "La production de voitures"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Produit intérieur brut",
+          "url": "https://fr.wikipedia.org/wiki/Produit_intérieur_brut"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Environ combien vaut le PIB annuel de la France au milieu des années 2020 ?",
+         "choices": [
+          "Près de 3 000 milliards d'euros",
+          "Environ 300 milliards d'euros",
+          "Environ 30 000 milliards d'euros",
+          "Environ 30 milliards d'euros"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Économie de la France",
+          "url": "https://fr.wikipedia.org/wiki/Économie_de_la_France"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon la « règle de 70 », une grandeur qui croît de 7 % par an double en environ combien de temps ?",
+         "choices": [
+          "10 ans",
+          "70 ans",
+          "7 ans",
+          "2 ans"
+         ],
+         "answer": 0,
+         "explain": "70 ÷ 7 = 10 : un calcul approché très utilisé.",
+         "source": {
+          "label": "Wikipédia : Croissance économique",
+          "url": "https://fr.wikipedia.org/wiki/Croissance_économique"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecn-3",
+       "title": "L'inflation",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>L'<b>inflation</b> est une hausse <b>générale et durable</b> des prix. Elle signifie que la monnaie perd de son <b>pouvoir d'achat</b> : avec la même somme, on achète moins. En France, l'<b>INSEE</b> la mesure avec l'<b>indice des prix à la consommation</b> (IPC). L'inverse, une baisse générale des prix, est la <b>déflation</b>.</p><p>La <b>Banque centrale européenne</b> vise une inflation de <b>2 %</b> par an à moyen terme : assez faible pour préserver la monnaie, mais pas nulle, pour éviter la déflation. Après la crise sanitaire et la guerre en Ukraine, l'inflation dépasse <b>10 %</b> dans la zone euro à l'automne <b>2022</b>, du jamais-vu depuis la création de l'euro.</p><p>L'inflation fait des gagnants et des perdants. Elle ronge l'<b>épargne</b> mal rémunérée, mais allège le poids des <b>dettes</b> à taux fixe. Quand elle devient incontrôlable, on parle d'<b>hyperinflation</b> : en Allemagne en <b>1923</b>, ou au Zimbabwe en 2008.</p><p>Selon la <b>courbe de Phillips</b>, observée en 1958 au Royaume-Uni puis appliquée aux prix, il y aurait un arbitrage : moins de chômage s'accompagnerait de plus d'inflation, et inversement. Ce lien a été démenti dans les années <b>1970</b> par la <b>stagflation</b>, qui a combiné chômage et inflation élevés, et il est devenu bien plus faible depuis.</p><p class=\"key\">Inflation = hausse générale et durable des prix, perte de pouvoir d'achat de la monnaie. IPC de l'INSEE. Déflation = baisse. Cible de la BCE : 2 %. Plus de 10 % en zone euro fin 2022. Perdants : épargnants ; gagnants : emprunteurs à taux fixe. Hyperinflation : Allemagne 1923. Courbe de Phillips : arbitrage chômage-inflation, démenti par la stagflation des années 1970.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Inflation",
+         "url": "https://fr.wikipedia.org/wiki/Inflation"
+        },
+        {
+         "label": "Wikipédia : Courbe de Phillips",
+         "url": "https://fr.wikipedia.org/wiki/Courbe_de_Phillips"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que l'inflation ?",
+         "choices": [
+          "Une hausse générale et durable des prix",
+          "La hausse du prix d'un seul produit",
+          "Une hausse des salaires",
+          "Une baisse des impôts"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Inflation",
+          "url": "https://fr.wikipedia.org/wiki/Inflation"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel organisme mesure l'inflation en France ?",
+         "choices": [
+          "L'INSEE",
+          "La Banque mondiale",
+          "Le FMI",
+          "Bercy uniquement"
+         ],
+         "answer": 0,
+         "explain": "Avec l'indice des prix à la consommation.",
+         "source": {
+          "label": "Wikipédia : Indice des prix à la consommation",
+          "url": "https://fr.wikipedia.org/wiki/Indice_des_prix_à_la_consommation"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Quel taux d'inflation annuel (en %) la BCE vise-t-elle à moyen terme ?",
+         "answer": 2,
+         "tolerance": 0,
+         "explain": "Ni trop, ni zéro.",
+         "source": {
+          "label": "Wikipédia : Banque centrale européenne",
+          "url": "https://fr.wikipedia.org/wiki/Banque_centrale_européenne"
+         },
+         "unit": "%"
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on une baisse générale des prix ?",
+         "choices": [
+          "La déflation",
+          "La stagflation",
+          "La récession",
+          "La dévaluation"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Déflation",
+          "url": "https://fr.wikipedia.org/wiki/Déflation"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : ton livret rapporte 3 % par an et l'inflation est de 5 %. Que devient le pouvoir d'achat de ton épargne ?",
+         "choices": [
+          "Il baisse d'environ 2 % par an",
+          "Il augmente de 3 %",
+          "Il augmente de 8 %",
+          "Il ne change pas"
+         ],
+         "answer": 0,
+         "explain": "Le rendement réel est d'environ 3 − 5 = −2 %.",
+         "source": {
+          "label": "Wikipédia : Taux d'intérêt réel",
+          "url": "https://fr.wikipedia.org/wiki/Taux_d'intérêt_réel"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : tu as emprunté à taux fixe et l'inflation fait monter ton salaire. Que devient le poids de tes mensualités ?",
+         "choices": [
+          "Il diminue par rapport à ton revenu",
+          "Il augmente",
+          "Il reste identique en proportion",
+          "Le prêt est annulé"
+         ],
+         "answer": 0,
+         "explain": "Les emprunteurs à taux fixe sont gagnants face à l'inflation.",
+         "source": {
+          "label": "Wikipédia : Inflation",
+          "url": "https://fr.wikipedia.org/wiki/Inflation"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon la courbe de Phillips, si le chômage baisse fortement, vers quoi tend l'inflation ?",
+         "choices": [
+          "Elle tend à augmenter",
+          "Elle tend à baisser",
+          "Elle tend vers zéro",
+          "Elle n'est pas concernée"
+         ],
+         "answer": 0,
+         "explain": "Un marché du travail tendu pousse les salaires, puis les prix, à la hausse. Mais ce lien a été démenti dans les années 1970 et s'est beaucoup affaibli.",
+         "source": {
+          "label": "Wikipédia : Courbe de Phillips",
+          "url": "https://fr.wikipedia.org/wiki/Courbe_de_Phillips"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel phénomène des années 1970 a remis en cause la courbe de Phillips ?",
+         "choices": [
+          "La stagflation : chômage et inflation élevés en même temps",
+          "La déflation",
+          "L'hyperinflation allemande",
+          "Le plein emploi"
+         ],
+         "answer": 0,
+         "explain": "Après les chocs pétroliers.",
+         "source": {
+          "label": "Wikipédia : Stagflation",
+          "url": "https://fr.wikipedia.org/wiki/Stagflation"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel pays survient une hyperinflation célèbre en 1923 ?",
+         "choices": [
+          "L'Allemagne",
+          "La France",
+          "Les États-Unis",
+          "Le Royaume-Uni"
+         ],
+         "answer": 0,
+         "explain": "Sous la république de Weimar.",
+         "source": {
+          "label": "Wikipédia : Hyperinflation de la république de Weimar",
+          "url": "https://fr.wikipedia.org/wiki/Hyperinflation_de_la_république_de_Weimar"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel niveau atteint l'inflation dans la zone euro à l'automne 2022 ?",
+         "choices": [
+          "Plus de 10 %",
+          "Environ 2 %",
+          "Environ 0 %",
+          "Plus de 50 %"
+         ],
+         "answer": 0,
+         "explain": "Du jamais-vu depuis la création de l'euro.",
+         "source": {
+          "label": "Wikipédia : Inflation",
+          "url": "https://fr.wikipedia.org/wiki/Inflation"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecn-4",
+       "title": "Le chômage",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Selon la définition du <b>Bureau international du travail</b> (BIT), un <b>chômeur</b> est une personne en âge de travailler qui n'a <b>pas d'emploi</b>, est <b>disponible</b> pour travailler et <b>cherche activement</b> un emploi.</p><p>La <b>population active</b> réunit les personnes qui ont un emploi et les chômeurs. Le <b>taux de chômage</b> est la part des chômeurs dans la population active, et non dans la population totale. En France, il tourne autour de <b>7 à 8 %</b> au milieu des années 2020, loin des quelque 2 % des Trente Glorieuses. L'organisme public qui accompagne les demandeurs d'emploi s'appelle <b>France Travail</b> depuis 2024 (anciennement Pôle emploi).</p><p>On distingue plusieurs causes : le chômage <b>conjoncturel</b>, lié à un ralentissement de l'activité ; le chômage <b>structurel</b>, lié à des décalages durables (qualifications, régions) ; et le chômage <b>frictionnel</b>, le temps normal de passer d'un emploi à l'autre.</p><p class=\"key\">Chômeur (BIT) : sans emploi, disponible, cherche activement. Population active = actifs occupés + chômeurs. Taux de chômage = chômeurs ÷ population active. France : 7 à 8 % au milieu des années 2020. France Travail (ex-Pôle emploi, 2024). Chômage conjoncturel, structurel, frictionnel.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Chômage",
+         "url": "https://fr.wikipedia.org/wiki/Chômage"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Selon le BIT, laquelle de ces conditions est nécessaire pour être compté comme chômeur ?",
+         "choices": [
+          "Chercher activement un emploi",
+          "Être inscrit depuis un an",
+          "Avoir plus de 25 ans",
+          "Avoir déjà travaillé"
+         ],
+         "answer": 0,
+         "explain": "Il faut aussi être sans emploi et disponible.",
+         "source": {
+          "label": "Wikipédia : Chômage",
+          "url": "https://fr.wikipedia.org/wiki/Chômage"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que réunit la population active ?",
+         "choices": [
+          "Les personnes en emploi et les chômeurs",
+          "Seulement les personnes en emploi",
+          "Toute la population de 15 à 64 ans",
+          "Les retraités et les étudiants"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Population active",
+          "url": "https://fr.wikipedia.org/wiki/Population_active"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : un pays compte 30 millions d'actifs, dont 2,4 millions de chômeurs. Quel est son taux de chômage ?",
+         "choices": [
+          "8 %",
+          "2,4 %",
+          "12 %",
+          "80 %"
+         ],
+         "answer": 0,
+         "explain": "2,4 ÷ 30 = 0,08.",
+         "source": {
+          "label": "Wikipédia : Taux de chômage",
+          "url": "https://fr.wikipedia.org/wiki/Taux_de_chômage"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : des chômeurs découragés arrêtent de chercher un emploi. Que devient le taux de chômage, sans qu'aucun emploi soit créé ?",
+         "choices": [
+          "Il baisse",
+          "Il augmente",
+          "Il ne change pas",
+          "Il double"
+         ],
+         "answer": 0,
+         "explain": "Ils sortent de la population active, donc du calcul.",
+         "source": {
+          "label": "Wikipédia : Chômage",
+          "url": "https://fr.wikipedia.org/wiki/Chômage"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Autour de quel niveau se situe le taux de chômage en France au milieu des années 2020 ?",
+         "choices": [
+          "7 à 8 %",
+          "2 %",
+          "20 %",
+          "35 %"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Chômage en France",
+          "url": "https://fr.wikipedia.org/wiki/Chômage_en_France"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel organisme a remplacé Pôle emploi en 2024 ?",
+         "choices": [
+          "France Travail",
+          "l'ANPE",
+          "l'Unédic",
+          "France Compétences"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : France Travail",
+          "url": "https://fr.wikipedia.org/wiki/France_Travail"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on le chômage lié à un ralentissement de l'activité ?",
+         "choices": [
+          "Conjoncturel",
+          "Structurel",
+          "Frictionnel",
+          "Saisonnier"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Chômage",
+          "url": "https://fr.wikipedia.org/wiki/Chômage"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on le temps normal de passage d'un emploi à un autre ?",
+         "choices": [
+          "Le chômage frictionnel",
+          "Le chômage structurel",
+          "Le chômage technique",
+          "Le sous-emploi"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Chômage frictionnel",
+          "url": "https://fr.wikipedia.org/wiki/Chômage_frictionnel"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon la « loi d'Okun », relation observée aux États-Unis, que fait en général le chômage quand la croissance est forte ?",
+         "choices": [
+          "Il baisse",
+          "Il augmente",
+          "Il ne bouge pas",
+          "Il disparaît totalement"
+         ],
+         "answer": 0,
+         "explain": "Plus de production demande plus de travail.",
+         "source": {
+          "label": "Wikipédia : Loi d'Okun",
+          "url": "https://fr.wikipedia.org/wiki/Loi_d'Okun"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecn-5",
+       "title": "L'État : impôts, budget et dette",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>L'État finance ses dépenses (éducation, santé, défense, routes…) surtout par les <b>impôts</b>. En France, la première recette fiscale est la <b>TVA</b> (taxe sur la valeur ajoutée), inventée en <b>1954</b> par le haut fonctionnaire <b>Maurice Lauré</b> et adoptée ensuite dans le monde entier. L'<b>impôt sur le revenu</b>, lui, est voté en <b>1914</b>, à la veille de la Grande Guerre.</p><p>Quand les dépenses dépassent les recettes sur une année, l'État est en <b>déficit</b> : il emprunte pour combler la différence. La <b>dette publique</b> est le total de ce qu'il doit, accumulé au fil des années. Il ne faut pas confondre les deux : le déficit est un flux annuel, la dette un stock.</p><p>Les règles européennes fixent des repères : un déficit d'au plus <b>3 % du PIB</b> et une dette d'au plus <b>60 % du PIB</b>. La France les dépasse largement : sa dette dépasse <b>110 % du PIB</b> au milieu des années 2020.</p><p class=\"key\">TVA, première recette de l'État, inventée en 1954 par Maurice Lauré. Impôt sur le revenu voté en 1914. Déficit = dépenses − recettes d'une année (flux). Dette = total accumulé (stock). Repères européens : déficit 3 % du PIB, dette 60 %. Dette française : plus de 110 % du PIB.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Dette publique de la France",
+         "url": "https://fr.wikipedia.org/wiki/Dette_publique_de_la_France"
+        },
+        {
+         "label": "Wikipédia : Taxe sur la valeur ajoutée",
+         "url": "https://fr.wikipedia.org/wiki/Taxe_sur_la_valeur_ajoutée"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel impôt rapporte le plus à l'État français ?",
+         "choices": [
+          "La TVA",
+          "L'impôt sur le revenu",
+          "La taxe d'habitation",
+          "L'impôt sur les sociétés"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Taxe sur la valeur ajoutée en France",
+          "url": "https://fr.wikipedia.org/wiki/Taxe_sur_la_valeur_ajoutée_en_France"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a inventé la TVA ?",
+         "choices": [
+          "Maurice Lauré",
+          "Jean-Baptiste Colbert",
+          "John Maynard Keynes",
+          "Jacques Necker"
+         ],
+         "answer": 0,
+         "explain": "En 1954.",
+         "source": {
+          "label": "Wikipédia : Maurice Lauré",
+          "url": "https://fr.wikipedia.org/wiki/Maurice_Lauré"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année l'impôt sur le revenu est-il voté en France ?",
+         "answer": 1914,
+         "tolerance": 0,
+         "explain": "À la veille de la Première Guerre mondiale.",
+         "source": {
+          "label": "Wikipédia : Impôt sur le revenu en France",
+          "url": "https://fr.wikipedia.org/wiki/Impôt_sur_le_revenu_en_France"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la différence entre déficit et dette ?",
+         "choices": [
+          "Le déficit est le manque d'une année, la dette le total accumulé",
+          "Ce sont deux mots pour la même chose",
+          "La dette concerne les ménages, le déficit l'État",
+          "Le déficit est toujours plus grand que la dette"
+         ],
+         "answer": 0,
+         "explain": "Un flux et un stock.",
+         "source": {
+          "label": "Wikipédia : Déficit public",
+          "url": "https://fr.wikipedia.org/wiki/Déficit_public"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : un État dépense 120 et perçoit 100 cette année. Sa dette était de 1 000. Que devient-elle, s'il emprunte la différence ?",
+         "choices": [
+          "1 020",
+          "980",
+          "1 000",
+          "1 120"
+         ],
+         "answer": 0,
+         "explain": "Le déficit de 20 s'ajoute à la dette.",
+         "source": {
+          "label": "Wikipédia : Déficit public",
+          "url": "https://fr.wikipedia.org/wiki/Déficit_public"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Quel plafond de déficit public (en % du PIB) fixent les règles européennes ?",
+         "answer": 3,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Critères de convergence",
+          "url": "https://fr.wikipedia.org/wiki/Critères_de_convergence"
+         },
+         "unit": "%"
+        },
+        {
+         "type": "number",
+         "q": "Quel plafond de dette publique (en % du PIB) fixent les règles européennes ?",
+         "answer": 60,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Critères de convergence",
+          "url": "https://fr.wikipedia.org/wiki/Critères_de_convergence"
+         },
+         "unit": "%"
+        },
+        {
+         "type": "qcm",
+         "q": "Environ quel est le niveau de la dette publique française au milieu des années 2020 ?",
+         "choices": [
+          "Plus de 110 % du PIB",
+          "Environ 20 % du PIB",
+          "Environ 60 % du PIB",
+          "Plus de 300 % du PIB"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Dette publique de la France",
+          "url": "https://fr.wikipedia.org/wiki/Dette_publique_de_la_France"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : si un État a un déficit nul pendant dix ans, que devient sa dette (hors intérêts) ?",
+         "choices": [
+          "Elle reste stable : elle ne diminue pas",
+          "Elle disparaît",
+          "Elle double",
+          "Elle diminue de moitié"
+         ],
+         "answer": 0,
+         "explain": "Pour réduire la dette, il faut un excédent.",
+         "source": {
+          "label": "Wikipédia : Déficit public",
+          "url": "https://fr.wikipedia.org/wiki/Déficit_public"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "economistes",
+     "title": "Les grands économistes",
+     "emoji": "🧐",
+     "bonus": 20,
+     "description": "Smith, Marx, Keynes, Hayek et Friedman : les idées qui ont façonné le monde.",
+     "lessons": [
+      {
+       "id": "ecm-1",
+       "title": "Adam Smith et les classiques",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Avant Smith, les <b>mercantilistes</b> pensaient que la richesse d'un pays, c'est l'or qu'il accumule ; Colbert en est un représentant en France. Au XVIIIᵉ siècle, les <b>physiocrates</b> français, autour de <b>François Quesnay</b>, voient dans la terre la seule source de richesse et prônent le « laisser faire, laisser passer ».</p><p>L'Écossais <b>Adam Smith</b> (1723-1790) publie en <b>1776</b> les <b>Recherches sur la nature et les causes de la richesse des nations</b>. Il est considéré comme le père de l'économie politique et du <b>libéralisme économique</b>. Il montre l'efficacité de la <b>division du travail</b> avec l'exemple d'une manufacture d'<b>épingles</b> : en se spécialisant chacun dans une tâche, dix ouvriers produisent bien plus que s'ils fabriquaient chacun des épingles entières.</p><p>Selon lui, chacun en poursuivant son propre intérêt contribue, comme guidé par une <b>« main invisible »</b>, à l'intérêt général. L'État doit surtout assurer la justice, la défense et quelques infrastructures. Après lui, <b>David Ricardo</b> et Jean-Baptiste Say prolongent ce courant dit <b>classique</b>.</p><p class=\"key\">Mercantilistes : richesse = or (Colbert). Physiocrates (Quesnay) : la terre, « laisser faire, laisser passer ». Adam Smith, écossais, La Richesse des nations (1776) : division du travail (manufacture d'épingles), main invisible, État limité. Classiques : Ricardo, Say.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Adam Smith",
+         "url": "https://fr.wikipedia.org/wiki/Adam_Smith"
+        },
+        {
+         "label": "Wikipédia : Recherches sur la nature et les causes de la richesse des nations",
+         "url": "https://fr.wikipedia.org/wiki/Recherches_sur_la_nature_et_les_causes_de_la_richesse_des_nations"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "De quel pays est Adam Smith ?",
+         "choices": [
+          "L'Écosse",
+          "La France",
+          "L'Allemagne",
+          "Les États-Unis"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Adam Smith",
+          "url": "https://fr.wikipedia.org/wiki/Adam_Smith"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît La Richesse des nations ?",
+         "answer": 1776,
+         "tolerance": 0,
+         "explain": "La même année que la déclaration d'indépendance américaine.",
+         "source": {
+          "label": "Wikipédia : Recherches sur la nature et les causes de la richesse des nations",
+          "url": "https://fr.wikipedia.org/wiki/Recherches_sur_la_nature_et_les_causes_de_la_richesse_des_nations"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel exemple Smith utilise-t-il pour illustrer la division du travail ?",
+         "choices": [
+          "Une manufacture d'épingles",
+          "Une ferme",
+          "Une banque",
+          "Un chantier naval"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Division du travail",
+          "url": "https://fr.wikipedia.org/wiki/Division_du_travail"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pour les mercantilistes, en quoi consiste la richesse d'un pays ?",
+         "choices": [
+          "L'or et l'argent qu'il accumule",
+          "Ses terres agricoles",
+          "Le travail de ses habitants",
+          "Sa population"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Mercantilisme",
+          "url": "https://fr.wikipedia.org/wiki/Mercantilisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pour les physiocrates, quelle est la seule vraie source de richesse ?",
+         "choices": [
+          "La terre",
+          "L'industrie",
+          "Le commerce",
+          "La monnaie"
+         ],
+         "answer": 0,
+         "explain": "Autour de François Quesnay.",
+         "source": {
+          "label": "Wikipédia : Physiocratie",
+          "url": "https://fr.wikipedia.org/wiki/Physiocratie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle formule résume la pensée physiocrate ?",
+         "choices": [
+          "Laisser faire, laisser passer",
+          "Travailler plus pour gagner plus",
+          "Prolétaires de tous les pays, unissez-vous",
+          "L'État, c'est moi"
+         ],
+         "answer": 0,
+         "explain": "Attribuée à Vincent de Gournay.",
+         "source": {
+          "label": "Wikipédia : Laissez-faire",
+          "url": "https://fr.wikipedia.org/wiki/Laissez-faire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Selon Smith, que produit la poursuite par chacun de son intérêt personnel ?",
+         "choices": [
+          "L'intérêt général, comme guidé par une main invisible",
+          "Le chaos",
+          "La révolution",
+          "La pauvreté générale"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Main invisible",
+          "url": "https://fr.wikipedia.org/wiki/Main_invisible"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon l'argument de Smith, pourquoi dix ouvriers spécialisés produisent-ils plus d'épingles que dix ouvriers polyvalents ?",
+         "choices": [
+          "Chacun devient habile dans sa tâche et ne perd pas de temps à en changer",
+          "Ils travaillent plus d'heures",
+          "Ils sont mieux payés",
+          "Ils utilisent plus de métal"
+         ],
+         "answer": 0,
+         "explain": "Habileté, gain de temps, et invention de machines adaptées.",
+         "source": {
+          "label": "Wikipédia : Division du travail",
+          "url": "https://fr.wikipedia.org/wiki/Division_du_travail"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Lequel de ces économistes appartient à l'école classique ?",
+         "choices": [
+          "David Ricardo",
+          "Karl Marx",
+          "Keynes",
+          "Milton Friedman"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : École classique (économie)",
+          "url": "https://fr.wikipedia.org/wiki/École_classique_(économie)"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecm-2",
+       "title": "Karl Marx et la critique du capitalisme",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Karl Marx</b> naît en <b>1818</b> à Trèves, en Allemagne. Philosophe, journaliste et économiste, il est expulsé de plusieurs pays pour ses idées et passe la fin de sa vie à <b>Londres</b>, où il meurt en <b>1883</b>. Son ami et soutien financier est <b>Friedrich Engels</b>, fils d'industriel.<p>En <b>1848</b>, ils publient ensemble le <b>Manifeste du Parti communiste</b>. En <b>1867</b> paraît le premier livre du <b>Capital</b>. Pour Marx, l'histoire est faite de <b>luttes des classes</b>. Dans le capitalisme, la <b>bourgeoisie</b>, qui possède les moyens de production, s'oppose au <b>prolétariat</b>, qui n'a que sa force de travail à vendre.</p><p>Selon lui, l'ouvrier produit plus de valeur qu'il n'en reçoit en salaire : la différence, la <b>plus-value</b>, est captée par le capitaliste. C'est ce qu'il appelle l'<b>exploitation</b>. Marx pensait que le capitalisme serait dépassé par une société sans classes, le communisme. Ses idées ont inspiré les révolutions du XXᵉ siècle, de la Russie à la Chine.</p><p class=\"key\">Marx (1818-1883), né à Trèves, mort à Londres. Engels. Manifeste du Parti communiste (1848). Le Capital (livre I, 1867). Lutte des classes : bourgeoisie contre prolétariat. Plus-value et exploitation. Inspire les révolutions communistes.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Karl Marx",
+         "url": "https://fr.wikipedia.org/wiki/Karl_Marx"
+        },
+        {
+         "label": "Wikipédia : Le Capital",
+         "url": "https://fr.wikipedia.org/wiki/Le_Capital"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année naît Karl Marx ?",
+         "answer": 1818,
+         "tolerance": 0,
+         "explain": "À Trèves.",
+         "source": {
+          "label": "Wikipédia : Karl Marx",
+          "url": "https://fr.wikipedia.org/wiki/Karl_Marx"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville Marx passe-t-il la fin de sa vie ?",
+         "choices": [
+          "Londres",
+          "Paris",
+          "Berlin",
+          "Moscou"
+         ],
+         "answer": 0,
+         "explain": "Il y meurt en 1883.",
+         "source": {
+          "label": "Wikipédia : Karl Marx",
+          "url": "https://fr.wikipedia.org/wiki/Karl_Marx"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec qui Marx écrit-il le Manifeste du Parti communiste ?",
+         "choices": [
+          "Friedrich Engels",
+          "Lénine",
+          "Proudhon",
+          "Hegel"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Friedrich Engels",
+          "url": "https://fr.wikipedia.org/wiki/Friedrich_Engels"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît le Manifeste du Parti communiste ?",
+         "answer": 1848,
+         "tolerance": 0,
+         "explain": "L'année des révolutions en Europe.",
+         "source": {
+          "label": "Wikipédia : Manifeste du Parti communiste",
+          "url": "https://fr.wikipedia.org/wiki/Manifeste_du_Parti_communiste"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle œuvre majeure de Marx paraît en 1867 ?",
+         "choices": [
+          "Le Capital",
+          "La Richesse des nations",
+          "La Théorie générale",
+          "L'Esprit des lois"
+         ],
+         "answer": 0,
+         "explain": "Premier livre.",
+         "source": {
+          "label": "Wikipédia : Le Capital",
+          "url": "https://fr.wikipedia.org/wiki/Le_Capital"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Selon Marx, quelles classes s'opposent dans le capitalisme ?",
+         "choices": [
+          "La bourgeoisie et le prolétariat",
+          "La noblesse et le clergé",
+          "Les paysans et les artisans",
+          "Les jeunes et les vieux"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Lutte des classes",
+          "url": "https://fr.wikipedia.org/wiki/Lutte_des_classes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Marx appelle-t-il la valeur produite par l'ouvrier au-delà de son salaire ?",
+         "choices": [
+          "La plus-value",
+          "La valeur ajoutée",
+          "Le dividende",
+          "La rente"
+         ],
+         "answer": 0,
+         "explain": "Captée par le capitaliste.",
+         "source": {
+          "label": "Wikipédia : Plus-value (économie marxiste)",
+          "url": "https://fr.wikipedia.org/wiki/Plus-value_(économie_marxiste)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon la théorie de Marx, si un ouvrier produit en une journée une valeur de 100 et reçoit un salaire de 60, combien vaut la plus-value ?",
+         "choices": [
+          "40",
+          "60",
+          "100",
+          "160"
+         ],
+         "answer": 0,
+         "explain": "100 − 60 = 40, ce que Marx appelle l'exploitation.",
+         "source": {
+          "label": "Wikipédia : Plus-value (économie marxiste)",
+          "url": "https://fr.wikipedia.org/wiki/Plus-value_(économie_marxiste)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle société Marx voyait-il succéder au capitalisme ?",
+         "choices": [
+          "Une société sans classes, le communisme",
+          "Une monarchie absolue",
+          "Le féodalisme",
+          "Un capitalisme sans État"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Communisme",
+          "url": "https://fr.wikipedia.org/wiki/Communisme"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecm-3",
+       "title": "Keynes et l'État qui relance",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>John Maynard Keynes</b> (1883-1946) est un économiste britannique. Dès <b>1919</b>, dans <b>Les Conséquences économiques de la paix</b>, il dénonce les réparations imposées à l'Allemagne par le traité de Versailles, qu'il juge trop lourdes et dangereuses.<p>Face à la <b>crise de 1929</b> et au chômage de masse, il publie en <b>1936</b> la <b>Théorie générale de l'emploi, de l'intérêt et de la monnaie</b>. Contre l'idée que le marché revient seul à l'équilibre, il montre qu'une économie peut rester durablement bloquée avec du chômage si la <b>demande</b> (consommation et investissement) est trop faible.</p><p>D'où son remède : en période de crise, l'<b>État</b> doit soutenir la demande par des <b>dépenses publiques</b>, quitte à creuser le <b>déficit</b>. Grâce à l'<b>effet multiplicateur</b>, chaque euro dépensé génère des revenus qui sont à leur tour dépensés. Keynes participe en <b>1944</b> à la conférence de <b>Bretton Woods</b>, qui organise le système monétaire de l'après-guerre. On lui prête la formule : « À long terme, nous serons tous morts. »</p><p class=\"key\">Keynes (1883-1946), britannique. Les Conséquences économiques de la paix (1919), contre les réparations de Versailles. Théorie générale (1936) : chômage durable par manque de demande. Remède : dépenses publiques, déficit, effet multiplicateur. Bretton Woods (1944).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : John Maynard Keynes",
+         "url": "https://fr.wikipedia.org/wiki/John_Maynard_Keynes"
+        },
+        {
+         "label": "Wikipédia : Théorie générale de l'emploi, de l'intérêt et de la monnaie",
+         "url": "https://fr.wikipedia.org/wiki/Théorie_générale_de_l'emploi,_de_l'intérêt_et_de_la_monnaie"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "De quelle nationalité est Keynes ?",
+         "choices": [
+          "Britannique",
+          "Américaine",
+          "Autrichienne",
+          "Allemande"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : John Maynard Keynes",
+          "url": "https://fr.wikipedia.org/wiki/John_Maynard_Keynes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que critique Keynes dans Les Conséquences économiques de la paix (1919) ?",
+         "choices": [
+          "Les réparations imposées à l'Allemagne",
+          "La révolution russe",
+          "Le libre-échange",
+          "La Société des Nations"
+         ],
+         "answer": 0,
+         "explain": "Il les juge trop lourdes.",
+         "source": {
+          "label": "Wikipédia : Les Conséquences économiques de la paix",
+          "url": "https://fr.wikipedia.org/wiki/Les_Conséquences_économiques_de_la_paix"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît la Théorie générale de Keynes ?",
+         "answer": 1936,
+         "tolerance": 0,
+         "explain": "Pendant la Grande Dépression.",
+         "source": {
+          "label": "Wikipédia : Théorie générale de l'emploi, de l'intérêt et de la monnaie",
+          "url": "https://fr.wikipedia.org/wiki/Théorie_générale_de_l'emploi,_de_l'intérêt_et_de_la_monnaie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Selon Keynes, quelle est la cause principale du chômage de masse ?",
+         "choices": [
+          "Une demande trop faible",
+          "Des salaires trop bas",
+          "Trop de machines",
+          "Trop d'impôts sur les riches"
+         ],
+         "answer": 0,
+         "explain": "Consommation et investissement insuffisants.",
+         "source": {
+          "label": "Wikipédia : Keynésianisme",
+          "url": "https://fr.wikipedia.org/wiki/Keynésianisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon la théorie keynésienne, que devrait faire l'État en pleine récession avec un chômage massif ?",
+         "choices": [
+          "Augmenter ses dépenses pour soutenir la demande",
+          "Baisser ses dépenses pour réduire le déficit",
+          "Ne rien faire, le marché s'ajustera",
+          "Augmenter fortement les impôts sur la consommation"
+         ],
+         "answer": 0,
+         "explain": "Quitte à creuser le déficit.",
+         "source": {
+          "label": "Wikipédia : Keynésianisme",
+          "url": "https://fr.wikipedia.org/wiki/Keynésianisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que l'effet multiplicateur ?",
+         "choices": [
+          "Une dépense initiale engendre des revenus qui sont à leur tour dépensés",
+          "Les prix doublent chaque année",
+          "Les impôts augmentent avec le revenu",
+          "La monnaie se multiplie dans les banques"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Multiplicateur keynésien",
+          "url": "https://fr.wikipedia.org/wiki/Multiplicateur_keynésien"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : dans le modèle keynésien, si les ménages, inquiets, épargnent beaucoup plus, que risque-t-il d'arriver à l'activité ?",
+         "choices": [
+          "Elle ralentit, car la demande baisse",
+          "Elle accélère",
+          "Elle ne change pas",
+          "Les prix explosent"
+         ],
+         "answer": 0,
+         "explain": "Le « paradoxe de l'épargne » : ce qui est prudent pour un ménage peut nuire à l'ensemble.",
+         "source": {
+          "label": "Wikipédia : Paradoxe de l'épargne",
+          "url": "https://fr.wikipedia.org/wiki/Paradoxe_de_l'épargne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle conférence de 1944 participe Keynes ?",
+         "choices": [
+          "Bretton Woods",
+          "Yalta",
+          "Versailles",
+          "Potsdam"
+         ],
+         "answer": 0,
+         "explain": "Elle organise le système monétaire d'après-guerre.",
+         "source": {
+          "label": "Wikipédia : Accords de Bretton Woods",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Bretton_Woods"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle formule est attribuée à Keynes ?",
+         "choices": [
+          "« À long terme, nous serons tous morts »",
+          "« Laisser faire, laisser passer »",
+          "« La propriété, c'est le vol »",
+          "« L'inflation est partout un phénomène monétaire »"
+         ],
+         "answer": 0,
+         "explain": "La dernière est de Milton Friedman ; « La propriété, c'est le vol » est de Proudhon.",
+         "source": {
+          "label": "Wikipédia : John Maynard Keynes",
+          "url": "https://fr.wikipedia.org/wiki/John_Maynard_Keynes"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecm-4",
+       "title": "Hayek, Friedman et le retour du marché",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>L'Autrichien <b>Friedrich Hayek</b> s'oppose à Keynes dès les années 1930. Dans <b>La Route de la servitude</b> (1944), il avertit que la planification économique par l'État mène à la perte des libertés. Pour lui, les prix du marché transmettent une information qu'aucun planificateur ne peut réunir. Il reçoit le prix Nobel d'économie en <b>1974</b>.</p><p>L'Américain <b>Milton Friedman</b>, chef de file de l'<b>école de Chicago</b>, défend le <b>monétarisme</b> : pour lui, « l'inflation est toujours et partout un phénomène monétaire », c'est-à-dire qu'elle vient d'une création de monnaie trop rapide. Il est récompensé par le Nobel en <b>1976</b>.</p><p>Leurs idées, souvent qualifiées de <b>néolibérales</b>, inspirent après la stagflation des années 1970 les politiques de <b>Margaret Thatcher</b> au Royaume-Uni (à partir de <b>1979</b>) et de <b>Ronald Reagan</b> aux États-Unis (à partir de <b>1981</b>) : privatisations, baisse d'impôts, lutte contre l'inflation, déréglementation. Le « prix Nobel d'économie » est en fait un prix créé en <b>1968</b> par la banque centrale de Suède, en mémoire d'Alfred Nobel.</p><p class=\"key\">Hayek (autrichien) : La Route de la servitude (1944), contre la planification ; Nobel 1974. Friedman : école de Chicago, monétarisme, « l'inflation est toujours et partout un phénomène monétaire » ; Nobel 1976. Inspirent Thatcher (1979) et Reagan (1981). Le Nobel d'économie est créé en 1968 par la banque de Suède.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Friedrich Hayek",
+         "url": "https://fr.wikipedia.org/wiki/Friedrich_Hayek"
+        },
+        {
+         "label": "Wikipédia : Milton Friedman",
+         "url": "https://fr.wikipedia.org/wiki/Milton_Friedman"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "De quel pays vient Friedrich Hayek ?",
+         "choices": [
+          "L'Autriche",
+          "L'Allemagne",
+          "La Suisse",
+          "Les États-Unis"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Friedrich Hayek",
+          "url": "https://fr.wikipedia.org/wiki/Friedrich_Hayek"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel livre d'Hayek dénonce la planification en 1944 ?",
+         "choices": [
+          "La Route de la servitude",
+          "Le Capital",
+          "La Théorie générale",
+          "Capitalisme et liberté"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Route de la servitude",
+          "url": "https://fr.wikipedia.org/wiki/La_Route_de_la_servitude"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle école est associé Milton Friedman ?",
+         "choices": [
+          "L'école de Chicago",
+          "L'école de Francfort",
+          "L'école autrichienne",
+          "L'école de Cambridge"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : École de Chicago (économie)",
+          "url": "https://fr.wikipedia.org/wiki/École_de_Chicago_(économie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle la théorie de Friedman sur le rôle de la monnaie ?",
+         "choices": [
+          "Le monétarisme",
+          "Le keynésianisme",
+          "Le mercantilisme",
+          "Le marxisme"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Monétarisme",
+          "url": "https://fr.wikipedia.org/wiki/Monétarisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon le monétarisme de Friedman, que provoque une banque centrale qui crée de la monnaie beaucoup plus vite que la production n'augmente ?",
+         "choices": [
+          "De l'inflation",
+          "De la déflation",
+          "Du plein emploi durable",
+          "Rien"
+         ],
+         "answer": 0,
+         "explain": "« L'inflation est toujours et partout un phénomène monétaire. »",
+         "source": {
+          "label": "Wikipédia : Monétarisme",
+          "url": "https://fr.wikipedia.org/wiki/Monétarisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle dirigeante britannique s'inspire de ces idées à partir de 1979 ?",
+         "choices": [
+          "Margaret Thatcher",
+          "Theresa May",
+          "Elizabeth II",
+          "Indira Gandhi"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Margaret Thatcher",
+          "url": "https://fr.wikipedia.org/wiki/Margaret_Thatcher"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel président américain applique ces idées à partir de 1981 ?",
+         "choices": [
+          "Ronald Reagan",
+          "Jimmy Carter",
+          "Richard Nixon",
+          "Bill Clinton"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Ronald Reagan",
+          "url": "https://fr.wikipedia.org/wiki/Ronald_Reagan"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a créé le « prix Nobel d'économie » ?",
+         "choices": [
+          "La banque centrale de Suède",
+          "Alfred Nobel dans son testament",
+          "L'ONU",
+          "L'université de Chicago"
+         ],
+         "answer": 0,
+         "explain": "En 1968, en mémoire d'Alfred Nobel.",
+         "source": {
+          "label": "Wikipédia : Prix de la Banque de Suède en sciences économiques en mémoire d'Alfred Nobel",
+          "url": "https://fr.wikipedia.org/wiki/Prix_de_la_Banque_de_Suède_en_sciences_économiques_en_mémoire_d'Alfred_Nobel"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Range ces économistes selon la date de leur œuvre principale.",
+         "items": [
+          "Adam Smith",
+          "Karl Marx",
+          "Keynes",
+          "Milton Friedman"
+         ],
+         "explain": "1776, 1867, 1936, puis les années 1960-1970.",
+         "source": {
+          "label": "Wikipédia : Histoire de la pensée économique",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_pensée_économique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle mesure caractérise les politiques de Thatcher et Reagan ?",
+         "choices": [
+          "Les privatisations et la baisse des impôts",
+          "Les nationalisations massives",
+          "Le contrôle des prix",
+          "La sortie du capitalisme"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Néolibéralisme",
+          "url": "https://fr.wikipedia.org/wiki/Néolibéralisme"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "crises-economiques",
+     "title": "Les grandes crises",
+     "emoji": "📉",
+     "bonus": 20,
+     "description": "1929, les chocs pétroliers, 2008 et les hyperinflations.",
+     "lessons": [
+      {
+       "id": "ecc-1",
+       "title": "La crise de 1929 et la Grande Dépression",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans les années 1920, les États-Unis connaissent une forte croissance. Beaucoup achètent des actions <b>à crédit</b>, en pariant sur une hausse sans fin : c'est une <b>bulle spéculative</b>. Le <b>jeudi 24 octobre 1929</b>, le « <b>jeudi noir</b> », la Bourse de <b>Wall Street</b>, à New York, s'effondre.</p><p>Le krach se transforme en crise économique : les banques font faillite par milliers, le crédit s'arrête, les entreprises ferment. Aux États-Unis, le chômage atteint environ <b>25 %</b> de la population active en 1933. Pour se protéger, les pays élèvent leurs <b>droits de douane</b>, ce qui fait s'effondrer le commerce mondial : c'est la <b>Grande Dépression</b>.</p><p>En <b>1933</b>, le président <b>Franklin D. Roosevelt</b> lance le <b>New Deal</b> : grands travaux, réforme des banques, aide aux chômeurs. En Allemagne, le chômage de masse, environ six millions de chômeurs en 1932, favorise l'arrivée au pouvoir d'<b>Hitler</b> en 1933.</p><p class=\"key\">Spéculation à crédit, bulle. Jeudi noir : 24 octobre 1929, Wall Street. Faillites bancaires, chômage d'environ 25 % aux États-Unis (1933). Protectionnisme, effondrement du commerce : Grande Dépression. New Deal de Roosevelt (1933). En Allemagne, le chômage favorise Hitler.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Krach de 1929",
+         "url": "https://fr.wikipedia.org/wiki/Krach_de_1929"
+        },
+        {
+         "label": "Wikipédia : Grande Dépression",
+         "url": "https://fr.wikipedia.org/wiki/Grande_Dépression"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on le 24 octobre 1929 ?",
+         "choices": [
+          "Le jeudi noir",
+          "Le lundi noir",
+          "Le mardi gras",
+          "Le vendredi saint"
+         ],
+         "answer": 0,
+         "explain": "Le lundi noir est le krach de 1987.",
+         "source": {
+          "label": "Wikipédia : Krach de 1929",
+          "url": "https://fr.wikipedia.org/wiki/Krach_de_1929"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville se trouve la Bourse qui s'effondre en 1929 ?",
+         "choices": [
+          "New York",
+          "Londres",
+          "Chicago",
+          "Paris"
+         ],
+         "answer": 0,
+         "explain": "Wall Street.",
+         "source": {
+          "label": "Wikipédia : Krach de 1929",
+          "url": "https://fr.wikipedia.org/wiki/Krach_de_1929"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment beaucoup d'Américains achetaient-ils leurs actions avant 1929 ?",
+         "choices": [
+          "À crédit",
+          "Avec de l'or",
+          "Par le troc",
+          "Grâce à l'État"
+         ],
+         "answer": 0,
+         "explain": "Ce qui amplifie le krach.",
+         "source": {
+          "label": "Wikipédia : Krach de 1929",
+          "url": "https://fr.wikipedia.org/wiki/Krach_de_1929"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel niveau atteint le chômage aux États-Unis en 1933 ?",
+         "choices": [
+          "Environ 25 %",
+          "Environ 5 %",
+          "Environ 50 %",
+          "Environ 2 %"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Grande Dépression",
+          "url": "https://fr.wikipedia.org/wiki/Grande_Dépression"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel programme lance Roosevelt en 1933 ?",
+         "choices": [
+          "Le New Deal",
+          "Le plan Marshall",
+          "La Nouvelle Frontière",
+          "La Grande Société"
+         ],
+         "answer": 0,
+         "explain": "Le plan Marshall date de 1947.",
+         "source": {
+          "label": "Wikipédia : New Deal",
+          "url": "https://fr.wikipedia.org/wiki/New_Deal"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : en 1930, chaque pays augmente ses droits de douane pour protéger ses producteurs. Si tous font de même, que devient le commerce mondial ?",
+         "choices": [
+          "Il s'effondre, et chacun perd ses débouchés à l'export",
+          "Il augmente",
+          "Il reste stable",
+          "Seul le pays le plus protecteur gagne"
+         ],
+         "answer": 0,
+         "explain": "Le commerce mondial chute d'environ deux tiers en valeur entre 1929 et 1934.",
+         "source": {
+          "label": "Wikipédia : Grande Dépression",
+          "url": "https://fr.wikipedia.org/wiki/Grande_Dépression"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle conséquence politique la crise a-t-elle en Allemagne ?",
+         "choices": [
+          "Elle favorise l'arrivée au pouvoir d'Hitler",
+          "Elle rétablit l'empereur",
+          "Elle provoque l'union avec la France",
+          "Aucune"
+         ],
+         "answer": 0,
+         "explain": "Avec environ six millions de chômeurs en 1932.",
+         "source": {
+          "label": "Wikipédia : Grande Dépression",
+          "url": "https://fr.wikipedia.org/wiki/Grande_Dépression"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'une bulle spéculative ?",
+         "choices": [
+          "Une hausse des prix d'un actif bien au-delà de sa valeur réelle, alimentée par l'espoir de revendre plus cher",
+          "Un impôt sur la Bourse",
+          "Une banque en faillite",
+          "Une baisse continue des prix"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bulle spéculative",
+          "url": "https://fr.wikipedia.org/wiki/Bulle_spéculative"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année éclate le krach de Wall Street ?",
+         "answer": 1929,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Krach de 1929",
+          "url": "https://fr.wikipedia.org/wiki/Krach_de_1929"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecc-2",
+       "title": "Les Trente Glorieuses et les chocs pétroliers",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>De 1945 au milieu des années 1970, la France connaît une croissance exceptionnelle, autour de <b>5 % par an</b>, avec le <b>plein emploi</b>, la modernisation des campagnes et l'arrivée de la société de consommation. L'économiste <b>Jean Fourastié</b> baptise cette période les <b>Trente Glorieuses</b>, dans un livre de 1979.</p><p>En <b>1973</b>, pendant la <b>guerre du Kippour</b> entre Israël et des pays arabes, les pays producteurs de l'<b>OPEP</b> réduisent leur production et décrètent un embargo : en quelques mois, le prix du pétrole est multiplié par <b>quatre</b>. C'est le <b>premier choc pétrolier</b>. Le second survient en <b>1979</b>, avec la révolution iranienne.</p><p>Les économies occidentales découvrent la <b>stagflation</b> : faible croissance, chômage et forte inflation à la fois. Le chômage de masse s'installe en France. Pour économiser l'énergie, la France lance le programme électronucléaire, promeut les économies d'énergie et instaure l'<b>heure d'été</b> en <b>1976</b>.</p><p class=\"key\">Trente Glorieuses (1945-1975 environ) : croissance de 5 %, plein emploi ; expression de Jean Fourastié (1979). Premier choc pétrolier (1973, guerre du Kippour, OPEP) : pétrole × 4. Second choc (1979, révolution iranienne). Stagflation, chômage de masse. Heure d'été en 1976, nucléaire.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Trente Glorieuses",
+         "url": "https://fr.wikipedia.org/wiki/Trente_Glorieuses"
+        },
+        {
+         "label": "Wikipédia : Premier choc pétrolier",
+         "url": "https://fr.wikipedia.org/wiki/Premier_choc_pétrolier"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qui a donné leur nom aux Trente Glorieuses ?",
+         "choices": [
+          "Jean Fourastié",
+          "Charles de Gaulle",
+          "Raymond Aron",
+          "Jean Monnet"
+         ],
+         "answer": 0,
+         "explain": "Dans un livre de 1979.",
+         "source": {
+          "label": "Wikipédia : Trente Glorieuses",
+          "url": "https://fr.wikipedia.org/wiki/Trente_Glorieuses"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle était la croissance annuelle moyenne de la France pendant les Trente Glorieuses ?",
+         "choices": [
+          "Environ 5 %",
+          "Environ 1 %",
+          "Environ 15 %",
+          "Environ 0 %"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Trente Glorieuses",
+          "url": "https://fr.wikipedia.org/wiki/Trente_Glorieuses"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année survient le premier choc pétrolier ?",
+         "answer": 1973,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Premier choc pétrolier",
+          "url": "https://fr.wikipedia.org/wiki/Premier_choc_pétrolier"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pendant quelle guerre survient le premier choc pétrolier ?",
+         "choices": [
+          "La guerre du Kippour",
+          "La guerre du Golfe",
+          "La guerre des Six Jours",
+          "La guerre du Viêt Nam"
+         ],
+         "answer": 0,
+         "explain": "Entre Israël et des pays arabes.",
+         "source": {
+          "label": "Wikipédia : Premier choc pétrolier",
+          "url": "https://fr.wikipedia.org/wiki/Premier_choc_pétrolier"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle organisation de pays producteurs déclenche le choc de 1973 ?",
+         "choices": [
+          "L'OPEP",
+          "L'OTAN",
+          "L'OMC",
+          "L'OCDE"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Organisation des pays exportateurs de pétrole",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_des_pays_exportateurs_de_pétrole"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Par combien le prix du pétrole est-il multiplié en 1973-1974 ?",
+         "choices": [
+          "Environ quatre",
+          "Environ deux",
+          "Environ dix",
+          "Il baisse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Premier choc pétrolier",
+          "url": "https://fr.wikipedia.org/wiki/Premier_choc_pétrolier"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel événement provoque le second choc pétrolier en 1979 ?",
+         "choices": [
+          "La révolution iranienne",
+          "La chute du mur de Berlin",
+          "La guerre d'Algérie",
+          "L'invasion du Koweït"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Deuxième choc pétrolier",
+          "url": "https://fr.wikipedia.org/wiki/Deuxième_choc_pétrolier"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : le pétrole sert à transporter presque toutes les marchandises. Si son prix est multiplié par quatre, que deviennent les prix de nombreux produits ?",
+         "choices": [
+          "Ils augmentent, ce qui alimente l'inflation",
+          "Ils baissent",
+          "Ils ne changent pas",
+          "Seule l'essence augmente"
+         ],
+         "answer": 0,
+         "explain": "D'où l'inflation forte des années 1970.",
+         "source": {
+          "label": "Wikipédia : Premier choc pétrolier",
+          "url": "https://fr.wikipedia.org/wiki/Premier_choc_pétrolier"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle mesure la France prend-elle en 1976 pour économiser l'énergie ?",
+         "choices": [
+          "L'heure d'été",
+          "Le dimanche sans voiture permanent",
+          "L'interdiction des voitures",
+          "La semaine de 4 jours"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Heure d'été en France",
+          "url": "https://fr.wikipedia.org/wiki/Heure_d'été_en_France"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on la combinaison de stagnation, de chômage et de forte inflation ?",
+         "choices": [
+          "La stagflation",
+          "La déflation",
+          "La croissance",
+          "La reprise"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Stagflation",
+          "url": "https://fr.wikipedia.org/wiki/Stagflation"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecc-3",
+       "title": "La crise de 2008",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans les années 2000, les banques américaines accordent massivement des <b>prêts immobiliers</b> à des ménages peu solvables : les <b>subprimes</b>. Ces crédits sont découpés et revendus dans le monde entier sous forme de titres financiers complexes : c'est la <b>titrisation</b>. Tant que les prix des maisons montent, tout semble aller bien.</p><p>À partir de 2006, les prix de l'immobilier baissent et les emprunteurs ne remboursent plus. Les titres liés aux subprimes perdent leur valeur, et personne ne sait plus quelle banque en détient. Le <b>15 septembre 2008</b>, la grande banque d'affaires <b>Lehman Brothers</b> fait <b>faillite</b> : la panique devient mondiale. Les banques cessent de se prêter entre elles.</p><p>Les États et les banques centrales interviennent massivement pour sauver les banques jugées « trop grosses pour faire faillite » (<b>too big to fail</b>). L'économie mondiale entre en <b>récession en 2009</b>. La crise se prolonge en Europe par la <b>crise des dettes publiques</b>, à partir de <b>2010</b>, dont la <b>Grèce</b> est l'épicentre.</p><p class=\"key\">Subprimes : prêts immobiliers à des ménages peu solvables, titrisés et revendus partout. Baisse de l'immobilier dès 2006. Faillite de Lehman Brothers le 15 septembre 2008. Sauvetages (too big to fail). Récession mondiale en 2009. Crise des dettes en zone euro dès 2010 (Grèce).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Crise des subprimes",
+         "url": "https://fr.wikipedia.org/wiki/Crise_des_subprimes"
+        },
+        {
+         "label": "Wikipédia : Crise financière mondiale de 2007-2008",
+         "url": "https://fr.wikipedia.org/wiki/Crise_financière_mondiale_de_2007-2008"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Que sont les subprimes ?",
+         "choices": [
+          "Des prêts immobiliers accordés à des ménages peu solvables",
+          "Des actions de grandes entreprises",
+          "Des billets de banque",
+          "Des obligations d'État"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Crise des subprimes",
+          "url": "https://fr.wikipedia.org/wiki/Crise_des_subprimes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel pays commence la crise des subprimes ?",
+         "choices": [
+          "Les États-Unis",
+          "La Grèce",
+          "Le Japon",
+          "L'Islande"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Crise des subprimes",
+          "url": "https://fr.wikipedia.org/wiki/Crise_des_subprimes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que la titrisation ?",
+         "choices": [
+          "Transformer des crédits en titres financiers revendus à d'autres",
+          "Donner un titre de noblesse à un banquier",
+          "Fermer une banque",
+          "Imprimer de la monnaie"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Titrisation",
+          "url": "https://fr.wikipedia.org/wiki/Titrisation"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle banque fait faillite le 15 septembre 2008 ?",
+         "choices": [
+          "Lehman Brothers",
+          "Goldman Sachs",
+          "BNP Paribas",
+          "Deutsche Bank"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Faillite de Lehman Brothers",
+          "url": "https://fr.wikipedia.org/wiki/Faillite_de_Lehman_Brothers"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année l'économie mondiale entre-t-elle en récession après la crise ?",
+         "answer": 2009,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Crise financière mondiale de 2007-2008",
+          "url": "https://fr.wikipedia.org/wiki/Crise_financière_mondiale_de_2007-2008"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que signifie « too big to fail » ?",
+         "choices": [
+          "Trop grosse pour faire faillite",
+          "Trop petite pour réussir",
+          "Trop rapide pour échouer",
+          "Trop endettée pour emprunter"
+         ],
+         "answer": 0,
+         "explain": "Une banque dont la faillite menacerait tout le système.",
+         "source": {
+          "label": "Wikipédia : Too big to fail",
+          "url": "https://fr.wikipedia.org/wiki/Too_big_to_fail"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : si les prix de l'immobilier baissent et que beaucoup d'emprunteurs cessent de rembourser, que deviennent les titres adossés à ces prêts ?",
+         "choices": [
+          "Ils perdent de la valeur",
+          "Ils prennent de la valeur",
+          "Ils ne changent pas",
+          "Ils deviennent de la monnaie"
+         ],
+         "answer": 0,
+         "explain": "Les banques qui en détiennent subissent de lourdes pertes.",
+         "source": {
+          "label": "Wikipédia : Crise des subprimes",
+          "url": "https://fr.wikipedia.org/wiki/Crise_des_subprimes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi les banques cessent-elles de se prêter entre elles en 2008 ?",
+         "choices": [
+          "Aucune ne sait quelle autre détient des titres toxiques",
+          "Les taux d'intérêt sont interdits",
+          "Les banques centrales le leur interdisent",
+          "Elles ont trop d'argent"
+         ],
+         "answer": 0,
+         "explain": "La confiance disparaît : c'est la crise de liquidité.",
+         "source": {
+          "label": "Wikipédia : Crise financière mondiale de 2007-2008",
+          "url": "https://fr.wikipedia.org/wiki/Crise_financière_mondiale_de_2007-2008"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pays est l'épicentre de la crise des dettes en zone euro à partir de 2010 ?",
+         "choices": [
+          "La Grèce",
+          "L'Allemagne",
+          "La France",
+          "Les Pays-Bas"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Crise de la dette publique grecque",
+          "url": "https://fr.wikipedia.org/wiki/Crise_de_la_dette_publique_grecque"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecc-4",
+       "title": "Bulles, krachs et hyperinflations",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>La première grande <b>bulle spéculative</b> connue est la <b>tulipomanie</b>, aux <b>Pays-Bas</b>, en <b>1637</b> : certains bulbes de tulipes s'échangent au prix d'une maison, avant que le marché ne s'effondre brutalement. En France, le système de <b>John Law</b>, qui émet massivement du papier-monnaie, s'effondre en <b>1720</b>.</p><p>En <b>1923</b>, l'Allemagne de Weimar, qui ne peut pas payer les réparations de guerre, connaît une <b>hyperinflation</b> : en novembre, il faut des milliers de milliards de marks pour un dollar, et l'on transporte les billets en brouette. Au <b>Zimbabwe</b>, en 2008, la banque centrale émet un billet de <b>100 000 milliards</b> de dollars zimbabwéens.</p><p>Plus près de nous : le <b>lundi noir</b> du <b>19 octobre 1987</b>, la Bourse de New York perd plus de 20 % en une journée ; vers <b>2000</b>, la <b>bulle Internet</b> éclate ; en <b>2020</b>, la pandémie de <b>Covid-19</b> fait chuter le PIB de la France de près de <b>8 %</b>, la plus forte baisse depuis la Seconde Guerre mondiale.</p><p class=\"key\">Tulipomanie (Pays-Bas, 1637), première bulle. Système de Law (1720). Hyperinflation allemande (1923), billets en brouette. Zimbabwe : billet de 100 000 milliards (2008). Lundi noir (19 octobre 1987). Bulle Internet (2000). Covid (2020) : PIB français en baisse de près de 8 %.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Tulipomanie",
+         "url": "https://fr.wikipedia.org/wiki/Tulipomanie"
+        },
+        {
+         "label": "Wikipédia : Hyperinflation",
+         "url": "https://fr.wikipedia.org/wiki/Hyperinflation"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle est la première grande bulle spéculative connue ?",
+         "choices": [
+          "La tulipomanie",
+          "La bulle Internet",
+          "Les subprimes",
+          "Le système de Law"
+         ],
+         "answer": 0,
+         "explain": "Aux Pays-Bas, en 1637.",
+         "source": {
+          "label": "Wikipédia : Tulipomanie",
+          "url": "https://fr.wikipedia.org/wiki/Tulipomanie"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année éclate la tulipomanie ?",
+         "answer": 1637,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Tulipomanie",
+          "url": "https://fr.wikipedia.org/wiki/Tulipomanie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel financier écossais lance en France un système de papier-monnaie qui s'effondre en 1720 ?",
+         "choices": [
+          "John Law",
+          "Adam Smith",
+          "Jacques Necker",
+          "Nicolas Fouquet"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Système de Law",
+          "url": "https://fr.wikipedia.org/wiki/Système_de_Law"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment transporte-t-on les billets en Allemagne en 1923 ?",
+         "choices": [
+          "En brouette",
+          "Dans un portefeuille",
+          "Par virement",
+          "On n'en utilise plus"
+         ],
+         "answer": 0,
+         "explain": "Image célèbre de l'hyperinflation.",
+         "source": {
+          "label": "Wikipédia : Hyperinflation de la république de Weimar",
+          "url": "https://fr.wikipedia.org/wiki/Hyperinflation_de_la_république_de_Weimar"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pays émet un billet de 100 000 milliards en 2008 ?",
+         "choices": [
+          "Le Zimbabwe",
+          "Le Venezuela",
+          "L'Argentine",
+          "La Hongrie"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Dollar zimbabwéen",
+          "url": "https://fr.wikipedia.org/wiki/Dollar_zimbabwéen"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on le krach du 19 octobre 1987 ?",
+         "choices": [
+          "Le lundi noir",
+          "Le jeudi noir",
+          "Le mardi noir",
+          "Le vendredi rouge"
+         ],
+         "answer": 0,
+         "explain": "Plus de 20 % de baisse en une journée.",
+         "source": {
+          "label": "Wikipédia : Krach d'octobre 1987",
+          "url": "https://fr.wikipedia.org/wiki/Krach_d'octobre_1987"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle bulle éclate vers 2000 ?",
+         "choices": [
+          "La bulle Internet",
+          "La bulle des tulipes",
+          "La bulle immobilière japonaise",
+          "La bulle du pétrole"
+         ],
+         "answer": 0,
+         "explain": "Les valeurs des jeunes entreprises du Web s'effondrent.",
+         "source": {
+          "label": "Wikipédia : Bulle Internet",
+          "url": "https://fr.wikipedia.org/wiki/Bulle_Internet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De combien environ le PIB de la France baisse-t-il en 2020 ?",
+         "choices": [
+          "Près de 8 %",
+          "Environ 1 %",
+          "Environ 30 %",
+          "Il augmente"
+         ],
+         "answer": 0,
+         "explain": "La plus forte baisse depuis la Seconde Guerre mondiale.",
+         "source": {
+          "label": "Wikipédia : Conséquences économiques de la pandémie de Covid-19",
+          "url": "https://fr.wikipedia.org/wiki/Conséquences_économiques_de_la_pandémie_de_Covid-19"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pendant une hyperinflation, pourquoi les gens dépensent-ils leur salaire dès qu'ils le reçoivent ?",
+         "choices": [
+          "Parce que l'argent perd sa valeur d'heure en heure",
+          "Parce que les magasins vont fermer",
+          "Parce que l'épargne est interdite",
+          "Parce que les prix baissent"
+         ],
+         "answer": 0,
+         "explain": "La monnaie ne joue plus son rôle de réserve de valeur.",
+         "source": {
+          "label": "Wikipédia : Hyperinflation",
+          "url": "https://fr.wikipedia.org/wiki/Hyperinflation"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Range ces crises de la plus ancienne à la plus récente.",
+         "items": [
+          "Tulipomanie",
+          "Jeudi noir de Wall Street",
+          "Lundi noir",
+          "Faillite de Lehman Brothers"
+         ],
+         "explain": "1637, 1929, 1987, 2008.",
+         "source": {
+          "label": "Wikipédia : Krach boursier",
+          "url": "https://fr.wikipedia.org/wiki/Krach_boursier"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "monnaie-banques",
+     "title": "Monnaie et banques",
+     "emoji": "💶",
+     "bonus": 20,
+     "description": "De Crésus au bitcoin, en passant par l'euro et les banques centrales.",
+     "lessons": [
+      {
+       "id": "ecb-1",
+       "title": "Qu'est-ce que la monnaie ?",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Avant la monnaie, on pratiquait le <b>troc</b>. Mais il faut trouver quelqu'un qui possède ce que l'on veut <i>et</i> qui veut ce que l'on a : c'est la « <b>double coïncidence des besoins</b> », rarement réunie. La monnaie résout ce problème.</p><p>Depuis Aristote, on lui reconnaît <b>trois fonctions</b> : <b>unité de compte</b> (elle mesure la valeur des choses), <b>intermédiaire des échanges</b> (on l'accepte en paiement) et <b>réserve de valeur</b> (on peut la garder pour plus tard).</p><p>Les premières <b>pièces</b> connues apparaissent en <b>Lydie</b>, en Asie Mineure (l'actuelle Turquie), vers le VIIᵉ siècle av. J.-C. ; son roi le plus célèbre, <b>Crésus</b>, est resté le symbole de la richesse. Le <b>papier-monnaie</b> naît en <b>Chine</b>. Aujourd'hui, l'essentiel de la monnaie n'est ni en pièces ni en billets : c'est de la <b>monnaie scripturale</b>, de simples écritures sur des comptes bancaires, qui représente environ <b>90 %</b> de la monnaie en circulation.</p><p class=\"key\">Troc : problème de la double coïncidence des besoins. Trois fonctions : unité de compte, intermédiaire des échanges, réserve de valeur. Premières pièces en Lydie (Crésus), VIIᵉ siècle av. J.-C. Papier-monnaie né en Chine. Aujourd'hui, environ 90 % de monnaie scripturale (écritures bancaires).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Monnaie",
+         "url": "https://fr.wikipedia.org/wiki/Monnaie"
+        },
+        {
+         "label": "Wikipédia : Troc",
+         "url": "https://fr.wikipedia.org/wiki/Troc"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel est le principal problème du troc ?",
+         "choices": [
+          "Trouver quelqu'un qui veut ce qu'on a et qui a ce qu'on veut",
+          "Il est interdit",
+          "Il est trop rapide",
+          "Il nécessite une banque"
+         ],
+         "answer": 0,
+         "explain": "La double coïncidence des besoins.",
+         "source": {
+          "label": "Wikipédia : Troc",
+          "url": "https://fr.wikipedia.org/wiki/Troc"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Laquelle de ces fonctions est une fonction de la monnaie ?",
+         "choices": [
+          "Réserve de valeur",
+          "Moyen de transport",
+          "Source d'énergie",
+          "Titre de propriété"
+         ],
+         "answer": 0,
+         "explain": "Avec unité de compte et intermédiaire des échanges.",
+         "source": {
+          "label": "Wikipédia : Monnaie",
+          "url": "https://fr.wikipedia.org/wiki/Monnaie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel royaume apparaissent les premières pièces connues ?",
+         "choices": [
+          "La Lydie",
+          "L'Égypte",
+          "Rome",
+          "La Chine"
+         ],
+         "answer": 0,
+         "explain": "En Asie Mineure.",
+         "source": {
+          "label": "Wikipédia : Monnaie lydienne",
+          "url": "https://fr.wikipedia.org/wiki/Monnaie_lydienne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel roi de Lydie est resté le symbole de la richesse ?",
+         "choices": [
+          "Crésus",
+          "Midas",
+          "Darius",
+          "Salomon"
+         ],
+         "answer": 0,
+         "explain": "« Riche comme Crésus ».",
+         "source": {
+          "label": "Wikipédia : Crésus",
+          "url": "https://fr.wikipedia.org/wiki/Crésus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel pays naît le papier-monnaie ?",
+         "choices": [
+          "La Chine",
+          "L'Italie",
+          "L'Angleterre",
+          "La Perse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Papier-monnaie",
+          "url": "https://fr.wikipedia.org/wiki/Papier-monnaie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que la monnaie scripturale ?",
+         "choices": [
+          "Des écritures sur des comptes bancaires",
+          "Des pièces en or",
+          "Des billets anciens",
+          "Des chèques en papier uniquement"
+         ],
+         "answer": 0,
+         "explain": "Elle représente l'essentiel de la monnaie.",
+         "source": {
+          "label": "Wikipédia : Monnaie scripturale",
+          "url": "https://fr.wikipedia.org/wiki/Monnaie_scripturale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Environ quelle part de la monnaie en circulation est scripturale ?",
+         "choices": [
+          "Environ 90 %",
+          "Environ 10 %",
+          "Environ 50 %",
+          "Presque rien"
+         ],
+         "answer": 0,
+         "explain": "Billets et pièces ne sont qu'une petite part.",
+         "source": {
+          "label": "Wikipédia : Monnaie scripturale",
+          "url": "https://fr.wikipedia.org/wiki/Monnaie_scripturale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : quand un restaurant affiche « menu à 20 € », quelle fonction de la monnaie utilise-t-il ?",
+         "choices": [
+          "L'unité de compte",
+          "La réserve de valeur",
+          "La spéculation",
+          "Le troc"
+         ],
+         "answer": 0,
+         "explain": "Il exprime une valeur en monnaie.",
+         "source": {
+          "label": "Wikipédia : Monnaie",
+          "url": "https://fr.wikipedia.org/wiki/Monnaie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : dans une économie avec une hyperinflation, quelle fonction de la monnaie disparaît en premier ?",
+         "choices": [
+          "La réserve de valeur",
+          "L'unité de compte",
+          "Le transport",
+          "La fabrication"
+         ],
+         "answer": 0,
+         "explain": "Garder sa monnaie fait perdre de la valeur.",
+         "source": {
+          "label": "Wikipédia : Monnaie",
+          "url": "https://fr.wikipedia.org/wiki/Monnaie"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecb-2",
+       "title": "Banques et banques centrales",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>On croit souvent que les banques prêtent l'argent déposé par leurs clients. En réalité, quand une banque accorde un <b>crédit</b>, elle crée de la monnaie : elle inscrit simplement la somme sur le compte de l'emprunteur. Les économistes résument : « <b>les crédits font les dépôts</b> ». La monnaie est détruite quand le crédit est remboursé.</p><p>Au-dessus des banques commerciales se trouve la <b>banque centrale</b>, la « banque des banques ». Elle émet les billets et fixe ses <b>taux directeurs</b>, le prix auquel elle prête aux banques. La <b>Banque de France</b> a été créée en <b>1800</b> par <b>Bonaparte</b> ; la <b>Réserve fédérale</b> américaine (la Fed) en <b>1913</b>. Pour la zone euro, c'est la <b>Banque centrale européenne</b>, à Francfort.</p><p>Quand l'inflation est trop forte, la banque centrale <b>relève ses taux</b> : le crédit devient plus cher, on emprunte et on dépense moins, et les prix ralentissent. Quand l'économie est en panne, elle les <b>baisse</b> pour encourager le crédit.</p><p class=\"key\">En accordant un crédit, la banque crée de la monnaie : « les crédits font les dépôts ». Banque centrale = banque des banques, émet les billets, fixe les taux directeurs. Banque de France (1800, Bonaparte), Fed (1913), BCE (Francfort). Inflation forte : hausse des taux ; économie en panne : baisse.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Création monétaire",
+         "url": "https://fr.wikipedia.org/wiki/Création_monétaire"
+        },
+        {
+         "label": "Wikipédia : Banque centrale",
+         "url": "https://fr.wikipedia.org/wiki/Banque_centrale"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Que se passe-t-il quand une banque accorde un crédit ?",
+         "choices": [
+          "Elle crée de la monnaie",
+          "Elle détruit de la monnaie",
+          "Elle prend l'argent d'un autre client",
+          "Elle demande l'accord de l'État"
+         ],
+         "answer": 0,
+         "explain": "« Les crédits font les dépôts ».",
+         "source": {
+          "label": "Wikipédia : Création monétaire",
+          "url": "https://fr.wikipedia.org/wiki/Création_monétaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que devient la monnaie quand le crédit est remboursé ?",
+         "choices": [
+          "Elle est détruite",
+          "Elle est donnée à l'État",
+          "Elle double",
+          "Elle devient de l'or"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Création monétaire",
+          "url": "https://fr.wikipedia.org/wiki/Création_monétaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a créé la Banque de France en 1800 ?",
+         "choices": [
+          "Bonaparte",
+          "Louis XIV",
+          "Colbert",
+          "Napoléon III"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Banque de France",
+          "url": "https://fr.wikipedia.org/wiki/Banque_de_France"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année est créée la Réserve fédérale américaine ?",
+         "answer": 1913,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Réserve fédérale des États-Unis",
+          "url": "https://fr.wikipedia.org/wiki/Réserve_fédérale_des_États-Unis"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville se trouve la Banque centrale européenne ?",
+         "choices": [
+          "Francfort",
+          "Bruxelles",
+          "Paris",
+          "Luxembourg"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Banque centrale européenne",
+          "url": "https://fr.wikipedia.org/wiki/Banque_centrale_européenne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on le taux auquel la banque centrale prête aux banques ?",
+         "choices": [
+          "Le taux directeur",
+          "Le taux d'usure",
+          "Le taux de change",
+          "Le taux de TVA"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Taux directeur",
+          "url": "https://fr.wikipedia.org/wiki/Taux_directeur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon le mécanisme habituel, si la banque centrale relève fortement ses taux directeurs, que devient le crédit immobilier pour les ménages ?",
+         "choices": [
+          "Il devient plus cher",
+          "Il devient gratuit",
+          "Il ne change pas",
+          "Il est interdit"
+         ],
+         "answer": 0,
+         "explain": "Les banques répercutent la hausse.",
+         "source": {
+          "label": "Wikipédia : Taux directeur",
+          "url": "https://fr.wikipedia.org/wiki/Taux_directeur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi une banque centrale relève-t-elle ses taux quand l'inflation est trop forte ?",
+         "choices": [
+          "Pour freiner le crédit et la demande, donc la hausse des prix",
+          "Pour faire monter les prix",
+          "Pour aider les emprunteurs",
+          "Pour créer plus de monnaie"
+         ],
+         "answer": 0,
+         "explain": "C'est ce qu'a fait la BCE à partir de l'été 2022.",
+         "source": {
+          "label": "Wikipédia : Politique monétaire",
+          "url": "https://fr.wikipedia.org/wiki/Politique_monétaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le surnom de la banque centrale ?",
+         "choices": [
+          "La banque des banques",
+          "La banque du peuple",
+          "La banque mondiale",
+          "La banque de l'or"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Banque centrale",
+          "url": "https://fr.wikipedia.org/wiki/Banque_centrale"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecb-3",
+       "title": "L'euro",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>traité de Maastricht</b> (<b>1992</b>) prévoit la création d'une monnaie unique européenne. L'<b>euro</b> naît le <b>1ᵉʳ janvier 1999</b> sous forme scripturale, pour les comptes et les marchés. Les <b>pièces et billets</b> arrivent le <b>1ᵉʳ janvier 2002</b>. Pour la France, la conversion est fixée à <b>1 euro = 6,55957 francs</b>.</p><p>Pour adopter l'euro, un pays doit respecter des <b>critères de convergence</b>, dont un déficit public d'au plus 3 % du PIB et une dette d'au plus 60 %. Depuis l'entrée de la <b>Bulgarie</b> le 1ᵉʳ janvier <b>2026</b>, la zone euro compte <b>21 pays</b>. Certains membres de l'Union européenne, comme la Suède, la Pologne ou le Danemark, gardent leur monnaie.</p><p>La politique monétaire de la zone est menée par la <b>Banque centrale européenne</b> (BCE), installée à <b>Francfort</b>, dont la mission première est la <b>stabilité des prix</b>. Les billets représentent des <b>ponts et des portes</b> imaginaires de différents styles architecturaux, pour ne favoriser aucun pays ; aux Pays-Bas, une ville a depuis construit de vrais ponts copiés sur les billets.</p><p class=\"key\">Traité de Maastricht (1992). Euro scriptural : 1ᵉʳ janvier 1999 ; pièces et billets : 1ᵉʳ janvier 2002. 1 € = 6,55957 F. Critères de convergence. 21 pays depuis la Bulgarie (2026). BCE à Francfort, stabilité des prix. Billets : ponts et portes imaginaires.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Euro",
+         "url": "https://fr.wikipedia.org/wiki/Euro"
+        },
+        {
+         "label": "Wikipédia : Zone euro",
+         "url": "https://fr.wikipedia.org/wiki/Zone_euro"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel traité prévoit la création de l'euro ?",
+         "choices": [
+          "Le traité de Maastricht",
+          "Le traité de Rome",
+          "Le traité de Lisbonne",
+          "Le traité de Versailles"
+         ],
+         "answer": 0,
+         "explain": "En 1992.",
+         "source": {
+          "label": "Wikipédia : Traité de Maastricht",
+          "url": "https://fr.wikipedia.org/wiki/Traité_de_Maastricht"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année l'euro naît-il sous forme scripturale ?",
+         "answer": 1999,
+         "tolerance": 0,
+         "explain": "Le 1ᵉʳ janvier.",
+         "source": {
+          "label": "Wikipédia : Euro",
+          "url": "https://fr.wikipedia.org/wiki/Euro"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année les pièces et billets en euros arrivent-ils ?",
+         "answer": 2002,
+         "tolerance": 0,
+         "explain": "Le 1ᵉʳ janvier.",
+         "source": {
+          "label": "Wikipédia : Euro",
+          "url": "https://fr.wikipedia.org/wiki/Euro"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de francs vaut un euro ?",
+         "choices": [
+          "6,55957 francs",
+          "10 francs",
+          "5 francs",
+          "1 franc"
+         ],
+         "answer": 0,
+         "explain": "Taux fixé définitivement.",
+         "source": {
+          "label": "Wikipédia : Franc français",
+          "url": "https://fr.wikipedia.org/wiki/Franc_français"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de pays compte la zone euro depuis 2026 ?",
+         "answer": 21,
+         "tolerance": 0,
+         "explain": "Avec l'entrée de la Bulgarie.",
+         "source": {
+          "label": "Wikipédia : Zone euro",
+          "url": "https://fr.wikipedia.org/wiki/Zone_euro"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pays rejoint la zone euro le 1ᵉʳ janvier 2026 ?",
+         "choices": [
+          "La Bulgarie",
+          "La Croatie",
+          "La Pologne",
+          "La Suède"
+         ],
+         "answer": 0,
+         "explain": "La Croatie l'avait rejointe en 2023.",
+         "source": {
+          "label": "Wikipédia : Zone euro",
+          "url": "https://fr.wikipedia.org/wiki/Zone_euro"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Lequel de ces pays de l'UE n'utilise pas l'euro ?",
+         "choices": [
+          "La Suède",
+          "L'Italie",
+          "L'Irlande",
+          "La Finlande"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Zone euro",
+          "url": "https://fr.wikipedia.org/wiki/Zone_euro"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que représentent les billets en euros ?",
+         "choices": [
+          "Des ponts et des portes imaginaires",
+          "Des chefs d'État",
+          "Des monuments réels de chaque pays",
+          "Des animaux"
+         ],
+         "answer": 0,
+         "explain": "Pour ne favoriser aucun pays.",
+         "source": {
+          "label": "Wikipédia : Billets de banque en euros",
+          "url": "https://fr.wikipedia.org/wiki/Billets_de_banque_en_euros"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi un pays de la zone euro ne peut-il plus dévaluer sa monnaie pour rendre ses exportations moins chères ?",
+         "choices": [
+          "Il partage la même monnaie que ses voisins et la BCE décide pour tous",
+          "C'est interdit par l'ONU",
+          "L'euro est indexé sur l'or",
+          "Il n'a plus de banque"
+         ],
+         "answer": 0,
+         "explain": "C'est l'un des débats sur la monnaie unique.",
+         "source": {
+          "label": "Wikipédia : Zone euro",
+          "url": "https://fr.wikipedia.org/wiki/Zone_euro"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecb-4",
+       "title": "Taux de change, dollar et bitcoin",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>taux de change</b> est le prix d'une monnaie exprimé dans une autre. À <b>Bretton Woods</b>, en <b>1944</b>, les Alliés organisent un système où les monnaies sont rattachées au <b>dollar</b>, lui-même convertible en <b>or</b> (35 dollars l'once). Le <b>15 août 1971</b>, le président <b>Nixon</b> suspend cette convertibilité : depuis, les grandes monnaies <b>flottent</b>, leur valeur variant selon l'offre et la demande.</p><p>Le dollar reste la première <b>monnaie de réserve</b> du monde, et le pétrole se négocie surtout en dollars. Quand une monnaie baisse, les produits du pays deviennent moins chers pour les étrangers, ce qui favorise ses <b>exportations</b>, mais ses <b>importations</b> deviennent plus chères.</p><p>En <b>2008</b>, un mystérieux <b>Satoshi Nakamoto</b> publie le principe du <b>bitcoin</b>, lancé en 2009 : une <b>cryptomonnaie</b> sans banque centrale, dont les transactions sont enregistrées dans un registre partagé, la <b>blockchain</b>. Son nombre d'unités est plafonné à <b>21 millions</b>. Son cours est très volatil.</p><p class=\"key\">Taux de change = prix d'une monnaie dans une autre. Bretton Woods (1944) : dollar convertible en or. Nixon met fin à la convertibilité le 15 août 1971 : changes flottants. Dollar, monnaie de réserve. Monnaie qui baisse : exportations favorisées, importations plus chères. Bitcoin (Satoshi Nakamoto, 2008-2009), blockchain, 21 millions d'unités maximum.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Taux de change",
+         "url": "https://fr.wikipedia.org/wiki/Taux_de_change"
+        },
+        {
+         "label": "Wikipédia : Bitcoin",
+         "url": "https://fr.wikipedia.org/wiki/Bitcoin"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'un taux de change ?",
+         "choices": [
+          "Le prix d'une monnaie exprimé dans une autre",
+          "Le taux d'intérêt d'un prêt",
+          "Le taux de TVA",
+          "Le prix de l'or"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Taux de change",
+          "url": "https://fr.wikipedia.org/wiki/Taux_de_change"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quoi le dollar était-il convertible dans le système de Bretton Woods ?",
+         "choices": [
+          "À l'or",
+          "À l'argent",
+          "Au pétrole",
+          "Au franc suisse"
+         ],
+         "answer": 0,
+         "explain": "35 dollars l'once.",
+         "source": {
+          "label": "Wikipédia : Accords de Bretton Woods",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Bretton_Woods"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel président américain suspend la convertibilité du dollar en or en 1971 ?",
+         "choices": [
+          "Richard Nixon",
+          "John F. Kennedy",
+          "Ronald Reagan",
+          "Franklin D. Roosevelt"
+         ],
+         "answer": 0,
+         "explain": "Le 15 août 1971.",
+         "source": {
+          "label": "Wikipédia : Choc Nixon",
+          "url": "https://fr.wikipedia.org/wiki/Choc_Nixon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : si l'euro baisse face au dollar, que deviennent les produits français pour un acheteur américain ?",
+         "choices": [
+          "Moins chers, ce qui favorise les exportations françaises",
+          "Plus chers",
+          "Inchangés",
+          "Interdits"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Taux de change",
+          "url": "https://fr.wikipedia.org/wiki/Taux_de_change"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : si l'euro baisse face au dollar, que devient le prix du pétrole, payé en dollars, pour la France ?",
+         "choices": [
+          "Il augmente",
+          "Il baisse",
+          "Il ne change pas",
+          "Il devient gratuit"
+         ],
+         "answer": 0,
+         "explain": "Il faut plus d'euros pour obtenir les mêmes dollars.",
+         "source": {
+          "label": "Wikipédia : Taux de change",
+          "url": "https://fr.wikipedia.org/wiki/Taux_de_change"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la première monnaie de réserve du monde ?",
+         "choices": [
+          "Le dollar",
+          "L'euro",
+          "Le yuan",
+          "Le franc suisse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Monnaie de réserve",
+          "url": "https://fr.wikipedia.org/wiki/Monnaie_de_réserve"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sous quel nom se présente l'inventeur du bitcoin ?",
+         "choices": [
+          "Satoshi Nakamoto",
+          "Elon Musk",
+          "Vitalik Buterin",
+          "Mark Zuckerberg"
+         ],
+         "answer": 0,
+         "explain": "Sa véritable identité reste inconnue.",
+         "source": {
+          "label": "Wikipédia : Satoshi Nakamoto",
+          "url": "https://fr.wikipedia.org/wiki/Satoshi_Nakamoto"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le registre partagé où sont enregistrées les transactions en bitcoin ?",
+         "choices": [
+          "La blockchain",
+          "Le cloud",
+          "Le grand livre de la BCE",
+          "Le Web"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Blockchain",
+          "url": "https://fr.wikipedia.org/wiki/Blockchain"
+         }
+        },
+        {
+         "type": "number",
+         "q": "À combien de millions d'unités le nombre de bitcoins est-il plafonné ?",
+         "answer": 21,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bitcoin",
+          "url": "https://fr.wikipedia.org/wiki/Bitcoin"
+         },
+         "unit": "millions"
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui distingue le bitcoin de l'euro ?",
+         "choices": [
+          "Il n'est émis par aucune banque centrale",
+          "Il est en or",
+          "Il est émis par l'État américain",
+          "Il n'existe qu'en billets"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bitcoin",
+          "url": "https://fr.wikipedia.org/wiki/Bitcoin"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mondialisation",
+     "title": "Commerce et mondialisation",
+     "emoji": "🚢",
+     "bonus": 20,
+     "description": "Ricardo, l'OMC, les conteneurs et les guerres commerciales.",
+     "lessons": [
+      {
+       "id": "ecw-1",
+       "title": "Libre-échange et avantages comparatifs",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Pourquoi les pays commercent-ils ? Adam Smith répond : chacun a intérêt à se spécialiser dans ce qu'il produit <b>mieux que les autres</b> (avantage absolu). En <b>1817</b>, <b>David Ricardo</b> va plus loin avec la théorie des <b>avantages comparatifs</b>.</p><p>Son exemple : l'<b>Angleterre</b> et le <b>Portugal</b> produisent du <b>drap</b> et du <b>vin</b>. Même si le Portugal est plus efficace pour les deux, les deux pays gagnent à ce que chacun se spécialise là où son avantage est <b>relativement</b> le plus grand (le vin pour le Portugal, le drap pour l'Angleterre), puis échange. C'est l'argument fondamental du <b>libre-échange</b>.</p><p>À l'inverse, le <b>protectionnisme</b> consiste à protéger les producteurs nationaux par des <b>droits de douane</b> ou des quotas. L'Allemand <b>Friedrich List</b> défend au XIXᵉ siècle un protectionnisme « éducateur », temporaire, pour laisser grandir les industries naissantes. Le Royaume-Uni, lui, abolit en <b>1846</b> les <b>Corn Laws</b>, qui protégeaient ses céréales, et devient le champion du libre-échange.</p><p class=\"key\">Smith : avantage absolu. Ricardo (1817) : avantages comparatifs, exemple du drap anglais et du vin portugais : chacun gagne à se spécialiser là où il est relativement le meilleur. Libre-échange contre protectionnisme (droits de douane, quotas). List : protectionnisme éducateur. Abolition des Corn Laws (1846).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Avantage comparatif",
+         "url": "https://fr.wikipedia.org/wiki/Avantage_comparatif"
+        },
+        {
+         "label": "Wikipédia : Libre-échange",
+         "url": "https://fr.wikipedia.org/wiki/Libre-échange"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel économiste formule la théorie des avantages comparatifs ?",
+         "choices": [
+          "David Ricardo",
+          "Adam Smith",
+          "Karl Marx",
+          "Keynes"
+         ],
+         "answer": 0,
+         "explain": "En 1817.",
+         "source": {
+          "label": "Wikipédia : David Ricardo",
+          "url": "https://fr.wikipedia.org/wiki/David_Ricardo"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Ricardo expose-t-il sa théorie ?",
+         "answer": 1817,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Avantage comparatif",
+          "url": "https://fr.wikipedia.org/wiki/Avantage_comparatif"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels produits Ricardo prend-il en exemple ?",
+         "choices": [
+          "Le drap et le vin",
+          "Le blé et l'acier",
+          "Le thé et le coton",
+          "Les épingles et le pain"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Avantage comparatif",
+          "url": "https://fr.wikipedia.org/wiki/Avantage_comparatif"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels pays Ricardo prend-il en exemple ?",
+         "choices": [
+          "L'Angleterre et le Portugal",
+          "La France et l'Espagne",
+          "L'Angleterre et la France",
+          "Les Pays-Bas et la Chine"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Avantage comparatif",
+          "url": "https://fr.wikipedia.org/wiki/Avantage_comparatif"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon Ricardo, un pays plus efficace que son voisin dans toutes les productions a-t-il intérêt à commercer ?",
+         "choices": [
+          "Oui, en se spécialisant là où son avantage est relativement le plus grand",
+          "Non, il doit tout produire lui-même",
+          "Seulement s'il est plus petit",
+          "Seulement en temps de guerre"
+         ],
+         "answer": 0,
+         "explain": "C'est toute la force de l'argument.",
+         "source": {
+          "label": "Wikipédia : Avantage comparatif",
+          "url": "https://fr.wikipedia.org/wiki/Avantage_comparatif"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'un droit de douane ?",
+         "choices": [
+          "Une taxe sur les produits importés",
+          "Une aide aux exportateurs",
+          "Un permis de conduire international",
+          "Une taxe sur les salaires"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Droit de douane",
+          "url": "https://fr.wikipedia.org/wiki/Droit_de_douane"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui défend un « protectionnisme éducateur » ?",
+         "choices": [
+          "Friedrich List",
+          "David Ricardo",
+          "Adam Smith",
+          "Milton Friedman"
+         ],
+         "answer": 0,
+         "explain": "Pour protéger les industries naissantes.",
+         "source": {
+          "label": "Wikipédia : Friedrich List",
+          "url": "https://fr.wikipedia.org/wiki/Friedrich_List"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles lois le Royaume-Uni abolit-il en 1846 ?",
+         "choices": [
+          "Les Corn Laws, qui protégeaient ses céréales",
+          "Les lois sur l'esclavage",
+          "Les lois sur la monnaie",
+          "Les lois sur le travail des enfants"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Corn Laws",
+          "url": "https://fr.wikipedia.org/wiki/Corn_Laws"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon le modèle de l'offre et de la demande, si un pays supprime ses droits de douane sur les chaussures, que devient leur prix pour ses consommateurs ?",
+         "choices": [
+          "Il baisse",
+          "Il augmente",
+          "Il ne change pas",
+          "Il double"
+         ],
+         "answer": 0,
+         "explain": "Les producteurs nationaux, eux, subissent plus de concurrence.",
+         "source": {
+          "label": "Wikipédia : Libre-échange",
+          "url": "https://fr.wikipedia.org/wiki/Libre-échange"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecw-2",
+       "title": "GATT, OMC, FMI et Banque mondiale",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Après la crise de 1929 et la guerre, les Alliés veulent éviter le retour du protectionnisme. À <b>Bretton Woods</b>, en <b>1944</b>, ils créent le <b>Fonds monétaire international</b> (FMI), qui aide les pays en difficulté financière, et la <b>Banque mondiale</b>, qui finance la reconstruction puis le développement. Tous deux siègent à <b>Washington</b>.</p><p>En <b>1947</b>, le <b>GATT</b> (accord général sur les tarifs douaniers et le commerce) organise des négociations successives, les « cycles », qui font baisser les droits de douane. En <b>1995</b>, il est remplacé par l'<b>Organisation mondiale du commerce</b> (<b>OMC</b>), installée à <b>Genève</b>, qui compte plus de <b>160 membres</b> et tranche les litiges commerciaux entre pays.</p><p>La <b>Chine</b> entre à l'OMC en <b>2001</b>, un tournant qui accélère sa transformation en « atelier du monde ».</p><p class=\"key\">Bretton Woods (1944) : FMI (aide aux pays en difficulté financière) et Banque mondiale (développement), à Washington. GATT (1947) : baisse des droits de douane par cycles. OMC (1995), à Genève, plus de 160 membres, règle les litiges. Chine à l'OMC en 2001.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Organisation mondiale du commerce",
+         "url": "https://fr.wikipedia.org/wiki/Organisation_mondiale_du_commerce"
+        },
+        {
+         "label": "Wikipédia : Fonds monétaire international",
+         "url": "https://fr.wikipedia.org/wiki/Fonds_monétaire_international"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle institution aide les pays en difficulté financière ?",
+         "choices": [
+          "Le FMI",
+          "L'OMC",
+          "L'OTAN",
+          "L'UNESCO"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Fonds monétaire international",
+          "url": "https://fr.wikipedia.org/wiki/Fonds_monétaire_international"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville siègent le FMI et la Banque mondiale ?",
+         "choices": [
+          "Washington",
+          "New York",
+          "Genève",
+          "Paris"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Fonds monétaire international",
+          "url": "https://fr.wikipedia.org/wiki/Fonds_monétaire_international"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année est signé le GATT ?",
+         "answer": 1947,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Accord général sur les tarifs douaniers et le commerce",
+          "url": "https://fr.wikipedia.org/wiki/Accord_général_sur_les_tarifs_douaniers_et_le_commerce"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année est créée l'OMC ?",
+         "answer": 1995,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Organisation mondiale du commerce",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_mondiale_du_commerce"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville siège l'OMC ?",
+         "choices": [
+          "Genève",
+          "Bruxelles",
+          "Washington",
+          "Vienne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Organisation mondiale du commerce",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_mondiale_du_commerce"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de membres compte environ l'OMC ?",
+         "choices": [
+          "Plus de 160",
+          "Une trentaine",
+          "Exactement 27",
+          "Plus de 500"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Organisation mondiale du commerce",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_mondiale_du_commerce"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année la Chine entre-t-elle à l'OMC ?",
+         "answer": 2001,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Organisation mondiale du commerce",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_mondiale_du_commerce"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quoi sert principalement le GATT ?",
+         "choices": [
+          "Faire baisser les droits de douane par des négociations",
+          "Fixer le prix du pétrole",
+          "Émettre une monnaie mondiale",
+          "Organiser les Jeux olympiques"
+         ],
+         "answer": 0,
+         "explain": "Par cycles successifs.",
+         "source": {
+          "label": "Wikipédia : Accord général sur les tarifs douaniers et le commerce",
+          "url": "https://fr.wikipedia.org/wiki/Accord_général_sur_les_tarifs_douaniers_et_le_commerce"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi les Alliés veulent-ils, en 1944-1947, faire baisser les droits de douane ?",
+         "choices": [
+          "Pour éviter le repli protectionniste qui avait aggravé la crise des années 1930",
+          "Pour financer la guerre",
+          "Pour punir l'Allemagne",
+          "Pour créer l'euro"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Accord général sur les tarifs douaniers et le commerce",
+          "url": "https://fr.wikipedia.org/wiki/Accord_général_sur_les_tarifs_douaniers_et_le_commerce"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecw-3",
+       "title": "La mondialisation aujourd'hui",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>La mondialisation contemporaine doit beaucoup à une invention discrète : le <b>conteneur</b>, une boîte métallique standard mise en service en <b>1956</b> par l'Américain <b>Malcom McLean</b>. Elle fait chuter le coût du transport maritime, qui achemine aujourd'hui l'essentiel des marchandises du monde.</p><p>Les <b>firmes multinationales</b> répartissent leur production dans plusieurs pays : un smartphone peut être conçu en Californie, avec des composants venus du Japon, de Corée et de Taïwan, puis assemblé en Chine. On parle de <b>chaînes de valeur mondiales</b>. Les <b>délocalisations</b> déplacent des usines vers les pays où la main-d'œuvre coûte moins cher.</p><p>La <b>Chine</b> est devenue le <b>premier exportateur</b> mondial de marchandises en <b>2009</b>. Mais ces chaînes sont fragiles : en <b>mars 2021</b>, le porte-conteneurs <b>Ever Given</b> bloque le <b>canal de Suez</b> pendant six jours, et la pandémie de Covid provoque des pénuries de masques et de puces électroniques. D'où les débats sur les <b>relocalisations</b>.</p><p class=\"key\">Conteneur (Malcom McLean, 1956) : effondrement du coût du transport maritime. Multinationales, chaînes de valeur mondiales, délocalisations. La Chine, premier exportateur mondial dès 2009. Ever Given bloque le canal de Suez (mars 2021). Pénuries du Covid, débat sur les relocalisations.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Mondialisation",
+         "url": "https://fr.wikipedia.org/wiki/Mondialisation"
+        },
+        {
+         "label": "Wikipédia : Conteneur",
+         "url": "https://fr.wikipedia.org/wiki/Conteneur"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle invention de 1956 a fait chuter le coût du transport maritime ?",
+         "choices": [
+          "Le conteneur",
+          "Le moteur diesel",
+          "Le radar",
+          "Le GPS"
+         ],
+         "answer": 0,
+         "explain": "Par Malcom McLean.",
+         "source": {
+          "label": "Wikipédia : Conteneur",
+          "url": "https://fr.wikipedia.org/wiki/Conteneur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'une chaîne de valeur mondiale ?",
+         "choices": [
+          "Une production répartie entre plusieurs pays",
+          "Une chaîne de magasins",
+          "Une chaîne de télévision mondiale",
+          "Un collier en or"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Chaîne de valeur mondiale",
+          "url": "https://fr.wikipedia.org/wiki/Chaîne_de_valeur_mondiale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'une délocalisation ?",
+         "choices": [
+          "Le transfert d'une production vers un autre pays",
+          "La fermeture définitive d'une entreprise",
+          "L'achat d'une entreprise étrangère",
+          "Un déménagement de siège social uniquement"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Délocalisation",
+          "url": "https://fr.wikipedia.org/wiki/Délocalisation"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Depuis quelle année la Chine est-elle le premier exportateur mondial de marchandises ?",
+         "answer": 2009,
+         "tolerance": 0,
+         "explain": "Devant l'Allemagne.",
+         "source": {
+          "label": "Wikipédia : Économie de la république populaire de Chine",
+          "url": "https://fr.wikipedia.org/wiki/Économie_de_la_république_populaire_de_Chine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel canal le porte-conteneurs Ever Given bloque-t-il en 2021 ?",
+         "choices": [
+          "Le canal de Suez",
+          "Le canal de Panama",
+          "Le canal de Corinthe",
+          "Le canal du Midi"
+         ],
+         "answer": 0,
+         "explain": "Pendant six jours.",
+         "source": {
+          "label": "Wikipédia : Obstruction du canal de Suez en 2021",
+          "url": "https://fr.wikipedia.org/wiki/Obstruction_du_canal_de_Suez_en_2021"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Par quel moyen de transport passe l'essentiel du commerce mondial de marchandises ?",
+         "choices": [
+          "Le bateau",
+          "L'avion",
+          "Le train",
+          "Le camion"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Transport maritime",
+          "url": "https://fr.wikipedia.org/wiki/Transport_maritime"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : si une seule usine au monde fabrique un composant indispensable et qu'elle s'arrête, que risque toute la chaîne de production ?",
+         "choices": [
+          "Une pénurie qui bloque les produits finis",
+          "Rien, d'autres produits le remplacent toujours",
+          "Une baisse des prix",
+          "Une hausse des exportations"
+         ],
+         "answer": 0,
+         "explain": "Comme les pénuries de puces électroniques en 2021.",
+         "source": {
+          "label": "Wikipédia : Pénurie de semi-conducteurs de 2020-2023",
+          "url": "https://fr.wikipedia.org/wiki/Pénurie_de_semi-conducteurs_de_2020-2023"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi une entreprise délocalise-t-elle souvent son usine d'assemblage ?",
+         "choices": [
+          "Pour réduire ses coûts de main-d'œuvre",
+          "Pour payer plus d'impôts",
+          "Pour se rapprocher de ses actionnaires",
+          "Pour utiliser moins de conteneurs"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Délocalisation",
+          "url": "https://fr.wikipedia.org/wiki/Délocalisation"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que désigne le mot « relocalisation » ?",
+         "choices": [
+          "Le retour d'une production dans son pays d'origine",
+          "Un nouvel emplacement de magasin",
+          "La location d'une usine",
+          "Un changement de nom"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Relocalisation",
+          "url": "https://fr.wikipedia.org/wiki/Relocalisation"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecw-4",
+       "title": "Guerres commerciales et contestations",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Les <b>guerres commerciales</b> consistent pour des pays à s'imposer mutuellement des droits de douane. En <b>1930</b>, les États-Unis votent le tarif <b>Hawley-Smoot</b>, suivi de représailles qui aggravent la crise. Depuis <b>2018</b>, les États-Unis et la Chine s'affrontent à coups de droits de douane, une tendance relancée en <b>2025</b> par de nouvelles hausses massives décidées par Donald Trump.</p><p>Un droit de douane est payé à l'importation, donc d'abord par les entreprises et les consommateurs du pays qui l'impose, sous forme de prix plus élevés. Il protège en revanche les producteurs nationaux concurrents.</p><p>La mondialisation a aussi ses opposants. En <b>1999</b>, à <b>Seattle</b>, de grandes manifestations perturbent une réunion de l'OMC. Le mouvement <b>altermondialiste</b> se structure : l'association <b>Attac</b>, fondée en France en 1998, réclame une taxe sur les transactions financières inspirée de l'économiste James <b>Tobin</b>. Face au <b>Forum économique mondial</b> de <b>Davos</b>, en Suisse, se tient à partir de <b>2001</b> le Forum social mondial de <b>Porto Alegre</b>, au Brésil.</p><p class=\"key\">Guerres commerciales : Hawley-Smoot (1930), États-Unis contre Chine depuis 2018, relancée en 2025. Le droit de douane est d'abord payé par les importateurs et consommateurs du pays qui l'impose ; il protège ses producteurs. Seattle (1999). Altermondialisme : Attac (1998), taxe Tobin. Davos contre Porto Alegre (2001).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Guerre commerciale",
+         "url": "https://fr.wikipedia.org/wiki/Guerre_commerciale"
+        },
+        {
+         "label": "Wikipédia : Altermondialisme",
+         "url": "https://fr.wikipedia.org/wiki/Altermondialisme"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel tarif douanier américain de 1930 aggrave la crise ?",
+         "choices": [
+          "Le tarif Hawley-Smoot",
+          "Le plan Marshall",
+          "Le New Deal",
+          "Le Glass-Steagall Act"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Tarif douanier Hawley-Smoot",
+          "url": "https://fr.wikipedia.org/wiki/Tarif_douanier_Hawley-Smoot"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels pays s'affrontent dans une guerre commerciale depuis 2018 ?",
+         "choices": [
+          "Les États-Unis et la Chine",
+          "La France et l'Allemagne",
+          "Le Japon et la Corée",
+          "Le Brésil et l'Argentine"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Guerre commerciale entre la Chine et les États-Unis",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_commerciale_entre_la_Chine_et_les_États-Unis"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : les États-Unis taxent l'acier importé. Qui paie d'abord ce droit de douane ?",
+         "choices": [
+          "Les importateurs américains, qui le répercutent sur leurs clients",
+          "Les producteurs chinois uniquement",
+          "Personne",
+          "L'OMC"
+         ],
+         "answer": 0,
+         "explain": "Les entreprises américaines qui utilisent de l'acier le paient plus cher.",
+         "source": {
+          "label": "Wikipédia : Droit de douane",
+          "url": "https://fr.wikipedia.org/wiki/Droit_de_douane"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : dans ce même cas, qui profite de la taxe sur l'acier importé ?",
+         "choices": [
+          "Les producteurs d'acier américains",
+          "Les constructeurs automobiles américains",
+          "Les consommateurs américains",
+          "Les exportateurs chinois"
+         ],
+         "answer": 0,
+         "explain": "Ils subissent moins de concurrence et peuvent vendre plus cher.",
+         "source": {
+          "label": "Wikipédia : Protectionnisme",
+          "url": "https://fr.wikipedia.org/wiki/Protectionnisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville des manifestations perturbent une réunion de l'OMC en 1999 ?",
+         "choices": [
+          "Seattle",
+          "Genève",
+          "Paris",
+          "Porto Alegre"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Manifestations contre l'OMC à Seattle",
+          "url": "https://fr.wikipedia.org/wiki/Manifestations_contre_l'OMC_à_Seattle"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle association altermondialiste est fondée en France en 1998 ?",
+         "choices": [
+          "Attac",
+          "Greenpeace",
+          "Oxfam",
+          "Médecins sans frontières"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Attac",
+          "url": "https://fr.wikipedia.org/wiki/Attac"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle taxe défend Attac ?",
+         "choices": [
+          "Une taxe sur les transactions financières (taxe Tobin)",
+          "Une taxe sur le carbone",
+          "Une TVA mondiale",
+          "Une taxe sur les robots"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Taxe Tobin",
+          "url": "https://fr.wikipedia.org/wiki/Taxe_Tobin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville suisse se tient le Forum économique mondial ?",
+         "choices": [
+          "Davos",
+          "Genève",
+          "Zurich",
+          "Lausanne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Forum économique mondial",
+          "url": "https://fr.wikipedia.org/wiki/Forum_économique_mondial"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville naît le Forum social mondial en 2001 ?",
+         "choices": [
+          "Porto Alegre",
+          "Seattle",
+          "Mumbai",
+          "Dakar"
+         ],
+         "answer": 0,
+         "explain": "Au Brésil.",
+         "source": {
+          "label": "Wikipédia : Forum social mondial",
+          "url": "https://fr.wikipedia.org/wiki/Forum_social_mondial"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bourse",
+     "title": "Bourse et entreprises",
+     "emoji": "🏦",
+     "bonus": 20,
+     "description": "Actions, obligations, CAC 40 : comment fonctionne la Bourse.",
+     "lessons": [
+      {
+       "id": "ecf-1",
+       "title": "Actions, obligations et Bourse",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Pour se financer, une entreprise peut émettre des <b>actions</b>. Une action est une part du <b>capital</b> : son propriétaire, l'<b>actionnaire</b>, devient copropriétaire de l'entreprise. Il peut toucher une part des bénéfices, le <b>dividende</b>, et vote en assemblée générale. S'il revend son action plus cher qu'il ne l'a achetée, il réalise une plus-value.</p><p>Une entreprise ou un État peut aussi emprunter en émettant des <b>obligations</b>. Le détenteur d'une obligation est un <b>créancier</b>, pas un propriétaire : il reçoit des <b>intérêts</b> fixés à l'avance, puis est remboursé à l'échéance. Les obligations sont en général moins risquées que les actions, mais rapportent moins en moyenne.</p><p>La <b>Bourse</b> est le marché où s'échangent ces titres. La première Bourse moderne apparaît à <b>Amsterdam</b> au début du XVIIᵉ siècle, avec les actions de la <b>Compagnie néerlandaise des Indes orientales</b> (VOC), fondée en <b>1602</b>. Aujourd'hui, les plus grandes places sont <b>New York</b> (le NYSE à Wall Street, et le Nasdaq), puis Shanghai, Tokyo, Londres et Euronext, dont fait partie Paris.</p><p class=\"key\">Action = part du capital : actionnaire copropriétaire, dividende, vote. Obligation = prêt : créancier, intérêts fixés, remboursement. Obligations en général moins risquées et moins rentables. Bourse = marché des titres. Amsterdam et la VOC (1602). Wall Street (NYSE, Nasdaq).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Action (finance)",
+         "url": "https://fr.wikipedia.org/wiki/Action_(finance)"
+        },
+        {
+         "label": "Wikipédia : Obligation (finance)",
+         "url": "https://fr.wikipedia.org/wiki/Obligation_(finance)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Que possède un actionnaire ?",
+         "choices": [
+          "Une part du capital de l'entreprise",
+          "Un prêt à l'entreprise",
+          "Un emploi dans l'entreprise",
+          "Une dette envers l'entreprise"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Action (finance)",
+          "url": "https://fr.wikipedia.org/wiki/Action_(finance)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle la part des bénéfices versée aux actionnaires ?",
+         "choices": [
+          "Le dividende",
+          "L'intérêt",
+          "Le salaire",
+          "La prime"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Dividende",
+          "url": "https://fr.wikipedia.org/wiki/Dividende"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que détient le propriétaire d'une obligation ?",
+         "choices": [
+          "Une créance : il a prêté de l'argent",
+          "Une part du capital",
+          "Un droit de vote",
+          "Une partie des locaux"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Obligation (finance)",
+          "url": "https://fr.wikipedia.org/wiki/Obligation_(finance)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : en général, quel placement est le plus risqué pour un épargnant ?",
+         "choices": [
+          "Les actions",
+          "Les obligations d'un État solide",
+          "Un livret A",
+          "Des billets sous le matelas sans inflation"
+         ],
+         "answer": 0,
+         "explain": "La rémunération des actions dépend des résultats de l'entreprise.",
+         "source": {
+          "label": "Wikipédia : Action (finance)",
+          "url": "https://fr.wikipedia.org/wiki/Action_(finance)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : une entreprise fait faillite. Qui est en principe remboursé en priorité, entre ses créanciers obligataires et ses actionnaires ?",
+         "choices": [
+          "Les créanciers obligataires",
+          "Les actionnaires",
+          "Ils sont toujours remboursés en même temps",
+          "Personne n'est jamais remboursé"
+         ],
+         "answer": 0,
+         "explain": "Les actionnaires, propriétaires, passent après les créanciers.",
+         "source": {
+          "label": "Wikipédia : Obligation (finance)",
+          "url": "https://fr.wikipedia.org/wiki/Obligation_(finance)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle compagnie est la première à voir ses actions échangées en Bourse de façon continue ?",
+         "choices": [
+          "La Compagnie néerlandaise des Indes orientales",
+          "La Compagnie des Indes françaises",
+          "La Banque de France",
+          "La Compagnie de Suez"
+         ],
+         "answer": 0,
+         "explain": "La VOC, fondée en 1602.",
+         "source": {
+          "label": "Wikipédia : Compagnie néerlandaise des Indes orientales",
+          "url": "https://fr.wikipedia.org/wiki/Compagnie_néerlandaise_des_Indes_orientales"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année est fondée la VOC ?",
+         "answer": 1602,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Compagnie néerlandaise des Indes orientales",
+          "url": "https://fr.wikipedia.org/wiki/Compagnie_néerlandaise_des_Indes_orientales"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle rue new-yorkaise se trouve la principale Bourse américaine ?",
+         "choices": [
+          "Wall Street",
+          "Broadway",
+          "Fifth Avenue",
+          "Madison Avenue"
+         ],
+         "answer": 0,
+         "explain": "Le NYSE.",
+         "source": {
+          "label": "Wikipédia : New York Stock Exchange",
+          "url": "https://fr.wikipedia.org/wiki/New_York_Stock_Exchange"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le marché qui réunit les Bourses de Paris, Amsterdam, Bruxelles et d'autres villes ?",
+         "choices": [
+          "Euronext",
+          "Nasdaq",
+          "Eurostoxx",
+          "Eurex"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Euronext",
+          "url": "https://fr.wikipedia.org/wiki/Euronext"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ecf-2",
+       "title": "Comment fonctionne la Bourse ?",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>cours</b> d'une action est fixé par l'offre et la demande : si davantage d'investisseurs veulent acheter que vendre, le cours monte. Il reflète surtout les <b>anticipations</b> sur les bénéfices futurs de l'entreprise, ce qui explique que le cours puisse chuter même quand une entreprise gagne de l'argent, si ses résultats déçoivent les attentes.</p><p>La <b>capitalisation boursière</b> d'une entreprise est sa valeur en Bourse : le cours de l'action multiplié par le nombre d'actions. Un <b>indice boursier</b> suit l'évolution d'un panier d'actions. À Paris, le <b>CAC 40</b> regroupe 40 grandes entreprises ; il a été lancé le 31 décembre <b>1987</b> avec une base de <b>1 000 points</b>. À New York, le plus ancien indice est le <b>Dow Jones</b>, créé en <b>1896</b>.</p><p>Le prix des obligations varie aussi : quand les <b>taux d'intérêt</b> montent, les anciennes obligations, qui rapportent moins que les nouvelles, perdent de la valeur. Prix des obligations et taux évoluent donc en sens inverse.</p><p class=\"key\">Cours fixé par l'offre et la demande, selon les anticipations de bénéfices. Capitalisation = cours × nombre d'actions. Indice boursier : panier d'actions. CAC 40 : 40 entreprises, lancé en 1987 à 1 000 points. Dow Jones (1896). Taux d'intérêt en hausse : prix des anciennes obligations en baisse.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Capitalisation boursière",
+         "url": "https://fr.wikipedia.org/wiki/Capitalisation_boursière"
+        },
+        {
+         "label": "Wikipédia : CAC 40",
+         "url": "https://fr.wikipedia.org/wiki/CAC_40"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui fixe le cours d'une action ?",
+         "choices": [
+          "L'offre et la demande des investisseurs",
+          "L'État",
+          "Le patron de l'entreprise",
+          "La banque centrale"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bourse (économie)",
+          "url": "https://fr.wikipedia.org/wiki/Bourse_(économie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : une entreprise a 10 millions d'actions cotées 50 € chacune. Quelle est sa capitalisation ?",
+         "choices": [
+          "500 millions d'euros",
+          "60 millions d'euros",
+          "50 millions d'euros",
+          "5 milliards d'euros"
+         ],
+         "answer": 0,
+         "explain": "10 millions × 50 €.",
+         "source": {
+          "label": "Wikipédia : Capitalisation boursière",
+          "url": "https://fr.wikipedia.org/wiki/Capitalisation_boursière"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien d'entreprises compte le CAC 40 ?",
+         "answer": 40,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : CAC 40",
+          "url": "https://fr.wikipedia.org/wiki/CAC_40"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année est lancé le CAC 40 ?",
+         "answer": 1987,
+         "tolerance": 0,
+         "explain": "Le 31 décembre, base 1 000 points.",
+         "source": {
+          "label": "Wikipédia : CAC 40",
+          "url": "https://fr.wikipedia.org/wiki/CAC_40"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le plus ancien grand indice boursier américain ?",
+         "choices": [
+          "Le Dow Jones",
+          "Le S&P 500",
+          "Le Nasdaq",
+          "Le Nikkei"
+         ],
+         "answer": 0,
+         "explain": "Créé en 1896 ; le Nikkei est japonais.",
+         "source": {
+          "label": "Wikipédia : Dow Jones Industrial Average",
+          "url": "https://fr.wikipedia.org/wiki/Dow_Jones_Industrial_Average"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : une entreprise annonce un bénéfice en hausse, mais bien inférieur à ce qu'attendaient les investisseurs. Que peut faire son cours ?",
+         "choices": [
+          "Baisser, car le cours reflète les anticipations",
+          "Forcément monter",
+          "Rester figé",
+          "Être suspendu à vie"
+         ],
+         "answer": 0,
+         "explain": "La Bourse réagit à l'écart avec les attentes.",
+         "source": {
+          "label": "Wikipédia : Bourse (économie)",
+          "url": "https://fr.wikipedia.org/wiki/Bourse_(économie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : tu détiens une obligation qui rapporte 2 % ; les nouvelles obligations rapportent désormais 4 %. Que devient la valeur de revente de la tienne ?",
+         "choices": [
+          "Elle baisse",
+          "Elle monte",
+          "Elle ne change pas",
+          "Elle double"
+         ],
+         "answer": 0,
+         "explain": "Personne ne paiera le prix fort pour un titre qui rapporte moins.",
+         "source": {
+          "label": "Wikipédia : Obligation (finance)",
+          "url": "https://fr.wikipedia.org/wiki/Obligation_(finance)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'un indice boursier ?",
+         "choices": [
+          "Un indicateur qui suit l'évolution d'un panier d'actions",
+          "Le prix d'une seule action",
+          "Un impôt sur la Bourse",
+          "Le salaire moyen des traders"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Indice boursier",
+          "url": "https://fr.wikipedia.org/wiki/Indice_boursier"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec quelle valeur de base le CAC 40 a-t-il été lancé ?",
+         "choices": [
+          "1 000 points",
+          "100 points",
+          "10 000 points",
+          "1 point"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : CAC 40",
+          "url": "https://fr.wikipedia.org/wiki/CAC_40"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

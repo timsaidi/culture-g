@@ -17,6 +17,7 @@ from packs_musique1 import bach, moz, bee, MUS1_IMG
 from packs_musique2 import viv, cho, tch, deb, ope, MUS2_IMG
 from packs_musique3 import roc, btl, stn, que, pfl, mj, MUS3_IMG
 from packs_musique4 import piaf, brel, brassens, gainsbourg, MUS4_IMG
+from packs_eco import ecn, ecm, ecc, ecb, ecw, ecf, ECO_IMG
 from packs_cinema4 import sco, tar, nol, miy, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
@@ -273,8 +274,8 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 content = {
@@ -348,6 +349,13 @@ content = {
     {"id":"brel","title":"Jacques Brel","emoji":"⛵","bonus":20,"description":"Le Grand Jacques, de Bruxelles aux Marquises.","lessons":brel,"group":"Chanson française"},
     {"id":"brassens","title":"Georges Brassens","emoji":"🎶","bonus":20,"description":"Le poète à la pipe et à la guitare.","lessons":brassens,"group":"Chanson française"},
     {"id":"gainsbourg","title":"Serge Gainsbourg","emoji":"🚬","bonus":20,"description":"Du Poinçonneur des Lilas à Gainsbarre.","lessons":gainsbourg,"group":"Chanson française"}]},
+  {"id":"economie","title":"Économie","emoji":"📈","description":"Comprendre l'inflation, le chômage, la monnaie, les crises et la mondialisation.","themes":[
+    {"id":"notions-economie","title":"Les notions de base","emoji":"⚖️","bonus":20,"description":"Offre et demande, PIB, inflation, chômage, impôts et dette.","lessons":ecn},
+    {"id":"economistes","title":"Les grands économistes","emoji":"🧐","bonus":20,"description":"Smith, Marx, Keynes, Hayek et Friedman : les idées qui ont façonné le monde.","lessons":ecm},
+    {"id":"crises-economiques","title":"Les grandes crises","emoji":"📉","bonus":20,"description":"1929, les chocs pétroliers, 2008 et les hyperinflations.","lessons":ecc},
+    {"id":"monnaie-banques","title":"Monnaie et banques","emoji":"💶","bonus":20,"description":"De Crésus au bitcoin, en passant par l'euro et les banques centrales.","lessons":ecb},
+    {"id":"mondialisation","title":"Commerce et mondialisation","emoji":"🚢","bonus":20,"description":"Ricardo, l'OMC, les conteneurs et les guerres commerciales.","lessons":ecw},
+    {"id":"bourse","title":"Bourse et entreprises","emoji":"🏦","bonus":20,"description":"Actions, obligations, CAC 40 : comment fonctionne la Bourse.","lessons":ecf}]},
  ]
 }
 # contrôles
