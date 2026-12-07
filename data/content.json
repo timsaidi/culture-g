@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 9,
  "settings": {
   "passRatio": 0.8,
   "retryDelayMinutes": 1
@@ -14741,6 +14741,659 @@
      ]
     },
     {
+     "id": "theatre-classique",
+     "title": "Molière et le théâtre classique",
+     "emoji": "🎭",
+     "bonus": 20,
+     "description": "Molière, Corneille, Racine et les règles du Grand Siècle.",
+     "lessons": [
+      {
+       "id": "tc-1",
+       "title": "Molière, une vie de théâtre",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Molière</b> s'appelle en réalité <b>Jean-Baptiste Poquelin</b>. Il naît à <b>Paris</b> en <b>1622</b>, fils d'un tapissier du roi. Au lieu de reprendre la charge de son père, il fonde en 1643 avec la comédienne <b>Madeleine Béjart</b> l'<b>Illustre-Théâtre</b>, qui fait faillite : il est même emprisonné pour dettes.<p>Il parcourt alors les routes de province pendant environ <b>treize ans</b> avec sa troupe, avant de revenir à Paris en 1658 et de séduire le jeune <b>Louis XIV</b>. Il est à la fois auteur, directeur de troupe et acteur, spécialiste des rôles comiques.</p><p>Le <b>17 février 1673</b>, pendant la quatrième représentation du <b>Malade imaginaire</b>, où il joue un malade, il est pris d'un malaise sur scène et meurt quelques heures plus tard chez lui (et non sur scène, comme le veut la légende). Les comédiens étant mal vus de l'Église, il est enterré de nuit.</p><p>En 1680, Louis XIV fusionne sa troupe avec une autre pour créer la <b>Comédie-Française</b>, surnommée « la maison de Molière ». Le français est souvent appelé « <b>la langue de Molière</b> ».</p><p class=\"key\">Jean-Baptiste Poquelin, né à Paris en 1622. L'Illustre-Théâtre (1643), faillite. Treize ans en province. Protégé de Louis XIV. Malaise en jouant Le Malade imaginaire, meurt le 17 février 1673. Comédie-Française (1680). « La langue de Molière ».</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Molière",
+         "url": "https://fr.wikipedia.org/wiki/Molière"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Quel est le vrai nom de Molière ?",
+         "answers": [
+          "Jean-Baptiste Poquelin",
+          "Poquelin"
+         ],
+         "explain": "Molière est un nom de scène.",
+         "source": {
+          "label": "Wikipédia : Molière",
+          "url": "https://fr.wikipedia.org/wiki/Molière"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année naît Molière ?",
+         "answer": 1622,
+         "tolerance": 0,
+         "explain": "À Paris.",
+         "source": {
+          "label": "Wikipédia : Molière",
+          "url": "https://fr.wikipedia.org/wiki/Molière"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle troupe Molière fonde-t-il en 1643 ?",
+         "choices": [
+          "L'Illustre-Théâtre",
+          "La Comédie-Française",
+          "Le Théâtre-Italien",
+          "L'Hôtel de Bourgogne"
+         ],
+         "answer": 0,
+         "explain": "Avec Madeleine Béjart. Elle fait faillite.",
+         "source": {
+          "label": "Wikipédia : Illustre Théâtre",
+          "url": "https://fr.wikipedia.org/wiki/Illustre_Théâtre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel roi protège Molière ?",
+         "choices": [
+          "Louis XIV",
+          "Louis XIII",
+          "Henri IV",
+          "Louis XV"
+         ],
+         "answer": 0,
+         "explain": "Le Roi-Soleil.",
+         "source": {
+          "label": "Wikipédia : Molière",
+          "url": "https://fr.wikipedia.org/wiki/Molière"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pendant quelle pièce Molière est-il pris d'un malaise fatal ?",
+         "choices": [
+          "Le Malade imaginaire",
+          "L'Avare",
+          "Tartuffe",
+          "Dom Juan"
+         ],
+         "answer": 0,
+         "explain": "En 1673.",
+         "source": {
+          "label": "Wikipédia : Le Malade imaginaire",
+          "url": "https://fr.wikipedia.org/wiki/Le_Malade_imaginaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Molière meurt-il sur scène ?",
+         "choices": [
+          "Non, chez lui, quelques heures après un malaise sur scène",
+          "Oui, pendant le dernier acte",
+          "Non, en prison",
+          "Non, en province"
+         ],
+         "answer": 0,
+         "explain": "La légende embellit les faits.",
+         "source": {
+          "label": "Wikipédia : Molière",
+          "url": "https://fr.wikipedia.org/wiki/Molière"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel théâtre est surnommé « la maison de Molière » ?",
+         "choices": [
+          "La Comédie-Française",
+          "L'Opéra Garnier",
+          "L'Odéon",
+          "Le théâtre du Châtelet"
+         ],
+         "answer": 0,
+         "explain": "Créé en 1680.",
+         "source": {
+          "label": "Wikipédia : Comédie-Française",
+          "url": "https://fr.wikipedia.org/wiki/Comédie-Française"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on souvent la langue française ?",
+         "choices": [
+          "La langue de Molière",
+          "La langue de Hugo",
+          "La langue de Voltaire",
+          "La langue de Racine"
+         ],
+         "answer": 0,
+         "explain": "On dit « la langue de Shakespeare » pour l'anglais.",
+         "source": {
+          "label": "Wikipédia : Molière",
+          "url": "https://fr.wikipedia.org/wiki/Molière"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de temps Molière tourne-t-il en province ?",
+         "choices": [
+          "Environ treize ans",
+          "Un an",
+          "Trente ans",
+          "Il n'a jamais quitté Paris"
+         ],
+         "answer": 0,
+         "explain": "De 1645 à 1658 environ.",
+         "source": {
+          "label": "Wikipédia : Molière",
+          "url": "https://fr.wikipedia.org/wiki/Molière"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Moli%C3%A8re_Mignard_Chantilly.jpg?width=960",
+         "caption": "Pierre Mignard, Portrait de Molière, vers 1658, musée Condé, Chantilly.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Moli%C3%A8re_Mignard_Chantilly.jpg"
+        }
+       ]
+      },
+      {
+       "id": "tc-2",
+       "title": "Les comédies de Molière",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Tartuffe</b> (1664) met en scène un <b>faux dévot</b> qui s'installe chez le naïf Orgon pour lui prendre sa fortune et sa femme. Attaquée par les religieux, la pièce est interdite pendant cinq ans.<p>Dans <b>Dom Juan</b> (1665), un grand séducteur qui ne croit en rien, flanqué de son valet <b>Sganarelle</b>, finit entraîné en enfer par la statue du Commandeur. Dans <b>Le Misanthrope</b> (1666), <b>Alceste</b> déteste l'hypocrisie mondaine mais aime la coquette <b>Célimène</b>.</p><b>L'Avare</b> (1668) a pour héros <b>Harpagon</b>, qui ne vit que pour sa <b>cassette</b> remplie d'or. Dans <b>Le Bourgeois gentilhomme</b> (1670), <b>Monsieur Jourdain</b> veut devenir noble et découvre émerveillé qu'il fait « <b>de la prose sans le savoir</b> ». Dans <b>Les Fourberies de Scapin</b> (1671), le valet rusé soutire de l'argent à Géronte : « <b>Que diable allait-il faire dans cette galère ?</b> »<p>Enfin, dans <b>Le Malade imaginaire</b> (1673), <b>Argan</b> se croit malade et se laisse ruiner par des médecins ridicules, sous l'œil moqueur de sa servante Toinette.</p><p class=\"key\">Tartuffe : le faux dévot. Dom Juan et Sganarelle. Le Misanthrope : Alceste et Célimène. L'Avare : Harpagon et sa cassette. Le Bourgeois gentilhomme : M. Jourdain et la prose. Les Fourberies de Scapin : la galère. Le Malade imaginaire : Argan.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Molière",
+         "url": "https://fr.wikipedia.org/wiki/Molière"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qui est Tartuffe ?",
+         "choices": [
+          "Un faux dévot",
+          "Un avare",
+          "Un médecin",
+          "Un séducteur"
+         ],
+         "answer": 0,
+         "explain": "Il trompe le naïf Orgon.",
+         "source": {
+          "label": "Wikipédia : Le Tartuffe ou l'Imposteur",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l'Imposteur"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle l'avare de Molière ?",
+         "answers": [
+          "Harpagon"
+         ],
+         "explain": "Un nom devenu commun.",
+         "source": {
+          "label": "Wikipédia : L'Avare",
+          "url": "https://fr.wikipedia.org/wiki/L'Avare"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quoi Harpagon tient-il plus que tout ?",
+         "choices": [
+          "Sa cassette pleine d'or",
+          "Sa fille",
+          "Son cheval",
+          "Son titre de noblesse"
+         ],
+         "answer": 0,
+         "explain": "Quand on la lui vole, il devient fou.",
+         "source": {
+          "label": "Wikipédia : L'Avare",
+          "url": "https://fr.wikipedia.org/wiki/L'Avare"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel personnage fait « de la prose sans le savoir » ?",
+         "answers": [
+          "Monsieur Jourdain",
+          "Jourdain",
+          "M. Jourdain"
+         ],
+         "explain": "Dans Le Bourgeois gentilhomme.",
+         "source": {
+          "label": "Wikipédia : Le Bourgeois gentilhomme",
+          "url": "https://fr.wikipedia.org/wiki/Le_Bourgeois_gentilhomme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle pièce entend-on « Que diable allait-il faire dans cette galère ? »",
+         "choices": [
+          "Les Fourberies de Scapin",
+          "L'Avare",
+          "Tartuffe",
+          "Le Misanthrope"
+         ],
+         "answer": 0,
+         "explain": "Géronte se fait berner par Scapin.",
+         "source": {
+          "label": "Wikipédia : Les Fourberies de Scapin",
+          "url": "https://fr.wikipedia.org/wiki/Les_Fourberies_de_Scapin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est le valet de Dom Juan ?",
+         "choices": [
+          "Sganarelle",
+          "Scapin",
+          "Figaro",
+          "Arlequin"
+         ],
+         "answer": 0,
+         "explain": "Il est à la fois fidèle et effrayé.",
+         "source": {
+          "label": "Wikipédia : Dom Juan ou le Festin de pierre",
+          "url": "https://fr.wikipedia.org/wiki/Dom_Juan_ou_le_Festin_de_pierre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est le héros du Misanthrope ?",
+         "choices": [
+          "Alceste",
+          "Argan",
+          "Orgon",
+          "Philinte"
+         ],
+         "answer": 0,
+         "explain": "Philinte est son ami, plus conciliant.",
+         "source": {
+          "label": "Wikipédia : Le Misanthrope",
+          "url": "https://fr.wikipedia.org/wiki/Le_Misanthrope"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quoi souffre Argan dans Le Malade imaginaire ?",
+         "choices": [
+          "Il se croit malade",
+          "Il est vraiment mourant",
+          "Il est aveugle",
+          "Il est avare"
+         ],
+         "answer": 0,
+         "explain": "Un hypocondriaque.",
+         "source": {
+          "label": "Wikipédia : Le Malade imaginaire",
+          "url": "https://fr.wikipedia.org/wiki/Le_Malade_imaginaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi Tartuffe est-il interdit pendant cinq ans ?",
+         "choices": [
+          "Les religieux s'estiment attaqués",
+          "Le roi le trouve ennuyeux",
+          "Il est trop long",
+          "Il critique l'armée"
+         ],
+         "answer": 0,
+         "explain": "Autorisé en 1669.",
+         "source": {
+          "label": "Wikipédia : Le Tartuffe ou l'Imposteur",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l'Imposteur"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces pièces de Molière dans l'ordre.",
+         "items": [
+          "Tartuffe",
+          "L'Avare",
+          "Le Bourgeois gentilhomme",
+          "Le Malade imaginaire"
+         ],
+         "explain": "1664, 1668, 1670, 1673.",
+         "source": {
+          "label": "Wikipédia : Molière",
+          "url": "https://fr.wikipedia.org/wiki/Molière"
+         }
+        }
+       ]
+      },
+      {
+       "id": "tc-3",
+       "title": "Corneille et Le Cid",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Né à <b>Rouen</b> en 1606, <b>Pierre Corneille</b> triomphe en <b>1637</b> avec <b>Le Cid</b>. Dans l'Espagne médiévale, <b>Rodrigue</b> aime <b>Chimène</b>. Mais le père de Chimène gifle le vieux père de Rodrigue, Don Diègue, qui ne peut se venger lui-même : « <b>Ô rage ! ô désespoir ! ô vieillesse ennemie !</b> »</p><p>Rodrigue doit choisir entre son <b>amour</b> et son <b>honneur</b>. Il tue en duel le père de Chimène, qui doit alors réclamer sa mort tout en l'aimant encore : « <b>Va, je ne te hais point.</b> » Un tel choix impossible entre deux devoirs s'appelle depuis un <b>dilemme cornélien</b>.</p><p>Le succès est immense, mais la pièce ne respecte pas strictement les règles et l'Académie française la critique : c'est la <b>querelle du Cid</b>. Corneille écrit ensuite d'autres tragédies célèbres : Horace, Cinna, Polyeucte. Ses héros sont admirables, plus grands que nature.</p><p class=\"key\">Corneille, né à Rouen. Le Cid (1637) : Rodrigue et Chimène. « Ô rage ! ô désespoir ! ». « Va, je ne te hais point ». Le dilemme cornélien : amour contre honneur. La querelle du Cid.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Pierre Corneille",
+         "url": "https://fr.wikipedia.org/wiki/Pierre_Corneille"
+        },
+        {
+         "label": "Wikipédia : Le Cid (Corneille)",
+         "url": "https://fr.wikipedia.org/wiki/Le_Cid_(Corneille)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année est créé Le Cid ?",
+         "answer": 1637,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Cid (Corneille)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Cid_(Corneille)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle le héros du Cid ?",
+         "answers": [
+          "Rodrigue",
+          "Don Rodrigue"
+         ],
+         "explain": "Il aime Chimène.",
+         "source": {
+          "label": "Wikipédia : Le Cid (Corneille)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Cid_(Corneille)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'un dilemme cornélien ?",
+         "choices": [
+          "Un choix impossible entre deux devoirs",
+          "Une comédie en cinq actes",
+          "Une rime en -ien",
+          "Un duel à l'épée"
+         ],
+         "answer": 0,
+         "explain": "Comme l'amour contre l'honneur.",
+         "source": {
+          "label": "Wikipédia : Dilemme cornélien",
+          "url": "https://fr.wikipedia.org/wiki/Dilemme_cornélien"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui prononce « Ô rage ! ô désespoir ! ô vieillesse ennemie ! » ?",
+         "choices": [
+          "Don Diègue",
+          "Rodrigue",
+          "Chimène",
+          "Le roi"
+         ],
+         "answer": 0,
+         "explain": "Trop vieux pour venger l'affront.",
+         "source": {
+          "label": "Wikipédia : Le Cid (Corneille)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Cid_(Corneille)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que dit Chimène à Rodrigue, qui a tué son père ?",
+         "choices": [
+          "« Va, je ne te hais point »",
+          "« Je t'aime »",
+          "« Meurs ! »",
+          "« Adieu pour toujours »"
+         ],
+         "answer": 0,
+         "explain": "Un aveu d'amour par litote.",
+         "source": {
+          "label": "Wikipédia : Le Cid (Corneille)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Cid_(Corneille)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville naît Corneille ?",
+         "choices": [
+          "Rouen",
+          "Paris",
+          "Lyon",
+          "Caen"
+         ],
+         "answer": 0,
+         "explain": "En 1606.",
+         "source": {
+          "label": "Wikipédia : Pierre Corneille",
+          "url": "https://fr.wikipedia.org/wiki/Pierre_Corneille"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi Rodrigue tue-t-il le père de Chimène ?",
+         "choices": [
+          "Pour venger l'honneur de son père",
+          "Par jalousie",
+          "Pour l'argent",
+          "Par accident"
+         ],
+         "answer": 0,
+         "explain": "Le père de Chimène avait giflé Don Diègue.",
+         "source": {
+          "label": "Wikipédia : Le Cid (Corneille)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Cid_(Corneille)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'appelle-t-on la « querelle du Cid » ?",
+         "choices": [
+          "La polémique sur le respect des règles",
+          "Le duel de la pièce",
+          "Une dispute entre acteurs",
+          "Un procès pour plagiat seulement"
+         ],
+         "answer": 0,
+         "explain": "L'Académie française s'en mêle.",
+         "source": {
+          "label": "Wikipédia : Le Cid (Corneille)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Cid_(Corneille)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Laquelle de ces pièces n'est PAS de Corneille ?",
+         "choices": [
+          "Phèdre",
+          "Horace",
+          "Cinna",
+          "Polyeucte"
+         ],
+         "answer": 0,
+         "explain": "Phèdre est de Racine.",
+         "source": {
+          "label": "Wikipédia : Pierre Corneille",
+          "url": "https://fr.wikipedia.org/wiki/Pierre_Corneille"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_Corneille-Lebrun-Ficquet.jpg?width=960",
+         "caption": "Pierre Corneille, gravure d'Étienne Ficquet d'après Charles Le Brun.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Portrait_Corneille-Lebrun-Ficquet.jpg"
+        }
+       ]
+      },
+      {
+       "id": "tc-4",
+       "title": "Racine et les règles classiques",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Formé par les austères religieux de <b>Port-Royal</b>, <b>Jean Racine</b> (1639-1699) écrit des <b>tragédies</b> où la <b>passion</b> amoureuse mène à la catastrophe : <b>Andromaque</b> (1667), <b>Britannicus</b>, <b>Bérénice</b>, où l'empereur Titus renonce à la reine qu'il aime, et <b>Phèdre</b> (1677), épouse de Thésée, dévorée par son amour pour son beau-fils <b>Hippolyte</b>. On a dit que Corneille peint les hommes tels qu'ils devraient être, et Racine tels qu'ils sont.</p><p>Le théâtre <b>classique</b> du XVIIᵉ siècle obéit à des règles. La règle des <b>trois unités</b> : une seule <b>action</b>, en un seul <b>lieu</b>, en une seule journée (<b>24 heures</b>). Le poète <b>Boileau</b> la résume dans son <i>Art poétique</i> (1674). S'y ajoutent la <b>vraisemblance</b> et la <b>bienséance</b> : pas de mort ni de violence montrée sur scène, on la raconte.</p><p>Les tragédies sont en <b>cinq actes</b> et en <b>alexandrins</b>, des vers de <b>douze syllabes</b>.</p><p class=\"key\">Racine : Andromaque, Britannicus, Bérénice, Phèdre (amour pour Hippolyte). Règle des trois unités : action, lieu, temps (24 h), formulée par Boileau. Vraisemblance et bienséance. Cinq actes, alexandrins de douze syllabes.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Jean Racine",
+         "url": "https://fr.wikipedia.org/wiki/Jean_Racine"
+        },
+        {
+         "label": "Wikipédia : Règles du théâtre classique",
+         "url": "https://fr.wikipedia.org/wiki/Règles_du_théâtre_classique"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "De quel personnage Phèdre est-elle amoureuse ?",
+         "choices": [
+          "Hippolyte, son beau-fils",
+          "Thésée, son mari",
+          "Titus",
+          "Rodrigue"
+         ],
+         "answer": 0,
+         "explain": "Une passion interdite.",
+         "source": {
+          "label": "Wikipédia : Phèdre (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Phèdre_(Racine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Laquelle de ces tragédies est de Racine ?",
+         "choices": [
+          "Andromaque",
+          "Le Cid",
+          "Horace",
+          "Le Misanthrope"
+         ],
+         "answer": 0,
+         "explain": "En 1667.",
+         "source": {
+          "label": "Wikipédia : Jean Racine",
+          "url": "https://fr.wikipedia.org/wiki/Jean_Racine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles sont les trois unités du théâtre classique ?",
+         "choices": [
+          "Action, lieu, temps",
+          "Amour, honneur, devoir",
+          "Acte, scène, vers",
+          "Rire, larmes, peur"
+         ],
+         "answer": 0,
+         "explain": "Une action, un lieu, une journée.",
+         "source": {
+          "label": "Wikipédia : Règle des trois unités",
+          "url": "https://fr.wikipedia.org/wiki/Règle_des_trois_unités"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien d'heures peut durer au maximum l'action d'une pièce classique ?",
+         "answer": 24,
+         "tolerance": 0,
+         "explain": "Une seule journée.",
+         "source": {
+          "label": "Wikipédia : Règle des trois unités",
+          "url": "https://fr.wikipedia.org/wiki/Règle_des_trois_unités"
+         },
+         "unit": "heures"
+        },
+        {
+         "type": "number",
+         "q": "Combien de syllabes compte un alexandrin ?",
+         "answer": 12,
+         "tolerance": 0,
+         "explain": "Le vers de la tragédie classique.",
+         "source": {
+          "label": "Wikipédia : Alexandrin",
+          "url": "https://fr.wikipedia.org/wiki/Alexandrin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que signifie la règle de bienséance ?",
+         "choices": [
+          "Ne pas montrer de violence sur scène",
+          "Toujours finir bien",
+          "Respecter le roi",
+          "Écrire en vers"
+         ],
+         "answer": 0,
+         "explain": "Les morts sont racontées, pas montrées.",
+         "source": {
+          "label": "Wikipédia : Règles du théâtre classique",
+          "url": "https://fr.wikipedia.org/wiki/Règles_du_théâtre_classique"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel poète résume les règles dans son Art poétique (1674) ?",
+         "answers": [
+          "Boileau",
+          "Nicolas Boileau"
+         ],
+         "explain": "Une seule action, un seul lieu, un seul jour.",
+         "source": {
+          "label": "Wikipédia : Nicolas Boileau",
+          "url": "https://fr.wikipedia.org/wiki/Nicolas_Boileau"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où Racine a-t-il été éduqué ?",
+         "choices": [
+          "À Port-Royal",
+          "À la Sorbonne",
+          "Au collège de Clermont",
+          "À Versailles"
+         ],
+         "answer": 0,
+         "explain": "Chez des religieux jansénistes.",
+         "source": {
+          "label": "Wikipédia : Jean Racine",
+          "url": "https://fr.wikipedia.org/wiki/Jean_Racine"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien d'actes compte une tragédie classique ?",
+         "answer": 5,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Règles du théâtre classique",
+          "url": "https://fr.wikipedia.org/wiki/Règles_du_théâtre_classique"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Racine_d%27apr%C3%A8s_Santerre_-_Mus%C3%A9e_Cond%C3%A9.jpeg?width=960",
+         "caption": "Jean Racine, d'après Jean-Baptiste Santerre, musée Condé.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Jean_Racine_d%27apr%C3%A8s_Santerre_-_Mus%C3%A9e_Cond%C3%A9.jpeg"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "id": "ecrivains-xixe",
      "title": "Les grands écrivains du XIXᵉ siècle",
      "emoji": "🖋️",
@@ -15394,6 +16047,1501 @@
        ]
       }
      ]
+    },
+    {
+     "id": "romans-etrangers",
+     "title": "Les grands romans étrangers",
+     "emoji": "📚",
+     "bonus": 20,
+     "description": "De Don Quichotte à Cent ans de solitude : les romans que le monde entier a lus.",
+     "lessons": [
+      {
+       "id": "rom-1",
+       "title": "Don Quichotte, Robinson et Gulliver",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Publié en deux parties (<b>1605</b> et 1615), <b>Don Quichotte</b> de l'Espagnol <b>Cervantès</b> est souvent considéré comme le premier <b>roman moderne</b>. Un petit noble de la <b>Manche</b>, à force de lire des romans de chevalerie, se prend pour un chevalier errant. Monté sur son vieux cheval <b>Rossinante</b>, accompagné de son écuyer <b>Sancho Panza</b>, il combat des <b>moulins à vent</b> qu'il prend pour des géants, au nom de sa dame imaginaire, Dulcinée.</p><p>En <b>1719</b>, l'Anglais <b>Daniel Defoe</b> publie <b>Robinson Crusoé</b>, l'histoire d'un naufragé qui survit <b>28 ans</b> sur une île déserte, où il rencontre un indigène qu'il appelle <b>Vendredi</b>.</p><p>En <b>1726</b>, l'Irlandais <b>Jonathan Swift</b> publie <b>Les Voyages de Gulliver</b>, une satire. Gulliver découvre <b>Lilliput</b>, peuplé d'êtres minuscules, puis un pays de géants, une île volante et un pays gouverné par des chevaux sages.</p><p class=\"key\">Don Quichotte (Cervantès, 1605) : Rossinante, Sancho Panza, les moulins à vent, Dulcinée. Robinson Crusoé (Defoe, 1719) : 28 ans sur une île, Vendredi. Les Voyages de Gulliver (Swift, 1726) : Lilliput.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Don Quichotte",
+         "url": "https://fr.wikipedia.org/wiki/Don_Quichotte"
+        },
+        {
+         "label": "Wikipédia : Robinson Crusoé",
+         "url": "https://fr.wikipedia.org/wiki/Robinson_Crusoé"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Qui a écrit Don Quichotte ?",
+         "answers": [
+          "Cervantès",
+          "Miguel de Cervantès",
+          "Cervantes"
+         ],
+         "explain": "En 1605 et 1615.",
+         "source": {
+          "label": "Wikipédia : Miguel de Cervantes",
+          "url": "https://fr.wikipedia.org/wiki/Miguel_de_Cervantes"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle l'écuyer de Don Quichotte ?",
+         "answers": [
+          "Sancho Panza",
+          "Sancho"
+         ],
+         "explain": "Un paysan réaliste et gourmand.",
+         "source": {
+          "label": "Wikipédia : Sancho Panza",
+          "url": "https://fr.wikipedia.org/wiki/Sancho_Panza"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que prend Don Quichotte pour des géants ?",
+         "choices": [
+          "Des moulins à vent",
+          "Des arbres",
+          "Des tours",
+          "Des nuages"
+         ],
+         "answer": 0,
+         "explain": "La scène la plus célèbre du livre.",
+         "source": {
+          "label": "Wikipédia : Don Quichotte",
+          "url": "https://fr.wikipedia.org/wiki/Don_Quichotte"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le cheval de Don Quichotte ?",
+         "choices": [
+          "Rossinante",
+          "Bucéphale",
+          "Pégase",
+          "Jolly Jumper"
+         ],
+         "answer": 0,
+         "explain": "Un vieux cheval maigre.",
+         "source": {
+          "label": "Wikipédia : Rossinante",
+          "url": "https://fr.wikipedia.org/wiki/Rossinante"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel nom Robinson donne-t-il à son compagnon ?",
+         "choices": [
+          "Vendredi",
+          "Dimanche",
+          "Lundi",
+          "Samedi"
+         ],
+         "answer": 0,
+         "explain": "D'après le jour de leur rencontre.",
+         "source": {
+          "label": "Wikipédia : Robinson Crusoé",
+          "url": "https://fr.wikipedia.org/wiki/Robinson_Crusoé"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui a écrit Robinson Crusoé ?",
+         "answers": [
+          "Daniel Defoe",
+          "Defoe"
+         ],
+         "explain": "En 1719.",
+         "source": {
+          "label": "Wikipédia : Daniel Defoe",
+          "url": "https://fr.wikipedia.org/wiki/Daniel_Defoe"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien d'années Robinson passe-t-il sur son île ?",
+         "choices": [
+          "28",
+          "2",
+          "10",
+          "50"
+         ],
+         "answer": 0,
+         "explain": "Une histoire inspirée d'un vrai naufragé, Alexander Selkirk.",
+         "source": {
+          "label": "Wikipédia : Robinson Crusoé",
+          "url": "https://fr.wikipedia.org/wiki/Robinson_Crusoé"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le pays des êtres minuscules dans Gulliver ?",
+         "choices": [
+          "Lilliput",
+          "Laputa",
+          "Utopia",
+          "Narnia"
+         ],
+         "answer": 0,
+         "explain": "D'où le mot « lilliputien ».",
+         "source": {
+          "label": "Wikipédia : Les Voyages de Gulliver",
+          "url": "https://fr.wikipedia.org/wiki/Les_Voyages_de_Gulliver"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi Don Quichotte se prend-il pour un chevalier ?",
+         "choices": [
+          "Il a lu trop de romans de chevalerie",
+          "Il est fils de roi",
+          "Il a reçu une armure magique",
+          "Il a perdu la mémoire"
+         ],
+         "answer": 0,
+         "explain": "Une parodie des romans de chevalerie.",
+         "source": {
+          "label": "Wikipédia : Don Quichotte",
+          "url": "https://fr.wikipedia.org/wiki/Don_Quichotte"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Don_Quixote_6.jpg?width=960",
+         "caption": "Don Quichotte, illustration de Gustave Doré, 1863.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Don_Quixote_6.jpg"
+        }
+       ]
+      },
+      {
+       "id": "rom-2",
+       "title": "Le roman anglais au XIXᵉ siècle",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Jane Austen</b> peint avec ironie la bonne société anglaise. Dans <b>Orgueil et Préjugés</b> (1813), la vive <b>Elizabeth Bennet</b>, l'une de cinq sœurs à marier, et le fier <b>Mr Darcy</b> doivent dépasser leurs préjugés pour s'aimer.<p>En 1816, lors d'un séjour pluvieux en Suisse, Lord Byron lance un concours d'histoires de fantômes. La jeune <b>Mary Shelley</b>, 18 ans, imagine <b>Frankenstein</b> (publié en 1818). Attention : <b>Frankenstein</b> est le nom du <b>savant</b>, Victor, et non de sa <b>créature</b>, qui n'a pas de nom.</p><b>Charles Dickens</b> dénonce la misère de Londres : dans <b>Oliver Twist</b>, un orphelin tombe entre les mains d'une bande de jeunes pickpockets ; dans <b>Un chant de Noël</b> (1843), l'avare <b>Scrooge</b> reçoit la visite de trois esprits. Les sœurs <b>Brontë</b> publient en 1847 <b>Jane Eyre</b> (Charlotte) et <b>Les Hauts de Hurlevent</b> (Emily), avec le sombre Heathcliff.<p>En <b>1865</b>, <b>Lewis Carroll</b> envoie <b>Alice</b> au pays des merveilles en suivant un <b>lapin blanc</b> : elle y croise le Chapelier fou, le chat du Cheshire et la Reine de cœur.</p><p class=\"key\">Austen : Orgueil et Préjugés (Elizabeth Bennet, Mr Darcy). Mary Shelley : Frankenstein (le savant, pas la créature). Dickens : Oliver Twist, Un chant de Noël (Scrooge). Les Brontë : Jane Eyre, Les Hauts de Hurlevent. Lewis Carroll : Alice, le lapin blanc.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Littérature anglaise",
+         "url": "https://fr.wikipedia.org/wiki/Littérature_anglaise"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Qui a écrit Orgueil et Préjugés ?",
+         "answers": [
+          "Jane Austen",
+          "Austen"
+         ],
+         "explain": "En 1813.",
+         "source": {
+          "label": "Wikipédia : Jane Austen",
+          "url": "https://fr.wikipedia.org/wiki/Jane_Austen"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est Frankenstein ?",
+         "choices": [
+          "Le savant qui crée la créature",
+          "La créature",
+          "Un vampire",
+          "Un loup-garou"
+         ],
+         "answer": 0,
+         "explain": "Victor Frankenstein.",
+         "source": {
+          "label": "Wikipédia : Frankenstein ou le Prométhée moderne",
+          "url": "https://fr.wikipedia.org/wiki/Frankenstein_ou_le_Prométhée_moderne"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle autrice a écrit Frankenstein ?",
+         "answers": [
+          "Mary Shelley",
+          "Shelley"
+         ],
+         "explain": "Elle avait 18 ans quand elle l'a imaginé.",
+         "source": {
+          "label": "Wikipédia : Mary Shelley",
+          "url": "https://fr.wikipedia.org/wiki/Mary_Shelley"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel avare reçoit la visite de trois esprits dans Un chant de Noël ?",
+         "choices": [
+          "Scrooge",
+          "Harpagon",
+          "Fagin",
+          "Oliver"
+         ],
+         "answer": 0,
+         "explain": "Ebenezer Scrooge.",
+         "source": {
+          "label": "Wikipédia : Un chant de Noël",
+          "url": "https://fr.wikipedia.org/wiki/Un_chant_de_Noël"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel écrivain a créé Oliver Twist ?",
+         "answers": [
+          "Charles Dickens",
+          "Dickens"
+         ],
+         "explain": "Une dénonciation de la misère londonienne.",
+         "source": {
+          "label": "Wikipédia : Charles Dickens",
+          "url": "https://fr.wikipedia.org/wiki/Charles_Dickens"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle l'héroïne d'Orgueil et Préjugés ?",
+         "choices": [
+          "Elizabeth Bennet",
+          "Jane Eyre",
+          "Emma Woodhouse",
+          "Catherine Earnshaw"
+         ],
+         "answer": 0,
+         "explain": "Face à Mr Darcy.",
+         "source": {
+          "label": "Wikipédia : Orgueil et Préjugés",
+          "url": "https://fr.wikipedia.org/wiki/Orgueil_et_Préjugés"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a écrit Les Hauts de Hurlevent ?",
+         "choices": [
+          "Emily Brontë",
+          "Charlotte Brontë",
+          "Jane Austen",
+          "Mary Shelley"
+         ],
+         "answer": 0,
+         "explain": "Sa sœur Charlotte a écrit Jane Eyre.",
+         "source": {
+          "label": "Wikipédia : Les Hauts de Hurlevent",
+          "url": "https://fr.wikipedia.org/wiki/Les_Hauts_de_Hurlevent"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel animal Alice suit-elle au pays des merveilles ?",
+         "choices": [
+          "Un lapin blanc",
+          "Un chat noir",
+          "Un renard",
+          "Une souris"
+         ],
+         "answer": 0,
+         "explain": "Toujours en retard.",
+         "source": {
+          "label": "Wikipédia : Les Aventures d'Alice au pays des merveilles",
+          "url": "https://fr.wikipedia.org/wiki/Les_Aventures_d'Alice_au_pays_des_merveilles"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui a écrit Alice au pays des merveilles ?",
+         "answers": [
+          "Lewis Carroll",
+          "Carroll"
+         ],
+         "explain": "En 1865.",
+         "source": {
+          "label": "Wikipédia : Lewis Carroll",
+          "url": "https://fr.wikipedia.org/wiki/Lewis_Carroll"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_06.png?width=960",
+         "caption": "Alice et le lapin blanc, illustration originale de John Tenniel, 1865.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Alice_par_John_Tenniel_06.png"
+        }
+       ]
+      },
+      {
+       "id": "rom-3",
+       "title": "Les géants russes",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le XIXᵉ siècle est l'âge d'or de la littérature russe. <b>Pouchkine</b>, considéré comme le père de la littérature russe, meurt en duel en 1837.</p><b>Fiodor Dostoïevski</b> a été condamné à mort pour activités politiques, gracié au dernier moment devant le peloton, puis envoyé au <b>bagne en Sibérie</b>. Dans <b>Crime et Châtiment</b> (1866), l'étudiant pauvre <b>Raskolnikov</b> tue une vieille usurière à la hache à <b>Saint-Pétersbourg</b>, persuadé que les êtres supérieurs ont le droit de transgresser la morale ; rongé par la culpabilité, il finit par avouer, aidé par Sonia. Il écrit aussi <b>Les Frères Karamazov</b>.<b>Léon Tolstoï</b> publie <b>Guerre et Paix</b> (1869), immense fresque de plus de cinq cents personnages pendant les <b>guerres napoléoniennes</b> et l'invasion de la Russie en 1812, avec Pierre, Natacha et le prince André. Dans <b>Anna Karénine</b> (1877), une femme mariée vit une passion avec l'officier Vronski et finit par se jeter sous un <b>train</b>. Le roman s'ouvre sur une phrase célèbre : les familles heureuses se ressemblent toutes, les malheureuses le sont chacune à leur façon.<p class=\"key\">Pouchkine, père de la littérature russe. Dostoïevski : bagne en Sibérie ; Crime et Châtiment (Raskolnikov, la hache, Saint-Pétersbourg), Les Frères Karamazov. Tolstoï : Guerre et Paix (1812, Napoléon), Anna Karénine (le train).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Fiodor Dostoïevski",
+         "url": "https://fr.wikipedia.org/wiki/Fiodor_Dostoïevski"
+        },
+        {
+         "label": "Wikipédia : Léon Tolstoï",
+         "url": "https://fr.wikipedia.org/wiki/Léon_Tolstoï"
+        }
+       ],
+       "questions": [
+        {
+         "type": "text",
+         "q": "Qui a écrit Crime et Châtiment ?",
+         "answers": [
+          "Dostoïevski",
+          "Dostoievski",
+          "Fiodor Dostoïevski"
+         ],
+         "explain": "En 1866.",
+         "source": {
+          "label": "Wikipédia : Crime et Châtiment",
+          "url": "https://fr.wikipedia.org/wiki/Crime_et_Châtiment"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle le meurtrier de Crime et Châtiment ?",
+         "answers": [
+          "Raskolnikov",
+          "Raskolnikoff"
+         ],
+         "explain": "Un étudiant pauvre.",
+         "source": {
+          "label": "Wikipédia : Crime et Châtiment",
+          "url": "https://fr.wikipedia.org/wiki/Crime_et_Châtiment"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville se déroule Crime et Châtiment ?",
+         "choices": [
+          "Saint-Pétersbourg",
+          "Moscou",
+          "Kiev",
+          "Odessa"
+         ],
+         "answer": 0,
+         "explain": "Alors capitale de l'Empire russe.",
+         "source": {
+          "label": "Wikipédia : Crime et Châtiment",
+          "url": "https://fr.wikipedia.org/wiki/Crime_et_Châtiment"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel événement historique sert de cadre à Guerre et Paix ?",
+         "choices": [
+          "Les guerres napoléoniennes",
+          "La révolution russe",
+          "La guerre de Crimée",
+          "La Seconde Guerre mondiale"
+         ],
+         "answer": 0,
+         "explain": "Avec l'invasion de la Russie en 1812.",
+         "source": {
+          "label": "Wikipédia : Guerre et Paix",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_et_Paix"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui a écrit Guerre et Paix ?",
+         "answers": [
+          "Tolstoï",
+          "Léon Tolstoï",
+          "Tolstoi"
+         ],
+         "explain": "Publié en 1869.",
+         "source": {
+          "label": "Wikipédia : Léon Tolstoï",
+          "url": "https://fr.wikipedia.org/wiki/Léon_Tolstoï"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment meurt Anna Karénine ?",
+         "choices": [
+          "Elle se jette sous un train",
+          "En duel",
+          "De la tuberculose",
+          "Dans un incendie"
+         ],
+         "answer": 0,
+         "explain": "Une fin tragique.",
+         "source": {
+          "label": "Wikipédia : Anna Karénine",
+          "url": "https://fr.wikipedia.org/wiki/Anna_Karénine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle peine Dostoïevski a-t-il subie ?",
+         "choices": [
+          "Le bagne en Sibérie, après une grâce devant le peloton",
+          "L'exil en France",
+          "La prison à vie",
+          "Aucune"
+         ],
+         "answer": 0,
+         "explain": "Pour activités politiques.",
+         "source": {
+          "label": "Wikipédia : Fiodor Dostoïevski",
+          "url": "https://fr.wikipedia.org/wiki/Fiodor_Dostoïevski"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment meurt Pouchkine ?",
+         "choices": [
+          "En duel",
+          "Au bagne",
+          "De vieillesse",
+          "À la guerre"
+         ],
+         "answer": 0,
+         "explain": "En 1837.",
+         "source": {
+          "label": "Wikipédia : Alexandre Pouchkine",
+          "url": "https://fr.wikipedia.org/wiki/Alexandre_Pouchkine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel autre grand roman a écrit Dostoïevski ?",
+         "choices": [
+          "Les Frères Karamazov",
+          "Anna Karénine",
+          "Les Âmes mortes",
+          "Le Docteur Jivago"
+         ],
+         "answer": 0,
+         "explain": "Son dernier roman, en 1880.",
+         "source": {
+          "label": "Wikipédia : Les Frères Karamazov",
+          "url": "https://fr.wikipedia.org/wiki/Les_Frères_Karamazov"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dostoevsky_1872.jpg?width=960",
+         "caption": "Fiodor Dostoïevski en 1872.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Dostoevsky_1872.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/L.N.Tolstoy_Prokudin-Gorsky.jpg?width=960",
+         "caption": "Léon Tolstoï en 1908, l'un des premiers portraits en couleur, par Sergueï Prokoudine-Gorski.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky.jpg"
+        }
+       ]
+      },
+      {
+       "id": "rom-4",
+       "title": "Le grand roman américain",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>« Appelez-moi Ismaël » : ainsi commence <b>Moby Dick</b> (1851), d'<b>Herman Melville</b>. Le narrateur s'embarque sur un baleinier commandé par le <b>capitaine Achab</b>, qui a perdu une jambe à cause d'un grand <b>cachalot blanc</b>, Moby Dick, et veut se venger à tout prix.</p><b>Mark Twain</b> raconte l'enfance au bord du <b>Mississippi</b> dans <b>Les Aventures de Tom Sawyer</b> (1876), puis celles de son ami <b>Huckleberry Finn</b>, qui descend le fleuve en radeau avec Jim, un esclave en fuite.<p>Dans les années 1920, <b>Gatsby le Magnifique</b> (1925) de <b>F. Scott Fitzgerald</b> raconte les fêtes somptueuses du mystérieux <b>Jay Gatsby</b>, qui fixe la <b>lumière verte</b> au bout du ponton de <b>Daisy</b>, son amour perdu. <b>John Steinbeck</b>, lui, suit dans <b>Les Raisins de la colère</b> (1939) une famille de fermiers ruinés par la <b>Grande Dépression</b> qui part vers la Californie.</p><b>Ernest Hemingway</b>, prix Nobel en 1954, écrit au style sec <b>Le Vieil Homme et la mer</b> (1952) : un vieux pêcheur cubain, Santiago, capture un immense espadon que les requins dévorent sur le chemin du retour.<p class=\"key\">Moby Dick (Melville, 1851) : Ismaël, le capitaine Achab, le cachalot blanc. Mark Twain : Tom Sawyer, Huckleberry Finn, le Mississippi. Gatsby le Magnifique (Fitzgerald, 1925) : la lumière verte. Les Raisins de la colère (Steinbeck, 1939). Le Vieil Homme et la mer (Hemingway, 1952).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Littérature américaine",
+         "url": "https://fr.wikipedia.org/wiki/Littérature_américaine"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que Moby Dick ?",
+         "choices": [
+          "Un cachalot blanc",
+          "Un requin",
+          "Un bateau",
+          "Un capitaine"
+         ],
+         "answer": 0,
+         "explain": "Que poursuit le capitaine Achab.",
+         "source": {
+          "label": "Wikipédia : Moby Dick",
+          "url": "https://fr.wikipedia.org/wiki/Moby_Dick"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle le capitaine obsédé par Moby Dick ?",
+         "answers": [
+          "Achab",
+          "Ahab",
+          "capitaine Achab"
+         ],
+         "explain": "Il a perdu une jambe à cause de la baleine.",
+         "source": {
+          "label": "Wikipédia : Moby Dick",
+          "url": "https://fr.wikipedia.org/wiki/Moby_Dick"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la première phrase de Moby Dick ?",
+         "choices": [
+          "« Appelez-moi Ismaël »",
+          "« Il était une fois »",
+          "« Longtemps, je me suis couché de bonne heure »",
+          "« Aujourd'hui, maman est morte »"
+         ],
+         "answer": 0,
+         "explain": "Call me Ishmael.",
+         "source": {
+          "label": "Wikipédia : Moby Dick",
+          "url": "https://fr.wikipedia.org/wiki/Moby_Dick"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui a créé Tom Sawyer et Huckleberry Finn ?",
+         "answers": [
+          "Mark Twain",
+          "Twain"
+         ],
+         "explain": "Au bord du Mississippi.",
+         "source": {
+          "label": "Wikipédia : Mark Twain",
+          "url": "https://fr.wikipedia.org/wiki/Mark_Twain"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que fixe Gatsby, la nuit, de l'autre côté de la baie ?",
+         "choices": [
+          "Une lumière verte",
+          "Un phare",
+          "Une étoile",
+          "Une fenêtre rouge"
+         ],
+         "answer": 0,
+         "explain": "Au bout du ponton de Daisy.",
+         "source": {
+          "label": "Wikipédia : Gatsby le Magnifique",
+          "url": "https://fr.wikipedia.org/wiki/Gatsby_le_Magnifique"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui a écrit Gatsby le Magnifique ?",
+         "answers": [
+          "Fitzgerald",
+          "F. Scott Fitzgerald",
+          "Scott Fitzgerald"
+         ],
+         "explain": "En 1925.",
+         "source": {
+          "label": "Wikipédia : F. Scott Fitzgerald",
+          "url": "https://fr.wikipedia.org/wiki/F._Scott_Fitzgerald"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle crise frappe les personnages des Raisins de la colère ?",
+         "choices": [
+          "La Grande Dépression",
+          "La guerre de Sécession",
+          "La ruée vers l'or",
+          "La prohibition"
+         ],
+         "answer": 0,
+         "explain": "Ils partent vers la Californie.",
+         "source": {
+          "label": "Wikipédia : Les Raisins de la colère",
+          "url": "https://fr.wikipedia.org/wiki/Les_Raisins_de_la_colère"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que pêche le vieil homme d'Hemingway ?",
+         "choices": [
+          "Un immense espadon",
+          "Une baleine",
+          "Un requin blanc",
+          "Un thon géant"
+         ],
+         "answer": 0,
+         "explain": "Dévoré par les requins au retour.",
+         "source": {
+          "label": "Wikipédia : Le Vieil Homme et la Mer",
+          "url": "https://fr.wikipedia.org/wiki/Le_Vieil_Homme_et_la_Mer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel prix Hemingway reçoit-il en 1954 ?",
+         "choices": [
+          "Le prix Nobel de littérature",
+          "Le prix Goncourt",
+          "Le prix Pulitzer seulement",
+          "L'Oscar"
+         ],
+         "answer": 0,
+         "explain": "Il avait reçu le Pulitzer en 1953.",
+         "source": {
+          "label": "Wikipédia : Ernest Hemingway",
+          "url": "https://fr.wikipedia.org/wiki/Ernest_Hemingway"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Moby-Dick_FE_title_page.jpg?width=960",
+         "caption": "Page de titre de la première édition américaine de Moby Dick, 1851.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Moby-Dick_FE_title_page.jpg"
+        }
+       ]
+      },
+      {
+       "id": "rom-5",
+       "title": "Grands romans du XXᵉ siècle",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>« En se réveillant un matin, Gregor Samsa se retrouva métamorphosé en un monstrueux insecte. » Dans <b>La Métamorphose</b> (1915), <b>Franz Kafka</b>, écrivain de Prague de langue allemande, décrit l'absurde et la solitude. On appelle « <b>kafkaïenne</b> » une situation absurde et angoissante, comme dans <i>Le Procès</i>, où Joseph K. est arrêté sans savoir pourquoi.</p><p>Le Britannique <b>George Orwell</b> dénonce le totalitarisme. Dans <b>La Ferme des animaux</b> (1945), des animaux chassent le fermier mais les cochons deviennent de nouveaux tyrans. Dans <b>1984</b> (publié en 1949), <b>Big Brother</b> surveille tout, et la <b>novlangue</b> appauvrit le langage pour empêcher de penser.</p><p>Le professeur d'Oxford <b>J. R. R. Tolkien</b> invente la <b>Terre du Milieu</b> : <i>Le Hobbit</i> (1937), puis <b>Le Seigneur des anneaux</b> (1954-1955), où le hobbit <b>Frodon</b> doit détruire l'Anneau unique dans le Mordor.</p><p>En 1967, le Colombien <b>Gabriel García Márquez</b> publie <b>Cent ans de solitude</b>, la saga de la famille Buendía dans le village imaginaire de <b>Macondo</b>, chef-d'œuvre du <b>réalisme magique</b>. Il reçoit le prix Nobel en 1982.</p><p class=\"key\">Kafka : La Métamorphose (Gregor Samsa), « kafkaïen ». Orwell : La Ferme des animaux, 1984 (Big Brother, novlangue). Tolkien : Le Hobbit, Le Seigneur des anneaux (Frodon). García Márquez : Cent ans de solitude (Macondo), réalisme magique.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Franz Kafka",
+         "url": "https://fr.wikipedia.org/wiki/Franz_Kafka"
+        },
+        {
+         "label": "Wikipédia : George Orwell",
+         "url": "https://fr.wikipedia.org/wiki/George_Orwell"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "En quoi Gregor Samsa se réveille-t-il transformé ?",
+         "choices": [
+          "En insecte",
+          "En chien",
+          "En pierre",
+          "En vieillard"
+         ],
+         "answer": 0,
+         "explain": "Dans La Métamorphose de Kafka.",
+         "source": {
+          "label": "Wikipédia : La Métamorphose",
+          "url": "https://fr.wikipedia.org/wiki/La_Métamorphose"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que signifie « kafkaïen » ?",
+         "choices": [
+          "Absurde et angoissant",
+          "Joyeux et léger",
+          "Très ancien",
+          "Très court"
+         ],
+         "answer": 0,
+         "explain": "D'après Kafka.",
+         "source": {
+          "label": "Wikipédia : Franz Kafka",
+          "url": "https://fr.wikipedia.org/wiki/Franz_Kafka"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui surveille tout le monde dans 1984 ?",
+         "choices": [
+          "Big Brother",
+          "Le Grand Inquisiteur",
+          "Sauron",
+          "Le Parti des cochons"
+         ],
+         "answer": 0,
+         "explain": "« Big Brother vous regarde. »",
+         "source": {
+          "label": "Wikipédia : 1984 (roman)",
+          "url": "https://fr.wikipedia.org/wiki/1984_(roman)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle la langue appauvrie inventée par le régime de 1984 ?",
+         "answers": [
+          "Novlangue",
+          "la novlangue",
+          "Newspeak"
+         ],
+         "explain": "Pour empêcher de penser.",
+         "source": {
+          "label": "Wikipédia : Novlangue",
+          "url": "https://fr.wikipedia.org/wiki/Novlangue"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui devient le nouveau tyran dans La Ferme des animaux ?",
+         "choices": [
+          "Les cochons",
+          "Les chevaux",
+          "Les moutons",
+          "Les chiens"
+         ],
+         "answer": 0,
+         "explain": "Une satire du stalinisme.",
+         "source": {
+          "label": "Wikipédia : La Ferme des animaux",
+          "url": "https://fr.wikipedia.org/wiki/La_Ferme_des_animaux"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel hobbit doit détruire l'Anneau unique ?",
+         "answers": [
+          "Frodon",
+          "Frodo",
+          "Frodon Sacquet"
+         ],
+         "explain": "Accompagné de Sam.",
+         "source": {
+          "label": "Wikipédia : Le Seigneur des anneaux",
+          "url": "https://fr.wikipedia.org/wiki/Le_Seigneur_des_anneaux"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui a écrit Le Seigneur des anneaux ?",
+         "answers": [
+          "Tolkien",
+          "J. R. R. Tolkien",
+          "JRR Tolkien"
+         ],
+         "explain": "Professeur à Oxford.",
+         "source": {
+          "label": "Wikipédia : J. R. R. Tolkien",
+          "url": "https://fr.wikipedia.org/wiki/J._R._R._Tolkien"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle le village de Cent ans de solitude ?",
+         "answers": [
+          "Macondo"
+         ],
+         "explain": "Un lieu imaginaire.",
+         "source": {
+          "label": "Wikipédia : Cent ans de solitude",
+          "url": "https://fr.wikipedia.org/wiki/Cent_ans_de_solitude"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quel courant appartient Cent ans de solitude ?",
+         "choices": [
+          "Le réalisme magique",
+          "Le surréalisme",
+          "Le naturalisme",
+          "Le romantisme"
+         ],
+         "answer": 0,
+         "explain": "Le merveilleux y paraît naturel.",
+         "source": {
+          "label": "Wikipédia : Réalisme magique",
+          "url": "https://fr.wikipedia.org/wiki/Réalisme_magique"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces romans dans l'ordre de publication.",
+         "items": [
+          "Don Quichotte",
+          "Robinson Crusoé",
+          "Moby Dick",
+          "Guerre et Paix",
+          "1984"
+         ],
+         "explain": "1605, 1719, 1851, 1869, 1949.",
+         "source": {
+          "label": "Wikipédia : Roman (littérature)",
+          "url": "https://fr.wikipedia.org/wiki/Roman_(littérature)"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "poesie",
+     "title": "La poésie",
+     "emoji": "🪶",
+     "bonus": 20,
+     "description": "Des Fables de La Fontaine à Apollinaire, en passant par Verlaine et Rimbaud.",
+     "lessons": [
+      {
+       "id": "poe-1",
+       "title": "Les outils du poète et les classiques",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Un poème est fait de <b>vers</b> regroupés en <b>strophes</b>. Le vers le plus célèbre de la poésie française est l'<b>alexandrin</b>, de <b>douze syllabes</b>. Le <b>sonnet</b>, venu d'Italie (Pétrarque), compte <b>quatorze vers</b> : deux <b>quatrains</b> (quatre vers) puis deux <b>tercets</b> (trois vers).</p><p>Au XVIᵉ siècle, les poètes de la <b>Pléiade</b> veulent enrichir la langue française. <b>Ronsard</b> écrit « <b>Mignonne, allons voir si la rose</b> », invitation à profiter de la jeunesse qui passe. <b>Du Bellay</b>, exilé à Rome, regrette sa maison natale dans « <b>Heureux qui, comme Ulysse, a fait un beau voyage</b> ».</p><p>Au XVIIᵉ siècle, <b>Jean de La Fontaine</b> publie ses <b>Fables</b> (à partir de 1668), inspirées du Grec <b>Ésope</b>. Les animaux y donnent des leçons aux hommes : <i>Le Corbeau et le Renard</i>, <i>La Cigale et la Fourmi</i>, <i>Le Lièvre et la Tortue</i> (« Rien ne sert de courir ; il faut partir à point »), <i>Le Loup et l'Agneau</i> (« La raison du plus fort est toujours la meilleure »).</p><p class=\"key\">Vers, strophes, rimes. Alexandrin : 12 syllabes. Sonnet : 14 vers (deux quatrains, deux tercets). La Pléiade : Ronsard (« Mignonne, allons voir si la rose »), Du Bellay (« Heureux qui, comme Ulysse »). La Fontaine : les Fables, inspirées d'Ésope.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Poésie",
+         "url": "https://fr.wikipedia.org/wiki/Poésie"
+        },
+        {
+         "label": "Wikipédia : Jean de La Fontaine",
+         "url": "https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "Combien de vers compte un sonnet ?",
+         "answer": 14,
+         "tolerance": 0,
+         "explain": "Deux quatrains et deux tercets.",
+         "source": {
+          "label": "Wikipédia : Sonnet",
+          "url": "https://fr.wikipedia.org/wiki/Sonnet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle une strophe de quatre vers ?",
+         "choices": [
+          "Un quatrain",
+          "Un tercet",
+          "Un distique",
+          "Un sizain"
+         ],
+         "answer": 0,
+         "explain": "Le tercet en compte trois.",
+         "source": {
+          "label": "Wikipédia : Quatrain",
+          "url": "https://fr.wikipedia.org/wiki/Quatrain"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Comment s'appelle le vers de douze syllabes ?",
+         "answers": [
+          "Alexandrin",
+          "l'alexandrin",
+          "un alexandrin"
+         ],
+         "explain": "Le grand vers français.",
+         "source": {
+          "label": "Wikipédia : Alexandrin",
+          "url": "https://fr.wikipedia.org/wiki/Alexandrin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a écrit « Mignonne, allons voir si la rose » ?",
+         "choices": [
+          "Ronsard",
+          "Du Bellay",
+          "Villon",
+          "Malherbe"
+         ],
+         "answer": 0,
+         "explain": "Un poète de la Pléiade.",
+         "source": {
+          "label": "Wikipédia : Pierre de Ronsard",
+          "url": "https://fr.wikipedia.org/wiki/Pierre_de_Ronsard"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a écrit « Heureux qui, comme Ulysse, a fait un beau voyage » ?",
+         "choices": [
+          "Du Bellay",
+          "Ronsard",
+          "La Fontaine",
+          "Hugo"
+         ],
+         "answer": 0,
+         "explain": "Dans Les Regrets, en 1558.",
+         "source": {
+          "label": "Wikipédia : Joachim du Bellay",
+          "url": "https://fr.wikipedia.org/wiki/Joachim_du_Bellay"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel auteur grec La Fontaine s'inspire-t-il ?",
+         "choices": [
+          "Ésope",
+          "Homère",
+          "Platon",
+          "Sophocle"
+         ],
+         "answer": 0,
+         "explain": "Le grand fabuliste de l'Antiquité.",
+         "source": {
+          "label": "Wikipédia : Ésope",
+          "url": "https://fr.wikipedia.org/wiki/Ésope"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle fable se termine par « La raison du plus fort est toujours la meilleure » ?",
+         "choices": [
+          "Le Loup et l'Agneau",
+          "Le Corbeau et le Renard",
+          "La Cigale et la Fourmi",
+          "Le Lion et le Rat"
+         ],
+         "answer": 0,
+         "explain": "En fait, c'est la morale du début.",
+         "source": {
+          "label": "Wikipédia : Le Loup et l'Agneau",
+          "url": "https://fr.wikipedia.org/wiki/Le_Loup_et_l'Agneau"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle fable enseigne « Rien ne sert de courir ; il faut partir à point » ?",
+         "choices": [
+          "Le Lièvre et la Tortue",
+          "Le Lion et le Rat",
+          "Le Chêne et le Roseau",
+          "La Grenouille et le Bœuf"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Lièvre et la Tortue (La Fontaine)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Lièvre_et_la_Tortue_(La_Fontaine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le groupe de poètes de Ronsard ?",
+         "choices": [
+          "La Pléiade",
+          "Le Parnasse",
+          "Les Poètes maudits",
+          "Le Cénacle"
+         ],
+         "answer": 0,
+         "explain": "Au XVIᵉ siècle.",
+         "source": {
+          "label": "Wikipédia : Pléiade (XVIe siècle)",
+          "url": "https://fr.wikipedia.org/wiki/Pléiade_(XVIe_siècle)"
+         }
+        }
+       ]
+      },
+      {
+       "id": "poe-2",
+       "title": "Verlaine, la musique des vers",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Paul Verlaine</b> naît à <b>Metz</b> en 1844. Pour lui, la poésie doit être d'abord musique : « <b>De la musique avant toute chose</b> », écrit-il dans son <i>Art poétique</i>. Ses vers sont souples, mélancoliques, souvent courts.<p>Son premier recueil, les <b>Poèmes saturniens</b> (1866), contient la <b>Chanson d'automne</b> : « Les sanglots longs / Des violons / De l'automne… ». Le début de ce poème a été diffusé par la <b>BBC</b> au début de juin <b>1944</b> pour annoncer à la Résistance l'imminence du <b>Débarquement</b>.</p><p>En 1871, il accueille à Paris un jeune poète de génie, <b>Rimbaud</b>, avec qui il vit une relation passionnée et tumultueuse. En <b>1873</b>, à <b>Bruxelles</b>, il lui <b>tire dessus</b> et le blesse au poignet : il est condamné à deux ans de prison. Il popularise plus tard l'expression « <b>poètes maudits</b> ». Il meurt à Paris en 1896, ruiné par l'absinthe, après avoir été élu « Prince des poètes ».</p><p class=\"key\">Verlaine, né à Metz en 1844. « De la musique avant toute chose ». Poèmes saturniens (1866), Chanson d'automne, diffusée par la BBC avant le Débarquement. Relation avec Rimbaud, coup de revolver à Bruxelles (1873), deux ans de prison. Les poètes maudits.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Paul Verlaine",
+         "url": "https://fr.wikipedia.org/wiki/Paul_Verlaine"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle est la priorité de la poésie selon Verlaine ?",
+         "choices": [
+          "La musique",
+          "La morale",
+          "La rime riche",
+          "La politique"
+         ],
+         "answer": 0,
+         "explain": "« De la musique avant toute chose ».",
+         "source": {
+          "label": "Wikipédia : Art poétique (Verlaine)",
+          "url": "https://fr.wikipedia.org/wiki/Art_poétique_(Verlaine)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "De quel poème viennent les vers « Les sanglots longs / Des violons / De l'automne » ?",
+         "answers": [
+          "Chanson d'automne",
+          "la Chanson d'automne"
+         ],
+         "explain": "Dans les Poèmes saturniens.",
+         "source": {
+          "label": "Wikipédia : Chanson d'automne",
+          "url": "https://fr.wikipedia.org/wiki/Chanson_d'automne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quoi ont servi ces vers en 1944 ?",
+         "choices": [
+          "Annoncer le Débarquement à la Résistance",
+          "Célébrer la Libération",
+          "Annoncer l'armistice",
+          "Encourager les soldats allemands"
+         ],
+         "answer": 0,
+         "explain": "Diffusés par la BBC.",
+         "source": {
+          "label": "Wikipédia : Chanson d'automne",
+          "url": "https://fr.wikipedia.org/wiki/Chanson_d'automne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville Verlaine tire-t-il sur Rimbaud ?",
+         "choices": [
+          "Bruxelles",
+          "Paris",
+          "Londres",
+          "Charleville"
+         ],
+         "answer": 0,
+         "explain": "En juillet 1873.",
+         "source": {
+          "label": "Wikipédia : Paul Verlaine",
+          "url": "https://fr.wikipedia.org/wiki/Paul_Verlaine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le premier recueil de Verlaine ?",
+         "choices": [
+          "Poèmes saturniens",
+          "Les Fleurs du mal",
+          "Alcools",
+          "Les Contemplations"
+         ],
+         "answer": 0,
+         "explain": "En 1866.",
+         "source": {
+          "label": "Wikipédia : Poèmes saturniens",
+          "url": "https://fr.wikipedia.org/wiki/Poèmes_saturniens"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle expression Verlaine popularise-t-il ?",
+         "choices": [
+          "Les poètes maudits",
+          "L'art pour l'art",
+          "Le mal du siècle",
+          "La Belle Époque"
+         ],
+         "answer": 0,
+         "explain": "Titre de son essai de 1884.",
+         "source": {
+          "label": "Wikipédia : Poète maudit",
+          "url": "https://fr.wikipedia.org/wiki/Poète_maudit"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville naît Verlaine ?",
+         "choices": [
+          "Metz",
+          "Paris",
+          "Charleville",
+          "Nancy"
+         ],
+         "answer": 0,
+         "explain": "En 1844.",
+         "source": {
+          "label": "Wikipédia : Paul Verlaine",
+          "url": "https://fr.wikipedia.org/wiki/Paul_Verlaine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel titre honorifique Verlaine reçoit-il ?",
+         "choices": [
+          "Prince des poètes",
+          "Poète de la Cour",
+          "Académicien",
+          "Poète national"
+         ],
+         "answer": 0,
+         "explain": "Élu par ses pairs en 1894.",
+         "source": {
+          "label": "Wikipédia : Paul Verlaine",
+          "url": "https://fr.wikipedia.org/wiki/Paul_Verlaine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle peine Verlaine est-il condamné après avoir tiré sur Rimbaud ?",
+         "choices": [
+          "Deux ans de prison",
+          "Une simple amende",
+          "L'exil",
+          "La prison à vie"
+         ],
+         "answer": 0,
+         "explain": "Il est libéré au bout d'environ un an et demi.",
+         "source": {
+          "label": "Wikipédia : Paul Verlaine",
+          "url": "https://fr.wikipedia.org/wiki/Paul_Verlaine"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri_Fantin-Latour_-_The_Corner_of_the_Table%2C_1872.jpg?width=960",
+         "caption": "Henri Fantin-Latour, Un coin de table, 1872, musée d'Orsay : Verlaine et Rimbaud sont assis à gauche.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Henri_Fantin-Latour_-_The_Corner_of_the_Table%2C_1872.jpg"
+        }
+       ]
+      },
+      {
+       "id": "poe-3",
+       "title": "Rimbaud, le poète précoce",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Arthur Rimbaud</b> naît en <b>1854</b> à <b>Charleville</b>, dans les Ardennes. Élève brillant, il fugue plusieurs fois vers Paris. À 16 ans, il écrit « <b>Le Dormeur du val</b> » (1870) : un jeune soldat semble dormir dans la nature… mais il a « deux trous rouges au côté droit ». Et dans « Roman » : « On n'est pas sérieux, quand on a dix-sept ans. »<p>Dans sa « lettre du Voyant » (1871), il veut que le poète se fasse <b>voyant</b> et écrit « <b>Je est un autre</b> ». Il compose <b>Le Bateau ivre</b>, qu'il emporte à Paris pour séduire Verlaine, et le sonnet <b>Voyelles</b>, qui donne une couleur à chaque voyelle : « A noir, E blanc, I rouge, U vert, O bleu ».</p><p>Après sa rupture avec Verlaine, il publie <b>Une saison en enfer</b> (1873), le seul livre qu'il ait fait éditer lui-même, puis écrit les <b>Illuminations</b>. Vers 20 ans, il <b>cesse d'écrire</b>, voyage et devient négociant en Afrique de l'Est, à <b>Harar</b>, en Éthiopie. Amputé d'une jambe, il meurt à Marseille en 1891, à 37 ans.</p><p class=\"key\">Rimbaud, né à Charleville en 1854. Le Dormeur du val (16 ans). « Je est un autre », le poète voyant. Le Bateau ivre, Voyelles. Une saison en enfer (1873), Illuminations. Arrête d'écrire vers 20 ans, négociant à Harar, meurt à 37 ans.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Arthur Rimbaud",
+         "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville naît Rimbaud ?",
+         "choices": [
+          "Charleville",
+          "Paris",
+          "Metz",
+          "Bruxelles"
+         ],
+         "answer": 0,
+         "explain": "Dans les Ardennes, en 1854.",
+         "source": {
+          "label": "Wikipédia : Arthur Rimbaud",
+          "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que découvre-t-on à la fin du « Dormeur du val » ?",
+         "choices": [
+          "Le soldat est mort",
+          "Le soldat rêve de sa mère",
+          "Le soldat est un enfant",
+          "Le val est en feu"
+         ],
+         "answer": 0,
+         "explain": "Il a « deux trous rouges au côté droit ».",
+         "source": {
+          "label": "Wikipédia : Le Dormeur du val",
+          "url": "https://fr.wikipedia.org/wiki/Le_Dormeur_du_val"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle formule célèbre Rimbaud écrit-il dans la lettre du Voyant ?",
+         "choices": [
+          "« Je est un autre »",
+          "« Je pense donc je suis »",
+          "« L'enfer, c'est les autres »",
+          "« Changer la vie »"
+         ],
+         "answer": 0,
+         "explain": "En 1871.",
+         "source": {
+          "label": "Wikipédia : Lettres du voyant",
+          "url": "https://fr.wikipedia.org/wiki/Lettres_du_voyant"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Selon le sonnet Voyelles, quelle est la couleur du A ?",
+         "choices": [
+          "Noir",
+          "Rouge",
+          "Bleu",
+          "Blanc"
+         ],
+         "answer": 0,
+         "explain": "A noir, E blanc, I rouge, U vert, O bleu.",
+         "source": {
+          "label": "Wikipédia : Voyelles (sonnet)",
+          "url": "https://fr.wikipedia.org/wiki/Voyelles_(sonnet)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel poème Rimbaud emporte-t-il à Paris pour séduire Verlaine ?",
+         "answers": [
+          "Le Bateau ivre",
+          "Bateau ivre"
+         ],
+         "explain": "Écrit à 16 ans.",
+         "source": {
+          "label": "Wikipédia : Le Bateau ivre",
+          "url": "https://fr.wikipedia.org/wiki/Le_Bateau_ivre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le seul livre que Rimbaud a fait publier lui-même ?",
+         "choices": [
+          "Une saison en enfer",
+          "Illuminations",
+          "Le Bateau ivre",
+          "Poésies"
+         ],
+         "answer": 0,
+         "explain": "En 1873.",
+         "source": {
+          "label": "Wikipédia : Une saison en enfer",
+          "url": "https://fr.wikipedia.org/wiki/Une_saison_en_enfer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Vers quel âge Rimbaud cesse-t-il d'écrire ?",
+         "choices": [
+          "Vers 20 ans",
+          "Vers 40 ans",
+          "À sa mort",
+          "Il n'a jamais cessé"
+         ],
+         "answer": 0,
+         "explain": "Il part ensuite voyager et commercer.",
+         "source": {
+          "label": "Wikipédia : Arthur Rimbaud",
+          "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où Rimbaud devient-il négociant ?",
+         "choices": [
+          "À Harar, en Éthiopie",
+          "À Londres",
+          "En Indochine",
+          "À Tahiti"
+         ],
+         "answer": 0,
+         "explain": "En Afrique de l'Est.",
+         "source": {
+          "label": "Wikipédia : Arthur Rimbaud",
+          "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+         }
+        },
+        {
+         "type": "number",
+         "q": "À quel âge meurt Rimbaud ?",
+         "answer": 37,
+         "tolerance": 0,
+         "explain": "À Marseille, en 1891.",
+         "source": {
+          "label": "Wikipédia : Arthur Rimbaud",
+          "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+         },
+         "unit": "ans"
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Carjat_Arthur_Rimbaud_1872.jpg?width=960",
+         "caption": "Arthur Rimbaud photographié par Étienne Carjat, 1872.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Carjat_Arthur_Rimbaud_1872.jpg"
+        }
+       ]
+      },
+      {
+       "id": "poe-4",
+       "title": "Apollinaire, le poète de la modernité",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Guillaume Apollinaire</b> naît à <b>Rome</b> en 1880 sous le nom de Wilhelm de Kostrowitzky. Installé à Paris, ami de <b>Picasso</b>, il défend les peintres d'avant-garde, notamment les cubistes.<p>En <b>1913</b>, il publie <b>Alcools</b>, d'où il supprime toute <b>ponctuation</b>. On y lit « <b>Le Pont Mirabeau</b> », qui chante un amour perdu au fil de la Seine, et « Zone », qui célèbre la ville moderne. En 1911, il avait été brièvement emprisonné, soupçonné à tort d'être mêlé au <b>vol de la Joconde</b>.</p><p>Engagé volontaire en 1914, il est <b>blessé à la tête</b> par un éclat d'obus en 1916 et doit être trépané. En 1918 paraissent les <b>Calligrammes</b> : des poèmes dont les mots dessinent une image, comme la pluie qui tombe en lignes obliques. Il invente aussi le mot « <b>surréalisme</b> » en 1917.</p><p>Affaibli, il meurt de la <b>grippe espagnole</b> le <b>9 novembre 1918</b>, deux jours avant l'armistice.</p><p class=\"key\">Apollinaire, né à Rome en 1880, ami de Picasso. Alcools (1913), sans ponctuation : Le Pont Mirabeau. Soupçonné du vol de la Joconde (1911). Blessé à la tête en 1916. Calligrammes (1918) : des poèmes-dessins. Invente le mot « surréalisme ». Mort de la grippe espagnole en 1918.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Guillaume Apollinaire",
+         "url": "https://fr.wikipedia.org/wiki/Guillaume_Apollinaire"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'un calligramme ?",
+         "choices": [
+          "Un poème dont les mots dessinent une image",
+          "Un poème sans rimes",
+          "Un poème de quatorze vers",
+          "Une lettre d'amour"
+         ],
+         "answer": 0,
+         "explain": "Recueil Calligrammes, 1918.",
+         "source": {
+          "label": "Wikipédia : Calligramme",
+          "url": "https://fr.wikipedia.org/wiki/Calligramme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'Apollinaire supprime dans Alcools ?",
+         "choices": [
+          "La ponctuation",
+          "Les rimes",
+          "Les majuscules seulement",
+          "Les titres"
+         ],
+         "answer": 0,
+         "explain": "Le recueil paraît en 1913.",
+         "source": {
+          "label": "Wikipédia : Alcools (Apollinaire)",
+          "url": "https://fr.wikipedia.org/wiki/Alcools_(Apollinaire)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel poème d'Alcools évoque la Seine qui coule sous un pont ?",
+         "answers": [
+          "Le Pont Mirabeau",
+          "Pont Mirabeau"
+         ],
+         "explain": "Un chant d'amour perdu.",
+         "source": {
+          "label": "Wikipédia : Le Pont Mirabeau",
+          "url": "https://fr.wikipedia.org/wiki/Le_Pont_Mirabeau"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel vol célèbre Apollinaire est-il soupçonné à tort en 1911 ?",
+         "choices": [
+          "Celui de la Joconde",
+          "Celui des joyaux de la Couronne",
+          "Celui de la Vénus de Milo",
+          "Celui d'un Picasso"
+         ],
+         "answer": 0,
+         "explain": "Il est relâché après quelques jours.",
+         "source": {
+          "label": "Wikipédia : Guillaume Apollinaire",
+          "url": "https://fr.wikipedia.org/wiki/Guillaume_Apollinaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle blessure Apollinaire reçoit-il en 1916 ?",
+         "choices": [
+          "Un éclat d'obus à la tête",
+          "Une balle dans la jambe",
+          "Une brûlure au gaz",
+          "Une main arrachée"
+         ],
+         "answer": 0,
+         "explain": "Il doit être trépané.",
+         "source": {
+          "label": "Wikipédia : Guillaume Apollinaire",
+          "url": "https://fr.wikipedia.org/wiki/Guillaume_Apollinaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quoi meurt Apollinaire en 1918 ?",
+         "choices": [
+          "De la grippe espagnole",
+          "De ses blessures au front",
+          "D'un accident",
+          "Du typhus"
+         ],
+         "answer": 0,
+         "explain": "Le 9 novembre, deux jours avant l'armistice.",
+         "source": {
+          "label": "Wikipédia : Guillaume Apollinaire",
+          "url": "https://fr.wikipedia.org/wiki/Guillaume_Apollinaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel mot Apollinaire invente-t-il en 1917 ?",
+         "choices": [
+          "Surréalisme",
+          "Cubisme",
+          "Dadaïsme",
+          "Impressionnisme"
+         ],
+         "answer": 0,
+         "explain": "Repris ensuite par André Breton.",
+         "source": {
+          "label": "Wikipédia : Surréalisme",
+          "url": "https://fr.wikipedia.org/wiki/Surréalisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel peintre Apollinaire est-il l'ami ?",
+         "choices": [
+          "Picasso",
+          "Monet",
+          "Van Gogh",
+          "Dalí"
+         ],
+         "answer": 0,
+         "explain": "Il défend le cubisme.",
+         "source": {
+          "label": "Wikipédia : Guillaume Apollinaire",
+          "url": "https://fr.wikipedia.org/wiki/Guillaume_Apollinaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville naît Apollinaire ?",
+         "choices": [
+          "Rome",
+          "Paris",
+          "Varsovie",
+          "Bruxelles"
+         ],
+         "answer": 0,
+         "explain": "En 1880.",
+         "source": {
+          "label": "Wikipédia : Guillaume Apollinaire",
+          "url": "https://fr.wikipedia.org/wiki/Guillaume_Apollinaire"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces poètes dans l'ordre de naissance.",
+         "items": [
+          "Ronsard",
+          "La Fontaine",
+          "Verlaine",
+          "Rimbaud",
+          "Apollinaire"
+         ],
+         "explain": "1524, 1621, 1844, 1854, 1880.",
+         "source": {
+          "label": "Wikipédia : Poésie française",
+          "url": "https://fr.wikipedia.org/wiki/Poésie_française"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Guillaume_Apollinaire_foto.jpg?width=960",
+         "caption": "Guillaume Apollinaire.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Guillaume_Apollinaire_foto.jpg"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -15401,6 +17549,683 @@
    "id": "beaux-arts",
    "title": "Beaux-arts",
    "themes": [
+    {
+     "id": "renaissance-italienne",
+     "title": "La Renaissance italienne",
+     "emoji": "🖌️",
+     "bonus": 20,
+     "description": "Botticelli, Léonard de Vinci, Michel-Ange, Raphaël et Titien.",
+     "lessons": [
+      {
+       "id": "ri-1",
+       "title": "Florence, berceau de la Renaissance",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>La Renaissance artistique naît en Italie, et d'abord à <b>Florence</b>, riche cité de banquiers gouvernée par la famille des <b>Médicis</b>, grands <b>mécènes</b>. Dès le début du XIVᵉ siècle, <b>Giotto</b> donne aux personnages de ses fresques un volume et des émotions nouvelles : il est vu comme le précurseur.</p><p>Au XVᵉ siècle, le <i>Quattrocento</i>, l'architecte <b>Brunelleschi</b> élève l'immense <b>coupole</b> de la cathédrale de Florence, sans cintre de bois pour la soutenir pendant la construction, et met au point la <b>perspective</b> linéaire : les lignes convergent vers un <b>point de fuite</b> pour donner l'illusion de la profondeur. Le sculpteur <b>Donatello</b> réalise un David en bronze, premier nu en ronde-bosse depuis l'Antiquité.</p><b>Botticelli</b>, protégé des Médicis, peint <b>La Naissance de Vénus</b> (vers 1485) : la déesse de l'amour arrive sur le rivage debout sur une <b>coquille Saint-Jacques</b>, poussée par les vents. Elle est exposée à la galerie des <b>Offices</b> de Florence, avec son autre chef-d'œuvre, <i>Le Printemps</i>.<p class=\"key\">Florence et les Médicis, mécènes. Giotto, précurseur. Brunelleschi : la coupole de la cathédrale et la perspective (point de fuite). Donatello. Botticelli : La Naissance de Vénus (sur une coquille) et Le Printemps, aux Offices.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Renaissance italienne",
+         "url": "https://fr.wikipedia.org/wiki/Renaissance_italienne"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle ville est le berceau de la Renaissance ?",
+         "choices": [
+          "Florence",
+          "Rome",
+          "Venise",
+          "Paris"
+         ],
+         "answer": 0,
+         "explain": "Gouvernée par les Médicis.",
+         "source": {
+          "label": "Wikipédia : Renaissance italienne",
+          "url": "https://fr.wikipedia.org/wiki/Renaissance_italienne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'un mécène ?",
+         "choices": [
+          "Une personne riche qui protège et finance les artistes",
+          "Un peintre de fresques",
+          "Un marchand de couleurs",
+          "Un critique d'art"
+         ],
+         "answer": 0,
+         "explain": "Comme les Médicis.",
+         "source": {
+          "label": "Wikipédia : Mécénat",
+          "url": "https://fr.wikipedia.org/wiki/Mécénat"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel architecte construit la coupole de la cathédrale de Florence ?",
+         "answers": [
+          "Brunelleschi",
+          "Filippo Brunelleschi"
+         ],
+         "explain": "Achevée en 1436.",
+         "source": {
+          "label": "Wikipédia : Filippo Brunelleschi",
+          "url": "https://fr.wikipedia.org/wiki/Filippo_Brunelleschi"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que le point de fuite ?",
+         "choices": [
+          "Le point où convergent les lignes en perspective",
+          "Le centre d'un tableau",
+          "La signature du peintre",
+          "Une tache volontaire"
+         ],
+         "answer": 0,
+         "explain": "Il crée l'illusion de la profondeur.",
+         "source": {
+          "label": "Wikipédia : Perspective (représentation)",
+          "url": "https://fr.wikipedia.org/wiki/Perspective_(représentation)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quoi Vénus se tient-elle dans le tableau de Botticelli ?",
+         "choices": [
+          "Une coquille Saint-Jacques",
+          "Un nuage",
+          "Un char",
+          "Un rocher"
+         ],
+         "answer": 0,
+         "explain": "Poussée par les vents vers le rivage.",
+         "source": {
+          "label": "Wikipédia : La Naissance de Vénus (Botticelli)",
+          "url": "https://fr.wikipedia.org/wiki/La_Naissance_de_Vénus_(Botticelli)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui a peint La Naissance de Vénus ?",
+         "answers": [
+          "Botticelli",
+          "Sandro Botticelli"
+         ],
+         "explain": "Vers 1485.",
+         "source": {
+          "label": "Wikipédia : Sandro Botticelli",
+          "url": "https://fr.wikipedia.org/wiki/Sandro_Botticelli"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel musée voit-on La Naissance de Vénus ?",
+         "choices": [
+          "La galerie des Offices, à Florence",
+          "Le Louvre",
+          "Le Prado",
+          "Les musées du Vatican"
+         ],
+         "answer": 0,
+         "explain": "Uffizi en italien.",
+         "source": {
+          "label": "Wikipédia : Galerie des Offices",
+          "url": "https://fr.wikipedia.org/wiki/Galerie_des_Offices"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel peintre du début du XIVᵉ siècle est vu comme le précurseur de la Renaissance ?",
+         "choices": [
+          "Giotto",
+          "Titien",
+          "Caravage",
+          "Raphaël"
+         ],
+         "answer": 0,
+         "explain": "Ses fresques donnent du volume aux personnages.",
+         "source": {
+          "label": "Wikipédia : Giotto di Bondone",
+          "url": "https://fr.wikipedia.org/wiki/Giotto_di_Bondone"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on le XVᵉ siècle italien ?",
+         "choices": [
+          "Le Quattrocento",
+          "Le Cinquecento",
+          "Le Trecento",
+          "Le Seicento"
+         ],
+         "answer": 0,
+         "explain": "« Les années 1400 ».",
+         "source": {
+          "label": "Wikipédia : Quattrocento",
+          "url": "https://fr.wikipedia.org/wiki/Quattrocento"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Florence%2C_Italy%2C_Brunelleschi%27s_Dome_of_Florence_Cathedral.jpg?width=960",
+         "caption": "La coupole de Brunelleschi, cathédrale Santa Maria del Fiore, Florence.",
+         "credit": "CC BY 4.0, Vyacheslav Argenberg, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Florence%2C_Italy%2C_Brunelleschi%27s_Dome_of_Florence_Cathedral.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/La_nascita_di_Venere_%28Botticelli%29.jpg?width=960",
+         "caption": "Botticelli, La Naissance de Vénus, vers 1485, galerie des Offices.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:La_nascita_di_Venere_%28Botticelli%29.jpg"
+        }
+       ]
+      },
+      {
+       "id": "ri-2",
+       "title": "Léonard de Vinci",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Léonard de Vinci</b> naît en <b>1452</b> près du village de <b>Vinci</b>, en Toscane. Peintre, ingénieur, inventeur, anatomiste, il est le modèle de l'esprit universel. Gaucher, il remplit des milliers de pages de carnets en <b>écriture en miroir</b>, de droite à gauche, avec des projets de machines volantes, de chars et des dessins d'anatomie.<p>À Milan, il peint <b>La Cène</b> (vers 1495-1498) sur un mur du couvent Santa Maria delle Grazie : le dernier repas du Christ avec ses apôtres, au moment où il annonce que l'un d'eux va le trahir. Sa technique expérimentale a fait que la peinture s'est très vite abîmée.</p><b>La Joconde</b> (<i>Mona Lisa</i>) représente sans doute Lisa Gherardini, épouse d'un marchand florentin. Le célèbre sourire doit beaucoup au <b>sfumato</b>, un modelé vaporeux sans contours nets. Léonard emporte le tableau en France quand <b>François Iᵉʳ</b> l'invite. Il meurt à <b>Amboise</b> en <b>1519</b>. Volée au Louvre en <b>1911</b> par un vitrier italien, la Joconde n'est retrouvée qu'en 1913, ce qui contribue à sa gloire. Son dessin de <b>L'Homme de Vitruve</b> inscrit un corps humain dans un cercle et un carré.<p class=\"key\">Léonard, né près de Vinci en 1452. Carnets en écriture en miroir, machines volantes. La Cène, à Milan. La Joconde, le sfumato, volée en 1911. L'Homme de Vitruve. Invité par François Iᵉʳ, mort à Amboise en 1519.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Léonard de Vinci",
+         "url": "https://fr.wikipedia.org/wiki/Léonard_de_Vinci"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle technique donne à la Joconde son modelé vaporeux ?",
+         "choices": [
+          "Le sfumato",
+          "Le clair-obscur",
+          "Le pointillisme",
+          "La fresque"
+         ],
+         "answer": 0,
+         "explain": "Des contours sans traits nets.",
+         "source": {
+          "label": "Wikipédia : Sfumato",
+          "url": "https://fr.wikipedia.org/wiki/Sfumato"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville se trouve La Cène de Léonard ?",
+         "choices": [
+          "Milan",
+          "Florence",
+          "Rome",
+          "Venise"
+         ],
+         "answer": 0,
+         "explain": "Au couvent Santa Maria delle Grazie.",
+         "source": {
+          "label": "Wikipédia : La Cène (Léonard de Vinci)",
+          "url": "https://fr.wikipedia.org/wiki/La_Cène_(Léonard_de_Vinci)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que représente La Cène ?",
+         "choices": [
+          "Le dernier repas du Christ avec ses apôtres",
+          "La naissance du Christ",
+          "Un banquet des Médicis",
+          "Le Jugement dernier"
+         ],
+         "answer": 0,
+         "explain": "Au moment où il annonce une trahison.",
+         "source": {
+          "label": "Wikipédia : La Cène (Léonard de Vinci)",
+          "url": "https://fr.wikipedia.org/wiki/La_Cène_(Léonard_de_Vinci)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Léonard écrivait-il dans ses carnets ?",
+         "choices": [
+          "En miroir, de droite à gauche",
+          "En latin codé",
+          "Uniquement en dessins",
+          "En grec ancien"
+         ],
+         "answer": 0,
+         "explain": "Il était gaucher.",
+         "source": {
+          "label": "Wikipédia : Léonard de Vinci",
+          "url": "https://fr.wikipedia.org/wiki/Léonard_de_Vinci"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année la Joconde est-elle volée au Louvre ?",
+         "answer": 1911,
+         "tolerance": 0,
+         "explain": "Retrouvée en 1913 à Florence.",
+         "source": {
+          "label": "Wikipédia : La Joconde",
+          "url": "https://fr.wikipedia.org/wiki/La_Joconde"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où meurt Léonard de Vinci ?",
+         "choices": [
+          "À Amboise",
+          "À Florence",
+          "À Milan",
+          "À Rome"
+         ],
+         "answer": 0,
+         "explain": "Invité par François Iᵉʳ, en 1519.",
+         "source": {
+          "label": "Wikipédia : Léonard de Vinci",
+          "url": "https://fr.wikipedia.org/wiki/Léonard_de_Vinci"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que montre L'Homme de Vitruve ?",
+         "choices": [
+          "Un corps humain inscrit dans un cercle et un carré",
+          "Une machine volante",
+          "Un plan de ville",
+          "Un squelette"
+         ],
+         "answer": 0,
+         "explain": "Un dessin sur les proportions idéales.",
+         "source": {
+          "label": "Wikipédia : Homme de Vitruve",
+          "url": "https://fr.wikipedia.org/wiki/Homme_de_Vitruve"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui serait le modèle de la Joconde ?",
+         "choices": [
+          "Lisa Gherardini, épouse d'un marchand florentin",
+          "La mère de Léonard",
+          "Une reine de France",
+          "Isabelle d'Este, avec certitude"
+         ],
+         "answer": 0,
+         "explain": "D'où son nom de Mona Lisa.",
+         "source": {
+          "label": "Wikipédia : La Joconde",
+          "url": "https://fr.wikipedia.org/wiki/La_Joconde"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année naît Léonard de Vinci ?",
+         "answer": 1452,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Léonard de Vinci",
+          "url": "https://fr.wikipedia.org/wiki/Léonard_de_Vinci"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa.jpg?width=960",
+         "caption": "Léonard de Vinci, La Joconde, vers 1503-1519, musée du Louvre.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_%281452-1519%29_-_The_Last_Supper_%281495-1498%29.jpg?width=960",
+         "caption": "Léonard de Vinci, La Cène, vers 1495-1498, Milan.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_%281452-1519%29_-_The_Last_Supper_%281495-1498%29.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Da_Vinci_Vitruve_Luc_Viatour.jpg?width=960",
+         "caption": "Léonard de Vinci, L'Homme de Vitruve, vers 1490.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg"
+        }
+       ]
+      },
+      {
+       "id": "ri-3",
+       "title": "Michel-Ange",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Michel-Ange</b> (1475-1564) se considère d'abord comme <b>sculpteur</b>. À 24 ans, il achève la <b>Pietà</b> de la basilique Saint-Pierre de Rome : la Vierge tient sur ses genoux le Christ mort. C'est la seule œuvre qu'il ait <b>signée</b>, gravant son nom sur la ceinture de Marie.<p>De 1501 à 1504, il taille dans un seul bloc de marbre le <b>David</b> de Florence, un géant de plus de <b>4 mètres</b> (plus de 5 mètres avec son socle) qui représente le jeune héros biblique juste avant d'affronter Goliath.</p><p>Le pape <b>Jules II</b> lui commande de peindre le <b>plafond de la chapelle Sixtine</b>, au Vatican. De <b>1508 à 1512</b>, debout sur un échafaudage, la tête renversée, il peint plus de 300 personnages, dont <b>La Création d'Adam</b> : le doigt de Dieu et celui d'Adam se touchent presque. Plus tard, il peint sur le mur de l'autel le <b>Jugement dernier</b> et conçoit la <b>coupole</b> de la basilique Saint-Pierre.</p><p class=\"key\">Michel-Ange, d'abord sculpteur. La Pietà (seule œuvre signée). Le David de marbre (plus de 4 m, Florence). Plafond de la chapelle Sixtine (1508-1512) pour Jules II, La Création d'Adam. Le Jugement dernier. La coupole de Saint-Pierre.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Michel-Ange",
+         "url": "https://fr.wikipedia.org/wiki/Michel-Ange"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle est la seule œuvre signée par Michel-Ange ?",
+         "choices": [
+          "La Pietà",
+          "Le David",
+          "La Création d'Adam",
+          "Le Moïse"
+         ],
+         "answer": 0,
+         "explain": "Son nom est gravé sur la ceinture de la Vierge.",
+         "source": {
+          "label": "Wikipédia : Pietà (Michel-Ange)",
+          "url": "https://fr.wikipedia.org/wiki/Pietà_(Michel-Ange)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la hauteur approximative du David de Michel-Ange, sans son socle ?",
+         "choices": [
+          "Plus de 4 mètres",
+          "Environ 2 mètres",
+          "Environ 10 mètres",
+          "Environ 1 mètre"
+         ],
+         "answer": 0,
+         "explain": "Taillé dans un seul bloc de marbre ; plus de 5 mètres avec le socle.",
+         "source": {
+          "label": "Wikipédia : David (Michel-Ange)",
+          "url": "https://fr.wikipedia.org/wiki/David_(Michel-Ange)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel personnage le David s'apprête-t-il à affronter ?",
+         "choices": [
+          "Goliath",
+          "Saül",
+          "Samson",
+          "Hercule"
+         ],
+         "answer": 0,
+         "explain": "Il est représenté juste avant le combat.",
+         "source": {
+          "label": "Wikipédia : David (Michel-Ange)",
+          "url": "https://fr.wikipedia.org/wiki/David_(Michel-Ange)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pape commande le plafond de la chapelle Sixtine ?",
+         "choices": [
+          "Jules II",
+          "Léon X",
+          "Sixte IV",
+          "Alexandre VI"
+         ],
+         "answer": 0,
+         "explain": "Le « pape guerrier ».",
+         "source": {
+          "label": "Wikipédia : Plafond de la chapelle Sixtine",
+          "url": "https://fr.wikipedia.org/wiki/Plafond_de_la_chapelle_Sixtine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "En combien d'années Michel-Ange peint-il le plafond de la Sixtine ?",
+         "choices": [
+          "Environ quatre ans",
+          "Six mois",
+          "Quinze ans",
+          "Quarante ans"
+         ],
+         "answer": 0,
+         "explain": "De 1508 à 1512.",
+         "source": {
+          "label": "Wikipédia : Plafond de la chapelle Sixtine",
+          "url": "https://fr.wikipedia.org/wiki/Plafond_de_la_chapelle_Sixtine"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quelle scène du plafond montre le doigt de Dieu tendu vers celui de l'homme ?",
+         "answers": [
+          "La Création d'Adam",
+          "Création d'Adam"
+         ],
+         "explain": "L'une des images les plus célèbres du monde.",
+         "source": {
+          "label": "Wikipédia : La Création d'Adam",
+          "url": "https://fr.wikipedia.org/wiki/La_Création_d'Adam"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel art Michel-Ange considérait-il comme le sien ?",
+         "choices": [
+          "La sculpture",
+          "La peinture",
+          "L'architecture",
+          "La poésie"
+         ],
+         "answer": 0,
+         "explain": "Même s'il excellait dans les quatre.",
+         "source": {
+          "label": "Wikipédia : Michel-Ange",
+          "url": "https://fr.wikipedia.org/wiki/Michel-Ange"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle fresque Michel-Ange peint-il sur le mur de l'autel de la Sixtine ?",
+         "choices": [
+          "Le Jugement dernier",
+          "La Cène",
+          "L'École d'Athènes",
+          "La Naissance de Vénus"
+         ],
+         "answer": 0,
+         "explain": "Entre 1536 et 1541.",
+         "source": {
+          "label": "Wikipédia : Le Jugement dernier (Michel-Ange)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Jugement_dernier_(Michel-Ange)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville se trouve le David ?",
+         "choices": [
+          "Florence",
+          "Rome",
+          "Milan",
+          "Paris"
+         ],
+         "answer": 0,
+         "explain": "À la galerie de l'Académie.",
+         "source": {
+          "label": "Wikipédia : David (Michel-Ange)",
+          "url": "https://fr.wikipedia.org/wiki/David_(Michel-Ange)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg?width=960",
+         "caption": "Michel-Ange, La Création d'Adam, plafond de la chapelle Sixtine, vers 1512.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%27s_David_2015.jpg?width=960",
+         "caption": "Le David de Michel-Ange, galerie de l'Académie, Florence.",
+         "credit": "CC BY-SA 4.0, Livioandronico2013, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_David_2015.jpg"
+        }
+       ]
+      },
+      {
+       "id": "ri-4",
+       "title": "Raphaël et Venise",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Plus jeune que Léonard et Michel-Ange, <b>Raphaël</b> (1483-1520) atteint la perfection de l'harmonie et de la grâce. Célèbre pour ses <b>Madones</b>, il décore pour le pape les <b>Chambres</b> du Vatican. On y voit <b>L'École d'Athènes</b>, qui réunit les grands penseurs grecs autour de <b>Platon</b> et <b>Aristote</b>. Platon aurait les traits de Léonard de Vinci. Raphaël meurt à <b>37 ans</b>.</p><p>À <b>Venise</b>, la peinture privilégie la <b>couleur</b> et la lumière plutôt que le dessin. <b>Titien</b> en est le maître, avec <b>Giorgione</b> et <b>Véronèse</b>, dont les <i>Noces de Cana</i>, au Louvre, est le plus grand tableau du musée, face à la Joconde.</p><p>Le peintre et historien <b>Giorgio Vasari</b> publie en 1550 les <i>Vies</i> des meilleurs artistes : il est considéré comme le premier historien de l'art, et c'est lui qui parle de « renaissance » (<i>rinascita</i>) des arts.</p><p class=\"key\">Raphaël : Madones, Chambres du Vatican, L'École d'Athènes (Platon et Aristote). Mort à 37 ans. Venise : la couleur, Titien, Giorgione, Véronèse (Les Noces de Cana). Vasari, premier historien de l'art.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Raphaël (peintre)",
+         "url": "https://fr.wikipedia.org/wiki/Raphaël_(peintre)"
+        },
+        {
+         "label": "Wikipédia : École vénitienne (peinture)",
+         "url": "https://fr.wikipedia.org/wiki/École_vénitienne_(peinture)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quels philosophes sont au centre de L'École d'Athènes ?",
+         "choices": [
+          "Platon et Aristote",
+          "Socrate et Diogène",
+          "Pythagore et Euclide",
+          "Homère et Virgile"
+         ],
+         "answer": 0,
+         "explain": "Platon montre le ciel, Aristote la terre.",
+         "source": {
+          "label": "Wikipédia : L'École d'Athènes",
+          "url": "https://fr.wikipedia.org/wiki/L'École_d'Athènes"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui a peint L'École d'Athènes ?",
+         "answers": [
+          "Raphaël",
+          "Raphael"
+         ],
+         "explain": "Dans les Chambres du Vatican.",
+         "source": {
+          "label": "Wikipédia : L'École d'Athènes",
+          "url": "https://fr.wikipedia.org/wiki/L'École_d'Athènes"
+         }
+        },
+        {
+         "type": "number",
+         "q": "À quel âge meurt Raphaël ?",
+         "answer": 37,
+         "tolerance": 0,
+         "explain": "En 1520.",
+         "source": {
+          "label": "Wikipédia : Raphaël (peintre)",
+          "url": "https://fr.wikipedia.org/wiki/Raphaël_(peintre)"
+         },
+         "unit": "ans"
+        },
+        {
+         "type": "qcm",
+         "q": "Pour quels tableaux de la Vierge Raphaël est-il célèbre ?",
+         "choices": [
+          "Ses Madones",
+          "Ses Pietà",
+          "Ses Annonciations seulement",
+          "Ses icônes"
+         ],
+         "answer": 0,
+         "explain": "Douces et harmonieuses.",
+         "source": {
+          "label": "Wikipédia : Raphaël (peintre)",
+          "url": "https://fr.wikipedia.org/wiki/Raphaël_(peintre)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que privilégie la peinture vénitienne ?",
+         "choices": [
+          "La couleur et la lumière",
+          "Le dessin et la ligne",
+          "La sculpture",
+          "Le noir et blanc"
+         ],
+         "answer": 0,
+         "explain": "Florence privilégie le dessin.",
+         "source": {
+          "label": "Wikipédia : École vénitienne (peinture)",
+          "url": "https://fr.wikipedia.org/wiki/École_vénitienne_(peinture)"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel est le grand maître de la peinture vénitienne ?",
+         "answers": [
+          "Titien",
+          "Le Titien",
+          "Tiziano"
+         ],
+         "explain": "Il vécut très âgé.",
+         "source": {
+          "label": "Wikipédia : Titien",
+          "url": "https://fr.wikipedia.org/wiki/Titien"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le plus grand tableau du Louvre ?",
+         "choices": [
+          "Les Noces de Cana de Véronèse",
+          "La Joconde",
+          "Le Radeau de la Méduse",
+          "Le Sacre de Napoléon"
+         ],
+         "answer": 0,
+         "explain": "Il fait face à la Joconde.",
+         "source": {
+          "label": "Wikipédia : Les Noces de Cana (Véronèse)",
+          "url": "https://fr.wikipedia.org/wiki/Les_Noces_de_Cana_(Véronèse)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est considéré comme le premier historien de l'art ?",
+         "choices": [
+          "Giorgio Vasari",
+          "Léonard de Vinci",
+          "Laurent de Médicis",
+          "Pétrarque"
+         ],
+         "answer": 0,
+         "explain": "Ses Vies paraissent en 1550.",
+         "source": {
+          "label": "Wikipédia : Giorgio Vasari",
+          "url": "https://fr.wikipedia.org/wiki/Giorgio_Vasari"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces artistes dans l'ordre de naissance.",
+         "items": [
+          "Giotto",
+          "Botticelli",
+          "Léonard de Vinci",
+          "Michel-Ange",
+          "Raphaël"
+         ],
+         "explain": "Vers 1267, vers 1445, 1452, 1475, 1483.",
+         "source": {
+          "label": "Wikipédia : Renaissance italienne",
+          "url": "https://fr.wikipedia.org/wiki/Renaissance_italienne"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?width=960",
+         "caption": "Raphaël, L'École d'Athènes, 1509-1511, Vatican.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
+        }
+       ]
+      }
+     ]
+    },
     {
      "id": "impressionnisme",
      "title": "L'impressionnisme",
@@ -16061,6 +18886,849 @@
          "caption": "La Nuit étoilée, Vincent van Gogh, 1889.",
          "credit": "Domaine public, Wikimedia Commons",
          "page": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "picasso-art-moderne",
+     "title": "Picasso et l'art moderne",
+     "emoji": "🖼️",
+     "bonus": 20,
+     "description": "Du cubisme au pop art : la révolution des avant-gardes.",
+     "lessons": [
+      {
+       "id": "pic-1",
+       "title": "Picasso, les périodes bleue et rose",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Pablo Picasso</b> naît le 25 octobre <b>1881</b> à <b>Málaga</b>, en Espagne, fils d'un professeur de dessin. Enfant prodige, il dessine comme un maître dès l'adolescence. En <b>1904</b>, il s'installe à Paris, à <b>Montmartre</b>, dans un atelier délabré surnommé le <b>Bateau-Lavoir</b>.<p>Après le suicide de son ami Casagemas, il entre dans sa <b>période bleue</b> (1901-1904) : des mendiants, des aveugles, des mères pauvres, peints dans des tons bleus et tristes. Puis vient la <b>période rose</b> (1904-1906), plus douce, peuplée de <b>saltimbanques</b>, d'arlequins et d'acrobates du cirque.</p><p>Pendant soixante-dix ans de création, il change sans cesse de style et touche à tout : peinture, sculpture, céramique, gravure. On estime qu'il a produit des dizaines de milliers d'œuvres. Il meurt en <b>1973</b> à Mougins, dans le sud de la France. Des musées lui sont consacrés à Paris, Barcelone et Málaga.</p><p class=\"key\">Picasso, né à Málaga en 1881. Le Bateau-Lavoir à Montmartre (1904). Période bleue (1901-1904) : misère et tristesse. Période rose (1904-1906) : saltimbanques et arlequins. Mort en 1973 à Mougins.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Pablo Picasso",
+         "url": "https://fr.wikipedia.org/wiki/Pablo_Picasso"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville naît Picasso ?",
+         "choices": [
+          "Málaga",
+          "Barcelone",
+          "Madrid",
+          "Séville"
+         ],
+         "answer": 0,
+         "explain": "En 1881, en Andalousie.",
+         "source": {
+          "label": "Wikipédia : Pablo Picasso",
+          "url": "https://fr.wikipedia.org/wiki/Pablo_Picasso"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année naît Picasso ?",
+         "answer": 1881,
+         "tolerance": 0,
+         "explain": "Le 25 octobre.",
+         "source": {
+          "label": "Wikipédia : Pablo Picasso",
+          "url": "https://fr.wikipedia.org/wiki/Pablo_Picasso"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle l'atelier de Picasso à Montmartre ?",
+         "choices": [
+          "Le Bateau-Lavoir",
+          "La Ruche",
+          "Le Moulin-Rouge",
+          "Le Lapin Agile"
+         ],
+         "answer": 0,
+         "explain": "Un immeuble délabré plein d'artistes.",
+         "source": {
+          "label": "Wikipédia : Bateau-Lavoir",
+          "url": "https://fr.wikipedia.org/wiki/Bateau-Lavoir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels sujets dominent la période bleue ?",
+         "choices": [
+          "La misère et la tristesse",
+          "Le cirque",
+          "La guerre",
+          "Les paysages"
+         ],
+         "answer": 0,
+         "explain": "Mendiants, aveugles, mères pauvres.",
+         "source": {
+          "label": "Wikipédia : Période bleue",
+          "url": "https://fr.wikipedia.org/wiki/Période_bleue"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels personnages peuplent la période rose ?",
+         "choices": [
+          "Des saltimbanques et des arlequins",
+          "Des soldats",
+          "Des rois",
+          "Des paysans"
+         ],
+         "answer": 0,
+         "explain": "Le monde du cirque.",
+         "source": {
+          "label": "Wikipédia : Période rose",
+          "url": "https://fr.wikipedia.org/wiki/Période_rose"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle période vient en premier ?",
+         "choices": [
+          "La période bleue",
+          "La période rose",
+          "Le cubisme",
+          "Ils sont simultanés"
+         ],
+         "answer": 0,
+         "explain": "Bleue (1901-1904), puis rose (1904-1906).",
+         "source": {
+          "label": "Wikipédia : Pablo Picasso",
+          "url": "https://fr.wikipedia.org/wiki/Pablo_Picasso"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année meurt Picasso ?",
+         "answer": 1973,
+         "tolerance": 0,
+         "explain": "À Mougins.",
+         "source": {
+          "label": "Wikipédia : Pablo Picasso",
+          "url": "https://fr.wikipedia.org/wiki/Pablo_Picasso"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel était le métier du père de Picasso ?",
+         "choices": [
+          "Professeur de dessin",
+          "Torero",
+          "Marchand de tableaux",
+          "Musicien"
+         ],
+         "answer": 0,
+         "explain": "Il lui enseigne les bases.",
+         "source": {
+          "label": "Wikipédia : Pablo Picasso",
+          "url": "https://fr.wikipedia.org/wiki/Pablo_Picasso"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel événement déclenche la période bleue ?",
+         "choices": [
+          "Le suicide de son ami Casagemas",
+          "Son mariage",
+          "La guerre",
+          "Un voyage en Afrique"
+         ],
+         "answer": 0,
+         "explain": "En 1901.",
+         "source": {
+          "label": "Wikipédia : Période bleue",
+          "url": "https://fr.wikipedia.org/wiki/Période_bleue"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pablo_Picasso%2C_1904%2C_Paris%2C_photograph_by_Ricard_Canals_i_Llamb%C3%AD_cropped.jpg?width=960",
+         "caption": "Pablo Picasso à Paris en 1904, photographie de Ricard Canals.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Pablo_Picasso%2C_1904%2C_Paris%2C_photograph_by_Ricard_Canals_i_Llamb%C3%AD_cropped.jpg"
+        }
+       ]
+      },
+      {
+       "id": "pic-2",
+       "title": "Les Demoiselles d'Avignon et le cubisme",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1907</b>, Picasso peint <b>Les Demoiselles d'Avignon</b> : cinq femmes nues aux corps anguleux, dont certains visages ressemblent à des <b>masques africains</b>. Le titre fait référence à une rue de Barcelone, la Carrer d'Avinyó. Même ses amis sont choqués. Le tableau est aujourd'hui au <b>MoMA</b> de New York.</p><p>Avec le Français <b>Georges Braque</b>, il invente le <b>cubisme</b>. Inspirés par <b>Cézanne</b>, qui voulait traiter la nature « par le cylindre, la sphère, le cône », ils décomposent les objets en <b>facettes géométriques</b> et les montrent sous <b>plusieurs angles à la fois</b>. Le nom vient d'un critique qui se moquait des « petits cubes » de Braque.</p><p>D'abord très austère (cubisme <b>analytique</b>, en tons gris et bruns), le cubisme devient ensuite <b>synthétique</b> : Picasso et Braque collent dans leurs tableaux du papier peint, des journaux, de la toile cirée. Ils inventent le <b>collage</b> et les papiers collés.</p><p class=\"key\">Les Demoiselles d'Avignon (1907) : masques africains, MoMA. Le cubisme avec Braque, d'après Cézanne : objets en facettes, vus sous plusieurs angles. Cubisme analytique, puis synthétique avec le collage.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Cubisme",
+         "url": "https://fr.wikipedia.org/wiki/Cubisme"
+        },
+        {
+         "label": "Wikipédia : Les Demoiselles d'Avignon",
+         "url": "https://fr.wikipedia.org/wiki/Les_Demoiselles_d'Avignon"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année Picasso peint-il Les Demoiselles d'Avignon ?",
+         "answer": 1907,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Demoiselles d'Avignon",
+          "url": "https://fr.wikipedia.org/wiki/Les_Demoiselles_d'Avignon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel art les visages des Demoiselles d'Avignon s'inspirent-ils ?",
+         "choices": [
+          "Des masques africains",
+          "Des icônes russes",
+          "Des estampes japonaises",
+          "Des vitraux gothiques"
+         ],
+         "answer": 0,
+         "explain": "Et de la sculpture ibérique ancienne.",
+         "source": {
+          "label": "Wikipédia : Les Demoiselles d'Avignon",
+          "url": "https://fr.wikipedia.org/wiki/Les_Demoiselles_d'Avignon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où se trouvent aujourd'hui Les Demoiselles d'Avignon ?",
+         "choices": [
+          "Au MoMA de New York",
+          "Au Louvre",
+          "Au musée Picasso de Paris",
+          "Au Prado"
+         ],
+         "answer": 0,
+         "explain": "Le Museum of Modern Art.",
+         "source": {
+          "label": "Wikipédia : Les Demoiselles d'Avignon",
+          "url": "https://fr.wikipedia.org/wiki/Les_Demoiselles_d'Avignon"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Avec quel peintre français Picasso invente-t-il le cubisme ?",
+         "answers": [
+          "Georges Braque",
+          "Braque"
+         ],
+         "explain": "Vers 1908.",
+         "source": {
+          "label": "Wikipédia : Georges Braque",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Braque"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que fait le cubisme avec les objets ?",
+         "choices": [
+          "Il les montre sous plusieurs angles à la fois",
+          "Il les peint flous",
+          "Il les rend invisibles",
+          "Il les peint en noir et blanc"
+         ],
+         "answer": 0,
+         "explain": "En facettes géométriques.",
+         "source": {
+          "label": "Wikipédia : Cubisme",
+          "url": "https://fr.wikipedia.org/wiki/Cubisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel peintre a inspiré le cubisme ?",
+         "choices": [
+          "Cézanne",
+          "Monet",
+          "Renoir",
+          "Delacroix"
+         ],
+         "answer": 0,
+         "explain": "« Traiter la nature par le cylindre, la sphère, le cône. »",
+         "source": {
+          "label": "Wikipédia : Paul Cézanne",
+          "url": "https://fr.wikipedia.org/wiki/Paul_Cézanne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle technique les cubistes inventent-ils ?",
+         "choices": [
+          "Le collage",
+          "La peinture à l'huile",
+          "La fresque",
+          "La photographie"
+         ],
+         "answer": 0,
+         "explain": "Avec du papier peint et des journaux.",
+         "source": {
+          "label": "Wikipédia : Collage (art)",
+          "url": "https://fr.wikipedia.org/wiki/Collage_(art)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "D'où vient le nom « cubisme » ?",
+         "choices": [
+          "D'un critique moqueur parlant de « petits cubes »",
+          "D'un tableau intitulé Cube",
+          "Du nom d'une galerie",
+          "D'un mot espagnol"
+         ],
+         "answer": 0,
+         "explain": "À propos de paysages de Braque, en 1908.",
+         "source": {
+          "label": "Wikipédia : Cubisme",
+          "url": "https://fr.wikipedia.org/wiki/Cubisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on la deuxième phase du cubisme ?",
+         "choices": [
+          "Synthétique",
+          "Analytique",
+          "Abstraite",
+          "Fauve"
+         ],
+         "answer": 0,
+         "explain": "Celle des collages.",
+         "source": {
+          "label": "Wikipédia : Cubisme",
+          "url": "https://fr.wikipedia.org/wiki/Cubisme"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1904%2C_C%C3%A9zanne%2C_Mont_Sainte-Victoire.jpg?width=960",
+         "caption": "Paul Cézanne, La Montagne Sainte-Victoire, 1904 : la nature simplifiée en volumes, source du cubisme.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:1904%2C_C%C3%A9zanne%2C_Mont_Sainte-Victoire.jpg"
+        }
+       ]
+      },
+      {
+       "id": "pic-3",
+       "title": "Guernica",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Pendant la <b>guerre civile espagnole</b>, le <b>26 avril 1937</b>, l'aviation allemande de la <b>légion Condor</b>, alliée du général <b>Franco</b>, bombarde la petite ville basque de <b>Guernica</b> un jour de marché. C'est l'un des premiers bombardements massifs visant des civils.</p><p>Picasso, qui doit réaliser une grande œuvre pour le pavillon de la République espagnole à l'<b>Exposition universelle de Paris</b> de 1937, peint en quelques semaines <b>Guernica</b> : une toile immense, d'environ <b>7,8 mètres</b> de long, uniquement en <b>noir, blanc et gris</b>. On y voit un <b>taureau</b>, un <b>cheval</b> hurlant, une mère portant son enfant mort, un soldat démembré, une ampoule électrique.</p><p>Selon une anecdote célèbre, un officier allemand lui aurait demandé devant une photo de la toile : « C'est vous qui avez fait ça ? », et Picasso aurait répondu : « Non, c'est vous. » Picasso refuse que le tableau aille en Espagne tant qu'elle n'est pas redevenue une démocratie : longtemps exposé à New York, il n'y arrive qu'en <b>1981</b>. Il est aujourd'hui au musée <b>Reina Sofía</b> de <b>Madrid</b>.</p><p class=\"key\">Bombardement de Guernica par la légion Condor (26 avril 1937). Toile pour l'Exposition universelle de Paris (1937). Immense, en noir, blanc et gris : taureau, cheval, mère et enfant mort. En Espagne seulement en 1981, au musée Reina Sofía de Madrid.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Guernica (tableau)",
+         "url": "https://fr.wikipedia.org/wiki/Guernica_(tableau)"
+        },
+        {
+         "label": "Wikipédia : Bombardement de Guernica",
+         "url": "https://fr.wikipedia.org/wiki/Bombardement_de_Guernica"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel événement Guernica dénonce-t-il ?",
+         "choices": [
+          "Le bombardement d'une ville basque",
+          "La prise de la Bastille",
+          "La bataille de Verdun",
+          "L'invasion de la Pologne"
+         ],
+         "answer": 0,
+         "explain": "Le 26 avril 1937.",
+         "source": {
+          "label": "Wikipédia : Bombardement de Guernica",
+          "url": "https://fr.wikipedia.org/wiki/Bombardement_de_Guernica"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle aviation bombarde Guernica ?",
+         "choices": [
+          "L'aviation allemande de la légion Condor",
+          "L'aviation britannique",
+          "L'aviation française",
+          "L'aviation soviétique"
+         ],
+         "answer": 0,
+         "explain": "Alliée de Franco.",
+         "source": {
+          "label": "Wikipédia : Bombardement de Guernica",
+          "url": "https://fr.wikipedia.org/wiki/Bombardement_de_Guernica"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pendant quelle guerre a lieu ce bombardement ?",
+         "choices": [
+          "La guerre civile espagnole",
+          "La Première Guerre mondiale",
+          "La guerre froide",
+          "La guerre d'Algérie"
+         ],
+         "answer": 0,
+         "explain": "1936-1939.",
+         "source": {
+          "label": "Wikipédia : Guerre d'Espagne",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Espagne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles couleurs Picasso utilise-t-il pour Guernica ?",
+         "choices": [
+          "Noir, blanc et gris",
+          "Bleu et rose",
+          "Rouge et or",
+          "Toutes les couleurs vives"
+         ],
+         "answer": 0,
+         "explain": "Comme une photographie de presse.",
+         "source": {
+          "label": "Wikipédia : Guernica (tableau)",
+          "url": "https://fr.wikipedia.org/wiki/Guernica_(tableau)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pour quel événement Guernica est-il peint ?",
+         "choices": [
+          "L'Exposition universelle de Paris de 1937",
+          "Les Jeux olympiques",
+          "Le Salon d'automne",
+          "L'inauguration du MoMA"
+         ],
+         "answer": 0,
+         "explain": "Pour le pavillon de la République espagnole.",
+         "source": {
+          "label": "Wikipédia : Guernica (tableau)",
+          "url": "https://fr.wikipedia.org/wiki/Guernica_(tableau)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel musée est exposé Guernica aujourd'hui ?",
+         "choices": [
+          "Le musée Reina Sofía, à Madrid",
+          "Le Prado",
+          "Le MoMA",
+          "Le musée Picasso de Paris"
+         ],
+         "answer": 0,
+         "explain": "Depuis 1992 ; il était arrivé au Prado en 1981.",
+         "source": {
+          "label": "Wikipédia : Musée national centre d'art Reina Sofía",
+          "url": "https://fr.wikipedia.org/wiki/Musée_national_centre_d'art_Reina_Sofía"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Guernica arrive-t-il en Espagne ?",
+         "answer": 1981,
+         "tolerance": 0,
+         "explain": "Après le retour de la démocratie.",
+         "source": {
+          "label": "Wikipédia : Guernica (tableau)",
+          "url": "https://fr.wikipedia.org/wiki/Guernica_(tableau)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel animal figure dans Guernica ?",
+         "choices": [
+          "Un taureau",
+          "Un lion",
+          "Un aigle",
+          "Un loup"
+         ],
+         "answer": 0,
+         "explain": "Avec un cheval hurlant.",
+         "source": {
+          "label": "Wikipédia : Guernica (tableau)",
+          "url": "https://fr.wikipedia.org/wiki/Guernica_(tableau)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle réponse Picasso aurait-il faite à un officier allemand ?",
+         "choices": [
+          "« Non, c'est vous »",
+          "« Oui, et j'en suis fier »",
+          "« C'est un rêve »",
+          "« Je ne sais pas »"
+         ],
+         "answer": 0,
+         "explain": "À la question « C'est vous qui avez fait ça ? ».",
+         "source": {
+          "label": "Wikipédia : Guernica (tableau)",
+          "url": "https://fr.wikipedia.org/wiki/Guernica_(tableau)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv_Bild_183-H25224%2C_Guernica%2C_Ruinen.jpg?width=960",
+         "caption": "Les ruines de Guernica après le bombardement d'avril 1937.",
+         "credit": "CC BY-SA 3.0 DE, Bundesarchiv, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H25224%2C_Guernica%2C_Ruinen.jpg"
+        }
+       ]
+      },
+      {
+       "id": "pic-4",
+       "title": "Fauves et abstraits",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Au <b>Salon d'automne de 1905</b>, des tableaux aux couleurs pures et violentes choquent le public. Le critique Louis Vauxcelles parle d'une « <b>cage aux fauves</b> » : le <b>fauvisme</b> est né. Son chef de file est <b>Henri Matisse</b>, avec André Derain et Maurice de Vlaminck. La couleur n'imite plus la réalité : un visage peut être vert.</p><p>Vers <b>1910</b>, le Russe <b>Vassily Kandinsky</b> franchit un pas décisif : il peint des tableaux qui ne représentent plus rien de reconnaissable. C'est l'<b>art abstrait</b>, qu'il compare à la musique.</p><p>D'autres poussent l'abstraction vers la géométrie. Le Russe <b>Kasimir Malevitch</b> expose en 1915 un <b>Carré noir</b> sur fond blanc. Le Néerlandais <b>Piet Mondrian</b> ne garde que des <b>lignes noires</b> verticales et horizontales et les trois <b>couleurs primaires</b> (rouge, jaune, bleu), avec du blanc.</p><p class=\"key\">Fauvisme (Salon d'automne, 1905) : Matisse, Derain, Vlaminck, la couleur libérée. Art abstrait : Kandinsky (vers 1910). Abstraction géométrique : le Carré noir de Malevitch (1915), Mondrian et ses lignes noires avec rouge, jaune, bleu.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Fauvisme",
+         "url": "https://fr.wikipedia.org/wiki/Fauvisme"
+        },
+        {
+         "label": "Wikipédia : Art abstrait",
+         "url": "https://fr.wikipedia.org/wiki/Art_abstrait"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "D'où vient le nom « fauvisme » ?",
+         "choices": [
+          "D'un critique parlant de « cage aux fauves »",
+          "D'un tableau de lions",
+          "D'un zoo parisien",
+          "Du peintre Fauve"
+         ],
+         "answer": 0,
+         "explain": "Au Salon d'automne de 1905.",
+         "source": {
+          "label": "Wikipédia : Fauvisme",
+          "url": "https://fr.wikipedia.org/wiki/Fauvisme"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel peintre est le chef de file du fauvisme ?",
+         "answers": [
+          "Matisse",
+          "Henri Matisse"
+         ],
+         "explain": "Avec Derain et Vlaminck.",
+         "source": {
+          "label": "Wikipédia : Henri Matisse",
+          "url": "https://fr.wikipedia.org/wiki/Henri_Matisse"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui caractérise le fauvisme ?",
+         "choices": [
+          "Des couleurs pures et violentes",
+          "Des formes géométriques",
+          "L'absence de couleur",
+          "Des scènes historiques"
+         ],
+         "answer": 0,
+         "explain": "La couleur ne cherche plus à imiter.",
+         "source": {
+          "label": "Wikipédia : Fauvisme",
+          "url": "https://fr.wikipedia.org/wiki/Fauvisme"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel peintre russe est un pionnier de l'art abstrait ?",
+         "answers": [
+          "Kandinsky",
+          "Vassily Kandinsky",
+          "Wassily Kandinsky"
+         ],
+         "explain": "Vers 1910.",
+         "source": {
+          "label": "Wikipédia : Vassily Kandinsky",
+          "url": "https://fr.wikipedia.org/wiki/Vassily_Kandinsky"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que l'art abstrait ?",
+         "choices": [
+          "Un art qui ne représente rien de reconnaissable",
+          "Un art très ancien",
+          "Un art réaliste",
+          "Un art uniquement en noir et blanc"
+         ],
+         "answer": 0,
+         "explain": "Kandinsky le compare à la musique.",
+         "source": {
+          "label": "Wikipédia : Art abstrait",
+          "url": "https://fr.wikipedia.org/wiki/Art_abstrait"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui peint le Carré noir en 1915 ?",
+         "choices": [
+          "Malevitch",
+          "Mondrian",
+          "Kandinsky",
+          "Picasso"
+         ],
+         "answer": 0,
+         "explain": "Un manifeste du suprématisme.",
+         "source": {
+          "label": "Wikipédia : Carré noir sur fond blanc",
+          "url": "https://fr.wikipedia.org/wiki/Carré_noir_sur_fond_blanc"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles couleurs utilise Mondrian, avec le blanc et le noir ?",
+         "choices": [
+          "Rouge, jaune, bleu",
+          "Vert, orange, violet",
+          "Rose, gris, marron",
+          "Or et argent"
+         ],
+         "answer": 0,
+         "explain": "Les trois couleurs primaires.",
+         "source": {
+          "label": "Wikipédia : Piet Mondrian",
+          "url": "https://fr.wikipedia.org/wiki/Piet_Mondrian"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel pays est Piet Mondrian ?",
+         "choices": [
+          "Les Pays-Bas",
+          "La Russie",
+          "La Belgique",
+          "L'Allemagne"
+         ],
+         "answer": 0,
+         "explain": "Il finit sa vie à New York.",
+         "source": {
+          "label": "Wikipédia : Piet Mondrian",
+          "url": "https://fr.wikipedia.org/wiki/Piet_Mondrian"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année naît le fauvisme ?",
+         "answer": 1905,
+         "tolerance": 0,
+         "explain": "Au Salon d'automne.",
+         "source": {
+          "label": "Wikipédia : Fauvisme",
+          "url": "https://fr.wikipedia.org/wiki/Fauvisme"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky%2C_1913_-_Composition_7.jpg?width=960",
+         "caption": "Vassily Kandinsky, Composition VII, 1913, galerie Tretiakov.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky%2C_1913_-_Composition_7.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg?width=960",
+         "caption": "Piet Mondrian, Composition en rouge, bleu et jaune, 1930.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg"
+        }
+       ]
+      },
+      {
+       "id": "pic-5",
+       "title": "Dada, surréalisme et pop art",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En pleine Première Guerre mondiale, le mouvement <b>Dada</b> rejette l'art traditionnel par la provocation. En <b>1917</b>, <b>Marcel Duchamp</b> présente comme œuvre d'art un <b>urinoir</b> renversé, signé « R. Mutt » et intitulé <b>Fontaine</b> : c'est un <b>ready-made</b>, un objet tout fait que le choix de l'artiste transforme en œuvre.</p><p>En <b>1924</b>, <b>André Breton</b> publie le <i>Manifeste du surréalisme</i> : l'art doit explorer le <b>rêve</b> et l'inconscient. L'Espagnol <b>Salvador Dalí</b> peint des <b>montres molles</b> dans <i>La Persistance de la mémoire</i> (1931). Le Belge <b>René Magritte</b> peint une pipe avec la légende « <b>Ceci n'est pas une pipe</b> » : c'est une image de pipe, pas une pipe.</p><p>Dans les années 1960, aux États-Unis, le <b>pop art</b> s'empare de la culture populaire et de la publicité. <b>Andy Warhol</b> reproduit en série des boîtes de <b>soupe Campbell</b> et des portraits de <b>Marilyn Monroe</b>, par sérigraphie. On lui attribue l'idée qu'à l'avenir chacun aura son quart d'heure de célébrité.</p><p class=\"key\">Dada : Duchamp et Fontaine (1917), un urinoir, le ready-made. Surréalisme : manifeste de Breton (1924), le rêve ; Dalí et ses montres molles ; Magritte, « Ceci n'est pas une pipe ». Pop art : Warhol, soupes Campbell, Marilyn.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Dada",
+         "url": "https://fr.wikipedia.org/wiki/Dada"
+        },
+        {
+         "label": "Wikipédia : Surréalisme",
+         "url": "https://fr.wikipedia.org/wiki/Surréalisme"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel objet Duchamp expose-t-il sous le titre Fontaine ?",
+         "choices": [
+          "Un urinoir",
+          "Un robinet",
+          "Une baignoire",
+          "Une roue de vélo"
+         ],
+         "answer": 0,
+         "explain": "En 1917.",
+         "source": {
+          "label": "Wikipédia : Fontaine (Duchamp)",
+          "url": "https://fr.wikipedia.org/wiki/Fontaine_(Duchamp)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'un ready-made ?",
+         "choices": [
+          "Un objet tout fait transformé en œuvre par le choix de l'artiste",
+          "Un tableau peint très vite",
+          "Une sculpture en kit",
+          "Une copie d'un chef-d'œuvre"
+         ],
+         "answer": 0,
+         "explain": "Inventé par Duchamp.",
+         "source": {
+          "label": "Wikipédia : Ready-made",
+          "url": "https://fr.wikipedia.org/wiki/Ready-made"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Qui publie le Manifeste du surréalisme en 1924 ?",
+         "answers": [
+          "André Breton",
+          "Breton"
+         ],
+         "explain": "Le « pape du surréalisme ».",
+         "source": {
+          "label": "Wikipédia : André Breton",
+          "url": "https://fr.wikipedia.org/wiki/André_Breton"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que doit explorer l'art selon les surréalistes ?",
+         "choices": [
+          "Le rêve et l'inconscient",
+          "La nature",
+          "L'histoire",
+          "La géométrie"
+         ],
+         "answer": 0,
+         "explain": "Ils s'inspirent de Freud.",
+         "source": {
+          "label": "Wikipédia : Surréalisme",
+          "url": "https://fr.wikipedia.org/wiki/Surréalisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels objets mous Dalí peint-il dans La Persistance de la mémoire ?",
+         "choices": [
+          "Des montres",
+          "Des téléphones",
+          "Des pipes",
+          "Des clés"
+         ],
+         "answer": 0,
+         "explain": "En 1931.",
+         "source": {
+          "label": "Wikipédia : La Persistance de la mémoire",
+          "url": "https://fr.wikipedia.org/wiki/La_Persistance_de_la_mémoire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a peint « Ceci n'est pas une pipe » ?",
+         "choices": [
+          "René Magritte",
+          "Salvador Dalí",
+          "Marcel Duchamp",
+          "Joan Miró"
+         ],
+         "answer": 0,
+         "explain": "Le tableau s'appelle La Trahison des images.",
+         "source": {
+          "label": "Wikipédia : La Trahison des images",
+          "url": "https://fr.wikipedia.org/wiki/La_Trahison_des_images"
+         }
+        },
+        {
+         "type": "text",
+         "q": "Quel artiste du pop art a reproduit des boîtes de soupe Campbell ?",
+         "answers": [
+          "Andy Warhol",
+          "Warhol"
+         ],
+         "explain": "Dans les années 1960.",
+         "source": {
+          "label": "Wikipédia : Andy Warhol",
+          "url": "https://fr.wikipedia.org/wiki/Andy_Warhol"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle star Warhol reproduit-il en série ?",
+         "choices": [
+          "Marilyn Monroe",
+          "Grace Kelly",
+          "Audrey Hepburn",
+          "Elizabeth Taylor uniquement"
+         ],
+         "answer": 0,
+         "explain": "Après sa mort en 1962.",
+         "source": {
+          "label": "Wikipédia : Andy Warhol",
+          "url": "https://fr.wikipedia.org/wiki/Andy_Warhol"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pendant quelle guerre naît le mouvement Dada ?",
+         "choices": [
+          "La Première Guerre mondiale",
+          "La Seconde Guerre mondiale",
+          "La guerre de 1870",
+          "La guerre froide"
+         ],
+         "answer": 0,
+         "explain": "À Zurich, en 1916.",
+         "source": {
+          "label": "Wikipédia : Dada",
+          "url": "https://fr.wikipedia.org/wiki/Dada"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces mouvements dans l'ordre d'apparition.",
+         "items": [
+          "Impressionnisme",
+          "Fauvisme",
+          "Cubisme",
+          "Surréalisme",
+          "Pop art"
+         ],
+         "explain": "Années 1870, 1905, vers 1908, 1924, années 1960.",
+         "source": {
+          "label": "Wikipédia : Art moderne",
+          "url": "https://fr.wikipedia.org/wiki/Art_moderne"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel_Duchamp%2C_1917%2C_Fountain%2C_photograph_by_Alfred_Stieglitz.jpg?width=960",
+         "caption": "Fontaine de Marcel Duchamp, photographiée par Alfred Stieglitz en 1917.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Marcel_Duchamp%2C_1917%2C_Fountain%2C_photograph_by_Alfred_Stieglitz.jpg"
         }
        ]
       }
