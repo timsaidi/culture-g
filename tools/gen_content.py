@@ -24,6 +24,7 @@ from packs_politique import inst, dg, pom, vge, mit, chi, sar, hol, mac, POL_IMG
 from packs_anecdotes import d14, d39, leg, ins, ANEC_IMG
 from packs_auteurs1 import hugo, moliere, zola, flaubert, AUT1_IMG
 from packs_auteurs2 import maupassant, verne, camus, shakespeare, AUT2_IMG
+from packs_difficile import apply_hard, sept, SEPT_IMG
 from packs_cinema4 import sco, tar, nol, miy, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
@@ -280,12 +281,13 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG, GUERRES_IMG, HIST3_IMG, POL_IMG, ANEC_IMG, AUT1_IMG, AUT2_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf+gb1+fp1+gb2+pac+gre+rin+inst+dg+pom+vge+mit+chi+sar+hol+mac+d14+d39+leg+ins+hugo+moliere+zola+flaubert+maupassant+verne+camus+shakespeare:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG, GUERRES_IMG, HIST3_IMG, POL_IMG, ANEC_IMG, AUT1_IMG, AUT2_IMG, SEPT_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf+gb1+fp1+gb2+pac+gre+rin+inst+dg+pom+vge+mit+chi+sar+hol+mac+d14+d39+leg+ins+hugo+moliere+zola+flaubert+maupassant+verne+camus+shakespeare+sept:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
+apply_hard(rev+ww+gm)
 content = {
- "version": 15,
+ "version": 16,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
   {"id":"histoire","title":"Histoire","emoji":"📜","description":"De l'Égypte des pharaons à la révolution industrielle, jusqu'en 1914.","themes":[
@@ -306,7 +308,8 @@ content = {
     {"id":"guerre-pacifique","title":"39-45 : la guerre du Pacifique","emoji":"🌊","bonus":20,"description":"De Pearl Harbor à Hiroshima : la guerre contre le Japon.","lessons":pac,"group":"Guerres mondiales"},
     {"id":"guerre-froide","title":"La guerre froide","emoji":"🧱","bonus":20,"description":"États-Unis contre URSS : Berlin, Cuba, la Lune, jusqu'à la chute de l'URSS.","lessons":gf,"group":"Après 1945"},
     {"id":"decolonisation","title":"La décolonisation","emoji":"🌍","bonus":20,"description":"Gandhi, l'Indochine, l'Algérie et les indépendances africaines.","lessons":dec,"group":"Après 1945"},
-    {"id":"construction-europeenne","title":"La construction européenne","emoji":"🇪🇺","bonus":20,"description":"De la déclaration Schuman à l'Union à 27 : comment l'Europe s'est unie.","lessons":ue,"group":"Après 1945"}]},
+    {"id":"construction-europeenne","title":"La construction européenne","emoji":"🇪🇺","bonus":20,"description":"De la déclaration Schuman à l'Union à 27 : comment l'Europe s'est unie.","lessons":ue,"group":"Après 1945"},
+    {"id":"11-septembre","title":"Le 11 Septembre et ses suites","emoji":"🗽","bonus":20,"description":"Les attentats de 2001, puis l'Afghanistan, l'Irak et la traque de Ben Laden.","lessons":sept,"group":"Après 1945"}]},
   {"id":"sciences","title":"Sciences","emoji":"🔬","description":"L'Univers, le vivant, la matière et les inventions.","themes":[
     {"id":"systeme-solaire","title":"Le Système solaire","emoji":"🪐","bonus":20,"description":"Le Soleil, les huit planètes et tout ce qui gravite autour.","lessons":sol},
     {"id":"corps-humain","title":"Le corps humain","emoji":"🫀","bonus":20,"description":"Os, muscles, cœur, cerveau et digestion : la machine que l'on habite.","lessons":hb},

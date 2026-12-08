@@ -1,5 +1,5 @@
 {
- "version": 15,
+ "version": 16,
  "settings": {
   "passRatio": 0.8,
   "retryDelayMinutes": 1
@@ -3544,7 +3544,7 @@
        "title": "La France de 1788 : la crise qui mène à la Révolution",
        "points": 20,
        "pick": 5,
-       "html": "<p>En 1788, la France est une monarchie absolue : <b>Louis XVI</b>, roi depuis <b>1774</b>, détient en principe tous les pouvoirs. La société est divisée en <b>trois ordres</b> : le clergé, la noblesse et le <b>tiers état</b>, qui regroupe l'immense majorité de la population (paysans, artisans, bourgeois) et paie l'essentiel des impôts.</p><p>Le royaume est au bord de la faillite. Les dépenses de la cour et surtout l'aide à la <b>guerre d'indépendance américaine</b> (1775-1783) ont creusé la dette. Les ministres successifs (Turgot, Necker, Calonne, Loménie de Brienne) proposent de faire payer les privilégiés, mais la noblesse et les parlements s'y opposent.</p><p>La tension monte : à Grenoble, le 7 juin 1788, la population soutient son parlement contre le pouvoir royal en lançant des tuiles sur les soldats (la <b>journée des Tuiles</b>). En août 1788, le roi rappelle <b>Necker</b> et convoque les <b>États généraux</b>, une assemblée des trois ordres qui ne s'était plus réunie depuis <b>1614</b>.</p><p>À cela s'ajoute une crise économique : de mauvaises récoltes en 1788 et un hiver très rude font flamber le prix du pain. Partout, on rédige des <b>cahiers de doléances</b> pour faire remonter les plaintes au roi. En janvier 1789, l'abbé <b>Sieyès</b> publie un pamphlet célèbre : <i>Qu'est-ce que le tiers état ? Tout.</i></p><p class=\"key\">À retenir : trois ordres, une dette énorme aggravée par la guerre américaine, et des États généraux convoqués pour 1789, une première depuis 1614.</p>",
+       "html": "<p>En 1788, la France est une monarchie absolue : <b>Louis XVI</b>, roi depuis <b>1774</b>, détient en principe tous les pouvoirs. La société est divisée en <b>trois ordres</b> : le clergé, la noblesse et le <b>tiers état</b>, qui regroupe l'immense majorité de la population (paysans, artisans, bourgeois) et paie l'essentiel des impôts.</p><p>Le royaume est au bord de la faillite. Les dépenses de la cour et surtout l'aide à la <b>guerre d'indépendance américaine</b> (1775-1783) ont creusé la dette. Les ministres successifs (Turgot, Necker, Calonne, Loménie de Brienne) proposent de faire payer les privilégiés, mais la noblesse et les parlements s'y opposent.</p><p>La tension monte : à Grenoble, le 7 juin 1788, la population soutient son parlement contre le pouvoir royal en lançant des tuiles sur les soldats (la <b>journée des Tuiles</b>). En août 1788, le roi rappelle <b>Necker</b> et convoque les <b>États généraux</b>, une assemblée des trois ordres qui ne s'était plus réunie depuis <b>1614</b>.</p><p>À cela s'ajoute une crise économique : de mauvaises récoltes en 1788 et un hiver très rude font flamber le prix du pain. Partout, on rédige des <b>cahiers de doléances</b> pour faire remonter les plaintes au roi. En janvier 1789, l'abbé <b>Sieyès</b> publie un pamphlet célèbre : <i>Qu'est-ce que le tiers état ? Tout.</i></p><p class=\"key\">À retenir : trois ordres, une dette énorme aggravée par la guerre américaine, et des États généraux convoqués pour 1789, une première depuis 1614.</p><p class=\"plus\"><b>Pour aller plus loin.</b> En 1787, le contrôleur général des finances <b>Calonne</b> propose un impôt payé par tous les propriétaires, privilégiés compris ; l'<b>assemblée des notables</b> le rejette. Le <b>13 juillet 1788</b>, un violent orage de grêle ravage les récoltes d'une partie du royaume : le prix du pain atteint un sommet à l'été 1789. Le tiers état représente alors environ <b>98 %</b> de la population.</p>",
        "sources": [
         {
          "label": "Wikipédia : Ancien Régime",
@@ -3561,38 +3561,51 @@
        ],
        "questions": [
         {
-         "type": "number",
-         "q": "Combien d'ordres composent la société française d'Ancien Régime ?",
-         "answer": 3,
-         "tolerance": 0,
-         "explain": "Clergé, noblesse et tiers état.",
-         "source": {
-          "label": "Wikipédia : Ancien Régime",
-          "url": "https://fr.wikipedia.org/wiki/Ancien_Régime"
-         }
-        },
-        {
-         "type": "text",
-         "q": "Quel roi règne sur la France en 1788 ?",
-         "answers": [
-          "Louis XVI",
-          "Louis 16"
+         "type": "qcm",
+         "q": "Quel ministre propose en 1787 un impôt sur tous les propriétaires, rejeté par l'assemblée des notables ?",
+         "choices": [
+          "Calonne",
+          "Necker",
+          "Turgot",
+          "Colbert"
          ],
-         "explain": "Louis XVI règne de 1774 à 1792.",
+         "answer": 0,
+         "explain": "Turgot avait échoué dans ses réformes dès 1776.",
          "source": {
-          "label": "Wikipédia : Louis XVI",
-          "url": "https://fr.wikipedia.org/wiki/Louis_XVI"
+          "label": "Wikipédia : Charles-Alexandre de Calonne",
+          "url": "https://fr.wikipedia.org/wiki/Charles-Alexandre_de_Calonne"
          }
         },
         {
-         "type": "number",
-         "q": "En quelle année Louis XVI devient-il roi ?",
-         "answer": 1774,
-         "tolerance": 0,
-         "explain": "Il succède à son grand-père Louis XV en 1774.",
+         "type": "qcm",
+         "q": "Quelle catastrophe du 13 juillet 1788 aggrave la crise ?",
+         "choices": [
+          "Un orage de grêle qui ravage les récoltes",
+          "Un tremblement de terre à Paris",
+          "Une épidémie de peste",
+          "L'incendie de Versailles"
+         ],
+         "answer": 0,
+         "explain": "La disette fait flamber le prix du pain.",
          "source": {
-          "label": "Wikipédia : Louis XVI",
-          "url": "https://fr.wikipedia.org/wiki/Louis_XVI"
+          "label": "Wikipédia : Révolution française",
+          "url": "https://fr.wikipedia.org/wiki/Révolution_française"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle part de la population le tiers état représente-t-il environ ?",
+         "choices": [
+          "98 %",
+          "50 %",
+          "75 %",
+          "30 %"
+         ],
+         "answer": 0,
+         "explain": "Clergé et noblesse réunis ne pèsent que 2 % environ.",
+         "source": {
+          "label": "Wikipédia : Tiers état",
+          "url": "https://fr.wikipedia.org/wiki/Tiers_état"
          }
         },
         {
@@ -3701,7 +3714,7 @@
        "title": "1789 : des États généraux à la prise de la Bastille",
        "points": 20,
        "pick": 5,
-       "html": "<p>Les États généraux s'ouvrent le <b>5 mai 1789</b> à <b>Versailles</b>. Le tiers état, qui a obtenu autant de députés que les deux autres ordres réunis, réclame le vote par tête plutôt que par ordre. Bloqué, il se proclame <b>Assemblée nationale</b> le 17 juin.</p><p>Le <b>20 juin</b>, trouvant leur salle fermée, les députés se réunissent dans la salle du <b>Jeu de paume</b> et jurent de ne pas se séparer avant d'avoir donné une constitution à la France. Le 9 juillet, l'Assemblée se déclare <b>constituante</b>.</p><p>Le roi concentre des troupes autour de Paris et renvoie Necker le 11 juillet. Les Parisiens s'arment : le <b>14 juillet 1789</b>, ils prennent la <b>Bastille</b>, forteresse-prison symbole de l'arbitraire royal.</p><p>Dans les campagnes, c'est la <b>Grande Peur</b>. Pour calmer la situation, l'Assemblée abolit les privilèges lors de la <b>nuit du 4 août</b>, puis adopte le <b>26 août</b> la <b>Déclaration des droits de l'homme et du citoyen</b>. Les 5 et 6 octobre, des Parisiennes marchent sur Versailles et ramènent la famille royale à <b>Paris</b>.</p><p class=\"key\">Ordre clé : 5 mai (États généraux), 20 juin (Jeu de paume), 14 juillet (Bastille), 4 août (privilèges), 26 août (Déclaration).</p>",
+       "html": "<p>Les États généraux s'ouvrent le <b>5 mai 1789</b> à <b>Versailles</b>. Le tiers état, qui a obtenu autant de députés que les deux autres ordres réunis, réclame le vote par tête plutôt que par ordre. Bloqué, il se proclame <b>Assemblée nationale</b> le 17 juin.</p><p>Le <b>20 juin</b>, trouvant leur salle fermée, les députés se réunissent dans la salle du <b>Jeu de paume</b> et jurent de ne pas se séparer avant d'avoir donné une constitution à la France. Le 9 juillet, l'Assemblée se déclare <b>constituante</b>.</p><p>Le roi concentre des troupes autour de Paris et renvoie Necker le 11 juillet. Les Parisiens s'arment : le <b>14 juillet 1789</b>, ils prennent la <b>Bastille</b>, forteresse-prison symbole de l'arbitraire royal.</p><p>Dans les campagnes, c'est la <b>Grande Peur</b>. Pour calmer la situation, l'Assemblée abolit les privilèges lors de la <b>nuit du 4 août</b>, puis adopte le <b>26 août</b> la <b>Déclaration des droits de l'homme et du citoyen</b>. Les 5 et 6 octobre, des Parisiennes marchent sur Versailles et ramènent la famille royale à <b>Paris</b>.</p><p class=\"key\">Ordre clé : 5 mai (États généraux), 20 juin (Jeu de paume), 14 juillet (Bastille), 4 août (privilèges), 26 août (Déclaration).</p><p class=\"plus\"><b>Pour aller plus loin.</b> Le <b>11 juillet 1789</b>, le renvoi de <b>Necker</b>, ministre populaire, met Paris en émoi. Le matin du 14 juillet, la foule s'empare de fusils aux <b>Invalides</b>, puis marche sur la Bastille pour trouver de la poudre. Le serment du Jeu de paume avait été prêté sous la présidence de l'astronome <b>Jean Sylvain Bailly</b>, qui devient ensuite maire de Paris.</p>",
        "sources": [
         {
          "label": "Wikipédia : États généraux de 1789",
@@ -3735,18 +3748,18 @@
         },
         {
          "type": "qcm",
-         "q": "Où s'ouvrent les États généraux le 5 mai 1789 ?",
+         "q": "Quel renvoi, le 11 juillet 1789, met le feu aux poudres à Paris ?",
          "choices": [
-          "À Versailles",
-          "Au Louvre",
-          "À Reims",
-          "Aux Tuileries"
+          "Celui de Necker",
+          "Celui de Calonne",
+          "Celui de La Fayette",
+          "Celui de Mirabeau"
          ],
          "answer": 0,
-         "explain": "Ils se réunissent à Versailles, dans la salle des Menus-Plaisirs.",
+         "explain": "",
          "source": {
-          "label": "Wikipédia : États généraux de 1789",
-          "url": "https://fr.wikipedia.org/wiki/États_généraux_de_1789"
+          "label": "Wikipédia : Jacques Necker",
+          "url": "https://fr.wikipedia.org/wiki/Jacques_Necker"
          }
         },
         {
@@ -3764,15 +3777,15 @@
         },
         {
          "type": "qcm",
-         "q": "Quel jour de juillet 1789 la Bastille est-elle prise ?",
+         "q": "Où la foule prend-elle des fusils le matin du 14 juillet 1789 ?",
          "choices": [
-          "Le 14 juillet",
-          "Le 4 juillet",
-          "Le 21 juillet",
-          "Le 1er juillet"
+          "Aux Invalides",
+          "À l'Arsenal de Vincennes",
+          "Au Louvre",
+          "À l'Hôtel de Ville de Versailles"
          ],
          "answer": 0,
-         "explain": "Le 14 juillet 1789 ; c'est la fête de la Fédération de 1790 qui est commémorée aujourd'hui.",
+         "explain": "Il lui manque la poudre, qu'elle va chercher à la Bastille.",
          "source": {
           "label": "Wikipédia : Prise de la Bastille",
           "url": "https://fr.wikipedia.org/wiki/Prise_de_la_Bastille"
@@ -3795,14 +3808,19 @@
          }
         },
         {
-         "type": "number",
-         "q": "En quelle année est adoptée la Déclaration des droits de l'homme et du citoyen ?",
-         "answer": 1789,
-         "tolerance": 0,
-         "explain": "Le 26 août 1789.",
+         "type": "qcm",
+         "q": "Qui préside la séance du serment du Jeu de paume ?",
+         "choices": [
+          "Jean Sylvain Bailly",
+          "Mirabeau",
+          "Sieyès",
+          "Robespierre"
+         ],
+         "answer": 0,
+         "explain": "Il devient le premier maire de Paris.",
          "source": {
-          "label": "Wikipédia : Déclaration des droits de l'homme et du citoyen de 1789",
-          "url": "https://fr.wikipedia.org/wiki/Déclaration_des_droits_de_l'homme_et_du_citoyen_de_1789"
+          "label": "Wikipédia : Jean Sylvain Bailly",
+          "url": "https://fr.wikipedia.org/wiki/Jean_Sylvain_Bailly"
          }
         },
         {
@@ -3858,7 +3876,7 @@
        "title": "De la monarchie constitutionnelle à la République (1791-1792)",
        "points": 20,
        "pick": 5,
-       "html": "<p>Dans la nuit du 20 au 21 juin 1791, Louis XVI tente de fuir avec sa famille. Il est reconnu et arrêté à <b>Varennes</b>. La confiance entre le roi et le peuple est brisée ; le 17 juillet, une manifestation qui réclame sa déchéance est réprimée au Champ-de-Mars.</p><p>La <b>Constitution de 1791</b> instaure pourtant une <b>monarchie constitutionnelle</b> : le roi garde le pouvoir exécutif, une Assemblée législative vote les lois.</p><p>Le 20 avril 1792, la France déclare la guerre au roi de Bohême et de Hongrie, c'est-à-dire à l'<b>Autriche</b>. Quelques jours plus tard, à <b>Strasbourg</b>, <b>Rouget de Lisle</b> compose le <i>Chant de guerre pour l'armée du Rhin</i>, qui deviendra <b>La Marseillaise</b> après avoir été chanté par les fédérés marseillais.</p><p>Les défaites et la méfiance envers le roi provoquent l'insurrection du <b>10 août 1792</b> : le palais des <b>Tuileries</b> est pris et le roi suspendu. Le 20 septembre, l'armée française l'emporte à <b>Valmy</b>. Le 21 septembre, la nouvelle assemblée, la <b>Convention</b>, abolit la royauté : c'est le début de la <b>Première République</b>.</p><p class=\"key\">Varennes (1791) ruine l'autorité du roi ; la guerre et le 10 août 1792 font tomber la monarchie ; la République naît en septembre 1792.</p>",
+       "html": "<p>Dans la nuit du 20 au 21 juin 1791, Louis XVI tente de fuir avec sa famille. Il est reconnu et arrêté à <b>Varennes</b>. La confiance entre le roi et le peuple est brisée ; le 17 juillet, une manifestation qui réclame sa déchéance est réprimée au Champ-de-Mars.</p><p>La <b>Constitution de 1791</b> instaure pourtant une <b>monarchie constitutionnelle</b> : le roi garde le pouvoir exécutif, une Assemblée législative vote les lois.</p><p>Le 20 avril 1792, la France déclare la guerre au roi de Bohême et de Hongrie, c'est-à-dire à l'<b>Autriche</b>. Quelques jours plus tard, à <b>Strasbourg</b>, <b>Rouget de Lisle</b> compose le <i>Chant de guerre pour l'armée du Rhin</i>, qui deviendra <b>La Marseillaise</b> après avoir été chanté par les fédérés marseillais.</p><p>Les défaites et la méfiance envers le roi provoquent l'insurrection du <b>10 août 1792</b> : le palais des <b>Tuileries</b> est pris et le roi suspendu. Le 20 septembre, l'armée française l'emporte à <b>Valmy</b>. Le 21 septembre, la nouvelle assemblée, la <b>Convention</b>, abolit la royauté : c'est le début de la <b>Première République</b>.</p><p class=\"key\">Varennes (1791) ruine l'autorité du roi ; la guerre et le 10 août 1792 font tomber la monarchie ; la République naît en septembre 1792.</p><p class=\"plus\"><b>Pour aller plus loin.</b> Le <b>17 juillet 1791</b>, la Garde nationale tire sur des pétitionnaires qui réclament la déchéance du roi au Champ-de-Mars : c'est la <b>fusillade du Champ-de-Mars</b>. Le <b>manifeste de Brunswick</b> (juillet 1792) menace Paris d'une « subversion totale » s'il est fait du mal au roi : il précipite la chute de la monarchie. Début septembre 1792, plus d'un millier de prisonniers sont tués : ce sont les <b>massacres de Septembre</b>.</p>",
        "sources": [
         {
          "label": "Wikipédia : Fuite à Varennes",
@@ -3893,18 +3911,18 @@
         },
         {
          "type": "qcm",
-         "q": "Quel régime instaure la Constitution de 1791 ?",
+         "q": "Quel événement du 17 juillet 1791 voit la Garde nationale tirer sur des pétitionnaires ?",
          "choices": [
-          "Une monarchie constitutionnelle",
-          "Une république",
-          "Un empire",
-          "Une monarchie absolue"
+          "La fusillade du Champ-de-Mars",
+          "La journée des Tuiles",
+          "La prise des Tuileries",
+          "La Grande Peur"
          ],
          "answer": 0,
-         "explain": "Le roi partage le pouvoir avec une assemblée élue.",
+         "explain": "Ils réclamaient la déchéance du roi après Varennes.",
          "source": {
-          "label": "Wikipédia : Constitution française du 3 septembre 1791",
-          "url": "https://fr.wikipedia.org/wiki/Constitution_française_du_3_septembre_1791"
+          "label": "Wikipédia : Fusillade du Champ-de-Mars",
+          "url": "https://fr.wikipedia.org/wiki/Fusillade_du_Champ-de-Mars"
          }
         },
         {
@@ -3924,17 +3942,19 @@
          }
         },
         {
-         "type": "text",
-         "q": "Qui compose La Marseillaise en 1792 ?",
-         "answers": [
-          "Rouget de Lisle",
-          "Claude Joseph Rouget de Lisle",
-          "Rouget de l'Isle"
+         "type": "qcm",
+         "q": "Quel texte de juillet 1792 menace Paris de représailles s'il est fait du mal au roi ?",
+         "choices": [
+          "Le manifeste de Brunswick",
+          "La déclaration de Pillnitz",
+          "Le serment civique",
+          "Le décret de Trianon"
          ],
-         "explain": "Claude Joseph Rouget de Lisle, officier du génie.",
+         "answer": 0,
+         "explain": "Signé par le duc de Brunswick, chef de l'armée prussienne.",
          "source": {
-          "label": "Wikipédia : La Marseillaise",
-          "url": "https://fr.wikipedia.org/wiki/La_Marseillaise"
+          "label": "Wikipédia : Manifeste de Brunswick",
+          "url": "https://fr.wikipedia.org/wiki/Manifeste_de_Brunswick"
          }
         },
         {
@@ -3986,14 +4006,19 @@
          }
         },
         {
-         "type": "number",
-         "q": "En quelle année naît la Première République ?",
-         "answer": 1792,
-         "tolerance": 0,
-         "explain": "La Convention abolit la royauté le 21 septembre 1792.",
+         "type": "qcm",
+         "q": "Que désignent les « massacres de Septembre » 1792 ?",
+         "choices": [
+          "Les tueries de prisonniers dans les prisons parisiennes",
+          "L'exécution du roi",
+          "Les combats de Valmy",
+          "La répression de la Vendée"
+         ],
+         "answer": 0,
+         "explain": "Plus d'un millier de victimes.",
          "source": {
-          "label": "Wikipédia : Première République (France)",
-          "url": "https://fr.wikipedia.org/wiki/Première_République_(France)"
+          "label": "Wikipédia : Massacres de Septembre",
+          "url": "https://fr.wikipedia.org/wiki/Massacres_de_Septembre"
          }
         },
         {
@@ -4027,7 +4052,7 @@
        "title": "La Terreur et la chute de Robespierre (1793-1794)",
        "points": 20,
        "pick": 5,
-       "html": "<p>Jugé par la Convention, <b>Louis XVI</b> est guillotiné le <b>21 janvier 1793</b>. La République affronte alors la guerre contre une coalition européenne et des révoltes intérieures, comme en Vendée.</p><p>Pour faire face, la Convention crée un <b>Tribunal révolutionnaire</b> (mars 1793) et le <b>Comité de salut public</b> (avril 1793), qui devient le vrai gouvernement. <b>Robespierre</b> y entre en juillet. Le 13 juillet 1793, le journaliste <b>Marat</b> est assassiné dans sa baignoire par <b>Charlotte Corday</b>.</p><p>La <b>loi des suspects</b> (17 septembre 1793) permet d'arrêter quiconque est soupçonné d'être ennemi de la Révolution. La reine <b>Marie-Antoinette</b> est exécutée le 16 octobre 1793. Les révolutionnaires s'éliminent aussi entre eux : <b>Danton</b> est guillotiné en avril 1794. On estime à environ <b>17 000</b> le nombre de condamnations à mort officielles, sans compter les exécutions sommaires.</p><p>En juillet 1794, inquiets pour leur propre vie, des députés font arrêter Robespierre le <b>9 thermidor an II</b> (27 juillet 1794). Il est guillotiné le lendemain. C'est la fin de la Terreur.</p><p class=\"key\">Exécution du roi (janvier 1793), Comité de salut public, loi des suspects, puis chute de Robespierre le 9 thermidor (juillet 1794).</p>",
+       "html": "<p>Jugé par la Convention, <b>Louis XVI</b> est guillotiné le <b>21 janvier 1793</b>. La République affronte alors la guerre contre une coalition européenne et des révoltes intérieures, comme en Vendée.</p><p>Pour faire face, la Convention crée un <b>Tribunal révolutionnaire</b> (mars 1793) et le <b>Comité de salut public</b> (avril 1793), qui devient le vrai gouvernement. <b>Robespierre</b> y entre en juillet. Le 13 juillet 1793, le journaliste <b>Marat</b> est assassiné dans sa baignoire par <b>Charlotte Corday</b>.</p><p>La <b>loi des suspects</b> (17 septembre 1793) permet d'arrêter quiconque est soupçonné d'être ennemi de la Révolution. La reine <b>Marie-Antoinette</b> est exécutée le 16 octobre 1793. Les révolutionnaires s'éliminent aussi entre eux : <b>Danton</b> est guillotiné en avril 1794. On estime à environ <b>17 000</b> le nombre de condamnations à mort officielles, sans compter les exécutions sommaires.</p><p>En juillet 1794, inquiets pour leur propre vie, des députés font arrêter Robespierre le <b>9 thermidor an II</b> (27 juillet 1794). Il est guillotiné le lendemain. C'est la fin de la Terreur.</p><p class=\"key\">Exécution du roi (janvier 1793), Comité de salut public, loi des suspects, puis chute de Robespierre le 9 thermidor (juillet 1794).</p><p class=\"plus\"><b>Pour aller plus loin.</b> En mars 1793 éclate dans l'Ouest l'insurrection de la <b>Vendée</b>, royaliste et catholique, réprimée avec une extrême violence. La <b>loi du 22 prairial an II</b> (10 juin 1794) supprime l'essentiel des garanties des accusés : c'est la « <b>Grande Terreur</b> ». Deux jours plus tôt, Robespierre a présidé la fête de l'<b>Être suprême</b>, culte censé remplacer le catholicisme.</p>",
        "sources": [
         {
          "label": "Wikipédia : Terreur (Révolution française)",
@@ -4044,14 +4069,19 @@
        ],
        "questions": [
         {
-         "type": "number",
-         "q": "En quelle année Louis XVI est-il exécuté ?",
-         "answer": 1793,
-         "tolerance": 0,
-         "explain": "Le 21 janvier 1793, place de la Révolution (aujourd'hui place de la Concorde).",
+         "type": "qcm",
+         "q": "Quelle insurrection royaliste éclate dans l'Ouest en mars 1793 ?",
+         "choices": [
+          "La guerre de Vendée",
+          "La Fronde",
+          "La révolte des Camisards",
+          "La chouannerie de 1832"
+         ],
+         "answer": 0,
+         "explain": "",
          "source": {
-          "label": "Wikipédia : Louis XVI",
-          "url": "https://fr.wikipedia.org/wiki/Louis_XVI"
+          "label": "Wikipédia : Guerre de Vendée",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_de_Vendée"
          }
         },
         {
@@ -4071,16 +4101,19 @@
          }
         },
         {
-         "type": "text",
-         "q": "Qui assassine Marat en juillet 1793 ?",
-         "answers": [
-          "Charlotte Corday",
-          "Corday"
+         "type": "qcm",
+         "q": "Quelle loi de juin 1794 ouvre la « Grande Terreur » ?",
+         "choices": [
+          "La loi du 22 prairial",
+          "La loi des suspects",
+          "La loi Le Chapelier",
+          "Le décret du 4 août"
          ],
-         "explain": "Charlotte Corday, proche des Girondins, est guillotinée quatre jours plus tard.",
+         "answer": 0,
+         "explain": "Elle supprime avocats et témoins dans bien des cas.",
          "source": {
-          "label": "Wikipédia : Jean-Paul Marat",
-          "url": "https://fr.wikipedia.org/wiki/Jean-Paul_Marat"
+          "label": "Wikipédia : Loi du 22 prairial an II",
+          "url": "https://fr.wikipedia.org/wiki/Loi_du_22_prairial_an_II"
          }
         },
         {
@@ -4101,18 +4134,18 @@
         },
         {
          "type": "qcm",
-         "q": "Quelle reine est guillotinée le 16 octobre 1793 ?",
+         "q": "Quel culte Robespierre fait-il célébrer le 8 juin 1794 ?",
          "choices": [
-          "Marie-Antoinette",
-          "Catherine de Médicis",
-          "Joséphine de Beauharnais",
-          "Marie Leszczynska"
+          "Celui de l'Être suprême",
+          "Celui de la Raison",
+          "Celui de Mithra",
+          "Celui de la Nation"
          ],
          "answer": 0,
-         "explain": "Elle était l'épouse de Louis XVI.",
+         "explain": "Le culte de la Raison, plus antireligieux, l'avait précédé.",
          "source": {
-          "label": "Wikipédia : Marie-Antoinette d'Autriche",
-          "url": "https://fr.wikipedia.org/wiki/Marie-Antoinette_d'Autriche"
+          "label": "Wikipédia : Culte de l'Être suprême",
+          "url": "https://fr.wikipedia.org/wiki/Culte_de_l'Être_suprême"
          }
         },
         {
@@ -5540,7 +5573,7 @@
        "title": "1914 : l'engrenage",
        "points": 20,
        "pick": 5,
-       "html": "<p>Au début du XXᵉ siècle, l'Europe est divisée en deux systèmes d'alliances. D'un côté, la <b>Triple-Entente</b> : la France, le Royaume-Uni et la Russie. De l'autre, la <b>Triple-Alliance</b> : l'Allemagne, l'Autriche-Hongrie et l'Italie, qui finira par rejoindre le camp adverse en 1915.</p><p>Le <b>28 juin 1914</b>, à <b>Sarajevo</b>, l'archiduc <b>François-Ferdinand</b>, héritier du trône d'Autriche-Hongrie, est assassiné par <b>Gavrilo Princip</b>, un jeune nationaliste serbe de Bosnie. L'Autriche-Hongrie déclare la guerre à la Serbie le 28 juillet. Par le jeu des alliances, l'Allemagne déclare la guerre à la Russie puis à la France début août, et le Royaume-Uni entre en guerre quand l'Allemagne envahit la <b>Belgique</b> neutre.</p><p>En France, le pacifiste <b>Jean Jaurès</b> est assassiné le 31 juillet. Les armées allemandes foncent vers Paris, mais elles sont arrêtées lors de la <b>bataille de la Marne</b> en septembre 1914 ; des renforts sont même acheminés en <b>taxis</b> parisiens.</p><p>À la fin de 1914, la <b>guerre de mouvement</b> laisse place à une <b>guerre de position</b> : les soldats s'enterrent dans des tranchées.</p><p class=\"key\">Deux alliances, l'attentat de Sarajevo (28 juin 1914), l'invasion de la Belgique, la Marne (septembre 1914), puis les tranchées.</p>",
+       "html": "<p>Au début du XXᵉ siècle, l'Europe est divisée en deux systèmes d'alliances. D'un côté, la <b>Triple-Entente</b> : la France, le Royaume-Uni et la Russie. De l'autre, la <b>Triple-Alliance</b> : l'Allemagne, l'Autriche-Hongrie et l'Italie, qui finira par rejoindre le camp adverse en 1915.</p><p>Le <b>28 juin 1914</b>, à <b>Sarajevo</b>, l'archiduc <b>François-Ferdinand</b>, héritier du trône d'Autriche-Hongrie, est assassiné par <b>Gavrilo Princip</b>, un jeune nationaliste serbe de Bosnie. L'Autriche-Hongrie déclare la guerre à la Serbie le 28 juillet. Par le jeu des alliances, l'Allemagne déclare la guerre à la Russie puis à la France début août, et le Royaume-Uni entre en guerre quand l'Allemagne envahit la <b>Belgique</b> neutre.</p><p>En France, le pacifiste <b>Jean Jaurès</b> est assassiné le 31 juillet. Les armées allemandes foncent vers Paris, mais elles sont arrêtées lors de la <b>bataille de la Marne</b> en septembre 1914 ; des renforts sont même acheminés en <b>taxis</b> parisiens.</p><p>À la fin de 1914, la <b>guerre de mouvement</b> laisse place à une <b>guerre de position</b> : les soldats s'enterrent dans des tranchées.</p><p class=\"key\">Deux alliances, l'attentat de Sarajevo (28 juin 1914), l'invasion de la Belgique, la Marne (septembre 1914), puis les tranchées.</p><p class=\"plus\"><b>Pour aller plus loin.</b> Le <b>plan Schlieffen</b> prévoyait de battre la France en six semaines en passant par la Belgique, avant de se retourner contre la Russie. À l'Est, les Russes sont écrasés à <b>Tannenberg</b> fin août 1914. À l'Ouest, après la Marne, chaque armée tente de déborder l'autre par le nord : c'est la « <b>course à la mer</b> », qui fige le front jusqu'à la mer du Nord.</p>",
        "sources": [
         {
          "label": "Wikipédia : Première Guerre mondiale",
@@ -5558,18 +5591,18 @@
        "questions": [
         {
          "type": "qcm",
-         "q": "Dans quelle ville l'archiduc François-Ferdinand est-il assassiné ?",
+         "q": "Comment s'appelle le plan allemand qui prévoit de battre la France en passant par la Belgique ?",
          "choices": [
-          "Sarajevo",
-          "Vienne",
-          "Belgrade",
-          "Budapest"
+          "Le plan Schlieffen",
+          "Le plan XVII",
+          "Le plan Marshall",
+          "Le plan Barbarossa"
          ],
          "answer": 0,
-         "explain": "Le 28 juin 1914, en Bosnie, alors annexée par l'Autriche-Hongrie.",
+         "explain": "Le plan XVII est le plan français.",
          "source": {
-          "label": "Wikipédia : Attentat de Sarajevo",
-          "url": "https://fr.wikipedia.org/wiki/Attentat_de_Sarajevo"
+          "label": "Wikipédia : Plan Schlieffen",
+          "url": "https://fr.wikipedia.org/wiki/Plan_Schlieffen"
          }
         },
         {
@@ -5587,18 +5620,18 @@
         },
         {
          "type": "qcm",
-         "q": "Quels pays forment la Triple-Entente ?",
+         "q": "Quelle bataille d'août 1914 voit l'écrasement des Russes en Prusse-Orientale ?",
          "choices": [
-          "France, Royaume-Uni, Russie",
-          "France, Allemagne, Italie",
-          "Royaume-Uni, États-Unis, Japon",
-          "Russie, Serbie, Autriche"
+          "Tannenberg",
+          "Gorlice",
+          "Lemberg",
+          "Caporetto"
          ],
          "answer": 0,
-         "explain": "Face à l'Allemagne et l'Autriche-Hongrie.",
+         "explain": "",
          "source": {
-          "label": "Wikipédia : Triple-Entente",
-          "url": "https://fr.wikipedia.org/wiki/Triple-Entente"
+          "label": "Wikipédia : Bataille de Tannenberg (1914)",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Tannenberg_(1914)"
          }
         },
         {
@@ -5635,18 +5668,18 @@
         },
         {
          "type": "qcm",
-         "q": "Quelle bataille de septembre 1914 arrête l'avancée allemande vers Paris ?",
+         "q": "Comment appelle-t-on les tentatives de débordement vers le nord à l'automne 1914 ?",
          "choices": [
-          "La Marne",
-          "Verdun",
-          "La Somme",
-          "Le Chemin des Dames"
+          "La course à la mer",
+          "La guerre de mouvement",
+          "La Grande Retraite",
+          "Le coup de faux"
          ],
          "answer": 0,
-         "explain": "Avec l'épisode célèbre des taxis de la Marne.",
+         "explain": "Elle fige le front jusqu'à la mer du Nord.",
          "source": {
-          "label": "Wikipédia : Première bataille de la Marne",
-          "url": "https://fr.wikipedia.org/wiki/Première_bataille_de_la_Marne"
+          "label": "Wikipédia : Course à la mer",
+          "url": "https://fr.wikipedia.org/wiki/Course_à_la_mer"
          }
         },
         {
@@ -5695,7 +5728,7 @@
        "title": "Verdun et les tranchées",
        "points": 20,
        "pick": 5,
-       "html": "<p>De la mer du Nord à la Suisse, un front de tranchées long de plusieurs centaines de kilomètres sépare les armées. Les soldats français, surnommés les <b>poilus</b>, y vivent dans la boue, les rats et le froid, sous les obus.</p><p>En 1915, l'armée allemande utilise pour la première fois à grande échelle des <b>gaz de combat</b>, près d'Ypres, en Belgique. Les soldats reçoivent des masques, et les Français le <b>casque Adrian</b>.</p><p>Le <b>21 février 1916</b>, l'Allemagne lance une offensive massive contre <b>Verdun</b>. La bataille dure dix mois et fait environ <b>300 000 morts</b> dans les deux camps. Le général <b>Pétain</b> organise la défense et le ravitaillement par une route unique, la <b>Voie sacrée</b>. Environ les trois quarts de l'armée française y combattent par rotation, et Verdun devient le symbole de la guerre.</p><p>Pour soulager Verdun, les Britanniques et les Français attaquent sur la <b>Somme</b> à partir du 1ᵉʳ juillet 1916, où apparaissent les premiers <b>chars</b> d'assaut. En 1917, après l'échec meurtrier de l'offensive du <b>Chemin des Dames</b>, des <b>mutineries</b> éclatent dans l'armée française.</p><p class=\"key\">Les poilus dans les tranchées, les gaz (1915), Verdun (1916, environ 300 000 morts, Pétain, Voie sacrée), la Somme et les premiers chars.</p>",
+       "html": "<p>De la mer du Nord à la Suisse, un front de tranchées long de plusieurs centaines de kilomètres sépare les armées. Les soldats français, surnommés les <b>poilus</b>, y vivent dans la boue, les rats et le froid, sous les obus.</p><p>En 1915, l'armée allemande utilise pour la première fois à grande échelle des <b>gaz de combat</b>, près d'Ypres, en Belgique. Les soldats reçoivent des masques, et les Français le <b>casque Adrian</b>.</p><p>Le <b>21 février 1916</b>, l'Allemagne lance une offensive massive contre <b>Verdun</b>. La bataille dure dix mois et fait environ <b>300 000 morts</b> dans les deux camps. Le général <b>Pétain</b> organise la défense et le ravitaillement par une route unique, la <b>Voie sacrée</b>. Environ les trois quarts de l'armée française y combattent par rotation, et Verdun devient le symbole de la guerre.</p><p>Pour soulager Verdun, les Britanniques et les Français attaquent sur la <b>Somme</b> à partir du 1ᵉʳ juillet 1916, où apparaissent les premiers <b>chars</b> d'assaut. En 1917, après l'échec meurtrier de l'offensive du <b>Chemin des Dames</b>, des <b>mutineries</b> éclatent dans l'armée française.</p><p class=\"key\">Les poilus dans les tranchées, les gaz (1915), Verdun (1916, environ 300 000 morts, Pétain, Voie sacrée), la Somme et les premiers chars.</p><p class=\"plus\"><b>Pour aller plus loin.</b> À Verdun, le <b>fort de Douaumont</b> tombe dès le <b>25 février 1916</b>. Le chef d'état-major allemand <b>Falkenhayn</b> voulait, selon ses mémoires, « saigner à blanc » l'armée française. Sur la Somme, le <b>1ᵉʳ juillet 1916</b> est le jour le plus meurtrier de l'histoire de l'armée britannique : près de <b>20 000 tués</b>.</p>",
        "sources": [
         {
          "label": "Wikipédia : Bataille de Verdun (1916)",
@@ -5712,28 +5745,35 @@
        ],
        "questions": [
         {
-         "type": "text",
-         "q": "Comment surnomme-t-on les soldats français de 14-18 ?",
-         "answers": [
-          "Poilus",
-          "les poilus",
-          "poilu"
+         "type": "qcm",
+         "q": "Quel fort de Verdun tombe aux mains des Allemands dès le 25 février 1916 ?",
+         "choices": [
+          "Douaumont",
+          "Vaux",
+          "Souville",
+          "Mort-Homme"
          ],
-         "explain": "Un mot qui signifiait « courageux », « viril ».",
+         "answer": 0,
+         "explain": "Il est repris par les Français en octobre 1916.",
          "source": {
-          "label": "Wikipédia : Poilu",
-          "url": "https://fr.wikipedia.org/wiki/Poilu"
+          "label": "Wikipédia : Fort de Douaumont",
+          "url": "https://fr.wikipedia.org/wiki/Fort_de_Douaumont"
          }
         },
         {
-         "type": "number",
-         "q": "En quelle année a lieu la bataille de Verdun ?",
-         "answer": 1916,
-         "tolerance": 0,
-         "explain": "Du 21 février au 19 décembre 1916.",
+         "type": "qcm",
+         "q": "Quel chef allemand lance l'offensive sur Verdun ?",
+         "choices": [
+          "Falkenhayn",
+          "Ludendorff",
+          "Hindenburg",
+          "Moltke"
+         ],
+         "answer": 0,
+         "explain": "",
          "source": {
-          "label": "Wikipédia : Bataille de Verdun (1916)",
-          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun_(1916)"
+          "label": "Wikipédia : Erich von Falkenhayn",
+          "url": "https://fr.wikipedia.org/wiki/Erich_von_Falkenhayn"
          }
         },
         {
@@ -5770,18 +5810,18 @@
         },
         {
          "type": "qcm",
-         "q": "Quel général organise la défense de Verdun ?",
+         "q": "Combien de soldats britanniques sont tués le premier jour de la Somme ?",
          "choices": [
-          "Pétain",
-          "Foch",
-          "Joffre",
-          "de Gaulle"
+          "Près de 20 000",
+          "Environ 2 000",
+          "Près de 100 000",
+          "Environ 500"
          ],
          "answer": 0,
-         "explain": "Philippe Pétain, surnommé ensuite « le vainqueur de Verdun ».",
+         "explain": "Le 1ᵉʳ juillet 1916.",
          "source": {
-          "label": "Wikipédia : Bataille de Verdun (1916)",
-          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun_(1916)"
+          "label": "Wikipédia : Bataille de la Somme",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme"
          }
         },
         {
@@ -5847,7 +5887,7 @@
        "title": "Une guerre mondiale et totale",
        "points": 20,
        "pick": 5,
-       "html": "<p>La guerre est <b>totale</b> : toute la société est mobilisée. Les usines tournent pour l'armée, et les <b>femmes</b> remplacent les hommes partis au front, dans les champs comme dans les usines d'obus, où on les surnomme les « munitionnettes ». La presse est <b>censurée</b> et la propagande entretient le moral.</p><p>Elle est aussi <b>mondiale</b>. Les empires coloniaux envoient des soldats, comme les <b>tirailleurs sénégalais</b>, et l'on se bat jusqu'au Proche-Orient. L'Empire ottoman, allié de l'Allemagne, commet en 1915 le <b>génocide des Arméniens</b>.</p><p>En 1917, tout bascule. Les <b>États-Unis</b> entrent en guerre en avril, notamment à cause de la guerre sous-marine allemande, qui avait coulé le paquebot <i>Lusitania</i> en 1915. En <b>Russie</b>, la révolution renverse le tsar. Les bolcheviks au pouvoir signent une paix séparée avec l'Allemagne en mars 1918, le <b>traité de Brest-Litovsk</b>.</p><p class=\"key\">Guerre totale : femmes au travail, censure, propagande. Guerre mondiale : colonies, génocide des Arméniens (1915). 1917 : entrée en guerre des États-Unis, révolution russe.</p>",
+       "html": "<p>La guerre est <b>totale</b> : toute la société est mobilisée. Les usines tournent pour l'armée, et les <b>femmes</b> remplacent les hommes partis au front, dans les champs comme dans les usines d'obus, où on les surnomme les « munitionnettes ». La presse est <b>censurée</b> et la propagande entretient le moral.</p><p>Elle est aussi <b>mondiale</b>. Les empires coloniaux envoient des soldats, comme les <b>tirailleurs sénégalais</b>, et l'on se bat jusqu'au Proche-Orient. L'Empire ottoman, allié de l'Allemagne, commet en 1915 le <b>génocide des Arméniens</b>.</p><p>En 1917, tout bascule. Les <b>États-Unis</b> entrent en guerre en avril, notamment à cause de la guerre sous-marine allemande, qui avait coulé le paquebot <i>Lusitania</i> en 1915. En <b>Russie</b>, la révolution renverse le tsar. Les bolcheviks au pouvoir signent une paix séparée avec l'Allemagne en mars 1918, le <b>traité de Brest-Litovsk</b>.</p><p class=\"key\">Guerre totale : femmes au travail, censure, propagande. Guerre mondiale : colonies, génocide des Arméniens (1915). 1917 : entrée en guerre des États-Unis, révolution russe.</p><p class=\"plus\"><b>Pour aller plus loin.</b> En janvier 1917, les Britanniques interceptent le <b>télégramme Zimmermann</b>, par lequel l'Allemagne propose une alliance au Mexique contre les États-Unis : sa publication pousse Washington à la guerre. En 1915, les Alliés échouent à forcer le détroit des Dardanelles à <b>Gallipoli</b>. En 1916, les accords secrets <b>Sykes-Picot</b> prévoient le partage du Moyen-Orient ottoman entre la France et le Royaume-Uni.</p>",
        "sources": [
         {
          "label": "Wikipédia : Première Guerre mondiale",
@@ -5876,14 +5916,19 @@
          }
         },
         {
-         "type": "number",
-         "q": "En quelle année les États-Unis entrent-ils en guerre ?",
-         "answer": 1917,
-         "tolerance": 0,
-         "explain": "En avril 1917.",
+         "type": "qcm",
+         "q": "Quel télégramme intercepté, proposant une alliance au Mexique, pousse les États-Unis à la guerre ?",
+         "choices": [
+          "Le télégramme Zimmermann",
+          "La dépêche d'Ems",
+          "Le télégramme Kruger",
+          "Le message de Pearl"
+         ],
+         "answer": 0,
+         "explain": "La dépêche d'Ems déclenche la guerre de 1870.",
          "source": {
-          "label": "Wikipédia : Première Guerre mondiale",
-          "url": "https://fr.wikipedia.org/wiki/Première_Guerre_mondiale"
+          "label": "Wikipédia : Télégramme Zimmermann",
+          "url": "https://fr.wikipedia.org/wiki/Télégramme_Zimmermann"
          }
         },
         {
@@ -5936,34 +5981,34 @@
         },
         {
          "type": "qcm",
-         "q": "Qu'est-ce qu'une « guerre totale » ?",
+         "q": "Quelle opération alliée de 1915 tente de forcer le détroit des Dardanelles ?",
          "choices": [
-          "Une guerre qui mobilise toute la société",
-          "Une guerre qui touche tous les continents",
-          "Une guerre sans règles",
-          "Une guerre très courte"
+          "La bataille de Gallipoli",
+          "La bataille du Jutland",
+          "La bataille de l'Isonzo",
+          "La bataille de Salonique"
          ],
          "answer": 0,
-         "explain": "Économie, population, opinion : tout est tourné vers la victoire.",
+         "explain": "Un échec coûteux, notamment pour les Australiens et Néo-Zélandais.",
          "source": {
-          "label": "Wikipédia : Guerre totale",
-          "url": "https://fr.wikipedia.org/wiki/Guerre_totale"
+          "label": "Wikipédia : Bataille des Dardanelles",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_des_Dardanelles"
          }
         },
         {
          "type": "qcm",
-         "q": "Quel régime tombe en Russie en 1917 ?",
+         "q": "Quels accords secrets de 1916 partagent le Moyen-Orient entre la France et le Royaume-Uni ?",
          "choices": [
-          "Le tsarisme",
-          "La monarchie constitutionnelle",
-          "La république",
-          "Le communisme"
+          "Les accords Sykes-Picot",
+          "Les accords de Locarno",
+          "Le traité de Sèvres",
+          "Les accords de Yalta"
          ],
          "answer": 0,
-         "explain": "Le tsar Nicolas II abdique en mars 1917.",
+         "explain": "",
          "source": {
-          "label": "Wikipédia : Révolution russe",
-          "url": "https://fr.wikipedia.org/wiki/Révolution_russe"
+          "label": "Wikipédia : Accords Sykes-Picot",
+          "url": "https://fr.wikipedia.org/wiki/Accords_Sykes-Picot"
          }
         },
         {
@@ -5995,7 +6040,7 @@
        "title": "1918 et la paix",
        "points": 20,
        "pick": 5,
-       "html": "<p>Au printemps 1918, l'Allemagne tente une dernière offensive, mais les Alliés, commandés par le maréchal <b>Foch</b> et renforcés par les Américains, contre-attaquent. L'Allemagne demande l'armistice, signé le <b>11 novembre 1918</b> dans un wagon, en <b>forêt de Compiègne</b>, près de Rethondes.</p><p>Le bilan est terrible : environ <b>10 millions de soldats</b> sont morts, dont environ 1,4 million de Français. Des centaines de milliers de blessés au visage, les « <b>gueules cassées</b> », en gardent les marques. Chaque commune française érige un <b>monument aux morts</b>.</p><p>Le <b>traité de Versailles</b> est signé le <b>28 juin 1919</b> dans la galerie des Glaces, cinq ans jour pour jour après Sarajevo. L'Allemagne, jugée responsable de la guerre, doit payer des réparations, rendre l'Alsace-Moselle à la France et réduire son armée à 100 000 hommes. Beaucoup d'Allemands le vivent comme un « diktat ».</p><p>Les empires allemand, austro-hongrois, russe et ottoman disparaissent. Pour éviter une nouvelle guerre, on crée la <b>Société des Nations</b> (SDN), voulue par le président américain <b>Wilson</b>, mais les États-Unis n'y entreront jamais.</p><p class=\"key\">Armistice le 11 novembre 1918 à Compiègne. Environ 10 millions de soldats morts. Traité de Versailles le 28 juin 1919. Naissance de la SDN.</p>",
+       "html": "<p>Au printemps 1918, l'Allemagne tente une dernière offensive, mais les Alliés, commandés par le maréchal <b>Foch</b> et renforcés par les Américains, contre-attaquent. L'Allemagne demande l'armistice, signé le <b>11 novembre 1918</b> dans un wagon, en <b>forêt de Compiègne</b>, près de Rethondes.</p><p>Le bilan est terrible : environ <b>10 millions de soldats</b> sont morts, dont environ 1,4 million de Français. Des centaines de milliers de blessés au visage, les « <b>gueules cassées</b> », en gardent les marques. Chaque commune française érige un <b>monument aux morts</b>.</p><p>Le <b>traité de Versailles</b> est signé le <b>28 juin 1919</b> dans la galerie des Glaces, cinq ans jour pour jour après Sarajevo. L'Allemagne, jugée responsable de la guerre, doit payer des réparations, rendre l'Alsace-Moselle à la France et réduire son armée à 100 000 hommes. Beaucoup d'Allemands le vivent comme un « diktat ».</p><p>Les empires allemand, austro-hongrois, russe et ottoman disparaissent. Pour éviter une nouvelle guerre, on crée la <b>Société des Nations</b> (SDN), voulue par le président américain <b>Wilson</b>, mais les États-Unis n'y entreront jamais.</p><p class=\"key\">Armistice le 11 novembre 1918 à Compiègne. Environ 10 millions de soldats morts. Traité de Versailles le 28 juin 1919. Naissance de la SDN.</p><p class=\"plus\"><b>Pour aller plus loin.</b> Au printemps 1918, libérée du front russe, l'Allemagne lance une dernière série d'offensives, l'<b>offensive du printemps</b>, qui échoue. Après la guerre, le <b>traité de Trianon</b> (1920) ampute la Hongrie d'environ deux tiers de son territoire. Dès 1919, l'économiste <b>Keynes</b> critique les réparations imposées à l'Allemagne dans <i>Les Conséquences économiques de la paix</i>.</p>",
        "sources": [
         {
          "label": "Wikipédia : Armistice du 11 novembre 1918",
@@ -6029,34 +6074,34 @@
         },
         {
          "type": "qcm",
-         "q": "Quel jour l'armistice est-il signé ?",
+         "q": "Quel nom porte la dernière grande offensive allemande, en 1918 ?",
          "choices": [
-          "Le 11 novembre 1918",
-          "Le 8 mai 1918",
-          "Le 14 juillet 1918",
-          "Le 28 juin 1918"
+          "L'offensive du printemps",
+          "L'offensive Broussilov",
+          "L'offensive Nivelle",
+          "L'offensive des Ardennes"
          ],
          "answer": 0,
-         "explain": "Le 11 novembre est aujourd'hui un jour férié en France.",
+         "explain": "",
          "source": {
-          "label": "Wikipédia : Armistice du 11 novembre 1918",
-          "url": "https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918"
+          "label": "Wikipédia : Offensive du printemps",
+          "url": "https://fr.wikipedia.org/wiki/Offensive_du_printemps"
          }
         },
         {
          "type": "qcm",
-         "q": "Quel maréchal commande les armées alliées en 1918 ?",
+         "q": "Quel traité de 1920 ampute la Hongrie d'environ deux tiers de son territoire ?",
          "choices": [
-          "Foch",
-          "Pétain",
-          "Joffre",
-          "Lyautey"
+          "Le traité de Trianon",
+          "Le traité de Saint-Germain",
+          "Le traité de Neuilly",
+          "Le traité de Sèvres"
          ],
          "answer": 0,
-         "explain": "Ferdinand Foch devient commandant en chef des armées alliées au printemps 1918.",
+         "explain": "Saint-Germain concerne l'Autriche, Neuilly la Bulgarie, Sèvres l'Empire ottoman.",
          "source": {
-          "label": "Wikipédia : Ferdinand Foch",
-          "url": "https://fr.wikipedia.org/wiki/Ferdinand_Foch"
+          "label": "Wikipédia : Traité de Trianon",
+          "url": "https://fr.wikipedia.org/wiki/Traité_de_Trianon"
          }
         },
         {
@@ -6089,14 +6134,19 @@
          }
         },
         {
-         "type": "number",
-         "q": "En quelle année est signé le traité de Versailles ?",
-         "answer": 1919,
-         "tolerance": 0,
-         "explain": "Le 28 juin 1919, dans la galerie des Glaces.",
+         "type": "qcm",
+         "q": "Quel économiste dénonce dès 1919 les réparations imposées à l'Allemagne ?",
+         "choices": [
+          "Keynes",
+          "Hayek",
+          "Schumpeter",
+          "Friedman"
+         ],
+         "answer": 0,
+         "explain": "Dans Les Conséquences économiques de la paix.",
          "source": {
-          "label": "Wikipédia : Traité de Versailles",
-          "url": "https://fr.wikipedia.org/wiki/Traité_de_Versailles"
+          "label": "Wikipédia : Les Conséquences économiques de la paix",
+          "url": "https://fr.wikipedia.org/wiki/Les_Conséquences_économiques_de_la_paix"
          }
         },
         {
@@ -7549,7 +7599,7 @@
        "title": "Vers la guerre et la défaite de 1940",
        "points": 20,
        "pick": 5,
-       "html": "<p>Arrivé au pouvoir en Allemagne en <b>1933</b>, <b>Adolf Hitler</b> réarme le pays et annexe l'Autriche en 1938 (l'<b>Anschluss</b>). À <b>Munich</b>, en septembre 1938, la France et le Royaume-Uni le laissent prendre une partie de la Tchécoslovaquie, espérant sauver la paix.</p><p>En août 1939, Hitler signe avec Staline le <b>pacte germano-soviétique</b> de non-agression. Le <b>1er septembre 1939</b>, l'Allemagne envahit la <b>Pologne</b> ; le 3, la France et le Royaume-Uni lui déclarent la guerre. Suit la « <b>drôle de guerre</b> » : des mois sans combats à l'ouest.</p><p>En <b>mai 1940</b>, l'armée allemande attaque par les <b>Ardennes</b>, contournant la ligne Maginot : c'est la <b>guerre éclair</b> (Blitzkrieg), avec chars et avions. L'armée française s'effondre en six semaines ; les Britanniques rembarquent à <b>Dunkerque</b>. Le maréchal <b>Pétain</b> signe l'<b>armistice</b> le <b>22 juin 1940</b>.</p><p>Depuis Londres, le <b>18 juin 1940</b>, le général <b>de Gaulle</b> lance à la radio de la BBC un appel à continuer le combat : c'est la naissance de la <b>France libre</b>.</p><p class=\"key\">Hitler au pouvoir (1933), Anschluss et Munich (1938), pacte germano-soviétique (août 1939). Invasion de la Pologne le 1er septembre 1939. Drôle de guerre. Guerre éclair par les Ardennes (mai 1940), Dunkerque, armistice du 22 juin 1940. Appel du 18 juin de de Gaulle.</p>",
+       "html": "<p>Arrivé au pouvoir en Allemagne en <b>1933</b>, <b>Adolf Hitler</b> réarme le pays et annexe l'Autriche en 1938 (l'<b>Anschluss</b>). À <b>Munich</b>, en septembre 1938, la France et le Royaume-Uni le laissent prendre une partie de la Tchécoslovaquie, espérant sauver la paix.</p><p>En août 1939, Hitler signe avec Staline le <b>pacte germano-soviétique</b> de non-agression. Le <b>1er septembre 1939</b>, l'Allemagne envahit la <b>Pologne</b> ; le 3, la France et le Royaume-Uni lui déclarent la guerre. Suit la « <b>drôle de guerre</b> » : des mois sans combats à l'ouest.</p><p>En <b>mai 1940</b>, l'armée allemande attaque par les <b>Ardennes</b>, contournant la ligne Maginot : c'est la <b>guerre éclair</b> (Blitzkrieg), avec chars et avions. L'armée française s'effondre en six semaines ; les Britanniques rembarquent à <b>Dunkerque</b>. Le maréchal <b>Pétain</b> signe l'<b>armistice</b> le <b>22 juin 1940</b>.</p><p>Depuis Londres, le <b>18 juin 1940</b>, le général <b>de Gaulle</b> lance à la radio de la BBC un appel à continuer le combat : c'est la naissance de la <b>France libre</b>.</p><p class=\"key\">Hitler au pouvoir (1933), Anschluss et Munich (1938), pacte germano-soviétique (août 1939). Invasion de la Pologne le 1er septembre 1939. Drôle de guerre. Guerre éclair par les Ardennes (mai 1940), Dunkerque, armistice du 22 juin 1940. Appel du 18 juin de de Gaulle.</p><p class=\"plus\"><b>Pour aller plus loin.</b> Par les <b>accords de Munich</b> (septembre 1938), la France et le Royaume-Uni laissent Hitler annexer les Sudètes. En juin 1940, le président du Conseil <b>Paul Reynaud</b> démissionne et Pétain lui succède. Le <b>10 juillet 1940</b>, à Vichy, <b>569</b> parlementaires votent les pleins pouvoirs à Pétain ; 80 votent contre.</p>",
        "sources": [
         {
          "label": "Wikipédia : Seconde Guerre mondiale",
@@ -7562,30 +7612,35 @@
        ],
        "questions": [
         {
-         "type": "number",
-         "q": "En quelle année Hitler arrive-t-il au pouvoir ?",
-         "answer": 1933,
-         "tolerance": 0,
-         "explain": "Il est nommé chancelier en janvier.",
+         "type": "qcm",
+         "q": "Quels accords de 1938 laissent Hitler annexer les Sudètes ?",
+         "choices": [
+          "Les accords de Munich",
+          "Le pacte d'Acier",
+          "L'Anschluss",
+          "Les accords de Locarno"
+         ],
+         "answer": 0,
+         "explain": "L'Anschluss est l'annexion de l'Autriche (mars 1938).",
          "source": {
-          "label": "Wikipédia : Adolf Hitler",
-          "url": "https://fr.wikipedia.org/wiki/Adolf_Hitler"
+          "label": "Wikipédia : Accords de Munich",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Munich"
          }
         },
         {
          "type": "qcm",
-         "q": "Quel pays l'Allemagne envahit-elle le 1er septembre 1939 ?",
+         "q": "Quel président du Conseil démissionne le 16 juin 1940, laissant la place à Pétain ?",
          "choices": [
-          "La Pologne",
-          "La France",
-          "La Belgique",
-          "L'URSS"
+          "Paul Reynaud",
+          "Édouard Daladier",
+          "Léon Blum",
+          "Pierre Laval"
          ],
          "answer": 0,
-         "explain": "Ce qui déclenche la guerre.",
+         "explain": "",
          "source": {
-          "label": "Wikipédia : Seconde Guerre mondiale",
-          "url": "https://fr.wikipedia.org/wiki/Seconde_Guerre_mondiale"
+          "label": "Wikipédia : Paul Reynaud",
+          "url": "https://fr.wikipedia.org/wiki/Paul_Reynaud"
          }
         },
         {
@@ -7667,19 +7722,14 @@
          }
         },
         {
-         "type": "qcm",
-         "q": "D'où de Gaulle lance-t-il son appel du 18 juin ?",
-         "choices": [
-          "De Londres, à la BBC",
-          "D'Alger",
-          "De Paris",
-          "De New York"
-         ],
-         "answer": 0,
-         "explain": "Peu de Français l'entendent en direct.",
+         "type": "number",
+         "q": "Combien de parlementaires votent les pleins pouvoirs à Pétain le 10 juillet 1940 ?",
+         "answer": 569,
+         "tolerance": 10,
+         "explain": "80 votent contre.",
          "source": {
-          "label": "Wikipédia : Appel du 18 Juin",
-          "url": "https://fr.wikipedia.org/wiki/Appel_du_18_Juin"
+          "label": "Wikipédia : Loi constitutionnelle du 10 juillet 1940",
+          "url": "https://fr.wikipedia.org/wiki/Loi_constitutionnelle_du_10_juillet_1940"
          }
         },
         {
@@ -7713,7 +7763,7 @@
        "title": "La France occupée : Vichy et la Résistance",
        "points": 20,
        "pick": 5,
-       "html": "<p>Après l'armistice, la France est coupée en deux : une <b>zone occupée</b> au nord et à l'ouest, et une <b>zone libre</b> au sud, jusqu'en novembre 1942. Le gouvernement du maréchal <b>Pétain</b> s'installe à <b>Vichy</b>. Il supprime la République et la remplace par l'<b>État français</b>, avec la devise « <b>Travail, Famille, Patrie</b> ».</p><p>Pétain choisit la <b>collaboration</b> avec l'Allemagne après sa rencontre avec Hitler à <b>Montoire</b> en octobre 1940. Vichy adopte des lois antisémites et sa police participe aux arrestations de Juifs, comme lors de la <b>rafle du Vél' d'Hiv</b>, à Paris, les 16 et 17 juillet <b>1942</b>. En 1943, le <b>STO</b> (service du travail obligatoire) envoie des jeunes Français travailler en Allemagne ; beaucoup fuient dans les <b>maquis</b>.</p><p>La <b>Résistance</b> naît dans l'ombre : journaux clandestins, sabotages, renseignement. Envoyé par de Gaulle, <b>Jean Moulin</b> unifie les mouvements dans le <b>Conseil national de la Résistance</b> (CNR) en 1943, avant d'être arrêté et de mourir sous la torture.</p><p class=\"key\">Zone occupée et zone libre. Pétain à Vichy : l'État français, « Travail, Famille, Patrie ». Collaboration (Montoire, 1940). Rafle du Vél' d'Hiv (juillet 1942). STO et maquis. Jean Moulin unifie la Résistance (CNR, 1943).</p>",
+       "html": "<p>Après l'armistice, la France est coupée en deux : une <b>zone occupée</b> au nord et à l'ouest, et une <b>zone libre</b> au sud, jusqu'en novembre 1942. Le gouvernement du maréchal <b>Pétain</b> s'installe à <b>Vichy</b>. Il supprime la République et la remplace par l'<b>État français</b>, avec la devise « <b>Travail, Famille, Patrie</b> ».</p><p>Pétain choisit la <b>collaboration</b> avec l'Allemagne après sa rencontre avec Hitler à <b>Montoire</b> en octobre 1940. Vichy adopte des lois antisémites et sa police participe aux arrestations de Juifs, comme lors de la <b>rafle du Vél' d'Hiv</b>, à Paris, les 16 et 17 juillet <b>1942</b>. En 1943, le <b>STO</b> (service du travail obligatoire) envoie des jeunes Français travailler en Allemagne ; beaucoup fuient dans les <b>maquis</b>.</p><p>La <b>Résistance</b> naît dans l'ombre : journaux clandestins, sabotages, renseignement. Envoyé par de Gaulle, <b>Jean Moulin</b> unifie les mouvements dans le <b>Conseil national de la Résistance</b> (CNR) en 1943, avant d'être arrêté et de mourir sous la torture.</p><p class=\"key\">Zone occupée et zone libre. Pétain à Vichy : l'État français, « Travail, Famille, Patrie ». Collaboration (Montoire, 1940). Rafle du Vél' d'Hiv (juillet 1942). STO et maquis. Jean Moulin unifie la Résistance (CNR, 1943).</p><p class=\"plus\"><b>Pour aller plus loin.</b> Dès le <b>3 octobre 1940</b>, sans demande allemande, Vichy adopte un <b>statut des Juifs</b> qui les exclut de nombreuses professions. Le <b>22 juin 1942</b>, le chef du gouvernement <b>Pierre Laval</b> déclare publiquement souhaiter la victoire de l'Allemagne. <b>Jean Moulin</b> est arrêté le <b>21 juin 1943</b> à <b>Caluire</b>, près de Lyon, et meurt des suites des tortures infligées par la Gestapo de Klaus Barbie.</p>",
        "sources": [
         {
          "label": "Wikipédia : Régime de Vichy",
@@ -7727,34 +7777,34 @@
        "questions": [
         {
          "type": "qcm",
-         "q": "Dans quelle ville s'installe le gouvernement de Pétain ?",
+         "q": "Quelle loi de Vichy d'octobre 1940 exclut les Juifs de nombreuses professions ?",
          "choices": [
-          "Vichy",
-          "Paris",
-          "Bordeaux",
-          "Lyon"
+          "Le statut des Juifs",
+          "Le Service du travail obligatoire",
+          "La Charte du travail",
+          "La loi Pétain"
          ],
          "answer": 0,
-         "explain": "Une ville thermale de l'Allier.",
+         "explain": "Adoptée sans demande allemande.",
          "source": {
-          "label": "Wikipédia : Régime de Vichy",
-          "url": "https://fr.wikipedia.org/wiki/Régime_de_Vichy"
+          "label": "Wikipédia : Lois sur le statut des Juifs du régime de Vichy",
+          "url": "https://fr.wikipedia.org/wiki/Lois_sur_le_statut_des_Juifs_du_régime_de_Vichy"
          }
         },
         {
          "type": "qcm",
-         "q": "Quelle est la devise de l'État français ?",
+         "q": "Quel chef du gouvernement de Vichy déclare en 1942 souhaiter la victoire de l'Allemagne ?",
          "choices": [
-          "Travail, Famille, Patrie",
-          "Liberté, Égalité, Fraternité",
-          "Honneur et Patrie",
-          "Dieu et mon droit"
+          "Pierre Laval",
+          "François Darlan",
+          "Philippe Pétain",
+          "Joseph Darnand"
          ],
          "answer": 0,
-         "explain": "Elle remplace la devise républicaine.",
+         "explain": "",
          "source": {
-          "label": "Wikipédia : Régime de Vichy",
-          "url": "https://fr.wikipedia.org/wiki/Régime_de_Vichy"
+          "label": "Wikipédia : Pierre Laval",
+          "url": "https://fr.wikipedia.org/wiki/Pierre_Laval"
          }
         },
         {
@@ -7774,14 +7824,19 @@
          }
         },
         {
-         "type": "number",
-         "q": "En quelle année a lieu la rafle du Vél' d'Hiv ?",
-         "answer": 1942,
-         "tolerance": 0,
-         "explain": "Les 16 et 17 juillet, à Paris.",
+         "type": "qcm",
+         "q": "Où Jean Moulin est-il arrêté en juin 1943 ?",
+         "choices": [
+          "À Caluire, près de Lyon",
+          "À Paris",
+          "À Marseille",
+          "À Bordeaux"
+         ],
+         "answer": 0,
+         "explain": "Par la Gestapo de Klaus Barbie.",
          "source": {
-          "label": "Wikipédia : Rafle du Vélodrome d'Hiver",
-          "url": "https://fr.wikipedia.org/wiki/Rafle_du_Vélodrome_d'Hiver"
+          "label": "Wikipédia : Jean Moulin",
+          "url": "https://fr.wikipedia.org/wiki/Jean_Moulin"
          }
         },
         {
@@ -7868,7 +7923,7 @@
        "title": "Une guerre mondiale",
        "points": 20,
        "pick": 5,
-       "html": "<p>En 1940, le Royaume-Uni de <b>Winston Churchill</b> résiste seul, et gagne la <b>bataille d'Angleterre</b> dans les airs. Le <b>22 juin 1941</b>, Hitler rompt le pacte et envahit l'<b>URSS</b> : c'est l'opération <b>Barbarossa</b>.</p><p>Le <b>7 décembre 1941</b>, le Japon attaque par surprise la flotte américaine à <b>Pearl Harbor</b>, à Hawaï. Les <b>États-Unis</b> entrent en guerre. Le conflit devient vraiment <b>mondial</b> : d'un côté l'<b>Axe</b> (Allemagne, Italie, Japon), de l'autre les <b>Alliés</b>.</p><p>Le tournant arrive en 1942-1943. Les Américains battent la marine japonaise à <b>Midway</b> (juin 1942). Les Britanniques arrêtent Rommel à <b>El-Alamein</b>, en Égypte. Surtout, l'Armée rouge encercle et écrase la VIᵉ armée allemande à <b>Stalingrad</b>, qui capitule en <b>février 1943</b>, au terme de l'une des batailles les plus meurtrières de l'Histoire.</p><p class=\"key\">Churchill et la bataille d'Angleterre. Opération Barbarossa contre l'URSS (22 juin 1941). Pearl Harbor (7 décembre 1941) : les États-Unis entrent en guerre. L'Axe contre les Alliés. Tournants : Midway, El-Alamein, Stalingrad (février 1943).</p>",
+       "html": "<p>En 1940, le Royaume-Uni de <b>Winston Churchill</b> résiste seul, et gagne la <b>bataille d'Angleterre</b> dans les airs. Le <b>22 juin 1941</b>, Hitler rompt le pacte et envahit l'<b>URSS</b> : c'est l'opération <b>Barbarossa</b>.</p><p>Le <b>7 décembre 1941</b>, le Japon attaque par surprise la flotte américaine à <b>Pearl Harbor</b>, à Hawaï. Les <b>États-Unis</b> entrent en guerre. Le conflit devient vraiment <b>mondial</b> : d'un côté l'<b>Axe</b> (Allemagne, Italie, Japon), de l'autre les <b>Alliés</b>.</p><p>Le tournant arrive en 1942-1943. Les Américains battent la marine japonaise à <b>Midway</b> (juin 1942). Les Britanniques arrêtent Rommel à <b>El-Alamein</b>, en Égypte. Surtout, l'Armée rouge encercle et écrase la VIᵉ armée allemande à <b>Stalingrad</b>, qui capitule en <b>février 1943</b>, au terme de l'une des batailles les plus meurtrières de l'Histoire.</p><p class=\"key\">Churchill et la bataille d'Angleterre. Opération Barbarossa contre l'URSS (22 juin 1941). Pearl Harbor (7 décembre 1941) : les États-Unis entrent en guerre. L'Axe contre les Alliés. Tournants : Midway, El-Alamein, Stalingrad (février 1943).</p><p class=\"plus\"><b>Pour aller plus loin.</b> La loi américaine du <b>prêt-bail</b> (mars 1941) permet d'armer le Royaume-Uni puis l'URSS avant même l'entrée en guerre des États-Unis. Le <b>siège de Léningrad</b> dure près de <b>900 jours</b> (1941-1944) et cause la mort d'environ un million de civils. À l'été 1943, la bataille de <b>Koursk</b> est l'un des plus grands affrontements de chars de l'histoire.</p>",
        "sources": [
         {
          "label": "Wikipédia : Seconde Guerre mondiale",
@@ -7898,34 +7953,34 @@
         },
         {
          "type": "qcm",
-         "q": "Quelle base américaine le Japon attaque-t-il le 7 décembre 1941 ?",
+         "q": "Quelle loi américaine de 1941 permet d'armer le Royaume-Uni avant l'entrée en guerre ?",
          "choices": [
-          "Pearl Harbor",
-          "Midway",
-          "San Francisco",
-          "Guam"
+          "Le prêt-bail",
+          "Le plan Marshall",
+          "Le New Deal",
+          "La loi de neutralité"
          ],
          "answer": 0,
-         "explain": "À Hawaï.",
+         "explain": "",
          "source": {
-          "label": "Wikipédia : Attaque de Pearl Harbor",
-          "url": "https://fr.wikipedia.org/wiki/Attaque_de_Pearl_Harbor"
+          "label": "Wikipédia : Prêt-bail",
+          "url": "https://fr.wikipedia.org/wiki/Prêt-bail"
          }
         },
         {
          "type": "qcm",
-         "q": "Quels pays forment l'Axe ?",
+         "q": "Combien de temps dure environ le siège de Léningrad ?",
          "choices": [
-          "Allemagne, Italie, Japon",
-          "Allemagne, URSS, Japon",
-          "Allemagne, Espagne, Italie",
-          "Allemagne, Autriche, Hongrie"
+          "Près de 900 jours",
+          "Trois mois",
+          "Un an",
+          "Cinq ans"
          ],
          "answer": 0,
-         "explain": "Face aux Alliés.",
+         "explain": "De septembre 1941 à janvier 1944.",
          "source": {
-          "label": "Wikipédia : Puissances de l'Axe",
-          "url": "https://fr.wikipedia.org/wiki/Puissances_de_l'Axe"
+          "label": "Wikipédia : Siège de Léningrad",
+          "url": "https://fr.wikipedia.org/wiki/Siège_de_Léningrad"
          }
         },
         {
@@ -7943,18 +7998,18 @@
         },
         {
          "type": "qcm",
-         "q": "Quel Premier ministre britannique incarne la résistance à Hitler ?",
+         "q": "Quelle bataille de l'été 1943 est l'un des plus grands affrontements de chars de l'histoire ?",
          "choices": [
-          "Winston Churchill",
-          "Neville Chamberlain",
-          "Clement Attlee",
-          "Anthony Eden"
+          "Koursk",
+          "Stalingrad",
+          "El-Alamein",
+          "Kharkov"
          ],
          "answer": 0,
-         "explain": "« Du sang, du labeur, des larmes et de la sueur. »",
+         "explain": "",
          "source": {
-          "label": "Wikipédia : Winston Churchill",
-          "url": "https://fr.wikipedia.org/wiki/Winston_Churchill"
+          "label": "Wikipédia : Bataille de Koursk",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Koursk"
          }
         },
         {
@@ -8042,7 +8097,7 @@
        "title": "La Shoah",
        "points": 20,
        "pick": 5,
-       "html": "<p>Pour l'idéologie nazie, les <b>Juifs</b> sont une « race » ennemie. Dès 1933, ils sont exclus de la société allemande, puis, dans les territoires conquis, enfermés dans des <b>ghettos</b>, comme celui de <b>Varsovie</b>, où ils meurent de faim et de maladie.</p><p>Avec l'invasion de l'URSS en 1941, des unités mobiles, les <b>Einsatzgruppen</b>, fusillent des centaines de milliers de Juifs. En janvier <b>1942</b>, la <b>conférence de Wannsee</b> organise la « <b>solution finale</b> » : l'extermination de tous les Juifs d'Europe.</p><p>Les déportés sont envoyés en train vers des <b>centres de mise à mort</b> équipés de <b>chambres à gaz</b>. Le plus grand est <b>Auschwitz-Birkenau</b>, en Pologne, libéré par l'Armée rouge le <b>27 janvier 1945</b>. Environ <b>six millions de Juifs</b> sont assassinés. Les Tsiganes sont aussi victimes d'un génocide.</p><p>Le mot hébreu <b>Shoah</b> signifie « catastrophe ». Le <i>Journal</i> d'<b>Anne Frank</b>, jeune fille juive cachée à Amsterdam et morte en déportation, en est devenu un témoignage universel.</p><p class=\"key\">Exclusion, ghettos (Varsovie), Einsatzgruppen. Wannsee (janvier 1942) : la « solution finale ». Centres de mise à mort, Auschwitz-Birkenau libéré le 27 janvier 1945. Six millions de Juifs assassinés. Anne Frank.</p>",
+       "html": "<p>Pour l'idéologie nazie, les <b>Juifs</b> sont une « race » ennemie. Dès 1933, ils sont exclus de la société allemande, puis, dans les territoires conquis, enfermés dans des <b>ghettos</b>, comme celui de <b>Varsovie</b>, où ils meurent de faim et de maladie.</p><p>Avec l'invasion de l'URSS en 1941, des unités mobiles, les <b>Einsatzgruppen</b>, fusillent des centaines de milliers de Juifs. En janvier <b>1942</b>, la <b>conférence de Wannsee</b> organise la « <b>solution finale</b> » : l'extermination de tous les Juifs d'Europe.</p><p>Les déportés sont envoyés en train vers des <b>centres de mise à mort</b> équipés de <b>chambres à gaz</b>. Le plus grand est <b>Auschwitz-Birkenau</b>, en Pologne, libéré par l'Armée rouge le <b>27 janvier 1945</b>. Environ <b>six millions de Juifs</b> sont assassinés. Les Tsiganes sont aussi victimes d'un génocide.</p><p>Le mot hébreu <b>Shoah</b> signifie « catastrophe ». Le <i>Journal</i> d'<b>Anne Frank</b>, jeune fille juive cachée à Amsterdam et morte en déportation, en est devenu un témoignage universel.</p><p class=\"key\">Exclusion, ghettos (Varsovie), Einsatzgruppen. Wannsee (janvier 1942) : la « solution finale ». Centres de mise à mort, Auschwitz-Birkenau libéré le 27 janvier 1945. Six millions de Juifs assassinés. Anne Frank.</p><p class=\"plus\"><b>Pour aller plus loin.</b> À <b>Treblinka</b>, en Pologne, entre 700 000 et 900 000 personnes, pour la plupart juives, sont assassinées en un peu plus d'un an, dans le cadre de l'<b>opération Reinhard</b> (Belzec, Sobibor, Treblinka). En <b>avril 1943</b>, les derniers Juifs du ghetto de Varsovie se soulèvent : c'est l'<b>insurrection du ghetto de Varsovie</b>.</p>",
        "sources": [
         {
          "label": "Wikipédia : Shoah",
@@ -8068,18 +8123,18 @@
         },
         {
          "type": "qcm",
-         "q": "Que signifie le mot hébreu « Shoah » ?",
+         "q": "Quel centre de mise à mort fait entre 700 000 et 900 000 victimes en un peu plus d'un an ?",
          "choices": [
-          "Catastrophe",
-          "Exil",
-          "Mémoire",
-          "Prière"
+          "Treblinka",
+          "Dachau",
+          "Buchenwald",
+          "Ravensbrück"
          ],
          "answer": 0,
-         "explain": "On parle aussi d'Holocauste.",
+         "explain": "Dachau, Buchenwald et Ravensbrück sont des camps de concentration.",
          "source": {
-          "label": "Wikipédia : Shoah",
-          "url": "https://fr.wikipedia.org/wiki/Shoah"
+          "label": "Wikipédia : Treblinka",
+          "url": "https://fr.wikipedia.org/wiki/Treblinka"
          }
         },
         {
@@ -8098,13 +8153,13 @@
         },
         {
          "type": "number",
-         "q": "En quelle année Auschwitz est-il libéré ?",
-         "answer": 1945,
+         "q": "En quelle année éclate l'insurrection du ghetto de Varsovie ?",
+         "answer": 1943,
          "tolerance": 0,
-         "explain": "Le 27 janvier, par l'Armée rouge. Ce jour est la journée internationale de la mémoire de l'Holocauste.",
+         "explain": "En avril 1943.",
          "source": {
-          "label": "Wikipédia : Auschwitz",
-          "url": "https://fr.wikipedia.org/wiki/Auschwitz"
+          "label": "Wikipédia : Insurrection du ghetto de Varsovie",
+          "url": "https://fr.wikipedia.org/wiki/Insurrection_du_ghetto_de_Varsovie"
          }
         },
         {
@@ -8156,16 +8211,19 @@
          }
         },
         {
-         "type": "text",
-         "q": "Quelle jeune fille juive a tenu un journal célèbre, cachée à Amsterdam ?",
-         "answers": [
-          "Anne Frank",
-          "Frank"
+         "type": "qcm",
+         "q": "Quel nom porte l'extermination des Juifs de Pologne à Belzec, Sobibor et Treblinka ?",
+         "choices": [
+          "L'opération Reinhard",
+          "La nuit de Cristal",
+          "L'opération Barbarossa",
+          "La conférence de Wannsee"
          ],
-         "explain": "Elle meurt à Bergen-Belsen en 1945.",
+         "answer": 0,
+         "explain": "",
          "source": {
-          "label": "Wikipédia : Anne Frank",
-          "url": "https://fr.wikipedia.org/wiki/Anne_Frank"
+          "label": "Wikipédia : Opération Reinhard",
+          "url": "https://fr.wikipedia.org/wiki/Opération_Reinhard"
          }
         },
         {
@@ -8199,7 +8257,7 @@
        "title": "Le Débarquement et la fin de la guerre",
        "points": 20,
        "pick": 5,
-       "html": "<p>Le <b>6 juin 1944</b>, le <b>Jour J</b>, les Alliés débarquent en <b>Normandie</b> : c'est l'opération <b>Overlord</b>, le plus grand débarquement de l'Histoire, sur cinq plages aux noms de code <b>Utah</b>, <b>Omaha</b>, <b>Gold</b>, <b>Juno</b> et <b>Sword</b>. Un second débarquement a lieu en <b>Provence</b> le 15 août. <b>Paris</b> est libéré le <b>25 août 1944</b>.</p><p>Pris en étau entre les Alliés à l'ouest et l'Armée rouge à l'est, le Reich s'effondre. Hitler se suicide dans son bunker de Berlin le 30 avril 1945, et l'Allemagne capitule le <b>8 mai 1945</b>.</p><p>Le Japon refuse de se rendre. Les États-Unis larguent deux <b>bombes atomiques</b> : sur <b>Hiroshima</b> le 6 août 1945, puis sur <b>Nagasaki</b> le 9 août. Le Japon capitule le <b>2 septembre 1945</b>.</p><p>La guerre a fait environ <b>60 millions de morts</b>, en majorité des civils. Les vainqueurs créent l'<b>ONU</b> en 1945 et jugent les chefs nazis au <b>procès de Nuremberg</b>.</p><p class=\"key\">Débarquement en Normandie le 6 juin 1944 (Overlord, cinq plages), en Provence le 15 août. Libération de Paris le 25 août 1944. Capitulation allemande le 8 mai 1945. Hiroshima et Nagasaki (6 et 9 août 1945). Capitulation japonaise le 2 septembre. Environ 60 millions de morts. ONU, Nuremberg.</p>",
+       "html": "<p>Le <b>6 juin 1944</b>, le <b>Jour J</b>, les Alliés débarquent en <b>Normandie</b> : c'est l'opération <b>Overlord</b>, le plus grand débarquement de l'Histoire, sur cinq plages aux noms de code <b>Utah</b>, <b>Omaha</b>, <b>Gold</b>, <b>Juno</b> et <b>Sword</b>. Un second débarquement a lieu en <b>Provence</b> le 15 août. <b>Paris</b> est libéré le <b>25 août 1944</b>.</p><p>Pris en étau entre les Alliés à l'ouest et l'Armée rouge à l'est, le Reich s'effondre. Hitler se suicide dans son bunker de Berlin le 30 avril 1945, et l'Allemagne capitule le <b>8 mai 1945</b>.</p><p>Le Japon refuse de se rendre. Les États-Unis larguent deux <b>bombes atomiques</b> : sur <b>Hiroshima</b> le 6 août 1945, puis sur <b>Nagasaki</b> le 9 août. Le Japon capitule le <b>2 septembre 1945</b>.</p><p>La guerre a fait environ <b>60 millions de morts</b>, en majorité des civils. Les vainqueurs créent l'<b>ONU</b> en 1945 et jugent les chefs nazis au <b>procès de Nuremberg</b>.</p><p class=\"key\">Débarquement en Normandie le 6 juin 1944 (Overlord, cinq plages), en Provence le 15 août. Libération de Paris le 25 août 1944. Capitulation allemande le 8 mai 1945. Hiroshima et Nagasaki (6 et 9 août 1945). Capitulation japonaise le 2 septembre. Environ 60 millions de morts. ONU, Nuremberg.</p><p class=\"plus\"><b>Pour aller plus loin.</b> L'<b>opération Fortitude</b> fait croire aux Allemands que le vrai débarquement aura lieu dans le Pas-de-Calais. Le <b>15 août 1944</b>, un second débarquement a lieu en Provence : l'<b>opération Dragoon</b>, avec de nombreuses troupes françaises. En décembre 1944, la contre-offensive allemande des <b>Ardennes</b> surprend les Alliés, avant d'être repoussée.</p>",
        "sources": [
         {
          "label": "Wikipédia : Débarquement de Normandie",
@@ -8213,18 +8271,18 @@
        "questions": [
         {
          "type": "qcm",
-         "q": "À quelle date a lieu le débarquement de Normandie ?",
+         "q": "Quelle opération fait croire aux Allemands à un débarquement dans le Pas-de-Calais ?",
          "choices": [
-          "6 juin 1944",
-          "8 mai 1945",
-          "18 juin 1940",
-          "25 août 1944"
+          "Fortitude",
+          "Overlord",
+          "Neptune",
+          "Market Garden"
          ],
          "answer": 0,
-         "explain": "Le Jour J.",
+         "explain": "Neptune est la phase navale d'Overlord.",
          "source": {
-          "label": "Wikipédia : Débarquement de Normandie",
-          "url": "https://fr.wikipedia.org/wiki/Débarquement_de_Normandie"
+          "label": "Wikipédia : Opération Fortitude",
+          "url": "https://fr.wikipedia.org/wiki/Opération_Fortitude"
          }
         },
         {
@@ -8293,18 +8351,18 @@
         },
         {
          "type": "qcm",
-         "q": "Sur quelle ville tombe la première bombe atomique ?",
+         "q": "Quel nom porte le débarquement de Provence du 15 août 1944 ?",
          "choices": [
-          "Hiroshima",
-          "Nagasaki",
-          "Tokyo",
-          "Kyoto"
+          "L'opération Dragoon",
+          "L'opération Torch",
+          "L'opération Husky",
+          "L'opération Jubilee"
          ],
          "answer": 0,
-         "explain": "Le 6 août 1945.",
+         "explain": "Torch : Afrique du Nord (1942) ; Husky : Sicile (1943) ; Jubilee : Dieppe (1942).",
          "source": {
-          "label": "Wikipédia : Bombardements atomiques d'Hiroshima et Nagasaki",
-          "url": "https://fr.wikipedia.org/wiki/Bombardements_atomiques_d'Hiroshima_et_Nagasaki"
+          "label": "Wikipédia : Débarquement de Provence",
+          "url": "https://fr.wikipedia.org/wiki/Débarquement_de_Provence"
          }
         },
         {
@@ -8325,18 +8383,18 @@
         },
         {
          "type": "qcm",
-         "q": "Quelle organisation internationale est créée en 1945 ?",
+         "q": "Quelle contre-offensive allemande de décembre 1944 surprend les Alliés ?",
          "choices": [
-          "L'ONU",
-          "L'OTAN",
-          "L'Union européenne",
-          "La Société des Nations"
+          "La bataille des Ardennes",
+          "La bataille de Normandie",
+          "La bataille d'Arnhem",
+          "La bataille de Berlin"
          ],
          "answer": 0,
-         "explain": "La SDN, créée en 1920, avait échoué.",
+         "explain": "",
          "source": {
-          "label": "Wikipédia : Organisation des Nations unies",
-          "url": "https://fr.wikipedia.org/wiki/Organisation_des_Nations_unies"
+          "label": "Wikipédia : Bataille des Ardennes",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_des_Ardennes"
          }
         },
         {
@@ -11709,6 +11767,334 @@
          "caption": "L'hémicycle du Parlement européen à Strasbourg, 2014.",
          "credit": "CC BY-SA 3.0, Diliff, Wikimedia Commons",
          "page": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Après 1945"
+    },
+    {
+     "id": "11-septembre",
+     "title": "Le 11 Septembre et ses suites",
+     "emoji": "🗽",
+     "bonus": 20,
+     "description": "Les attentats de 2001, puis l'Afghanistan, l'Irak et la traque de Ben Laden.",
+     "lessons": [
+      {
+       "id": "sep-1",
+       "title": "Le 11 septembre 2001",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>11 septembre 2001</b>, <b>19 terroristes</b> du réseau <b>Al-Qaïda</b>, dirigé par <b>Oussama ben Laden</b>, détournent <b>quatre avions de ligne</b> américains. Deux s'écrasent sur les tours jumelles du <b>World Trade Center</b>, à New York, à 8 h 46 et 9 h 03 ; les deux tours s'effondrent en moins de deux heures. Un troisième frappe le <b>Pentagone</b>, près de Washington.</p><p>Dans le quatrième avion, le <b>vol United 93</b>, les passagers, informés par téléphone des autres attaques, se révoltent contre les pirates : l'appareil s'écrase dans un champ de <b>Pennsylvanie</b>, près de Shanksville, sans atteindre sa cible à Washington. Les attentats font <b>2 977 morts</b>. Le chef opérationnel des pirates est <b>Mohammed Atta</b> ; quinze des dix-neuf sont saoudiens.</p><p>Le lendemain, le journal <i>Le Monde</i> titre son éditorial « <b>Nous sommes tous Américains</b> ». Pour la première fois de son histoire, l'<b>OTAN</b> invoque l'<b>article 5</b> de son traité : une attaque contre un membre est une attaque contre tous.</p><p class=\"key\">11 septembre 2001 : 19 terroristes d'Al-Qaïda (Ben Laden), 4 avions détournés. World Trade Center (deux tours effondrées), Pentagone, vol United 93 écrasé en Pennsylvanie après la révolte des passagers. Près de 3 000 morts. Mohammed Atta ; quinze pirates saoudiens. « Nous sommes tous Américains » (Le Monde). Première invocation de l'article 5 de l'OTAN.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Attentats du 11 septembre 2001",
+         "url": "https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "Combien de terroristes participent aux attentats du 11 septembre ?",
+         "answer": 19,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Attentats du 11 septembre 2001",
+          "url": "https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien d'avions sont détournés le 11 septembre 2001 ?",
+         "answer": 4,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Attentats du 11 septembre 2001",
+          "url": "https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel bâtiment est frappé par le troisième avion ?",
+         "choices": [
+          "Le Pentagone",
+          "La Maison-Blanche",
+          "Le Capitole",
+          "L'Empire State Building"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Attentats du 11 septembre 2001",
+          "url": "https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où s'écrase le vol United 93 ?",
+         "choices": [
+          "Dans un champ de Pennsylvanie",
+          "Sur le Capitole",
+          "Dans l'Hudson",
+          "Sur la Maison-Blanche"
+         ],
+         "answer": 0,
+         "explain": "Près de Shanksville.",
+         "source": {
+          "label": "Wikipédia : Vol 93 United Airlines",
+          "url": "https://fr.wikipedia.org/wiki/Vol_93_United_Airlines"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi le vol United 93 n'atteint-il pas sa cible ?",
+         "choices": [
+          "Les passagers, informés des autres attaques, se révoltent",
+          "L'aviation l'abat au-dessus de New York",
+          "Les pirates se trompent de ville",
+          "Il tombe en panne de carburant"
+         ],
+         "answer": 0,
+         "explain": "Ils avaient appris par téléphone le sort des autres avions.",
+         "source": {
+          "label": "Wikipédia : Vol 93 United Airlines",
+          "url": "https://fr.wikipedia.org/wiki/Vol_93_United_Airlines"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle nationalité ont quinze des dix-neuf pirates ?",
+         "choices": [
+          "Saoudienne",
+          "Afghane",
+          "Irakienne",
+          "Pakistanaise"
+         ],
+         "answer": 0,
+         "explain": "Aucun n'est afghan ni irakien.",
+         "source": {
+          "label": "Wikipédia : Attentats du 11 septembre 2001",
+          "url": "https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est le chef opérationnel des pirates de l'air ?",
+         "choices": [
+          "Mohammed Atta",
+          "Oussama ben Laden",
+          "Ayman al-Zawahiri",
+          "Khalid Cheikh Mohammed"
+         ],
+         "answer": 0,
+         "explain": "Ben Laden commande, Khalid Cheikh Mohammed a conçu le plan.",
+         "source": {
+          "label": "Wikipédia : Mohammed Atta",
+          "url": "https://fr.wikipedia.org/wiki/Mohammed_Atta"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel journal français titre son éditorial « Nous sommes tous Américains » ?",
+         "choices": [
+          "Le Monde",
+          "Le Figaro",
+          "Libération",
+          "L'Humanité"
+         ],
+         "answer": 0,
+         "explain": "Le 12 septembre 2001.",
+         "source": {
+          "label": "Wikipédia : Attentats du 11 septembre 2001",
+          "url": "https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle première l'OTAN connaît-elle après le 11 septembre ?",
+         "choices": [
+          "L'invocation de l'article 5 (défense collective)",
+          "Sa dissolution",
+          "L'entrée de la Russie",
+          "Le bombardement de New York"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Organisation du traité de l'Atlantique nord",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_du_traité_de_l'Atlantique_nord"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de morts font environ les attentats du 11 septembre ?",
+         "answer": 3000,
+         "tolerance": 200,
+         "explain": "Environ 2 977 victimes, sans compter les terroristes.",
+         "source": {
+          "label": "Wikipédia : Attentats du 11 septembre 2001",
+          "url": "https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001"
+         }
+        }
+       ]
+      },
+      {
+       "id": "sep-2",
+       "title": "La « guerre contre le terrorisme »",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le président <b>George W. Bush</b> déclare la « <b>guerre contre le terrorisme</b> ». Le <b>7 octobre 2001</b>, les États-Unis attaquent l'<b>Afghanistan</b>, où le régime des <b>talibans</b> abrite Ben Laden ; les talibans sont chassés du pouvoir en quelques semaines. Aux États-Unis, le <b>Patriot Act</b> (octobre 2001) élargit les pouvoirs de surveillance, et la prison de <b>Guantánamo</b>, sur une base américaine à Cuba, reçoit ses premiers détenus en janvier 2002.</p><p>En <b>2003</b>, les États-Unis envahissent l'<b>Irak</b> de Saddam Hussein, accusé de détenir des <b>armes de destruction massive</b> : aucune ne sera trouvée. La France, par la voix de Dominique de Villepin à l'ONU, s'y oppose. L'Irak n'avait par ailleurs aucun lien démontré avec les attentats.</p><p>Ben Laden est tué le <b>2 mai 2011</b> par un commando américain à <b>Abbottabad</b>, au <b>Pakistan</b>. Après vingt ans de guerre, les dernières troupes américaines quittent l'Afghanistan en <b>août 2021</b>, et les <b>talibans</b> reprennent aussitôt le pouvoir. À New York, le <b>One World Trade Center</b>, haut de 541 m, ouvre en 2014.</p><p class=\"key\">Bush : « guerre contre le terrorisme ». Afghanistan (7 octobre 2001), chute des talibans. Patriot Act (2001), Guantánamo (janvier 2002). Irak (2003) : armes de destruction massive jamais trouvées, opposition de la France. Ben Laden tué à Abbottabad, Pakistan (2 mai 2011). Retrait d'Afghanistan (août 2021), retour des talibans. One World Trade Center (2014).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Guerre contre le terrorisme",
+         "url": "https://fr.wikipedia.org/wiki/Guerre_contre_le_terrorisme"
+        },
+        {
+         "label": "Wikipédia : Guerre d'Afghanistan (2001-2021)",
+         "url": "https://fr.wikipedia.org/wiki/Guerre_d'Afghanistan_(2001-2021)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel pays les États-Unis attaquent-ils dès octobre 2001 ?",
+         "choices": [
+          "L'Afghanistan",
+          "L'Irak",
+          "L'Iran",
+          "La Syrie"
+         ],
+         "answer": 0,
+         "explain": "Le 7 octobre 2001.",
+         "source": {
+          "label": "Wikipédia : Guerre d'Afghanistan (2001-2021)",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Afghanistan_(2001-2021)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel régime abritait Ben Laden en Afghanistan ?",
+         "choices": [
+          "Les talibans",
+          "Les moudjahidines de Massoud",
+          "Le régime communiste",
+          "Une monarchie"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Talibans",
+          "url": "https://fr.wikipedia.org/wiki/Talibans"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle loi américaine d'octobre 2001 élargit les pouvoirs de surveillance ?",
+         "choices": [
+          "Le Patriot Act",
+          "Le Freedom Act",
+          "Le Homeland Act",
+          "Le Clean Act"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : USA PATRIOT Act",
+          "url": "https://fr.wikipedia.org/wiki/USA_PATRIOT_Act"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où se trouve la prison de Guantánamo ?",
+         "choices": [
+          "Sur une base américaine à Cuba",
+          "En Floride",
+          "En Afghanistan",
+          "À Porto Rico"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Camp de Guantánamo",
+          "url": "https://fr.wikipedia.org/wiki/Camp_de_Guantánamo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel argument est avancé pour envahir l'Irak en 2003 ?",
+         "choices": [
+          "La présence d'armes de destruction massive",
+          "L'implication de l'Irak dans le 11 Septembre, prouvée",
+          "L'invasion du Koweït",
+          "Un attentat irakien à Washington"
+         ],
+         "answer": 0,
+         "explain": "Aucune arme de ce type ne sera trouvée.",
+         "source": {
+          "label": "Wikipédia : Guerre d'Irak",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Irak"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi l'invasion de l'Irak est-elle souvent jugée sans lien avec le 11 Septembre ?",
+         "choices": [
+          "Aucun lien entre le régime de Saddam Hussein et les attentats n'a été démontré",
+          "Saddam Hussein était mort",
+          "L'Irak avait aidé les États-Unis",
+          "Les pirates étaient tous irakiens"
+         ],
+         "answer": 0,
+         "explain": "Quinze des pirates étaient saoudiens.",
+         "source": {
+          "label": "Wikipédia : Guerre d'Irak",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Irak"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel pays Ben Laden est-il tué en 2011 ?",
+         "choices": [
+          "Au Pakistan",
+          "En Afghanistan",
+          "En Arabie saoudite",
+          "Au Yémen"
+         ],
+         "answer": 0,
+         "explain": "À Abbottabad, le 2 mai 2011.",
+         "source": {
+          "label": "Wikipédia : Mort d'Oussama ben Laden",
+          "url": "https://fr.wikipedia.org/wiki/Mort_d'Oussama_ben_Laden"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année les dernières troupes américaines quittent-elles l'Afghanistan ?",
+         "answer": 2021,
+         "tolerance": 0,
+         "explain": "Les talibans reprennent aussitôt le pouvoir.",
+         "source": {
+          "label": "Wikipédia : Guerre d'Afghanistan (2001-2021)",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Afghanistan_(2001-2021)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle haute tour remplace le World Trade Center à New York ?",
+         "choices": [
+          "Le One World Trade Center",
+          "Le Freedom Plaza",
+          "La Liberty Tower",
+          "Le Hudson Yards"
+         ],
+         "answer": 0,
+         "explain": "Haut de 541 m, ouvert en 2014.",
+         "source": {
+          "label": "Wikipédia : One World Trade Center",
+          "url": "https://fr.wikipedia.org/wiki/One_World_Trade_Center"
+         }
         }
        ]
       }

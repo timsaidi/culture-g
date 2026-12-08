@@ -3,14 +3,20 @@
    la progression dans le localStorage du navigateur. */
 
 const STORE_KEY = 'cg-state-v1';
+// Rangs calibrés sur le contenu (environ 8 600 pts au total fin 2026). Seuils fixes : un rang acquis
+// ne se perd jamais, même quand du contenu est ajouté. Chaque rang débloque une couleur de bandeau.
 const RANKS = [
-  { min: 0,    name: 'Curieux' },
-  { min: 50,   name: 'Apprenti' },
-  { min: 150,  name: 'Lettré' },
-  { min: 300,  name: 'Érudit' },
-  { min: 500,  name: 'Savant' },
-  { min: 800,  name: 'Encyclopédiste' },
-  { min: 1200, name: 'Sage' },
+  { min: 0,    name: 'Curieux',          color: '#1f2a44', colorName: 'Bleu nuit' },
+  { min: 100,  name: 'Apprenti',         color: '#3d6b5c', colorName: 'Sauge' },
+  { min: 250,  name: 'Initié',           color: '#3e5f80', colorName: 'Ardoise' },
+  { min: 500,  name: 'Amateur éclairé',  color: '#6a4f75', colorName: 'Prune' },
+  { min: 900,  name: 'Lettré',           color: '#8a5a44', colorName: 'Terre cuite' },
+  { min: 1500, name: 'Érudit',           color: '#2f6670', colorName: 'Pétrole' },
+  { min: 2300, name: 'Savant',           color: '#5d6a3a', colorName: 'Olive' },
+  { min: 3300, name: 'Humaniste',        color: '#7a4452', colorName: 'Bordeaux doux' },
+  { min: 4600, name: 'Encyclopédiste',   color: '#4d5a7a', colorName: 'Lavande grise' },
+  { min: 6200, name: 'Sage',             color: '#3f4a52', colorName: 'Graphite' },
+  { min: 8000, name: 'Incollable',       color: '#8a6d2f', colorName: 'Bronze' },
 ];
 
 let content = null;
@@ -77,7 +83,8 @@ function viewHome() {
   let h = `<div class="card"><div class="muted">Ton rang</div><div class="big">${esc(current.name)}</div>
     <div class="progress"><div style="width:${pct}%"></div></div>
     <div class="muted">${next ? `${next.min - state.points} pts avant <b>${esc(next.name)}</b>` : 'Rang maximal atteint'}</div>
-    <button class="btn secondary" onclick="go('#/collection')">Ma collection</button></div>`;
+    <button class="btn secondary" onclick="go('#/collection')">Ma collection et couleurs</button></div>`;
+  h += pathCard();
   h += `<h2>Les sections</h2><div class="sections">`;
   for (const ch of content.chapters) {
     if (!ch.themes.length) continue; // section sans pack pour l'instant
@@ -107,6 +114,36 @@ function viewSection(id) {
   for (const g of groups) { if (g.name) h += `<h2>${esc(g.name)}</h2>`; h += g.themes.map(themeTile).join(''); }
   $app.innerHTML = h;
   window.scrollTo(0, 0);
+}
+/* ---------- parcours : une leçon choisie pour toi ---------- */
+// On prend la première leçon non réussie de chaque thème (l'ordre interne d'un thème est respecté),
+// hors leçons en attente. On privilégie les thèmes déjà commencés (pour décrocher leur bonus), sinon au hasard.
+function suggestLesson(exclude) {
+  const cands = [];
+  for (const ch of content.chapters) for (const th of ch.themes) {
+    const le = th.lessons.find(l => !lessonPassed(l.id));
+    if (le && !lockRemaining(le.id) && le.id !== exclude) cands.push({ le, started: th.lessons.some(l => lessonPassed(l.id)) });
+  }
+  if (!cands.length) return null;
+  const started = cands.filter(c => c.started);
+  const pool = started.length && Math.random() < 0.6 ? started : cands;
+  return pool[Math.floor(Math.random() * pool.length)].le;
+}
+function currentSuggestion() {
+  const id = state.suggest;
+  if (id && idx.lesson[id] && !lessonPassed(id) && !lockRemaining(id)) return idx.lesson[id];
+  const le = suggestLesson(); state.suggest = le?.id; saveState(); return le;
+}
+function startPath() { const le = currentSuggestion(); if (le) go('#/lesson/' + le.id); }
+function rerollPath() { const le = suggestLesson(state.suggest); if (le) { state.suggest = le.id; saveState(); } viewHome(); }
+function pathCard() {
+  const le = currentSuggestion();
+  if (!le) return `<div class="card path"><b>Parcours</b><p class="muted">Aucune leçon disponible pour l'instant : tout est réussi ou en attente.</p></div>`;
+  const th = idx.themeOfLesson[le.id], ch = idx.chapterOfTheme[th.id];
+  return `<div class="card path"><div class="muted">🧭 Mon parcours : la leçon suivante</div>
+    <div class="path-title">${esc(le.title)}</div><div class="muted">${ch.emoji || ''} ${esc(ch.title)} · ${esc(th.title)}</div>
+    <button class="btn" onclick="startPath()">C'est parti</button>
+    <button class="btn secondary" onclick="rerollPath()">Une autre</button></div>`;
 }
 const themePoints = th => th.lessons.reduce((s, l) => s + l.points, 0) + (th.bonus || 0);
 
@@ -278,7 +315,8 @@ function finishQuiz() {
   quiz = null;
   renderRank();
   $app.innerHTML = `<div class="card"><h1>${passed ? 'Bravo' : 'Pas encore'}</h1>${msg}<br>
-    <button class="btn" onclick="go('#/theme/${th.id}')">Retour au thème</button>
+    ${passed ? `<button class="btn" onclick="state.suggest=null;startPath()">🧭 Leçon suivante du parcours</button>` : ''}
+    <button class="btn ${passed ? 'secondary' : ''}" onclick="go('#/theme/${th.id}')">Retour au thème</button>
     <button class="btn secondary" onclick="go('#/lesson/${le.id}')">Relire la leçon</button></div>`;
 }
 
@@ -289,14 +327,22 @@ function viewCollection() {
   let h = `<h1>Ma collection</h1><p class="muted">${owned}/${all.length} thèmes acquis · ${state.points} pts gagnés à vie</p><div class="collection">`;
   for (const th of all) h += `<div class="badge ${themeDone(th) ? 'owned' : ''}"><span class="emoji">${themeDone(th) ? th.emoji || '📘' : '🔒'}</span>${esc(th.title)}</div>`;
   h += `</div><h2>Les rangs</h2>`;
-  for (const r of RANKS) h += `<div class="tile" style="cursor:default"><span>${esc(r.name)}</span><span class="tag ${state.points >= r.min ? 'done' : ''}">${r.min} pts</span></div>`;
+  h += `<p class="muted">Chaque rang débloque une couleur pour le bandeau. Touche une couleur débloquée pour l'appliquer.</p>`;
+  const cur = localStorage.getItem('cg-color') || RANKS[0].color;
+  for (const r of RANKS) {
+    const ok = state.points >= r.min;
+    h += `<button class="tile rank-tile ${cur === r.color ? 'chosen' : ''}" ${ok ? `onclick="setColor('${r.color}')"` : 'disabled'}>
+      <span class="swatch" style="background:${ok ? r.color : 'var(--line)'}">${ok ? '' : '🔒'}</span>
+      <span style="flex:1"><b>${esc(r.name)}</b><small>${esc(r.colorName)}${cur === r.color ? ' · couleur actuelle' : ''}</small></span>
+      <span class="tag ${ok ? 'done' : ''}">${r.min} pts</span></button>`;
+  }
   h += `<h2>Données</h2><p class="muted">Ta progression est gardée dans ce navigateur, sur cet appareil.</p>
     <button class="btn secondary" onclick="resetAll()">Tout effacer (bêta)</button>`;
   $app.innerHTML = h;
 }
 function resetAll() {
   if (prompt('Tape EFFACER pour remettre la progression à zéro') !== 'EFFACER') return;
-  state = { points: 0, lessons: {}, locks: {} }; saveState(); renderRank(); go('#/');
+  state = { points: 0, lessons: {}, locks: {} }; saveState(); localStorage.removeItem('cg-color'); applyColor(); renderRank(); go('#/');
 }
 
 /* ---------- routage ---------- */
@@ -318,8 +364,15 @@ document.getElementById('home-btn').onclick = () => go('#/');
 function applyTheme(t) {
   document.documentElement.dataset.theme = t;
   document.getElementById('theme-btn').textContent = t === 'dark' ? '☀️' : '🌙';
-  document.querySelector('meta[name=theme-color]').content = t === 'dark' ? '#12161f' : '#1f2a44';
+  applyColor();
 }
+// Couleur du bandeau débloquée par les rangs (mémorisée sur l'appareil).
+function applyColor() {
+  const c = localStorage.getItem('cg-color') || RANKS[0].color;
+  document.documentElement.style.setProperty('--navy', c);
+  document.querySelector('meta[name=theme-color]').content = c;
+}
+function setColor(c) { localStorage.setItem('cg-color', c); applyColor(); viewCollection(); }
 applyTheme(localStorage.getItem('cg-theme') || 'light');
 document.getElementById('theme-btn').onclick = () => {
   const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
