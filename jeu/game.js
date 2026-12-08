@@ -56,6 +56,8 @@ function loadMeta() {
   try { return Object.assign(base, JSON.parse(localStorage.getItem(SAVE_KEY))); } catch { return base; }
 }
 let M = loadMeta();
+// L'ancien plafond était le Siècle 5 : une victoire au Siècle 5 débloque maintenant le 6.
+if (M.best >= 5 && M.maxSiecle === 5) { M.maxSiecle = 6; localStorage.setItem(SAVE_KEY, JSON.stringify(M)); }
 const save = () => localStorage.setItem(SAVE_KEY, JSON.stringify(M));
 function syncInspirations() {
   // chaque défi du jour réussi (4/5) donne une Inspiration, stock de 3 au plus
