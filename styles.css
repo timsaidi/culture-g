@@ -81,3 +81,16 @@ a { color: var(--link); text-decoration-color: color-mix(in srgb, var(--link) 40
 .rank-tile.chosen { border: 2px solid var(--gold); }
 .swatch { width: 34px; height: 34px; border-radius: 50%; flex: none; display: grid; place-items: center; font-size: 15px; border: 1px solid var(--line); }
 .lesson .plus { border-left: 4px solid var(--navy); padding: 8px 12px; background: var(--card); border-radius: 6px; }
+.mini-progress { display: block; height: 6px; background: var(--line); border-radius: 99px; overflow: hidden; margin: 6px 0 2px; width: 100%; }
+.mini-progress > span { display: block; height: 100%; background: var(--gold); }
+.daily { border-left: 4px solid var(--navy); }
+.news { border: 2px solid var(--gold); }
+.news p { margin: 6px 0; }
+.map-row { display: grid; grid-template-columns: 1fr 1fr 52px; align-items: center; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.map-row b { text-align: right; }
+.badge small { display: block; font-size: 12px; margin-top: 4px; }
+.titles { display: flex; flex-wrap: wrap; gap: 8px; }
+.title-chip { background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 99px; padding: 8px 14px; font: inherit; cursor: pointer; }
+.title-chip small { color: var(--muted); }
+.title-chip[disabled] { opacity: .6; cursor: default; }
+.title-chip.chosen { border: 2px solid var(--gold); font-weight: 600; }

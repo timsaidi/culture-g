@@ -28,8 +28,10 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 
 /* ---------- état ---------- */
 function loadState() {
-  try { return Object.assign({ points: 0, lessons: {}, locks: {} }, JSON.parse(localStorage.getItem(STORE_KEY))); }
-  catch { return { points: 0, lessons: {}, locks: {} }; }
+  // Récompenses rangées à part (stars, crowns, achievements, titles, daily, stats) : un futur mini-jeu les lira.
+  const base = () => ({ points: 0, lessons: {}, locks: {}, stars: {}, crowns: {}, achievements: {}, titles: {}, daily: {}, stats: { perfects: 0, dailyDone: 0 } });
+  try { const st = Object.assign(base(), JSON.parse(localStorage.getItem(STORE_KEY))); st.stats = Object.assign(base().stats, st.stats); return st; }
+  catch { return base(); }
 }
 function saveState() { localStorage.setItem(STORE_KEY, JSON.stringify(state)); }
 
@@ -74,7 +76,7 @@ function fmtDelay(ms) { const m = Math.ceil(ms / 60000); return m >= 60 ? `${Mat
 /* ---------- rendu ---------- */
 function renderRank() {
   const { current } = rankOf(state.points);
-  document.getElementById('rank-badge').innerHTML = `<b>${esc(current.name)}</b><br>${state.points} pts`;
+  document.getElementById('rank-badge').innerHTML = `<b>${esc(current.name)}</b>${state.title ? ` · ${esc(state.title)}` : ''}<br>${state.points} pts · ${nStars()} ⭐`;
 }
 
 function viewHome() {
@@ -84,20 +86,23 @@ function viewHome() {
     <div class="progress"><div style="width:${pct}%"></div></div>
     <div class="muted">${next ? `${next.min - state.points} pts avant <b>${esc(next.name)}</b>` : 'Rang maximal atteint'}</div>
     <button class="btn secondary" onclick="go('#/collection')">Ma collection et couleurs</button></div>`;
-  h += pathCard();
+  if (state.news?.length) h += `<div class="card news"><b>🎉 Nouveautés</b>${state.news.slice(0, 6).map(n => `<p>${n}</p>`).join('')}${state.news.length > 6 ? `<details><summary>… et ${state.news.length - 6} autres</summary>${state.news.slice(6).map(n => `<p>${n}</p>`).join('')}</details>` : ''}
+    <button class="btn secondary" onclick="state.news=[];saveState();viewHome()">OK</button></div>`;
+  h += pathCard() + dailyCard();
   h += `<h2>Les sections</h2><div class="sections">`;
   for (const ch of content.chapters) {
     if (!ch.themes.length) continue; // section sans pack pour l'instant
     const done = ch.themes.filter(themeDone).length;
     h += `<button class="section-tile" onclick="go('#/section/${ch.id}')"><span class="emoji">${ch.emoji || '📘'}</span>
-      <b>${esc(ch.title)}</b><small>${ch.themes.length} thèmes · ${done} acquis</small></button>`;
+      <b>${esc(ch.title)}</b><small>${ch.themes.length} thèmes · ${done} acquis</small>
+      <span class="mini-progress"><span style="width:${sectionPct(ch)}%"></span></span><small>${sectionPct(ch)} % des leçons</small></button>`;
   }
   $app.innerHTML = h + '</div>';
 }
 function themeTile(th) {
   const n = th.lessons.filter(l => lessonPassed(l.id)).length;
   return `<button class="tile" onclick="go('#/theme/${th.id}')"><span>${th.emoji || ''} <b>${esc(th.title)}</b>
-    <small>${n}/${th.lessons.length} leçons</small></span>
+    <small>${n}/${th.lessons.length} leçons · ${th.lessons.filter(l => state.stars[l.id]).length} ⭐${state.crowns[th.id] ? ' · 👑' : ''}</small></span>
     <span class="tag ${themeDone(th) ? 'done' : ''}">${themeDone(th) ? 'Acquis' : themePoints(th) + ' pts'}</span></button>`;
 }
 function viewSection(id) {
@@ -115,6 +120,105 @@ function viewSection(id) {
   $app.innerHTML = h;
   window.scrollTo(0, 0);
 }
+
+/* ---------- récompenses : maîtrise, succès, titres, défi du jour ---------- */
+// Bonus volontairement petits pour ne pas dérégler les rangs.
+const BONUS = { crown: 5, achievement: 10, daily: 5 };
+// Titre de chaque section, débloqué quand la moitié de ses leçons est réussie (et gardé à vie).
+const SECTION_TITLES = { 'histoire': 'Historien', 'geopolitique': 'Stratège', 'sciences': 'Scientifique', 'geographie': 'Globe-trotter',
+  'litterature': 'Bibliophile', 'beaux-arts': 'Esthète', 'cinema': 'Cinéphile', 'musique': 'Mélomane', 'politique-francaise': 'Politologue',
+  'anecdotes': 'Conteur', 'sciences-humaines': 'Penseur', 'economie': 'Économiste' };
+const nPassed = () => Object.values(state.lessons).filter(l => l.passed).length;
+const nStars = () => Object.keys(state.stars).length;
+const nCrowns = () => Object.keys(state.crowns).length;
+const nThemes = () => content.chapters.flatMap(c => c.themes).filter(themeDone).length;
+const sectionPct = ch => { const ls = ch.themes.flatMap(t => t.lessons); return ls.length ? Math.round(100 * ls.filter(l => lessonPassed(l.id)).length / ls.length) : 0; };
+const themeCrowned = th => th.lessons.every(l => state.stars[l.id]);
+function achievementList() {
+  const A = [
+    ['first', '🌱', 'Premier pas', 'Réussir une leçon', () => nPassed() >= 1],
+    ['l10', '📘', 'Lecteur assidu', 'Réussir 10 leçons', () => nPassed() >= 10],
+    ['l50', '📚', 'Rat de bibliothèque', 'Réussir 50 leçons', () => nPassed() >= 50],
+    ['l100', '🏛️', 'Centurion', 'Réussir 100 leçons', () => nPassed() >= 100],
+    ['l250', '🗿', 'Monument', 'Réussir 250 leçons', () => nPassed() >= 250],
+    ['s1', '⭐', 'Sans-faute', 'Faire un quiz parfait', () => nStars() >= 1],
+    ['s10', '🌟', 'Constellation', 'Obtenir 10 étoiles', () => nStars() >= 10],
+    ['s50', '✨', 'Voie lactée', 'Obtenir 50 étoiles', () => nStars() >= 50],
+    ['s100', '🌌', 'Galaxie', 'Obtenir 100 étoiles', () => nStars() >= 100],
+    ['c1', '👑', 'Perfectionniste', 'Couronner un thème (toutes ses leçons en sans-faute)', () => nCrowns() >= 1],
+    ['c10', '💎', 'Joyaux de la couronne', 'Couronner 10 thèmes', () => nCrowns() >= 10],
+    ['t5', '🏆', 'Collectionneur', 'Acquérir 5 thèmes', () => nThemes() >= 5],
+    ['t25', '🗃️', 'Grand collectionneur', 'Acquérir 25 thèmes', () => nThemes() >= 25],
+    ['all', '🧭', 'Touche-à-tout', 'Réussir une leçon dans chaque section', () => content.chapters.every(ch => sectionPct(ch) > 0)],
+    ['ti3', '🎖️', 'Polyvalent', 'Débloquer 3 titres de section', () => Object.keys(state.titles).length >= 3],
+    ['d1', '📅', 'Défi relevé', 'Réussir un défi du jour', () => state.stats.dailyDone >= 1],
+    ['d7', '🗓️', 'Habitué', 'Réussir 7 défis du jour', () => state.stats.dailyDone >= 7],
+    ['d30', '🔥', 'Inarrêtable', 'Réussir 30 défis du jour', () => state.stats.dailyDone >= 30],
+  ];
+  // Un succès par section terminée (tous ses thèmes acquis).
+  for (const ch of content.chapters) A.push(['sec-' + ch.id, ch.emoji || '📘', 'Maître : ' + ch.title, 'Acquérir tous les thèmes de la section', () => ch.themes.length > 0 && ch.themes.every(themeDone)]);
+  return A.map(([id, emoji, name, desc, test]) => ({ id, emoji, name, desc, test }));
+}
+// Met à jour étoiles (rétroactives), couronnes, titres et succès. Renvoie les nouveautés à annoncer.
+function checkRewards() {
+  const news = [];
+  for (const [id, l] of Object.entries(state.lessons)) if (l.passed && idx.lesson[id] && l.score >= idx.lesson[id].pick && !state.stars[id]) state.stars[id] = l.at || new Date().toISOString();
+  for (const ch of content.chapters) for (const th of ch.themes) if (!state.crowns[th.id] && themeCrowned(th)) {
+    state.crowns[th.id] = new Date().toISOString(); state.points += BONUS.crown;
+    news.push(`👑 Couronne pour <b>${esc(th.title)}</b> : toutes ses leçons en sans-faute (+${BONUS.crown} pts)`);
+  }
+  for (const ch of content.chapters) { const t = SECTION_TITLES[ch.id];
+    if (t && !state.titles[t] && sectionPct(ch) >= 50) { state.titles[t] = new Date().toISOString(); if (!state.title) state.title = t;
+      news.push(`🎖️ Nouveau titre : <b>${esc(t)}</b> (la moitié de la section ${esc(ch.title)} est réussie)`); } }
+  for (let pass = 0; pass < 2; pass++) for (const a of achievementList()) if (!state.achievements[a.id] && a.test()) {
+    state.achievements[a.id] = new Date().toISOString(); state.points += BONUS.achievement;
+    news.push(`${a.emoji} Succès débloqué : <b>${esc(a.name)}</b> (+${BONUS.achievement} pts)`);
+  }
+  saveState();
+  return news;
+}
+function setTitle(t) { state.title = t; saveState(); renderRank(); viewCollection(); }
+
+// Défi du jour : 5 questions tirées des leçons déjà réussies, les mêmes toute la journée.
+const today = () => new Date().toLocaleDateString('fr-CA');
+function seeded(seed) { let x = 0; for (const c of seed) x = (x * 31 + c.charCodeAt(0)) >>> 0; return () => { x = (x * 1664525 + 1013904223) >>> 0; return x / 4294967296; }; }
+function dailyQuestions() {
+  const ids = Object.keys(state.lessons).filter(id => state.lessons[id].passed && idx.lesson[id]).sort();
+  if (ids.length < 3) return null;
+  const rnd = seeded(today()); const qs = [];
+  const pool = ids.flatMap(id => idx.lesson[id].questions.map(q => Object.assign({ from: id }, q)));
+  while (qs.length < 5 && pool.length) qs.push(pool.splice(Math.floor(rnd() * pool.length), 1)[0]);
+  return qs;
+}
+function dailyCard() {
+  const d = state.daily[today()];
+  if (d) return `<div class="card daily"><b>📅 Défi du jour</b><p class="muted">Fait aujourd'hui : ${d.score}/5${d.score >= 4 ? ` · +${BONUS.daily} pts` : ''}. Reviens demain pour un nouveau défi.</p></div>`;
+  if (!dailyQuestions()) return `<div class="card daily"><b>📅 Défi du jour</b><p class="muted">Réussis 3 leçons pour débloquer le défi du jour : 5 questions de révision chaque jour.</p></div>`;
+  return `<div class="card daily"><b>📅 Défi du jour</b><p class="muted">5 questions de révision tirées de tes leçons réussies. 4/5 ou plus : +${BONUS.daily} pts. Un seul essai par jour.</p>
+    <button class="btn" onclick="startDaily()">Relever le défi</button></div>`;
+}
+function startDaily() {
+  if (state.daily[today()]) return viewHome();
+  const qs = dailyQuestions(); if (!qs) return viewHome();
+  state.daily[today()] = { score: 0, started: true }; saveState(); // l'essai compte dès le début
+  quiz = { id: 'daily', daily: true, practice: false, i: 0, score: 0, answered: false, picked: null,
+    qs: qs.map(q => { const c = Object.assign({}, q); if (q.type === 'qcm') c.order = shuffle(q.choices.map((_, i) => i)); if (q.type === 'order') c.current = shuffle(q.items.map((_, i) => i)); return c; }) };
+  location.hash = '#/quiz/daily';
+  viewQuiz();
+}
+function finishDaily() {
+  const sc = quiz.score, won = sc >= 4;
+  state.daily[today()] = { score: sc };
+  if (won) { state.points += BONUS.daily; state.stats.dailyDone++; }
+  saveState();
+  const news = checkRewards();
+  quiz = null; renderRank();
+  $app.innerHTML = `<div class="card"><h1>${won ? 'Défi réussi' : 'Défi terminé'}</h1>
+    <p>${sc}/5${won ? ` : <b>+${BONUS.daily} pts</b>` : ' : il fallait 4/5 pour le bonus. Nouveau défi demain.'}</p>
+    ${news.map(n => `<p>${n}</p>`).join('')}
+    <button class="btn" onclick="go('#/')">Retour à l'accueil</button></div>`;
+}
+
 /* ---------- parcours : une leçon choisie pour toi ---------- */
 // On prend la première leçon non réussie de chaque thème (l'ordre interne d'un thème est respecté),
 // hors leçons en attente. On privilégie les thèmes déjà commencés (pour décrocher leur bonus), sinon au hasard.
@@ -153,11 +257,12 @@ function viewTheme(id) {
     <p>${esc(th.description || '')}</p>`;
   th.lessons.forEach((l, i) => {
     const lock = lockRemaining(l.id);
-    const tag = lessonPassed(l.id) ? '<span class="tag done">Réussie</span>'
+    const tag = lessonPassed(l.id) ? `<span class="tag done">${state.stars[l.id] ? '⭐ Sans-faute' : 'Réussie'}</span>`
       : lock ? `<span class="tag wait">Quiz dans ${fmtDelay(lock)}</span>` : `<span class="tag">${l.points} pts</span>`;
     h += `<button class="tile" onclick="go('#/lesson/${l.id}')"><span><small>Leçon ${i + 1}</small><b>${esc(l.title)}</b></span>${tag}</button>`;
   });
-  if (th.bonus) h += `<p class="muted">Bonus de ${th.bonus} pts quand toutes les leçons sont réussies : le thème rejoint ta collection.</p>`;
+  if (th.bonus) h += `<p class="muted">Bonus de ${th.bonus} pts quand toutes les leçons sont réussies : le thème rejoint ta collection.
+    Fais un sans-faute à chaque leçon (en entraînement aussi) pour gagner la couronne 👑 du thème (+${BONUS.crown} pts).</p>`;
   $app.innerHTML = h;
 }
 
@@ -215,7 +320,8 @@ function viewQuiz() {
   } else if (q.type === 'order') {
     body = `<p class="muted">${esc(q.hint || 'Du plus ancien (en haut) au plus récent (en bas).')}</p><div id="order">${orderHtml(q)}</div>`;
   }
-  $app.innerHTML = `<p class="muted">${quiz.practice ? 'Entraînement · ' : ''}Question ${quiz.i + 1}/${quiz.qs.length}</p>
+  $app.innerHTML = `<p class="muted">${quiz.daily ? '📅 Défi du jour · ' : quiz.practice ? 'Entraînement · ' : ''}Question ${quiz.i + 1}/${quiz.qs.length}</p>
+    ${quiz.daily && q.from && idx.lesson[q.from] ? `<p class="muted">Tirée de : <b>${esc(idx.lesson[q.from].title)}</b> (${esc(idx.themeOfLesson[q.from].title)})</p>` : ''}
     <div class="card"><h3>${esc(q.q)}</h3>${body}<div id="fb"></div>
     <button class="btn" id="validate" onclick="validate()">Valider</button></div>`;
   const inp = document.getElementById('ans');
@@ -278,8 +384,9 @@ function validate() {
 // Ouvre un ticket GitHub prérempli (le joueur ajoute son commentaire et valide).
 function reportUrl(q) {
   const good = q.type === 'qcm' ? q.choices[q.answer] : q.type === 'number' ? q.answer : q.type === 'text' ? q.answers[0] : q.items.join(' → ');
-  const title = `Erreur : ${quiz.id} — ${q.q}`.slice(0, 120);
-  const body = `Leçon : ${quiz.id}\nQuestion : ${q.q}\nRéponse attendue : ${good}\n\nCe qui ne va pas : `;
+  const lid = q.from || quiz.id;
+  const title = `Erreur : ${lid} — ${q.q}`.slice(0, 120);
+  const body = `Leçon : ${lid}\nQuestion : ${q.q}\nRéponse attendue : ${good}\n\nCe qui ne va pas : `;
   return `https://github.com/timsaidi/culture-g/issues/new?labels=erreur&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
 }
 
@@ -290,11 +397,14 @@ function next() {
 }
 
 function finishQuiz() {
+  if (quiz.daily) return finishDaily();
   const le = idx.lesson[quiz.id], th = idx.themeOfLesson[quiz.id];
+  const perfect = quiz.score === quiz.qs.length, newStar = perfect && !state.stars[quiz.id];
+  const pointsBefore = state.points;
   const need = passMark(le), passed = quiz.score >= need;
   let msg = '';
   if (quiz.practice) {
-    msg = `Entraînement : ${quiz.score}/${quiz.qs.length}. Pas de points en jeu (leçon déjà réussie).`;
+    msg = `Entraînement : ${quiz.score}/${quiz.qs.length}. Pas de points en jeu (leçon déjà réussie), mais un sans-faute rapporte une étoile.`;
   } else if (passed) {
     const wasDone = themeDone(th);
     state.lessons[quiz.id] = { passed: true, at: new Date().toISOString(), score: quiz.score };
@@ -309,7 +419,10 @@ function finishQuiz() {
   } else {
     msg = `${quiz.score}/${quiz.qs.length} : il fallait ${need}. Relis la leçon ; prochain essai dans ${fmtDelay(lockRemaining(quiz.id))}.`;
   }
-  const before = rankOf(state.points - (passed && !quiz.practice ? le.points : 0)).current.name;
+  if (newStar && (passed || quiz.practice)) { state.stars[quiz.id] = new Date().toISOString(); state.stats.perfects++; saveState();
+    msg += `<p>⭐ Sans-faute : une étoile pour cette leçon !</p>`; }
+  for (const n of checkRewards()) msg += `<p>${n}</p>`;
+  const before = rankOf(pointsBefore).current.name;
   const after = rankOf(state.points).current.name;
   if (before !== after) msg += `<p>⭐ Nouveau rang : <b>${esc(after)}</b></p>`;
   quiz = null;
@@ -326,6 +439,15 @@ function viewCollection() {
   const owned = all.filter(themeDone).length;
   let h = `<h1>Ma collection</h1><p class="muted">${owned}/${all.length} thèmes acquis · ${state.points} pts gagnés à vie</p><div class="collection">`;
   for (const th of all) h += `<div class="badge ${themeDone(th) ? 'owned' : ''}"><span class="emoji">${themeDone(th) ? th.emoji || '📘' : '🔒'}</span>${esc(th.title)}</div>`;
+  h += `</div><h2>Ma carte de progression</h2>`;
+  for (const ch of content.chapters) { const pc = sectionPct(ch);
+    h += `<div class="map-row"><span>${ch.emoji || ''} ${esc(ch.title)}</span><span class="mini-progress"><span style="width:${pc}%"></span></span><b>${pc} %</b></div>`; }
+  const ach = achievementList(), got = ach.filter(a => state.achievements[a.id]).length;
+  h += `<h2>Succès</h2><p class="muted">${got}/${ach.length} débloqués · +${BONUS.achievement} pts chacun · ${nStars()} ⭐ · ${nCrowns()} 👑</p><div class="collection">`;
+  for (const a of ach) h += `<div class="badge ${state.achievements[a.id] ? 'owned' : ''}"><span class="emoji">${state.achievements[a.id] ? a.emoji : '🔒'}</span><b>${esc(a.name)}</b><small>${esc(a.desc)}</small></div>`;
+  h += `</div><h2>Titres</h2><p class="muted">Un titre par section, débloqué quand tu en as réussi la moitié des leçons. Touche un titre débloqué pour l'afficher près de ton rang.</p><div class="titles">`;
+  for (const ch of content.chapters) { const t = SECTION_TITLES[ch.id]; if (!t) continue; const ok = !!state.titles[t];
+    h += `<button class="title-chip ${state.title === t ? 'chosen' : ''}" ${ok ? `onclick="setTitle('${t}')"` : 'disabled'}>${ok ? '🎖️' : '🔒'} ${esc(t)} <small>${esc(ch.title)} · ${sectionPct(ch)} %</small></button>`; }
   h += `</div><h2>Les rangs</h2>`;
   h += `<p class="muted">Chaque rang débloque une couleur pour le bandeau. Touche une couleur débloquée pour l'appliquer.</p>`;
   const cur = localStorage.getItem('cg-color') || RANKS[0].color;
@@ -342,7 +464,7 @@ function viewCollection() {
 }
 function resetAll() {
   if (prompt('Tape EFFACER pour remettre la progression à zéro') !== 'EFFACER') return;
-  state = { points: 0, lessons: {}, locks: {} }; saveState(); localStorage.removeItem('cg-color'); applyColor(); renderRank(); go('#/');
+  localStorage.removeItem(STORE_KEY); state = loadState(); saveState(); localStorage.removeItem('cg-color'); applyColor(); renderRank(); go('#/');
 }
 
 /* ---------- routage ---------- */
@@ -354,7 +476,7 @@ function route() {
   if (view === 'section') return viewSection(id);
   if (view === 'theme') return viewTheme(id);
   if (view === 'lesson') return viewLesson(id);
-  if (view === 'quiz') return quiz ? viewQuiz() : viewLesson(id);
+  if (view === 'quiz') return quiz ? viewQuiz() : id === 'daily' ? go('#/') : viewLesson(id);
   if (view === 'collection') return viewCollection();
   viewHome();
   window.scrollTo(0, 0);
@@ -389,7 +511,7 @@ window.addEventListener('hashchange', route);
 
 fetch('data/content.json', { cache: 'no-cache' })
   .then(r => r.json())
-  .then(c => { content = c; indexContent(); route(); })
+  .then(c => { content = c; indexContent(); const news = checkRewards(); if (news.length) { state.news = (state.news || []).concat(news); saveState(); } route(); })
   .catch(e => { $app.innerHTML = `<div class="card">Impossible de charger le contenu : ${esc(e.message)}</div>`; });
 
 if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js');
