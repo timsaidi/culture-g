@@ -1,5 +1,5 @@
 {
- "version": 14,
+ "version": 15,
  "settings": {
   "passRatio": 0.8,
   "retryDelayMinutes": 1
@@ -18199,6 +18199,4206 @@
    "description": "Mythes, théâtre, romans et poésie.",
    "themes": [
     {
+     "id": "hugo",
+     "title": "Victor Hugo",
+     "emoji": "🖋️",
+     "bonus": 20,
+     "description": "Notre-Dame de Paris, Les Misérables, Hernani et Les Contemplations.",
+     "lessons": [
+      {
+       "id": "hug-1",
+       "title": "Notre-Dame de Paris (1831)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Publié en <b>1831</b>, <b>Notre-Dame de Paris</b> se déroule en <b>1482</b>, sous Louis XI. La belle bohémienne <b>Esmeralda</b>, accompagnée de sa chèvre Djali, danse sur le parvis. Trois hommes l'aiment : <b>Claude Frollo</b>, l'archidiacre rongé par la passion, le capitaine <b>Phœbus</b>, séducteur léger, et <b>Quasimodo</b>, le sonneur de cloches bossu et sourd, recueilli enfant par Frollo.</p><p>Accusée à tort d'avoir poignardé Phœbus, en réalité frappé par Frollo, Esmeralda est condamnée. Quasimodo l'enlève et la met à l'abri dans la cathédrale au cri de « Asile ! ». À la fin, elle est pendue ; Quasimodo précipite Frollo du haut des tours, et l'on retrouvera plus tard son squelette enlacé à celui d'Esmeralda.</p><p>Le vrai héros est peut-être la <b>cathédrale</b> elle-même. Hugo veut défendre l'architecture gothique, alors négligée et mutilée. Le chapitre « <b>Ceci tuera cela</b> » explique que le livre imprimé a remplacé la cathédrale comme grand livre de pierre de l'humanité. Le succès du roman contribue à la <b>restauration</b> de Notre-Dame par <b>Viollet-le-Duc</b>, à partir de 1844.</p><p class=\"key\">1831, l'action se passe en 1482. Esmeralda (et sa chèvre Djali), Quasimodo (sonneur bossu et sourd), Frollo (archidiacre), Phœbus (capitaine). « Asile ! ». Fin tragique. Défense du gothique ; chapitre « Ceci tuera cela ». Restauration par Viollet-le-Duc.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Notre-Dame de Paris (roman)",
+         "url": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_(roman)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année Hugo publie-t-il Notre-Dame de Paris ?",
+         "answer": 1831,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Notre-Dame de Paris (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "En quelle année se déroule l'action de Notre-Dame de Paris ?",
+         "choices": [
+          "1482",
+          "1789",
+          "1610",
+          "1830"
+         ],
+         "answer": 0,
+         "explain": "Sous le règne de Louis XI.",
+         "source": {
+          "label": "Wikipédia : Notre-Dame de Paris (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le métier de Quasimodo ?",
+         "choices": [
+          "Sonneur de cloches",
+          "Bedeau",
+          "Archidiacre",
+          "Tailleur de pierre"
+         ],
+         "answer": 0,
+         "explain": "Les cloches l'ont rendu sourd.",
+         "source": {
+          "label": "Wikipédia : Quasimodo (personnage)",
+          "url": "https://fr.wikipedia.org/wiki/Quasimodo_(personnage)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel animal accompagne Esmeralda ?",
+         "choices": [
+          "Une chèvre",
+          "Un chien",
+          "Un singe",
+          "Un perroquet"
+         ],
+         "answer": 0,
+         "explain": "Elle s'appelle Djali.",
+         "source": {
+          "label": "Wikipédia : La Esmeralda (personnage)",
+          "url": "https://fr.wikipedia.org/wiki/La_Esmeralda_(personnage)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a réellement poignardé Phœbus ?",
+         "choices": [
+          "Claude Frollo",
+          "Quasimodo",
+          "Esmeralda",
+          "Gringoire"
+         ],
+         "answer": 0,
+         "explain": "Esmeralda est accusée à sa place.",
+         "source": {
+          "label": "Wikipédia : Notre-Dame de Paris (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel personnage a recueilli Quasimodo enfant ?",
+         "choices": [
+          "Claude Frollo",
+          "Louis XI",
+          "Phœbus",
+          "Esmeralda"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Claude Frollo",
+          "url": "https://fr.wikipedia.org/wiki/Claude_Frollo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que crie Quasimodo en mettant Esmeralda à l'abri dans la cathédrale ?",
+         "choices": [
+          "« Asile ! »",
+          "« Liberté ! »",
+          "« Justice ! »",
+          "« Grâce ! »"
+         ],
+         "answer": 0,
+         "explain": "Les églises offraient le droit d'asile.",
+         "source": {
+          "label": "Wikipédia : Notre-Dame de Paris (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que veut dire Hugo avec le chapitre « Ceci tuera cela » ?",
+         "choices": [
+          "Le livre imprimé a remplacé la cathédrale comme mémoire de l'humanité",
+          "Le peuple tuera le roi",
+          "La science tuera la religion des campagnes",
+          "Le roman tuera le théâtre"
+         ],
+         "answer": 0,
+         "explain": "« Ceci » est le livre, « cela » l'édifice.",
+         "source": {
+          "label": "Wikipédia : Notre-Dame de Paris (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel architecte restaure Notre-Dame à partir de 1844, dans le sillage du roman ?",
+         "choices": [
+          "Viollet-le-Duc",
+          "Haussmann",
+          "Garnier",
+          "Le Corbusier"
+         ],
+         "answer": 0,
+         "explain": "Il ajoute notamment la flèche détruite par l'incendie de 2019.",
+         "source": {
+          "label": "Wikipédia : Eugène Viollet-le-Duc",
+          "url": "https://fr.wikipedia.org/wiki/Eugène_Viollet-le-Duc"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Notre-Dame_de_Paris%2C_Livre_II%2C_chapitre_IV_Esmeralda%2C_Ph%C5%93bus_et_Quasimodo%2C_2017.0.4026.jpg?width=960",
+         "caption": "Esmeralda, Phœbus et Quasimodo, lithographie vers 1831 (Paris Musées).",
+         "credit": "CC0, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris%2C_Livre_II%2C_chapitre_IV_Esmeralda%2C_Ph%C5%93bus_et_Quasimodo%2C_2017.0.4026.jpg"
+        }
+       ]
+      },
+      {
+       "id": "hug-2",
+       "title": "Les Misérables (1862)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Les Misérables</b> paraissent en <b>1862</b>, alors que Hugo est en <b>exil</b> à Guernesey. <b>Jean Valjean</b> a passé <b>dix-neuf ans au bagne</b> : condamné pour avoir volé un pain, il a vu sa peine alourdie par ses tentatives d'évasion. Libéré, rejeté de partout, il est accueilli par l'évêque <b>Mgr Myriel</b>. Il lui vole son argenterie ; rattrapé par les gendarmes, il est sauvé par l'évêque, qui affirme les lui avoir données et lui offre en plus deux <b>chandeliers</b>. Valjean décide de devenir un honnête homme.<p>Devenu le riche M. Madeleine, il promet à <b>Fantine</b>, une ouvrière tombée dans la misère, de sauver sa fille <b>Cosette</b>, exploitée par les aubergistes <b>Thénardier</b>. Toute sa vie, il est traqué par l'inspecteur <b>Javert</b>, incarnation de la loi implacable, qui finit par se suicider dans la Seine, incapable de concilier son devoir et la générosité de Valjean.</p><p>Le roman culmine sur les <b>barricades de juin 1832</b>, une insurrection républicaine à Paris. Le jeune <b>Marius</b>, amoureux de Cosette, y combat ; le gamin <b>Gavroche</b> y meurt en chantant. Hugo y insère de longues digressions, dont une sur la bataille de <b>Waterloo</b> et une sur les égouts de Paris.</p><p class=\"key\">1862, écrit en exil. Jean Valjean : 19 ans de bagne, Mgr Myriel et les chandeliers. M. Madeleine, Fantine, Cosette, les Thénardier. Javert, qui se suicide. Barricades de juin 1832 : Marius, Gavroche. Digressions sur Waterloo et les égouts.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Les Misérables",
+         "url": "https://fr.wikipedia.org/wiki/Les_Misérables"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraissent Les Misérables ?",
+         "answer": 1862,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Misérables",
+          "url": "https://fr.wikipedia.org/wiki/Les_Misérables"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien d'années Jean Valjean a-t-il passées au bagne ?",
+         "answer": 19,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jean Valjean",
+          "url": "https://fr.wikipedia.org/wiki/Jean_Valjean"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'avait volé Jean Valjean, à l'origine de sa condamnation ?",
+         "choices": [
+          "Un pain",
+          "Un cheval",
+          "Des chandeliers",
+          "Une montre"
+         ],
+         "answer": 0,
+         "explain": "Sa peine est alourdie par ses tentatives d'évasion.",
+         "source": {
+          "label": "Wikipédia : Jean Valjean",
+          "url": "https://fr.wikipedia.org/wiki/Jean_Valjean"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels objets l'évêque Myriel offre-t-il à Valjean en plus de l'argenterie ?",
+         "choices": [
+          "Deux chandeliers",
+          "Une bible",
+          "Une croix en or",
+          "Un manteau"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Misérables",
+          "url": "https://fr.wikipedia.org/wiki/Les_Misérables"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel nom Jean Valjean prend-il quand il devient un riche industriel ?",
+         "choices": [
+          "M. Madeleine",
+          "M. Fauchelevent",
+          "M. Leblanc",
+          "M. Thénardier"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jean Valjean",
+          "url": "https://fr.wikipedia.org/wiki/Jean_Valjean"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui exploite la petite Cosette ?",
+         "choices": [
+          "Les Thénardier",
+          "Javert",
+          "Mgr Myriel",
+          "Marius"
+         ],
+         "answer": 0,
+         "explain": "Des aubergistes de Montfermeil.",
+         "source": {
+          "label": "Wikipédia : Les Misérables",
+          "url": "https://fr.wikipedia.org/wiki/Les_Misérables"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment finit l'inspecteur Javert ?",
+         "choices": [
+          "Il se jette dans la Seine",
+          "Il est tué sur la barricade",
+          "Il devient préfet",
+          "Il arrête Valjean"
+         ],
+         "answer": 0,
+         "explain": "Incapable de concilier la loi et la générosité de Valjean.",
+         "source": {
+          "label": "Wikipédia : Javert",
+          "url": "https://fr.wikipedia.org/wiki/Javert"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel événement historique sert de cadre aux barricades du roman ?",
+         "choices": [
+          "L'insurrection de juin 1832",
+          "La révolution de 1789",
+          "La Commune de 1871",
+          "La révolution de 1848"
+         ],
+         "answer": 0,
+         "explain": "Pas la révolution de 1830, contrairement à une idée répandue.",
+         "source": {
+          "label": "Wikipédia : Insurrection républicaine à Paris en juin 1832",
+          "url": "https://fr.wikipedia.org/wiki/Insurrection_républicaine_à_Paris_en_juin_1832"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel personnage meurt sur la barricade en chantant ?",
+         "choices": [
+          "Gavroche",
+          "Marius",
+          "Enjolras",
+          "Cosette"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Gavroche",
+          "url": "https://fr.wikipedia.org/wiki/Gavroche"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi le pardon de Mgr Myriel est-il le moment clé du roman ?",
+         "choices": [
+          "Il pousse Valjean à devenir un honnête homme",
+          "Il fait arrêter Javert",
+          "Il rend Valjean riche",
+          "Il révèle l'identité de Cosette"
+         ],
+         "answer": 0,
+         "explain": "Tout le roman suit la rédemption de Valjean.",
+         "source": {
+          "label": "Wikipédia : Les Misérables",
+          "url": "https://fr.wikipedia.org/wiki/Les_Misérables"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cosette-sweeping-les-miserables-emile-bayard-1862.jpg?width=960",
+         "caption": "Cosette balayant chez les Thénardier, gravure d'Émile Bayard pour l'édition de 1862.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Cosette-sweeping-les-miserables-emile-bayard-1862.jpg"
+        }
+       ]
+      },
+      {
+       "id": "hug-3",
+       "title": "Hernani et le drame romantique",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En 1827, dans la <b>préface de Cromwell</b>, Hugo attaque les règles du théâtre classique (unités de temps et de lieu) et défend le <b>drame romantique</b>, qui mêle le sublime et le grotesque. Il passe à l'acte avec <b>Hernani</b>, joué à la Comédie-Française le <b>25 février 1830</b>.</p><p>La première tourne à l'affrontement entre classiques et jeunes romantiques : c'est la « <b>bataille d'Hernani</b> ». Les amis de Hugo, menés par <b>Théophile Gautier</b> et son célèbre <b>gilet rouge</b>, applaudissent bruyamment. Dès le premier vers, un <b>enjambement</b> (« l'escalier / Dérobé ») choque les tenants de l'alexandrin classique.</p><p>La pièce raconte l'amour de <b>doña Sol</b> pour <b>Hernani</b>, un bandit proscrit, rival du roi don Carlos et du vieux don Ruy Gomez. Elle finit par la mort des amants, qui s'empoisonnent. Hugo poursuit avec <b>Ruy Blas</b> (1838), l'histoire d'un laquais amoureux de la reine d'Espagne.</p><p class=\"key\">Préface de Cromwell (1827) : contre les règles classiques, mélange du sublime et du grotesque. Hernani, 25 février 1830 : bataille d'Hernani, gilet rouge de Théophile Gautier, enjambement dès le premier vers. Doña Sol, Hernani, don Carlos, don Ruy Gomez. Ruy Blas (1838).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Hernani",
+         "url": "https://fr.wikipedia.org/wiki/Hernani"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel texte de 1827 sert de manifeste au drame romantique ?",
+         "choices": [
+          "La préface de Cromwell",
+          "La Défense et illustration de la langue française",
+          "L'Art poétique",
+          "Le Manifeste du surréalisme"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Cromwell (Hugo)",
+          "url": "https://fr.wikipedia.org/wiki/Cromwell_(Hugo)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année a lieu la bataille d'Hernani ?",
+         "answer": 1830,
+         "tolerance": 0,
+         "explain": "Le 25 février 1830.",
+         "source": {
+          "label": "Wikipédia : Bataille d'Hernani",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_d'Hernani"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel vêtement de Théophile Gautier est resté célèbre lors de la bataille d'Hernani ?",
+         "choices": [
+          "Un gilet rouge",
+          "Un chapeau vert",
+          "Une cape noire",
+          "Des gants blancs"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille d'Hernani",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_d'Hernani"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui s'affronte lors de la bataille d'Hernani ?",
+         "choices": [
+          "Les classiques et les romantiques",
+          "Les royalistes et les républicains",
+          "Les catholiques et les protestants",
+          "Les acteurs et les critiques"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bataille d'Hernani",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_d'Hernani"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel procédé du premier vers choque le public classique ?",
+         "choices": [
+          "Un enjambement",
+          "Une rime pauvre",
+          "Un mot d'argot",
+          "Un vers de six syllabes"
+         ],
+         "answer": 0,
+         "explain": "La phrase déborde d'un vers sur l'autre.",
+         "source": {
+          "label": "Wikipédia : Bataille d'Hernani",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_d'Hernani"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles règles classiques le drame romantique rejette-t-il ?",
+         "choices": [
+          "Les unités de temps et de lieu",
+          "L'usage des vers",
+          "La division en actes",
+          "La présence d'un dénouement"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Drame romantique",
+          "url": "https://fr.wikipedia.org/wiki/Drame_romantique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est Hernani ?",
+         "choices": [
+          "Un bandit proscrit amoureux de doña Sol",
+          "Un roi d'Espagne",
+          "Un vieux duc jaloux",
+          "Un laquais"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Hernani",
+          "url": "https://fr.wikipedia.org/wiki/Hernani"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle pièce de Hugo un laquais aime-t-il la reine d'Espagne ?",
+         "choices": [
+          "Ruy Blas",
+          "Lucrèce Borgia",
+          "Marion de Lorme",
+          "Cromwell"
+         ],
+         "answer": 0,
+         "explain": "1838.",
+         "source": {
+          "label": "Wikipédia : Ruy Blas",
+          "url": "https://fr.wikipedia.org/wiki/Ruy_Blas"
+         }
+        }
+       ]
+      },
+      {
+       "id": "hug-4",
+       "title": "Les Contemplations, l'exil et la gloire",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1843</b>, la fille aînée de Hugo, <b>Léopoldine</b>, se noie avec son mari dans la Seine à <b>Villequier</b>, peu après son mariage. Hugo est anéanti. Ce deuil est au cœur des <b>Contemplations</b> (1856), recueil divisé en « Autrefois » et « Aujourd'hui ». On y trouve « <b>Demain, dès l'aube...</b> », où le poète marche vers la tombe de sa fille.</p><p>Après le coup d'État de Louis-Napoléon Bonaparte, le <b>2 décembre 1851</b>, Hugo s'exile : à <b>Bruxelles</b>, puis à <b>Jersey</b> et enfin à <b>Guernesey</b>, où il vit à Hauteville House. Il y écrit des pamphlets contre l'empereur, qu'il surnomme « <b>Napoléon le Petit</b> », et le recueil satirique <b>Les Châtiments</b> (1853). Il refuse l'amnistie de 1859 et ne rentre qu'en <b>1870</b>, à la chute du Second Empire.</p><p>Né à <b>Besançon</b> en <b>1802</b>, Hugo meurt en <b>1885</b>. Ses funérailles nationales rassemblent une foule immense, estimée à plus d'un million de personnes, et il entre au <b>Panthéon</b>.</p><p class=\"key\">Léopoldine noyée à Villequier (1843). Les Contemplations (1856) : « Demain, dès l'aube... ». Coup d'État du 2 décembre 1851, exil à Bruxelles, Jersey, Guernesey (Hauteville House). « Napoléon le Petit », Les Châtiments (1853). Retour en 1870. Né à Besançon (1802), mort en 1885, Panthéon.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Les Contemplations",
+         "url": "https://fr.wikipedia.org/wiki/Les_Contemplations"
+        },
+        {
+         "label": "Wikipédia : Victor Hugo",
+         "url": "https://fr.wikipedia.org/wiki/Victor_Hugo"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment meurt Léopoldine, la fille de Victor Hugo ?",
+         "choices": [
+          "Noyée dans la Seine à Villequier",
+          "Du choléra à Paris",
+          "Dans un incendie",
+          "En couches"
+         ],
+         "answer": 0,
+         "explain": "En 1843, avec son mari Charles Vacquerie.",
+         "source": {
+          "label": "Wikipédia : Léopoldine Hugo",
+          "url": "https://fr.wikipedia.org/wiki/Léopoldine_Hugo"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraissent Les Contemplations ?",
+         "answer": 1856,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Contemplations",
+          "url": "https://fr.wikipedia.org/wiki/Les_Contemplations"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Vers quoi marche le poète dans « Demain, dès l'aube... » ?",
+         "choices": [
+          "La tombe de sa fille",
+          "La mer",
+          "Paris",
+          "Son exil"
+         ],
+         "answer": 0,
+         "explain": "On ne le comprend qu'au dernier vers.",
+         "source": {
+          "label": "Wikipédia : Demain, dès l'aube…",
+          "url": "https://fr.wikipedia.org/wiki/Demain,_dès_l'aube…"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel événement pousse Hugo à l'exil ?",
+         "choices": [
+          "Le coup d'État du 2 décembre 1851",
+          "La défaite de Waterloo",
+          "La Commune de Paris",
+          "L'échec d'Hernani"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Victor Hugo",
+          "url": "https://fr.wikipedia.org/wiki/Victor_Hugo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quelle île Hugo vit-il l'essentiel de son exil ?",
+         "choices": [
+          "Guernesey",
+          "La Corse",
+          "Sainte-Hélène",
+          "L'île de Ré"
+         ],
+         "answer": 0,
+         "explain": "Dans sa maison de Hauteville House, après Jersey.",
+         "source": {
+          "label": "Wikipédia : Hauteville House (maison)",
+          "url": "https://fr.wikipedia.org/wiki/Hauteville_House_(maison)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel surnom Hugo donne-t-il à Napoléon III ?",
+         "choices": [
+          "Napoléon le Petit",
+          "Badinguet le Grand",
+          "L'Usurpateur",
+          "Le Petit Caporal"
+         ],
+         "answer": 0,
+         "explain": "Titre d'un pamphlet de 1852.",
+         "source": {
+          "label": "Wikipédia : Napoléon le Petit",
+          "url": "https://fr.wikipedia.org/wiki/Napoléon_le_Petit"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Hugo rentre-t-il en France ?",
+         "answer": 1870,
+         "tolerance": 0,
+         "explain": "À la chute du Second Empire.",
+         "source": {
+          "label": "Wikipédia : Victor Hugo",
+          "url": "https://fr.wikipedia.org/wiki/Victor_Hugo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville est né Victor Hugo ?",
+         "choices": [
+          "Besançon",
+          "Paris",
+          "Rouen",
+          "Lyon"
+         ],
+         "answer": 0,
+         "explain": "En 1802.",
+         "source": {
+          "label": "Wikipédia : Victor Hugo",
+          "url": "https://fr.wikipedia.org/wiki/Victor_Hugo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Hugo refuse-t-il l'amnistie de 1859 ?",
+         "choices": [
+          "Il refuse de rentrer tant que Napoléon III règne",
+          "Il est trop malade pour voyager",
+          "Il a perdu sa nationalité",
+          "Il préfère le climat de Guernesey"
+         ],
+         "answer": 0,
+         "explain": "« Quand la liberté rentrera, je rentrerai », écrit-il.",
+         "source": {
+          "label": "Wikipédia : Victor Hugo",
+          "url": "https://fr.wikipedia.org/wiki/Victor_Hugo"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor_Hugo_by_%C3%89tienne_Carjat_1876.jpg?width=960",
+         "caption": "Victor Hugo photographié par Étienne Carjat en 1876.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "moliere",
+     "title": "Molière",
+     "emoji": "🎭",
+     "bonus": 20,
+     "description": "Tartuffe, Dom Juan, Le Misanthrope, L'Avare et Le Malade imaginaire.",
+     "lessons": [
+      {
+       "id": "mol-1",
+       "title": "Le Tartuffe (1664-1669)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Le Tartuffe ou l'Imposteur</b> met en scène un faux dévot. <b>Orgon</b>, bourgeois aveuglé, a recueilli <b>Tartuffe</b>, qu'il croit un saint homme. Il veut lui donner sa fille <b>Mariane</b> et lui cède même ses biens. La servante <b>Dorine</b>, insolente et lucide, se moque de l'imposteur ; son beau-frère <b>Cléante</b> tente de le raisonner.<p>Pour ouvrir les yeux de son mari, <b>Elmire</b>, l'épouse d'Orgon, le cache sous une <b>table</b> pendant que Tartuffe tente de la séduire. Démasqué, Tartuffe veut chasser la famille de la maison, qui lui appartient désormais. Au dernier moment, un envoyé du <b>roi</b> fait arrêter l'imposteur : c'est un dénouement « par le haut », qui flatte Louis XIV.</p><p>Jouée à Versailles en <b>1664</b>, la pièce est aussitôt <b>interdite</b> sous la pression des dévots, qui y voient une attaque contre la religion. Molière la remanie et ne peut la jouer librement qu'en <b>1669</b>. C'est l'un de ses plus grands succès.</p><p class=\"key\">Faux dévot. Orgon (aveuglé), Elmire (sa femme), Mariane, Dorine (servante), Cléante. Scène de la table. Dénouement : un envoyé du roi arrête Tartuffe. Créée en 1664, interdite sous la pression des dévots, autorisée en 1669.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Le Tartuffe ou l'Imposteur",
+         "url": "https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l'Imposteur"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel vice Molière dénonce-t-il dans Le Tartuffe ?",
+         "choices": [
+          "L'hypocrisie religieuse",
+          "L'avarice",
+          "La jalousie",
+          "La vanité des médecins"
+         ],
+         "answer": 0,
+         "explain": "Tartuffe est un faux dévot.",
+         "source": {
+          "label": "Wikipédia : Le Tartuffe ou l'Imposteur",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l'Imposteur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est aveuglé par Tartuffe ?",
+         "choices": [
+          "Orgon",
+          "Cléante",
+          "Damis",
+          "Valère"
+         ],
+         "answer": 0,
+         "explain": "Le maître de maison.",
+         "source": {
+          "label": "Wikipédia : Le Tartuffe ou l'Imposteur",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l'Imposteur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel personnage est la servante insolente de la pièce ?",
+         "choices": [
+          "Dorine",
+          "Toinette",
+          "Martine",
+          "Nicole"
+         ],
+         "answer": 0,
+         "explain": "Toinette est la servante du Malade imaginaire.",
+         "source": {
+          "label": "Wikipédia : Le Tartuffe ou l'Imposteur",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l'Imposteur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où Elmire cache-t-elle Orgon pour lui ouvrir les yeux ?",
+         "choices": [
+          "Sous une table",
+          "Dans une armoire",
+          "Derrière un rideau",
+          "Dans un coffre"
+         ],
+         "answer": 0,
+         "explain": "Une des scènes les plus célèbres du théâtre français.",
+         "source": {
+          "label": "Wikipédia : Le Tartuffe ou l'Imposteur",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l'Imposteur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui sauve la famille d'Orgon à la fin ?",
+         "choices": [
+          "Le roi, par l'intermédiaire d'un envoyé",
+          "Cléante",
+          "Dorine",
+          "Le curé de la paroisse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Tartuffe ou l'Imposteur",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l'Imposteur"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année la pièce est-elle créée, avant d'être interdite ?",
+         "answer": 1664,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Tartuffe ou l'Imposteur",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l'Imposteur"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Le Tartuffe peut-il enfin être joué librement ?",
+         "answer": 1669,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Tartuffe ou l'Imposteur",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l'Imposteur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi le dénouement fait-il intervenir le roi ?",
+         "choices": [
+          "Molière, protégé de Louis XIV, flatte sa justice clairvoyante",
+          "Le roi avait écrit la fin lui-même",
+          "C'était une règle obligatoire du théâtre",
+          "Pour remplacer un acteur malade"
+         ],
+         "answer": 0,
+         "explain": "Une manière de remercier le roi qui l'a soutenu contre les dévots.",
+         "source": {
+          "label": "Wikipédia : Le Tartuffe ou l'Imposteur",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l'Imposteur"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Moli%C3%A8re_Mignard_Chantilly.jpg?width=960",
+         "caption": "Molière peint par Pierre Mignard, vers 1658 (château de Chantilly).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Moli%C3%A8re_Mignard_Chantilly.jpg"
+        }
+       ]
+      },
+      {
+       "id": "mol-2",
+       "title": "Dom Juan (1665) et Le Misanthrope (1666)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Dom Juan ou le Festin de pierre</b> (1665) met en scène un grand seigneur <b>libertin</b> qui séduit et abandonne les femmes, se moque de la religion et ne paie pas ses dettes. Son valet <b>Sganarelle</b>, peureux et bavard, le sermonne sans succès. Dom Juan invite à dîner la <b>statue du Commandeur</b>, un homme qu'il a tué ; la statue vient, lui serre la main et l'entraîne dans les flammes de l'enfer. La pièce disparaît de l'affiche après une quinzaine de représentations.<b>Le Misanthrope</b> (1666) est une comédie de caractère en vers. <b>Alceste</b> déteste l'hypocrisie de la société et veut qu'on dise toujours la vérité ; son ami <b>Philinte</b> prône au contraire l'indulgence. Alceste est pourtant amoureux de <b>Célimène</b>, une jeune veuve coquette et médisante. Dans une scène célèbre, il juge sévèrement le <b>sonnet</b> du courtisan <b>Oronte</b>, ce qui déclenche une querelle d'honneur. Il est en outre engagé dans un procès qu'il refuse de gagner par l'intrigue.<p>À la fin, Alceste veut fuir dans un « désert » loin des hommes. Molière laisse le spectateur hésiter : Alceste a-t-il raison, ou est-il ridicule par excès ?</p><p class=\"key\">Dom Juan (1665) : libertin, valet Sganarelle, statue du Commandeur, retirée après une quinzaine de représentations. Le Misanthrope (1666) : Alceste (sincérité absolue), Philinte (indulgence), Célimène (coquette), querelle sur le sonnet d'Oronte.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Dom Juan ou le Festin de pierre",
+         "url": "https://fr.wikipedia.org/wiki/Dom_Juan_ou_le_Festin_de_pierre"
+        },
+        {
+         "label": "Wikipédia : Le Misanthrope",
+         "url": "https://fr.wikipedia.org/wiki/Le_Misanthrope"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le valet de Dom Juan ?",
+         "choices": [
+          "Sganarelle",
+          "Scapin",
+          "La Flèche",
+          "Covielle"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Dom Juan ou le Festin de pierre",
+          "url": "https://fr.wikipedia.org/wiki/Dom_Juan_ou_le_Festin_de_pierre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui entraîne Dom Juan en enfer à la fin de la pièce ?",
+         "choices": [
+          "La statue du Commandeur",
+          "Sganarelle",
+          "Le diable en personne",
+          "Done Elvire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Dom Juan ou le Festin de pierre",
+          "url": "https://fr.wikipedia.org/wiki/Dom_Juan_ou_le_Festin_de_pierre"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Molière crée-t-il Dom Juan ?",
+         "answer": 1665,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Dom Juan ou le Festin de pierre",
+          "url": "https://fr.wikipedia.org/wiki/Dom_Juan_ou_le_Festin_de_pierre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le sous-titre de Dom Juan ?",
+         "choices": [
+          "Le Festin de pierre",
+          "L'Imposteur",
+          "L'École des maris",
+          "Le Cocu imaginaire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Dom Juan ou le Festin de pierre",
+          "url": "https://fr.wikipedia.org/wiki/Dom_Juan_ou_le_Festin_de_pierre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que reproche Alceste, le Misanthrope, à la société ?",
+         "choices": [
+          "Son hypocrisie",
+          "Sa pauvreté",
+          "Son impiété",
+          "Sa violence"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Misanthrope",
+          "url": "https://fr.wikipedia.org/wiki/Le_Misanthrope"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De qui Alceste est-il amoureux ?",
+         "choices": [
+          "Célimène",
+          "Elmire",
+          "Agnès",
+          "Henriette"
+         ],
+         "answer": 0,
+         "explain": "Une coquette qui incarne tout ce qu'il critique.",
+         "source": {
+          "label": "Wikipédia : Le Misanthrope",
+          "url": "https://fr.wikipedia.org/wiki/Le_Misanthrope"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que juge sévèrement Alceste, déclenchant une querelle avec un courtisan ?",
+         "choices": [
+          "Le sonnet d'Oronte",
+          "Le portrait du roi",
+          "Le sermon d'un prêtre",
+          "La robe de Célimène"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Misanthrope",
+          "url": "https://fr.wikipedia.org/wiki/Le_Misanthrope"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel ami d'Alceste prône l'indulgence envers les défauts des hommes ?",
+         "choices": [
+          "Philinte",
+          "Oronte",
+          "Acaste",
+          "Clitandre"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Misanthrope",
+          "url": "https://fr.wikipedia.org/wiki/Le_Misanthrope"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi dit-on que Le Misanthrope est une comédie ambiguë ?",
+         "choices": [
+          "On ne sait pas si Alceste a raison ou s'il est ridicule",
+          "Elle finit par un mariage forcé",
+          "Elle n'a pas de personnage comique",
+          "Elle est écrite en prose et en vers"
+         ],
+         "answer": 0,
+         "explain": "Rousseau, lui, prenait le parti d'Alceste.",
+         "source": {
+          "label": "Wikipédia : Le Misanthrope",
+          "url": "https://fr.wikipedia.org/wiki/Le_Misanthrope"
+         }
+        }
+       ]
+      },
+      {
+       "id": "mol-3",
+       "title": "L'Avare (1668) et Les Fourberies de Scapin (1671)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>L'Avare</b> (1668), comédie en prose inspirée de l'<i>Aulularia</i> du Latin <b>Plaute</b>, met en scène <b>Harpagon</b>, un vieillard obsédé par l'argent. Il cache une <b>cassette</b> pleine d'or dans son jardin, veut marier sa fille à un vieil homme riche parce qu'il la prend « <b>sans dot</b> », et convoite la jeune Mariane, aimée de son propre fils Cléante.<p>Quand le valet <b>La Flèche</b> lui vole sa cassette, Harpagon délire dans un célèbre <b>monologue</b> où il va jusqu'à se soupçonner lui-même et à s'arrêter le bras. Le nom d'Harpagon est devenu un nom commun pour désigner un avare.</p><b>Les Fourberies de Scapin</b> (1671) célèbrent un valet rusé, <b>Scapin</b>, qui extorque de l'argent à deux pères avares au profit de leurs fils amoureux. Il fait croire à Géronte que son fils a été enlevé sur une galère turque, ce qui donne la réplique « <b>Que diable allait-il faire dans cette galère ?</b> ». Il le fait aussi se cacher dans un <b>sac</b>, qu'il roue de coups.<p class=\"key\">L'Avare (1668, prose, inspiré de Plaute) : Harpagon, la cassette, « sans dot », monologue du vol. Harpagon devenu nom commun. Les Fourberies de Scapin (1671) : valet rusé, « Que diable allait-il faire dans cette galère ? », scène du sac.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : L'Avare",
+         "url": "https://fr.wikipedia.org/wiki/L'Avare"
+        },
+        {
+         "label": "Wikipédia : Les Fourberies de Scapin",
+         "url": "https://fr.wikipedia.org/wiki/Les_Fourberies_de_Scapin"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle l'avare de Molière ?",
+         "choices": [
+          "Harpagon",
+          "Géronte",
+          "Orgon",
+          "Argan"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Avare",
+          "url": "https://fr.wikipedia.org/wiki/L'Avare"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel auteur latin Molière s'inspire-t-il pour L'Avare ?",
+         "choices": [
+          "Plaute",
+          "Virgile",
+          "Sénèque",
+          "Cicéron"
+         ],
+         "answer": 0,
+         "explain": "La Marmite (Aulularia).",
+         "source": {
+          "label": "Wikipédia : L'Avare",
+          "url": "https://fr.wikipedia.org/wiki/L'Avare"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que cache Harpagon dans son jardin ?",
+         "choices": [
+          "Une cassette pleine d'or",
+          "Un testament",
+          "Des lettres d'amour",
+          "Une épée"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Avare",
+          "url": "https://fr.wikipedia.org/wiki/L'Avare"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel argument Harpagon répète-t-il pour marier sa fille à un vieil homme ?",
+         "choices": [
+          "« Sans dot »",
+          "« Pour l'honneur »",
+          "« Par amour »",
+          "« Par ordre du roi »"
+         ],
+         "answer": 0,
+         "explain": "Le prétendant accepte de la prendre sans dot.",
+         "source": {
+          "label": "Wikipédia : L'Avare",
+          "url": "https://fr.wikipedia.org/wiki/L'Avare"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Molière crée-t-il L'Avare ?",
+         "answer": 1668,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Avare",
+          "url": "https://fr.wikipedia.org/wiki/L'Avare"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "L'Avare est-il écrit en vers ou en prose ?",
+         "choices": [
+          "En prose",
+          "En alexandrins",
+          "En octosyllabes",
+          "En vers libres"
+         ],
+         "answer": 0,
+         "explain": "Ce qui surprit le public de l'époque.",
+         "source": {
+          "label": "Wikipédia : L'Avare",
+          "url": "https://fr.wikipedia.org/wiki/L'Avare"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle pièce entend-on « Que diable allait-il faire dans cette galère ? » ?",
+         "choices": [
+          "Les Fourberies de Scapin",
+          "L'Avare",
+          "Le Médecin malgré lui",
+          "Les Femmes savantes"
+         ],
+         "answer": 0,
+         "explain": "Réplique de Géronte.",
+         "source": {
+          "label": "Wikipédia : Les Fourberies de Scapin",
+          "url": "https://fr.wikipedia.org/wiki/Les_Fourberies_de_Scapin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où Scapin fait-il se cacher Géronte avant de le rouer de coups ?",
+         "choices": [
+          "Dans un sac",
+          "Dans un tonneau",
+          "Sous un lit",
+          "Dans une malle"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Fourberies de Scapin",
+          "url": "https://fr.wikipedia.org/wiki/Les_Fourberies_de_Scapin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi dit-on d'un homme très avare que c'est « un harpagon » ?",
+         "choices": [
+          "Le nom du personnage est devenu un nom commun",
+          "Harpagon était un banquier réel",
+          "C'est un mot grec signifiant « riche »",
+          "C'est un terme de droit"
+         ],
+         "answer": 0,
+         "explain": "On parle d'antonomase.",
+         "source": {
+          "label": "Wikipédia : L'Avare",
+          "url": "https://fr.wikipedia.org/wiki/L'Avare"
+         }
+        }
+       ]
+      },
+      {
+       "id": "mol-4",
+       "title": "Le Bourgeois gentilhomme (1670) et Le Malade imaginaire (1673)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Le Bourgeois gentilhomme</b> (1670) est une <b>comédie-ballet</b> écrite avec le musicien <b>Lully</b> pour Louis XIV. <b>Monsieur Jourdain</b>, riche marchand, veut devenir un homme de qualité : il prend des leçons de danse, d'escrime et de philosophie. Il découvre ainsi, émerveillé, qu'il fait de la <b>prose</b> depuis plus de quarante ans sans le savoir.<p>Pour obtenir la main de sa fille Lucile, le jeune Cléonte se déguise en fils du Grand Turc et fait nommer Jourdain « <b>Mamamouchi</b> » au cours d'une fausse <b>cérémonie turque</b>, en musique. La pièce répond aussi à une visite d'un ambassadeur ottoman qui avait agacé la cour.</p><b>Le Malade imaginaire</b> (1673) se moque des <b>médecins</b> et de leur latin pompeux. <b>Argan</b> se croit malade et veut marier sa fille à un médecin pour être soigné gratuitement ; la servante <b>Toinette</b> se déguise en médecin pour le duper. Le <b>17 février 1673</b>, lors de la quatrième représentation, <b>Molière</b>, qui joue Argan, est pris d'un malaise sur scène et meurt quelques heures plus tard.<p class=\"key\">Le Bourgeois gentilhomme (1670) : comédie-ballet avec Lully, M. Jourdain, la prose, cérémonie turque, « Mamamouchi ». Le Malade imaginaire (1673) : Argan, Toinette, satire des médecins. Molière meurt le 17 février 1673 après la 4ᵉ représentation.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Le Bourgeois gentilhomme",
+         "url": "https://fr.wikipedia.org/wiki/Le_Bourgeois_gentilhomme"
+        },
+        {
+         "label": "Wikipédia : Le Malade imaginaire",
+         "url": "https://fr.wikipedia.org/wiki/Le_Malade_imaginaire"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Avec quel musicien Molière crée-t-il Le Bourgeois gentilhomme ?",
+         "choices": [
+          "Lully",
+          "Rameau",
+          "Couperin",
+          "Charpentier"
+         ],
+         "answer": 0,
+         "explain": "Charpentier compose la musique du Malade imaginaire.",
+         "source": {
+          "label": "Wikipédia : Le Bourgeois gentilhomme",
+          "url": "https://fr.wikipedia.org/wiki/Le_Bourgeois_gentilhomme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que découvre Monsieur Jourdain avec son maître de philosophie ?",
+         "choices": [
+          "Qu'il fait de la prose sans le savoir",
+          "Qu'il est noble",
+          "Que la Terre tourne",
+          "Qu'il sait chanter"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Bourgeois gentilhomme",
+          "url": "https://fr.wikipedia.org/wiki/Le_Bourgeois_gentilhomme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel titre fantaisiste reçoit Monsieur Jourdain lors de la cérémonie turque ?",
+         "choices": [
+          "Mamamouchi",
+          "Grand Vizir",
+          "Pacha",
+          "Sultan"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Bourgeois gentilhomme",
+          "url": "https://fr.wikipedia.org/wiki/Le_Bourgeois_gentilhomme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel genre relève Le Bourgeois gentilhomme ?",
+         "choices": [
+          "La comédie-ballet",
+          "La tragédie",
+          "La farce en un acte",
+          "L'opéra"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Comédie-ballet",
+          "url": "https://fr.wikipedia.org/wiki/Comédie-ballet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De qui Le Malade imaginaire se moque-t-il surtout ?",
+         "choices": [
+          "Des médecins",
+          "Des avocats",
+          "Des prêtres",
+          "Des nobles"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Malade imaginaire",
+          "url": "https://fr.wikipedia.org/wiki/Le_Malade_imaginaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le malade imaginaire ?",
+         "choices": [
+          "Argan",
+          "Harpagon",
+          "Orgon",
+          "Jourdain"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Malade imaginaire",
+          "url": "https://fr.wikipedia.org/wiki/Le_Malade_imaginaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui se déguise en médecin pour duper Argan ?",
+         "choices": [
+          "Toinette, la servante",
+          "Béline, sa femme",
+          "Angélique, sa fille",
+          "Cléante"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Malade imaginaire",
+          "url": "https://fr.wikipedia.org/wiki/Le_Malade_imaginaire"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année meurt Molière ?",
+         "answer": 1673,
+         "tolerance": 0,
+         "explain": "Le 17 février, après la quatrième représentation du Malade imaginaire.",
+         "source": {
+          "label": "Wikipédia : Molière",
+          "url": "https://fr.wikipedia.org/wiki/Molière"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : qu'a de particulièrement ironique la mort de Molière ?",
+         "choices": [
+          "Il meurt après avoir joué un homme qui se croit malade",
+          "Il meurt en jouant un médecin",
+          "Il meurt le jour de sa première pièce",
+          "Il meurt pendant un duel"
+         ],
+         "answer": 0,
+         "explain": "Il était réellement malade, peut-être de tuberculose.",
+         "source": {
+          "label": "Wikipédia : Molière",
+          "url": "https://fr.wikipedia.org/wiki/Molière"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "zola",
+     "title": "Émile Zola",
+     "emoji": "⛏️",
+     "bonus": 20,
+     "description": "Les Rougon-Macquart, Germinal et « J'accuse...! ».",
+     "lessons": [
+      {
+       "id": "zol-1",
+       "title": "Les Rougon-Macquart et L'Assommoir (1877)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>De <b>1871</b> à <b>1893</b>, Zola publie un cycle de <b>vingt romans</b>, <b>Les Rougon-Macquart</b>, sous-titré « Histoire naturelle et sociale d'une famille sous le Second Empire ». Chef de file du <b>naturalisme</b>, il veut montrer comment l'<b>hérédité</b> et le <b>milieu</b> déterminent les personnages, à la manière d'un scientifique qui observe.</p><b>L'Assommoir</b> (1877), le septième volume, suit <b>Gervaise Macquart</b>, blanchisseuse dans le quartier de la <b>Goutte-d'Or</b> à Paris. Elle réussit d'abord à ouvrir sa boutique avec son mari <b>Coupeau</b>, ouvrier zingueur. Mais Coupeau tombe d'un toit, sombre dans l'<b>alcool</b>, et Gervaise glisse avec lui dans la misère, jusqu'à mourir de faim.<p>« L'Assommoir » est le nom d'un débit de boissons. Zola y fait parler le peuple dans sa propre langue, avec son <b>argot</b>, ce qui fait scandale. Le livre est un immense succès et rend Zola riche et célèbre.</p><p class=\"key\">Les Rougon-Macquart : 20 romans (1871-1893), « Histoire naturelle et sociale d'une famille sous le Second Empire », hérédité et milieu, naturalisme. L'Assommoir (1877) : Gervaise, blanchisseuse à la Goutte-d'Or, Coupeau (zingueur), l'alcoolisme. Langue populaire, scandale et succès.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Les Rougon-Macquart",
+         "url": "https://fr.wikipedia.org/wiki/Les_Rougon-Macquart"
+        },
+        {
+         "label": "Wikipédia : L'Assommoir",
+         "url": "https://fr.wikipedia.org/wiki/L'Assommoir"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "Combien de romans compte le cycle des Rougon-Macquart ?",
+         "answer": 20,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Rougon-Macquart",
+          "url": "https://fr.wikipedia.org/wiki/Les_Rougon-Macquart"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sous quel régime se déroule l'histoire des Rougon-Macquart ?",
+         "choices": [
+          "Le Second Empire",
+          "La Restauration",
+          "La IIIᵉ République",
+          "Le Premier Empire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Rougon-Macquart",
+          "url": "https://fr.wikipedia.org/wiki/Les_Rougon-Macquart"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel mouvement littéraire Zola est-il le chef de file ?",
+         "choices": [
+          "Le naturalisme",
+          "Le romantisme",
+          "Le symbolisme",
+          "Le surréalisme"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Naturalisme (littérature)",
+          "url": "https://fr.wikipedia.org/wiki/Naturalisme_(littérature)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles deux forces déterminent les personnages selon Zola ?",
+         "choices": [
+          "L'hérédité et le milieu",
+          "Le destin et les dieux",
+          "L'amour et la haine",
+          "La chance et le hasard"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Rougon-Macquart",
+          "url": "https://fr.wikipedia.org/wiki/Les_Rougon-Macquart"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le métier de Gervaise dans L'Assommoir ?",
+         "choices": [
+          "Blanchisseuse",
+          "Couturière",
+          "Actrice",
+          "Domestique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Assommoir",
+          "url": "https://fr.wikipedia.org/wiki/L'Assommoir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel fléau détruit le couple de Gervaise et Coupeau ?",
+         "choices": [
+          "L'alcoolisme",
+          "Le jeu",
+          "La guerre",
+          "La tuberculose"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Assommoir",
+          "url": "https://fr.wikipedia.org/wiki/L'Assommoir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que « l'assommoir » dans le roman ?",
+         "choices": [
+          "Un débit de boissons",
+          "Une arme",
+          "Une usine",
+          "Une prison"
+         ],
+         "answer": 0,
+         "explain": "Le cabaret du père Colombe.",
+         "source": {
+          "label": "Wikipédia : L'Assommoir",
+          "url": "https://fr.wikipedia.org/wiki/L'Assommoir"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît L'Assommoir ?",
+         "answer": 1877,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Assommoir",
+          "url": "https://fr.wikipedia.org/wiki/L'Assommoir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi la langue de L'Assommoir fait-elle scandale ?",
+         "choices": [
+          "Zola fait parler le narrateur avec l'argot des ouvriers",
+          "Le roman est écrit en latin",
+          "Il est écrit en vers",
+          "Il contient des injures contre l'empereur"
+         ],
+         "answer": 0,
+         "explain": "Même la narration adopte le parler populaire.",
+         "source": {
+          "label": "Wikipédia : L'Assommoir",
+          "url": "https://fr.wikipedia.org/wiki/L'Assommoir"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89mile_Zola_Nadar.jpg?width=960",
+         "caption": "Émile Zola photographié par Nadar.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Zola_Nadar.jpg"
+        }
+       ]
+      },
+      {
+       "id": "zol-2",
+       "title": "Germinal (1885)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Germinal</b> (1885) raconte une <b>grève de mineurs</b> dans le Nord de la France. <b>Étienne Lantier</b>, fils de Gervaise, arrive au coron de Montsou et se fait embaucher à la mine du <b>Voreux</b>, monstre qui « avale » les hommes. Il vit chez la famille <b>Maheu</b> et s'éprend de <b>Catherine</b>, la fille.<p>Révolté par la misère, Étienne lit des ouvrages socialistes et prend la tête d'une <b>grève</b> contre la Compagnie. La grève dure des semaines, la faim s'installe et l'armée tire sur les mineurs. L'anarchiste russe <b>Souvarine</b> sabote le puits, qui s'effondre ; Étienne et Catherine restent emmurés au fond, où Catherine meurt.</p><p>Pour se documenter, Zola est descendu dans une mine à <b>Anzin</b> en 1884, au moment d'une grève. Le titre renvoie au mois du printemps dans le calendrier révolutionnaire : il annonce la germination d'une révolte future. Aux obsèques de Zola en 1902, des mineurs scandent « Germinal ! ».</p><p class=\"key\">1885. Grève de mineurs dans le Nord. Étienne Lantier (fils de Gervaise), mine du Voreux, famille Maheu, Catherine, l'anarchiste Souvarine. Enquête de Zola à Anzin (1884). Titre : mois de printemps du calendrier révolutionnaire, annonce d'une révolte future.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Germinal (roman)",
+         "url": "https://fr.wikipedia.org/wiki/Germinal_(roman)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraît Germinal ?",
+         "answer": 1885,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Germinal (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Germinal_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quoi parle Germinal ?",
+         "choices": [
+          "D'une grève de mineurs",
+          "D'un grand magasin parisien",
+          "D'une famille de paysans",
+          "D'un chemin de fer"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Germinal (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Germinal_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le héros de Germinal ?",
+         "choices": [
+          "Étienne Lantier",
+          "Jacques Lantier",
+          "Claude Lantier",
+          "Octave Mouret"
+         ],
+         "answer": 0,
+         "explain": "Fils de Gervaise ; ses frères Jacques et Claude ont aussi leur roman.",
+         "source": {
+          "label": "Wikipédia : Germinal (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Germinal_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle la mine de Germinal ?",
+         "choices": [
+          "Le Voreux",
+          "Le Bonheur",
+          "La Goutte-d'Or",
+          "Le Ventre"
+         ],
+         "answer": 0,
+         "explain": "Un nom qui évoque la voracité.",
+         "source": {
+          "label": "Wikipédia : Germinal (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Germinal_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel personnage sabote la mine ?",
+         "choices": [
+          "Souvarine",
+          "Étienne",
+          "Maheu",
+          "Chaval"
+         ],
+         "answer": 0,
+         "explain": "Un anarchiste russe.",
+         "source": {
+          "label": "Wikipédia : Germinal (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Germinal_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle région se déroule Germinal ?",
+         "choices": [
+          "Le Nord",
+          "La Lorraine",
+          "La Provence",
+          "L'Auvergne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Germinal (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Germinal_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville minière Zola enquête-t-il pour écrire Germinal ?",
+         "choices": [
+          "Anzin",
+          "Lens",
+          "Saint-Étienne",
+          "Carmaux"
+         ],
+         "answer": 0,
+         "explain": "En 1884, pendant une grève.",
+         "source": {
+          "label": "Wikipédia : Germinal (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Germinal_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Zola choisit-il le titre Germinal ?",
+         "choices": [
+          "Ce mois de printemps annonce la germination d'une révolte future",
+          "C'est le nom de la mine",
+          "C'est le prénom de l'héroïne",
+          "C'est le nom d'un syndicat"
+         ],
+         "answer": 0,
+         "explain": "Le roman se termine au printemps, sur cette promesse.",
+         "source": {
+          "label": "Wikipédia : Germinal (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Germinal_(roman)"
+         }
+        }
+       ]
+      },
+      {
+       "id": "zol-3",
+       "title": "Nana, Au Bonheur des Dames et La Bête humaine",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Nana</b> (1880), fille de Gervaise, devient actrice puis <b>courtisane</b> : elle ruine les hommes riches qui l'entourent. Elle meurt de la <b>variole</b> en juillet 1870, au moment où la foule crie « À Berlin ! » : sa chute annonce celle du Second Empire.<b>Au Bonheur des Dames</b> (1883) se passe dans un <b>grand magasin</b> parisien, inspiré du Bon Marché. Son patron, <b>Octave Mouret</b>, invente soldes, publicité et prix bas, et écrase les petits commerçants du quartier. Il tombe amoureux de <b>Denise Baudu</b>, une modeste vendeuse venue de province.<b>La Bête humaine</b> (1890) suit <b>Jacques Lantier</b>, mécanicien de locomotive sur la ligne Paris-Le Havre, rongé par une pulsion héréditaire de meurtre. Sa machine, la <b>Lison</b>, est presque un personnage. Zola a voyagé sur une locomotive pour se documenter.<p class=\"key\">Nana (1880) : courtisane, meurt de la variole en 1870, symbole de la chute de l'Empire. Au Bonheur des Dames (1883) : grand magasin (Bon Marché), Octave Mouret, Denise Baudu. La Bête humaine (1890) : Jacques Lantier, mécanicien, locomotive la Lison, ligne Paris-Le Havre.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Nana (roman)",
+         "url": "https://fr.wikipedia.org/wiki/Nana_(roman)"
+        },
+        {
+         "label": "Wikipédia : Au Bonheur des Dames",
+         "url": "https://fr.wikipedia.org/wiki/Au_Bonheur_des_Dames"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "De quoi meurt Nana ?",
+         "choices": [
+          "De la variole",
+          "De la tuberculose",
+          "Assassinée",
+          "Dans un incendie"
+         ],
+         "answer": 0,
+         "explain": "En juillet 1870.",
+         "source": {
+          "label": "Wikipédia : Nana (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Nana_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est la mère de Nana ?",
+         "choices": [
+          "Gervaise",
+          "Denise",
+          "Catherine",
+          "Thérèse Raquin"
+         ],
+         "answer": 0,
+         "explain": "L'héroïne de L'Assommoir.",
+         "source": {
+          "label": "Wikipédia : Nana (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Nana_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que symbolise la mort de Nana au moment de la guerre de 1870 ?",
+         "choices": [
+          "La chute du Second Empire",
+          "La victoire de la France",
+          "La naissance du cinéma",
+          "La fin de l'esclavage"
+         ],
+         "answer": 0,
+         "explain": "Le corps de Nana se décompose comme le régime.",
+         "source": {
+          "label": "Wikipédia : Nana (roman)",
+          "url": "https://fr.wikipedia.org/wiki/Nana_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel lieu se déroule Au Bonheur des Dames ?",
+         "choices": [
+          "Un grand magasin",
+          "Une mine",
+          "Une gare",
+          "Un théâtre"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Au Bonheur des Dames",
+          "url": "https://fr.wikipedia.org/wiki/Au_Bonheur_des_Dames"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel grand magasin réel a inspiré Au Bonheur des Dames ?",
+         "choices": [
+          "Le Bon Marché",
+          "Les Galeries Lafayette",
+          "Le Printemps",
+          "La Samaritaine"
+         ],
+         "answer": 0,
+         "explain": "Zola s'inspire surtout du Bon Marché d'Aristide Boucicaut.",
+         "source": {
+          "label": "Wikipédia : Au Bonheur des Dames",
+          "url": "https://fr.wikipedia.org/wiki/Au_Bonheur_des_Dames"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le patron du Bonheur des Dames ?",
+         "choices": [
+          "Octave Mouret",
+          "Aristide Saccard",
+          "Étienne Lantier",
+          "Eugène Rougon"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Au Bonheur des Dames",
+          "url": "https://fr.wikipedia.org/wiki/Au_Bonheur_des_Dames"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le métier de Jacques Lantier dans La Bête humaine ?",
+         "choices": [
+          "Mécanicien de locomotive",
+          "Mineur",
+          "Peintre",
+          "Policier"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Bête humaine",
+          "url": "https://fr.wikipedia.org/wiki/La_Bête_humaine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle la locomotive de Jacques Lantier ?",
+         "choices": [
+          "La Lison",
+          "La Belle",
+          "La Bête",
+          "La Normande"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Bête humaine",
+          "url": "https://fr.wikipedia.org/wiki/La_Bête_humaine"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces romans de Zola dans l'ordre de parution.",
+         "items": [
+          "L'Assommoir",
+          "Nana",
+          "Au Bonheur des Dames",
+          "Germinal",
+          "La Bête humaine"
+         ],
+         "explain": "1877, 1880, 1883, 1885, 1890.",
+         "source": {
+          "label": "Wikipédia : Les Rougon-Macquart",
+          "url": "https://fr.wikipedia.org/wiki/Les_Rougon-Macquart"
+         }
+        }
+       ]
+      },
+      {
+       "id": "zol-4",
+       "title": "« J'accuse...! » (1898)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En 1894, le capitaine <b>Alfred Dreyfus</b>, officier juif, est condamné à tort pour espionnage au profit de l'Allemagne et déporté à l'<b>île du Diable</b>, en Guyane. Le vrai coupable, le commandant <b>Esterhazy</b>, est identifié, mais acquitté en janvier 1898 par un conseil de guerre.</p><p>Deux jours plus tard, le <b>13 janvier 1898</b>, Zola publie dans le journal <b>L'Aurore</b> une lettre ouverte au président de la République, Félix Faure. <b>Clemenceau</b>, qui dirige la rédaction, lui donne son titre : « <b>J'accuse...!</b> ». Zola y nomme les officiers qui ont couvert l'injustice. Le journal se vend à des centaines de milliers d'exemplaires.</p><p>Zola est poursuivi pour diffamation et condamné à un an de prison. Il s'exile en <b>Angleterre</b> pendant près d'un an. Il meurt en <b>1902</b>, asphyxié par une cheminée bouchée, une mort que certains soupçonnent criminelle. Dreyfus est réhabilité en <b>1906</b>, et les cendres de Zola entrent au <b>Panthéon</b> en <b>1908</b>.</p><p class=\"key\">Dreyfus condamné à tort (1894), île du Diable. Esterhazy acquitté (janvier 1898). « J'accuse...! », 13 janvier 1898, L'Aurore, titre trouvé par Clemenceau, lettre à Félix Faure. Zola condamné, exil en Angleterre. Mort en 1902 (asphyxie). Dreyfus réhabilité (1906), Zola au Panthéon (1908).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : J'accuse…!",
+         "url": "https://fr.wikipedia.org/wiki/J'accuse…!"
+        },
+        {
+         "label": "Wikipédia : Affaire Dreyfus",
+         "url": "https://fr.wikipedia.org/wiki/Affaire_Dreyfus"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année Zola publie-t-il « J'accuse...! » ?",
+         "answer": 1898,
+         "tolerance": 0,
+         "explain": "Le 13 janvier.",
+         "source": {
+          "label": "Wikipédia : J'accuse…!",
+          "url": "https://fr.wikipedia.org/wiki/J'accuse…!"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel journal paraît « J'accuse...! » ?",
+         "choices": [
+          "L'Aurore",
+          "Le Figaro",
+          "Le Petit Journal",
+          "La Croix"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : J'accuse…!",
+          "url": "https://fr.wikipedia.org/wiki/J'accuse…!"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui trouve le titre « J'accuse...! » ?",
+         "choices": [
+          "Georges Clemenceau",
+          "Émile Zola",
+          "Jean Jaurès",
+          "Alfred Dreyfus"
+         ],
+         "answer": 0,
+         "explain": "Il dirige alors la rédaction de L'Aurore.",
+         "source": {
+          "label": "Wikipédia : J'accuse…!",
+          "url": "https://fr.wikipedia.org/wiki/J'accuse…!"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À qui est adressée la lettre ouverte de Zola ?",
+         "choices": [
+          "Au président Félix Faure",
+          "Au capitaine Dreyfus",
+          "Au pape",
+          "Au Kaiser"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : J'accuse…!",
+          "url": "https://fr.wikipedia.org/wiki/J'accuse…!"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où Dreyfus est-il déporté ?",
+         "choices": [
+          "À l'île du Diable, en Guyane",
+          "En Nouvelle-Calédonie",
+          "À Sainte-Hélène",
+          "Au château d'If"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Affaire Dreyfus",
+          "url": "https://fr.wikipedia.org/wiki/Affaire_Dreyfus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est le vrai coupable de la trahison attribuée à Dreyfus ?",
+         "choices": [
+          "Le commandant Esterhazy",
+          "Le colonel Picquart",
+          "Le général Mercier",
+          "Le commandant Henry"
+         ],
+         "answer": 0,
+         "explain": "Picquart, lui, l'a découvert.",
+         "source": {
+          "label": "Wikipédia : Affaire Dreyfus",
+          "url": "https://fr.wikipedia.org/wiki/Affaire_Dreyfus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où Zola s'exile-t-il après sa condamnation ?",
+         "choices": [
+          "En Angleterre",
+          "En Belgique",
+          "En Suisse",
+          "Aux États-Unis"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Émile Zola",
+          "url": "https://fr.wikipedia.org/wiki/Émile_Zola"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année les cendres de Zola entrent-elles au Panthéon ?",
+         "answer": 1908,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Émile Zola",
+          "url": "https://fr.wikipedia.org/wiki/Émile_Zola"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Zola nomme-t-il précisément des officiers dans son texte ?",
+         "choices": [
+          "Pour être poursuivi et provoquer un procès public sur l'affaire",
+          "Pour les faire décorer",
+          "Par erreur",
+          "Pour se présenter aux élections"
+         ],
+         "answer": 0,
+         "explain": "Il cherche volontairement le procès pour diffamation.",
+         "source": {
+          "label": "Wikipédia : J'accuse…!",
+          "url": "https://fr.wikipedia.org/wiki/J'accuse…!"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/J%E2%80%99accuse.jpg?width=960",
+         "caption": "La une de L'Aurore du 13 janvier 1898 : « J'accuse...! ».",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:J%E2%80%99accuse.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "flaubert",
+     "title": "Gustave Flaubert",
+     "emoji": "🦜",
+     "bonus": 20,
+     "description": "Madame Bovary, Salammbô, L'Éducation sentimentale et Un cœur simple.",
+     "lessons": [
+      {
+       "id": "flb-1",
+       "title": "Madame Bovary (1857)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Emma</b>, fille de fermier normand nourrie de romans sentimentaux, épouse <b>Charles Bovary</b>, officier de santé médiocre et dévoué. La vie à <b>Yonville-l'Abbaye</b> l'ennuie. Elle cherche la passion des livres auprès de deux amants, <b>Rodolphe</b>, un séducteur qui l'abandonne, puis <b>Léon</b>, un clerc de notaire.<p>Elle s'endette auprès du marchand <b>Lheureux</b>. Ruinée et désespérée, elle s'empoisonne à l'<b>arsenic</b>, qu'elle prend dans la pharmacie de <b>Homais</b>, un pharmacien vaniteux qui finit décoré de la Légion d'honneur. Le mot « <b>bovarysme</b> » désigne depuis le fait de se rêver une vie autre que la sienne.</p><p>Flaubert met près de <b>cinq ans</b> à écrire le roman, en éprouvant chaque phrase à voix haute dans son « gueuloir ». Publié en revue en 1856, le livre lui vaut un <b>procès pour atteinte aux bonnes mœurs</b> en 1857, comme Baudelaire la même année ; il est <b>acquitté</b>. La phrase « Madame Bovary, c'est moi » ne figure dans aucun de ses écrits : elle est rapportée de seconde main.</p><p class=\"key\">Emma et Charles Bovary, Yonville-l'Abbaye. Amants : Rodolphe puis Léon. Dettes (Lheureux), suicide à l'arsenic, pharmacien Homais. Bovarysme. Cinq ans d'écriture, le gueuloir. Procès en 1857, acquitté. « Madame Bovary, c'est moi » : citation non attestée.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Madame Bovary",
+         "url": "https://fr.wikipedia.org/wiki/Madame_Bovary"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année a lieu le procès de Madame Bovary ?",
+         "answer": 1857,
+         "tolerance": 0,
+         "explain": "Flaubert est acquitté.",
+         "source": {
+          "label": "Wikipédia : Madame Bovary",
+          "url": "https://fr.wikipedia.org/wiki/Madame_Bovary"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le métier de Charles Bovary ?",
+         "choices": [
+          "Officier de santé",
+          "Notaire",
+          "Pharmacien",
+          "Instituteur"
+         ],
+         "answer": 0,
+         "explain": "Un grade inférieur à celui de docteur.",
+         "source": {
+          "label": "Wikipédia : Madame Bovary",
+          "url": "https://fr.wikipedia.org/wiki/Madame_Bovary"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel village vivent les Bovary ?",
+         "choices": [
+          "Yonville-l'Abbaye",
+          "Combray",
+          "Montsou",
+          "Plassans"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Madame Bovary",
+          "url": "https://fr.wikipedia.org/wiki/Madame_Bovary"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Emma Bovary met-elle fin à ses jours ?",
+         "choices": [
+          "Elle s'empoisonne à l'arsenic",
+          "Elle se jette dans la Seine",
+          "Elle se pend",
+          "Elle se jette sous un train"
+         ],
+         "answer": 0,
+         "explain": "Anna Karénine, elle, se jette sous un train.",
+         "source": {
+          "label": "Wikipédia : Madame Bovary",
+          "url": "https://fr.wikipedia.org/wiki/Madame_Bovary"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel personnage est le pharmacien vaniteux du roman ?",
+         "choices": [
+          "Homais",
+          "Rodolphe",
+          "Lheureux",
+          "Léon"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Madame Bovary",
+          "url": "https://fr.wikipedia.org/wiki/Madame_Bovary"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que désigne le « bovarysme » ?",
+         "choices": [
+          "Le fait de se rêver une autre vie que la sienne",
+          "L'amour de la campagne",
+          "La passion de l'argent",
+          "La haine de la province"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bovarysme",
+          "url": "https://fr.wikipedia.org/wiki/Bovarysme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que le « gueuloir » de Flaubert ?",
+         "choices": [
+          "Sa façon d'éprouver ses phrases en les lisant à voix haute",
+          "Un journal satirique",
+          "Son chien",
+          "Le café où il écrivait"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Gustave Flaubert",
+          "url": "https://fr.wikipedia.org/wiki/Gustave_Flaubert"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que penser de la phrase « Madame Bovary, c'est moi » ?",
+         "choices": [
+          "Elle est célèbre, mais Flaubert ne l'a jamais écrite : on la connaît par un témoignage indirect",
+          "Elle ouvre le roman",
+          "Elle a été prononcée au procès",
+          "Elle est gravée sur sa tombe"
+         ],
+         "answer": 0,
+         "explain": "Une attribution à prendre avec prudence.",
+         "source": {
+          "label": "Wikipédia : Madame Bovary",
+          "url": "https://fr.wikipedia.org/wiki/Madame_Bovary"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave_Flaubert_portrait_photo.jpg?width=960",
+         "caption": "Gustave Flaubert photographié par Nadar.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Gustave_Flaubert_portrait_photo.jpg"
+        }
+       ]
+      },
+      {
+       "id": "flb-2",
+       "title": "Salammbô, L'Éducation sentimentale et Trois contes",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Après Madame Bovary, Flaubert change complètement de décor avec <b>Salammbô</b> (1862), un roman historique sur <b>Carthage</b> après la première guerre punique. Les <b>mercenaires</b> révoltés, menés par le Libyen Mâtho, assiègent la ville ; Mâtho est amoureux de <b>Salammbô</b>, fille du général <b>Hamilcar</b>.</p><b>L'Éducation sentimentale</b> (1869) suit le jeune <b>Frédéric Moreau</b>, provincial venu étudier à Paris, et son amour impossible pour une femme mariée, <b>Madame Arnoux</b>. Le roman traverse la <b>révolution de 1848</b>. Frédéric ne réalise aucune de ses ambitions : c'est le roman de l'échec et de la désillusion.<b>Trois contes</b> (1877) réunit trois récits courts, dont <b>Un cœur simple</b> : la vie d'une servante dévouée, <b>Félicité</b>, qui reporte son affection sur un <b>perroquet</b>, Loulou. Flaubert meurt en <b>1880</b> à <b>Croisset</b>, près de Rouen, laissant inachevé <b>Bouvard et Pécuchet</b>, l'histoire de deux copistes qui veulent tout apprendre.<p class=\"key\">Salammbô (1862) : Carthage, révolte des mercenaires, Mâtho, Hamilcar. L'Éducation sentimentale (1869) : Frédéric Moreau, Madame Arnoux, 1848, la désillusion. Trois contes (1877) : Un cœur simple, Félicité et le perroquet Loulou. Mort en 1880 à Croisset ; Bouvard et Pécuchet inachevé.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Salammbô",
+         "url": "https://fr.wikipedia.org/wiki/Salammbô"
+        },
+        {
+         "label": "Wikipédia : L'Éducation sentimentale",
+         "url": "https://fr.wikipedia.org/wiki/L'Éducation_sentimentale"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville antique se déroule Salammbô ?",
+         "choices": [
+          "Carthage",
+          "Rome",
+          "Athènes",
+          "Babylone"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Salammbô",
+          "url": "https://fr.wikipedia.org/wiki/Salammbô"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui se révolte contre Carthage dans Salammbô ?",
+         "choices": [
+          "Les mercenaires",
+          "Les esclaves",
+          "Les Romains",
+          "Les éléphants"
+         ],
+         "answer": 0,
+         "explain": "Ils réclament leur solde après la première guerre punique.",
+         "source": {
+          "label": "Wikipédia : Salammbô",
+          "url": "https://fr.wikipedia.org/wiki/Salammbô"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De qui Salammbô est-elle la fille ?",
+         "choices": [
+          "Hamilcar",
+          "Hannibal",
+          "Scipion",
+          "Mâtho"
+         ],
+         "answer": 0,
+         "explain": "Hamilcar Barca, père d'Hannibal.",
+         "source": {
+          "label": "Wikipédia : Salammbô",
+          "url": "https://fr.wikipedia.org/wiki/Salammbô"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le héros de L'Éducation sentimentale ?",
+         "choices": [
+          "Frédéric Moreau",
+          "Lucien de Rubempré",
+          "Julien Sorel",
+          "Georges Duroy"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Éducation sentimentale",
+          "url": "https://fr.wikipedia.org/wiki/L'Éducation_sentimentale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle femme Frédéric Moreau aime-t-il toute sa vie ?",
+         "choices": [
+          "Madame Arnoux",
+          "Madame de Rênal",
+          "Madame Bovary",
+          "Madame Dambreuse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Éducation sentimentale",
+          "url": "https://fr.wikipedia.org/wiki/L'Éducation_sentimentale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle révolution traverse L'Éducation sentimentale ?",
+         "choices": [
+          "Celle de 1848",
+          "Celle de 1789",
+          "Celle de 1830",
+          "La Commune de 1871"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Éducation sentimentale",
+          "url": "https://fr.wikipedia.org/wiki/L'Éducation_sentimentale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel animal la servante Félicité chérit-elle dans Un cœur simple ?",
+         "choices": [
+          "Un perroquet",
+          "Un chat",
+          "Un chien",
+          "Un canari"
+         ],
+         "answer": 0,
+         "explain": "Il s'appelle Loulou.",
+         "source": {
+          "label": "Wikipédia : Trois Contes",
+          "url": "https://fr.wikipedia.org/wiki/Trois_Contes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où Flaubert a-t-il vécu et écrit l'essentiel de son œuvre ?",
+         "choices": [
+          "À Croisset, près de Rouen",
+          "À Paris, rue de Rivoli",
+          "À Guernesey",
+          "À Étretat"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Gustave Flaubert",
+          "url": "https://fr.wikipedia.org/wiki/Gustave_Flaubert"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel roman Flaubert laisse-t-il inachevé à sa mort en 1880 ?",
+         "choices": [
+          "Bouvard et Pécuchet",
+          "Salammbô",
+          "Hérodias",
+          "La Tentation de saint Antoine"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bouvard et Pécuchet",
+          "url": "https://fr.wikipedia.org/wiki/Bouvard_et_Pécuchet"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "maupassant",
+     "title": "Guy de Maupassant",
+     "emoji": "🚃",
+     "bonus": 20,
+     "description": "Boule de suif, La Parure, Le Horla et Bel-Ami.",
+     "lessons": [
+      {
+       "id": "mau-1",
+       "title": "Boule de suif et les nouvelles",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Guy de Maupassant</b> (1850-1893), Normand, est le disciple de <b>Flaubert</b>, ami de sa mère, qui corrige ses premiers textes. Il se fait connaître en <b>1880</b> avec <b>Boule de suif</b>, publiée dans <i>Les Soirées de Médan</i>, un recueil collectif réuni autour de <b>Zola</b> sur la guerre de 1870.<p>Pendant l'occupation prussienne, une diligence quitte <b>Rouen</b> avec des bourgeois, des nobles, deux religieuses, un démocrate et une prostituée surnommée <b>Boule de suif</b>. Un officier prussien bloque la voiture tant qu'elle ne lui aura pas cédé. Les voyageurs, qui ont mangé ses provisions, la poussent à accepter, puis la méprisent : la nouvelle dénonce l'<b>hypocrisie</b> des « honnêtes gens ».</p><p>Maupassant écrit environ <b>trois cents nouvelles</b>. Dans <b>La Parure</b> (1884), Mathilde Loisel perd une rivière de diamants empruntée et s'épuise dix ans à la rembourser... avant d'apprendre qu'elle était <b>fausse</b>. <b>Le Horla</b> (1887) est un récit <b>fantastique</b> sous forme de journal : le narrateur se sent possédé par un être invisible. Atteint de la syphilis, Maupassant meurt en 1893 dans une clinique psychiatrique.</p><p class=\"key\">Maupassant (1850-1893), disciple de Flaubert. Boule de suif (1880, Les Soirées de Médan, autour de Zola) : diligence, Rouen, officier prussien, hypocrisie des bourgeois. Environ 300 nouvelles. La Parure (1884) : rivière de diamants fausse. Le Horla (1887) : fantastique, journal, être invisible.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Boule de suif",
+         "url": "https://fr.wikipedia.org/wiki/Boule_de_suif"
+        },
+        {
+         "label": "Wikipédia : Guy de Maupassant",
+         "url": "https://fr.wikipedia.org/wiki/Guy_de_Maupassant"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel écrivain est le maître et mentor de Maupassant ?",
+         "choices": [
+          "Flaubert",
+          "Hugo",
+          "Balzac",
+          "Zola"
+         ],
+         "answer": 0,
+         "explain": "Un ami de sa mère.",
+         "source": {
+          "label": "Wikipédia : Guy de Maupassant",
+          "url": "https://fr.wikipedia.org/wiki/Guy_de_Maupassant"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît Boule de suif ?",
+         "answer": 1880,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Boule de suif",
+          "url": "https://fr.wikipedia.org/wiki/Boule_de_suif"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel recueil collectif paraît Boule de suif ?",
+         "choices": [
+          "Les Soirées de Médan",
+          "Les Fleurs du mal",
+          "La Comédie humaine",
+          "Les Contes du lundi"
+         ],
+         "answer": 0,
+         "explain": "Réuni autour de Zola.",
+         "source": {
+          "label": "Wikipédia : Les Soirées de Médan",
+          "url": "https://fr.wikipedia.org/wiki/Les_Soirées_de_Médan"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle guerre sert de cadre à Boule de suif ?",
+         "choices": [
+          "La guerre de 1870",
+          "La Première Guerre mondiale",
+          "La guerre de Crimée",
+          "Les guerres napoléoniennes"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Boule de suif",
+          "url": "https://fr.wikipedia.org/wiki/Boule_de_suif"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que dénonce Maupassant à travers le comportement des voyageurs ?",
+         "choices": [
+          "L'hypocrisie des « honnêtes gens »",
+          "La cruauté des Prussiens uniquement",
+          "La pauvreté des campagnes",
+          "La lenteur des diligences"
+         ],
+         "answer": 0,
+         "explain": "Ils profitent de Boule de suif, puis la méprisent.",
+         "source": {
+          "label": "Wikipédia : Boule de suif",
+          "url": "https://fr.wikipedia.org/wiki/Boule_de_suif"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Environ combien de nouvelles Maupassant a-t-il écrites ?",
+         "answer": 300,
+         "tolerance": 30,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Guy de Maupassant",
+          "url": "https://fr.wikipedia.org/wiki/Guy_de_Maupassant"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que découvre Mathilde Loisel à la fin de La Parure ?",
+         "choices": [
+          "Que la rivière de diamants était fausse",
+          "Que son mari l'a volée",
+          "Que son amie est morte",
+          "Que le bijou était maudit"
+         ],
+         "answer": 0,
+         "explain": "Après dix ans de privations.",
+         "source": {
+          "label": "Wikipédia : La Parure",
+          "url": "https://fr.wikipedia.org/wiki/La_Parure"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quel genre appartient Le Horla ?",
+         "choices": [
+          "Le fantastique",
+          "Le roman policier",
+          "La science-fiction",
+          "Le conte de fées"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Horla",
+          "url": "https://fr.wikipedia.org/wiki/Le_Horla"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sous quelle forme est écrit Le Horla (version de 1887) ?",
+         "choices": [
+          "Un journal intime",
+          "Une pièce de théâtre",
+          "Des lettres",
+          "Un poème"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Horla",
+          "url": "https://fr.wikipedia.org/wiki/Le_Horla"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Maupassant_par_Nadar.jpg?width=960",
+         "caption": "Guy de Maupassant photographié par Nadar, vers 1888.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Maupassant_par_Nadar.jpg"
+        }
+       ]
+      },
+      {
+       "id": "mau-2",
+       "title": "Bel-Ami (1885) et Une vie (1883)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Bel-Ami</b> (1885) suit l'ascension de <b>Georges Duroy</b>, ancien sous-officier sans talent ni scrupules, qui débarque à Paris. Grâce à son charme, qui lui vaut le surnom de « Bel-Ami », il entre au journal <b>La Vie française</b> et grimpe dans la société en séduisant des femmes influentes, dont Madeleine Forestier qu'il épouse.<p>Le roman est une satire du <b>journalisme</b>, de la presse corrompue et de la politique sous la IIIᵉ République, mêlée à des intrigues financières autour de la conquête du Maroc. Il se termine par le triomphe de Duroy, devenu Du Roy de Cantel, qui épouse la fille de son patron.</p><p>Plus sombre, <b>Une vie</b> (1883), son premier roman, raconte la destinée de <b>Jeanne</b>, jeune aristocrate normande pleine d'illusions, que son mariage, puis son fils, déçoivent tour à tour. Dans la préface de <b>Pierre et Jean</b> (1888), intitulée « Le Roman », Maupassant explique que le romancier réaliste doit donner « l'illusion du vrai ».</p><p class=\"key\">Bel-Ami (1885) : Georges Duroy, journal La Vie française, arrivisme par les femmes, satire du journalisme et de la politique ; il devient Du Roy. Une vie (1883), premier roman : Jeanne, désillusions. Pierre et Jean (1888), préface « Le Roman » : l'illusion du vrai.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Bel-Ami",
+         "url": "https://fr.wikipedia.org/wiki/Bel-Ami"
+        },
+        {
+         "label": "Wikipédia : Une vie (Maupassant)",
+         "url": "https://fr.wikipedia.org/wiki/Une_vie_(Maupassant)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le héros de Bel-Ami ?",
+         "choices": [
+          "Georges Duroy",
+          "Frédéric Moreau",
+          "Julien Sorel",
+          "Eugène de Rastignac"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bel-Ami",
+          "url": "https://fr.wikipedia.org/wiki/Bel-Ami"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel milieu Bel-Ami fait-il carrière ?",
+         "choices": [
+          "Le journalisme",
+          "L'armée",
+          "La banque",
+          "Le théâtre"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bel-Ami",
+          "url": "https://fr.wikipedia.org/wiki/Bel-Ami"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le journal où travaille Georges Duroy ?",
+         "choices": [
+          "La Vie française",
+          "Le Figaro",
+          "L'Aurore",
+          "Le Petit Parisien"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bel-Ami",
+          "url": "https://fr.wikipedia.org/wiki/Bel-Ami"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Grâce à quoi Duroy s'élève-t-il dans la société ?",
+         "choices": [
+          "En séduisant des femmes influentes",
+          "Grâce à son talent d'écrivain",
+          "Par un héritage",
+          "Par ses exploits militaires"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bel-Ami",
+          "url": "https://fr.wikipedia.org/wiki/Bel-Ami"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît Bel-Ami ?",
+         "answer": 1885,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bel-Ami",
+          "url": "https://fr.wikipedia.org/wiki/Bel-Ami"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Duroy transforme-t-il son nom en « Du Roy de Cantel » ?",
+         "choices": [
+          "Pour se donner une apparence de noblesse",
+          "Pour fuir la police",
+          "Par erreur d'état civil",
+          "Pour écrire sous pseudonyme"
+         ],
+         "answer": 0,
+         "explain": "Signe de son arrivisme.",
+         "source": {
+          "label": "Wikipédia : Bel-Ami",
+          "url": "https://fr.wikipedia.org/wiki/Bel-Ami"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le premier roman de Maupassant ?",
+         "choices": [
+          "Une vie",
+          "Bel-Ami",
+          "Pierre et Jean",
+          "Mont-Oriol"
+         ],
+         "answer": 0,
+         "explain": "1883.",
+         "source": {
+          "label": "Wikipédia : Une vie (Maupassant)",
+          "url": "https://fr.wikipedia.org/wiki/Une_vie_(Maupassant)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle l'héroïne d'Une vie ?",
+         "choices": [
+          "Jeanne",
+          "Emma",
+          "Mathilde",
+          "Madeleine"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Une vie (Maupassant)",
+          "url": "https://fr.wikipedia.org/wiki/Une_vie_(Maupassant)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle idée Maupassant défend-il dans la préface de Pierre et Jean ?",
+         "choices": [
+          "Le romancier réaliste doit donner l'illusion du vrai",
+          "Le roman doit être en vers",
+          "Le roman doit moraliser le lecteur",
+          "Le roman doit imiter le théâtre"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Pierre et Jean",
+          "url": "https://fr.wikipedia.org/wiki/Pierre_et_Jean"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "jules-verne",
+     "title": "Jules Verne",
+     "emoji": "🚀",
+     "bonus": 20,
+     "description": "Voyage au centre de la Terre, Vingt mille lieues sous les mers, Le Tour du monde en 80 jours.",
+     "lessons": [
+      {
+       "id": "ver-1",
+       "title": "Au centre de la Terre et vers la Lune",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Jules Verne</b>, né à <b>Nantes</b> en <b>1828</b>, rencontre l'éditeur <b>Pierre-Jules Hetzel</b>, qui publie en <b>1863</b> <b>Cinq semaines en ballon</b>. C'est le début des <b>Voyages extraordinaires</b>, une longue série de romans d'aventures mêlant science et géographie, destinés aussi à instruire la jeunesse.<p>Dans <b>Voyage au centre de la Terre</b> (1864), le professeur <b>Lidenbrock</b>, son neveu Axel et le guide islandais Hans descendent dans le cratère du volcan <b>Snæfellsjökull</b>, en Islande. Ils découvrent une mer souterraine et des animaux préhistoriques, et ressortent... par le <b>Stromboli</b>, en Italie.</p><p>Dans <b>De la Terre à la Lune</b> (1865), les membres du <b>Gun Club</b> de Baltimore, menés par <b>Barbicane</b>, construisent un canon géant, la Columbiad, en <b>Floride</b>, pour envoyer un obus habité vers la Lune. Le Français <b>Michel Ardan</b>, dont le nom est l'anagramme de son ami le photographe <b>Nadar</b>, embarque à bord. Un siècle plus tard, Apollo 11 partira lui aussi de Floride.</p><p class=\"key\">Né à Nantes (1828). Éditeur Hetzel, Voyages extraordinaires. Cinq semaines en ballon (1863). Voyage au centre de la Terre (1864) : Lidenbrock, Axel, Hans, entrée par le Snæfellsjökull, sortie par le Stromboli. De la Terre à la Lune (1865) : Gun Club, Barbicane, canon en Floride, Michel Ardan (anagramme de Nadar).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Voyage au centre de la Terre",
+         "url": "https://fr.wikipedia.org/wiki/Voyage_au_centre_de_la_Terre"
+        },
+        {
+         "label": "Wikipédia : De la Terre à la Lune",
+         "url": "https://fr.wikipedia.org/wiki/De_la_Terre_à_la_Lune"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville est né Jules Verne ?",
+         "choices": [
+          "Nantes",
+          "Amiens",
+          "Paris",
+          "Le Havre"
+         ],
+         "answer": 0,
+         "explain": "Il est mort à Amiens en 1905.",
+         "source": {
+          "label": "Wikipédia : Jules Verne",
+          "url": "https://fr.wikipedia.org/wiki/Jules_Verne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel éditeur publie les Voyages extraordinaires ?",
+         "choices": [
+          "Pierre-Jules Hetzel",
+          "Gaston Gallimard",
+          "Louis Hachette",
+          "Michel Lévy"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Pierre-Jules Hetzel",
+          "url": "https://fr.wikipedia.org/wiki/Pierre-Jules_Hetzel"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le premier des Voyages extraordinaires ?",
+         "choices": [
+          "Cinq semaines en ballon",
+          "Vingt mille lieues sous les mers",
+          "Le Tour du monde en quatre-vingts jours",
+          "Michel Strogoff"
+         ],
+         "answer": 0,
+         "explain": "1863.",
+         "source": {
+          "label": "Wikipédia : Cinq semaines en ballon",
+          "url": "https://fr.wikipedia.org/wiki/Cinq_semaines_en_ballon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Par quel volcan les héros entrent-ils dans Voyage au centre de la Terre ?",
+         "choices": [
+          "Le Snæfellsjökull, en Islande",
+          "L'Etna",
+          "Le Vésuve",
+          "Le Kilimandjaro"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Voyage au centre de la Terre",
+          "url": "https://fr.wikipedia.org/wiki/Voyage_au_centre_de_la_Terre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Par quel volcan ressortent-ils ?",
+         "choices": [
+          "Le Stromboli",
+          "L'Etna",
+          "Le Vésuve",
+          "Le Fuji"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Voyage au centre de la Terre",
+          "url": "https://fr.wikipedia.org/wiki/Voyage_au_centre_de_la_Terre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le professeur de Voyage au centre de la Terre ?",
+         "choices": [
+          "Lidenbrock",
+          "Aronnax",
+          "Barbicane",
+          "Paganel"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Voyage au centre de la Terre",
+          "url": "https://fr.wikipedia.org/wiki/Voyage_au_centre_de_la_Terre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "D'où est tiré le canon de De la Terre à la Lune ?",
+         "choices": [
+          "De Floride",
+          "Du Texas",
+          "De Californie",
+          "De Guyane"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : De la Terre à la Lune",
+          "url": "https://fr.wikipedia.org/wiki/De_la_Terre_à_la_Lune"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De qui le nom de Michel Ardan est-il l'anagramme ?",
+         "choices": [
+          "Nadar",
+          "Hetzel",
+          "Dumas",
+          "Arago"
+         ],
+         "answer": 0,
+         "explain": "Le photographe et aéronaute, ami de Verne.",
+         "source": {
+          "label": "Wikipédia : De la Terre à la Lune",
+          "url": "https://fr.wikipedia.org/wiki/De_la_Terre_à_la_Lune"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi dit-on que De la Terre à la Lune a été « prophétique » ?",
+         "choices": [
+          "Les missions Apollo partiront elles aussi de Floride",
+          "Verne y décrit Internet",
+          "Il prédit la date exacte d'Apollo 11",
+          "Il invente la fusée à plusieurs étages"
+         ],
+         "answer": 0,
+         "explain": "Une coïncidence frappante, pas une prédiction scientifique précise.",
+         "source": {
+          "label": "Wikipédia : De la Terre à la Lune",
+          "url": "https://fr.wikipedia.org/wiki/De_la_Terre_à_la_Lune"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix_Nadar_1820-1910_portraits_Jules_Verne.jpg?width=960",
+         "caption": "Jules Verne photographié par Nadar, vers 1878.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Nadar_1820-1910_portraits_Jules_Verne.jpg"
+        }
+       ]
+      },
+      {
+       "id": "ver-2",
+       "title": "Vingt mille lieues sous les mers (1869-1870)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En 1866, un mystérieux « monstre marin » attaque des navires. Le professeur français <b>Pierre Aronnax</b>, son domestique <b>Conseil</b> et le harponneur canadien <b>Ned Land</b> partent le traquer. Ils découvrent qu'il s'agit d'un sous-marin, le <b>Nautilus</b>, et deviennent prisonniers de son commandant, le <b>capitaine Nemo</b>.</p><p>Nemo, dont le nom signifie « <b>personne</b> » en latin, a rompu avec l'humanité. Il parcourt les océans grâce à l'<b>électricité</b> et vit des ressources de la mer. Les prisonniers visitent l'Atlantide engloutie, affrontent des poulpes géants et atteignent le pôle Sud. Dans <b>L'Île mystérieuse</b> (1875), on apprend que Nemo est un prince indien en lutte contre la domination britannique.</p><p>Le titre ne désigne pas une profondeur mais la <b>distance parcourue</b> : vingt mille lieues, soit environ <b>80 000 km</b>, deux fois le tour de la Terre. Le premier sous-marin nucléaire américain s'appellera <b>USS Nautilus</b> en hommage au roman.</p><p class=\"key\">Aronnax, Conseil, Ned Land (harponneur). Le Nautilus, sous-marin électrique. Capitaine Nemo (« personne » en latin), révélé prince indien dans L'Île mystérieuse (1875). Atlantide, poulpes géants, pôle Sud. Vingt mille lieues = distance parcourue (environ 80 000 km). USS Nautilus, premier sous-marin nucléaire.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Vingt Mille Lieues sous les mers",
+         "url": "https://fr.wikipedia.org/wiki/Vingt_Mille_Lieues_sous_les_mers"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le sous-marin du capitaine Nemo ?",
+         "choices": [
+          "Le Nautilus",
+          "Le Neptune",
+          "L'Albatros",
+          "Le Poséidon"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Vingt Mille Lieues sous les mers",
+          "url": "https://fr.wikipedia.org/wiki/Vingt_Mille_Lieues_sous_les_mers"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que signifie « Nemo » en latin ?",
+         "choices": [
+          "Personne",
+          "Poisson",
+          "Capitaine",
+          "Liberté"
+         ],
+         "answer": 0,
+         "explain": "Comme Ulysse face au cyclope.",
+         "source": {
+          "label": "Wikipédia : Capitaine Nemo",
+          "url": "https://fr.wikipedia.org/wiki/Capitaine_Nemo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle énergie fait avancer le Nautilus ?",
+         "choices": [
+          "L'électricité",
+          "La vapeur",
+          "Le pétrole",
+          "Le vent"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Vingt Mille Lieues sous les mers",
+          "url": "https://fr.wikipedia.org/wiki/Vingt_Mille_Lieues_sous_les_mers"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le métier de Ned Land ?",
+         "choices": [
+          "Harponneur",
+          "Cuisinier",
+          "Professeur",
+          "Capitaine"
+         ],
+         "answer": 0,
+         "explain": "Un Canadien.",
+         "source": {
+          "label": "Wikipédia : Vingt Mille Lieues sous les mers",
+          "url": "https://fr.wikipedia.org/wiki/Vingt_Mille_Lieues_sous_les_mers"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le professeur qui raconte l'histoire ?",
+         "choices": [
+          "Pierre Aronnax",
+          "Otto Lidenbrock",
+          "Impey Barbicane",
+          "Jacques Paganel"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Vingt Mille Lieues sous les mers",
+          "url": "https://fr.wikipedia.org/wiki/Vingt_Mille_Lieues_sous_les_mers"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que mesurent les « vingt mille lieues » du titre ?",
+         "choices": [
+          "La distance parcourue par le Nautilus",
+          "La profondeur atteinte",
+          "La longueur du sous-marin",
+          "La largeur de l'Atlantique"
+         ],
+         "answer": 0,
+         "explain": "Environ 80 000 km : impossible comme profondeur.",
+         "source": {
+          "label": "Wikipédia : Vingt Mille Lieues sous les mers",
+          "url": "https://fr.wikipedia.org/wiki/Vingt_Mille_Lieues_sous_les_mers"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel roman découvre-t-on l'origine du capitaine Nemo ?",
+         "choices": [
+          "L'Île mystérieuse",
+          "Michel Strogoff",
+          "Robur le Conquérant",
+          "Les Enfants du capitaine Grant"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Île mystérieuse",
+          "url": "https://fr.wikipedia.org/wiki/L'Île_mystérieuse"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle était l'origine du capitaine Nemo ?",
+         "choices": [
+          "Un prince indien",
+          "Un officier français",
+          "Un pirate anglais",
+          "Un savant allemand"
+         ],
+         "answer": 0,
+         "explain": "En lutte contre la domination britannique.",
+         "source": {
+          "label": "Wikipédia : Capitaine Nemo",
+          "url": "https://fr.wikipedia.org/wiki/Capitaine_Nemo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel navire réel a été baptisé en hommage au roman ?",
+         "choices": [
+          "L'USS Nautilus, premier sous-marin nucléaire",
+          "Le Titanic",
+          "La Calypso du commandant Cousteau",
+          "Le Charles-de-Gaulle"
+         ],
+         "answer": 0,
+         "explain": "Mis en service en 1954.",
+         "source": {
+          "label": "Wikipédia : USS Nautilus (SSN-571)",
+          "url": "https://fr.wikipedia.org/wiki/USS_Nautilus_(SSN-571)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonse-Marie-Adolphe-De-Neuville-Captain-Nemo-On-Top-Of-The-Nautilus.jpg?width=960",
+         "caption": "Le capitaine Nemo sur le Nautilus, gravure d'après Alphonse de Neuville pour l'édition Hetzel.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Alphonse-Marie-Adolphe-De-Neuville-Captain-Nemo-On-Top-Of-The-Nautilus.jpg"
+        }
+       ]
+      },
+      {
+       "id": "ver-3",
+       "title": "Le Tour du monde en 80 jours et Michel Strogoff",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>Le Tour du monde en quatre-vingts jours</b> (1872), le flegmatique gentleman anglais <b>Phileas Fogg</b> parie <b>20 000 livres</b> avec les membres du <b>Reform Club</b> de Londres qu'il fera le tour du monde en 80 jours. Il part avec son domestique français <b>Passepartout</b>, poursuivi par l'inspecteur <b>Fix</b>, qui le prend pour un voleur de banque. En Inde, il sauve la jeune veuve <b>Aouda</b> du bûcher, et l'épouse à la fin.</p><p>De retour à Londres, Fogg croit avoir perdu son pari d'un jour. Mais en voyageant <b>vers l'est</b>, il a gagné une journée en franchissant le méridien opposé à Greenwich : il arrive à temps au Reform Club et gagne.</p><p>Dans <b>Michel Strogoff</b> (1876), un courrier du <b>tsar</b> doit traverser la <b>Sibérie</b> envahie par les Tartares pour porter un message à <b>Irkoutsk</b>. Capturé, il est condamné à être aveuglé par une lame chauffée à blanc ; il est sauvé parce que ses <b>larmes</b>, en pensant à sa mère, ont protégé ses yeux. Verne meurt à <b>Amiens</b> en <b>1905</b>, après avoir écrit plusieurs dizaines de romans.</p><p class=\"key\">Le Tour du monde en 80 jours (1872) : Phileas Fogg, pari de 20 000 livres au Reform Club, Passepartout, l'inspecteur Fix, Aouda. Un jour gagné en voyageant vers l'est. Michel Strogoff (1876) : courrier du tsar, Sibérie, Irkoutsk, sauvé par ses larmes. Verne meurt à Amiens (1905).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Le Tour du monde en quatre-vingts jours",
+         "url": "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours"
+        },
+        {
+         "label": "Wikipédia : Michel Strogoff",
+         "url": "https://fr.wikipedia.org/wiki/Michel_Strogoff"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le héros du Tour du monde en 80 jours ?",
+         "choices": [
+          "Phileas Fogg",
+          "Michel Ardan",
+          "Ned Land",
+          "Impey Barbicane"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Tour du monde en quatre-vingts jours",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le domestique de Phileas Fogg ?",
+         "choices": [
+          "Passepartout",
+          "Conseil",
+          "Planchet",
+          "Sganarelle"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Tour du monde en quatre-vingts jours",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de livres sterling Phileas Fogg parie-t-il ?",
+         "answer": 20000,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Tour du monde en quatre-vingts jours",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours"
+         },
+         "unit": "livres"
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel club londonien Fogg fait-il son pari ?",
+         "choices": [
+          "Le Reform Club",
+          "Le Gun Club",
+          "Le Jockey Club",
+          "Le Rotary Club"
+         ],
+         "answer": 0,
+         "explain": "Le Gun Club est celui de De la Terre à la Lune.",
+         "source": {
+          "label": "Wikipédia : Le Tour du monde en quatre-vingts jours",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pour qui l'inspecteur Fix prend-il Phileas Fogg ?",
+         "choices": [
+          "Un voleur de banque",
+          "Un espion russe",
+          "Un assassin",
+          "Un faux-monnayeur"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Tour du monde en quatre-vingts jours",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Fogg gagne-t-il son pari alors qu'il croit avoir un jour de retard ?",
+         "choices": [
+          "En voyageant vers l'est, il a gagné une journée",
+          "Le Reform Club a avancé sa pendule",
+          "Il a pris un raccourci par le pôle",
+          "Le pari durait en fait 81 jours"
+         ],
+         "answer": 0,
+         "explain": "Chaque fuseau traversé vers l'est raccourcit ses journées.",
+         "source": {
+          "label": "Wikipédia : Le Tour du monde en quatre-vingts jours",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle jeune femme Fogg sauve-t-il en Inde ?",
+         "choices": [
+          "Aouda",
+          "Nadia",
+          "Mina",
+          "Mathilde"
+         ],
+         "answer": 0,
+         "explain": "Nadia est l'héroïne de Michel Strogoff.",
+         "source": {
+          "label": "Wikipédia : Le Tour du monde en quatre-vingts jours",
+          "url": "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pour qui Michel Strogoff porte-t-il un message ?",
+         "choices": [
+          "Le tsar",
+          "Napoléon III",
+          "La reine Victoria",
+          "Le sultan"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Michel Strogoff",
+          "url": "https://fr.wikipedia.org/wiki/Michel_Strogoff"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui sauve les yeux de Michel Strogoff ?",
+         "choices": [
+          "Ses larmes",
+          "Un bandeau",
+          "Un miracle",
+          "Un médecin tartare"
+         ],
+         "answer": 0,
+         "explain": "La lame chauffée à blanc ne l'aveugle pas.",
+         "source": {
+          "label": "Wikipédia : Michel Strogoff",
+          "url": "https://fr.wikipedia.org/wiki/Michel_Strogoff"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Vers quelle ville de Sibérie se rend Michel Strogoff ?",
+         "choices": [
+          "Irkoutsk",
+          "Moscou",
+          "Vladivostok",
+          "Omsk"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Michel Strogoff",
+          "url": "https://fr.wikipedia.org/wiki/Michel_Strogoff"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "camus",
+     "title": "Albert Camus",
+     "emoji": "☀️",
+     "bonus": 20,
+     "description": "L'Étranger, Le Mythe de Sisyphe, La Peste et le Nobel.",
+     "lessons": [
+      {
+       "id": "cam-1",
+       "title": "L'Étranger (1942)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Albert Camus</b> naît en <b>1913</b> en <b>Algérie</b>, dans une famille pauvre ; son père est tué en 1914 à la bataille de la Marne. <b>L'Étranger</b>, publié en <b>1942</b> en pleine guerre, est son premier grand succès. Il est narré à la première personne par <b>Meursault</b>, un employé de bureau d'<b>Alger</b>.<p>Le roman s'ouvre sur l'annonce de la mort de la <b>mère</b> de Meursault, qu'il enterre sans montrer d'émotion. Quelques semaines plus tard, sur une plage écrasée de soleil, il tue un <b>Arabe</b> de plusieurs coups de revolver. Lors du procès, il explique que c'était « à cause du soleil ».</p><p>Le tribunal juge moins le meurtre que l'homme : on lui reproche surtout de ne pas avoir pleuré à l'enterrement de sa mère. Il est condamné à <b>mort</b>. Meursault est un « étranger » parce qu'il refuse de mentir et de jouer le jeu social. Le roman illustre ce que Camus appelle l'<b>absurde</b>.</p><p class=\"key\">Camus né en Algérie (1913). L'Étranger (1942) : Meursault, employé à Alger, récit à la première personne. Mort de sa mère, enterrement sans larmes. Meurtre d'un Arabe sur la plage, « à cause du soleil ». Procès qui juge l'homme plus que le crime, condamnation à mort. L'absurde.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : L'Étranger",
+         "url": "https://fr.wikipedia.org/wiki/L'Étranger"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraît L'Étranger ?",
+         "answer": 1942,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Étranger",
+          "url": "https://fr.wikipedia.org/wiki/L'Étranger"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le narrateur de L'Étranger ?",
+         "choices": [
+          "Meursault",
+          "Rieux",
+          "Sisyphe",
+          "Clamence"
+         ],
+         "answer": 0,
+         "explain": "Clamence est le narrateur de La Chute.",
+         "source": {
+          "label": "Wikipédia : L'Étranger",
+          "url": "https://fr.wikipedia.org/wiki/L'Étranger"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville vit Meursault ?",
+         "choices": [
+          "Alger",
+          "Oran",
+          "Paris",
+          "Marseille"
+         ],
+         "answer": 0,
+         "explain": "La Peste se déroule à Oran.",
+         "source": {
+          "label": "Wikipédia : L'Étranger",
+          "url": "https://fr.wikipedia.org/wiki/L'Étranger"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel événement ouvre le roman ?",
+         "choices": [
+          "La mort de la mère de Meursault",
+          "Un meurtre sur la plage",
+          "Un procès",
+          "Un mariage"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Étranger",
+          "url": "https://fr.wikipedia.org/wiki/L'Étranger"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle raison Meursault donne-t-il de son crime lors du procès ?",
+         "choices": [
+          "Le soleil",
+          "La jalousie",
+          "L'argent",
+          "La vengeance"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Étranger",
+          "url": "https://fr.wikipedia.org/wiki/L'Étranger"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que reproche surtout le tribunal à Meursault ?",
+         "choices": [
+          "De ne pas avoir pleuré à l'enterrement de sa mère",
+          "D'être étranger",
+          "D'être athée seulement",
+          "D'avoir menti au juge"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Étranger",
+          "url": "https://fr.wikipedia.org/wiki/L'Étranger"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle peine Meursault est-il condamné ?",
+         "choices": [
+          "La mort",
+          "La prison à perpétuité",
+          "L'exil",
+          "Il est acquitté"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Étranger",
+          "url": "https://fr.wikipedia.org/wiki/L'Étranger"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Meursault est-il un « étranger » ?",
+         "choices": [
+          "Il refuse de mentir et de jouer le jeu social",
+          "Il n'est pas né en Algérie",
+          "Il ne parle pas français",
+          "Il vient d'arriver en ville"
+         ],
+         "answer": 0,
+         "explain": "Camus disait qu'il est condamné « parce qu'il ne joue pas le jeu ».",
+         "source": {
+          "label": "Wikipédia : L'Étranger",
+          "url": "https://fr.wikipedia.org/wiki/L'Étranger"
+         }
+        }
+       ]
+      },
+      {
+       "id": "cam-2",
+       "title": "Le Mythe de Sisyphe et La Peste (1947)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans l'essai <b>Le Mythe de Sisyphe</b> (1942), Camus définit l'<b>absurde</b> : le divorce entre l'homme, qui cherche un sens, et un monde qui n'en offre pas. Il prend l'exemple de <b>Sisyphe</b>, condamné par les dieux à pousser éternellement un rocher qui retombe. Sa conclusion célèbre : il faut imaginer Sisyphe <b>heureux</b>, car la lutte elle-même peut remplir une vie.</p><b>La Peste</b> (1947) raconte une épidémie de peste à <b>Oran</b>, en Algérie, qui oblige à fermer la ville. Le docteur <b>Bernard Rieux</b> soigne les malades sans relâche, aidé de <b>Tarrou</b> ; le journaliste <b>Rambert</b> veut d'abord fuir pour rejoindre sa femme, puis reste aider ; le père <b>Paneloux</b> voit d'abord dans l'épidémie un châtiment divin. On découvre à la fin que Rieux est le narrateur.<p>Le roman est lu comme une <b>allégorie</b> de l'Occupation et du nazisme, la « peste brune », et de la <b>Résistance</b>. Camus a lui-même participé à la Résistance en dirigeant le journal clandestin <b>Combat</b>. Le livre a connu un regain de succès pendant la pandémie de Covid-19, en 2020.</p><p class=\"key\">Le Mythe de Sisyphe (1942) : l'absurde, il faut imaginer Sisyphe heureux. La Peste (1947) : Oran, docteur Rieux (narrateur), Tarrou, Rambert, père Paneloux. Allégorie de l'Occupation et de la Résistance. Camus dirige le journal Combat. Regain de succès en 2020.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Le Mythe de Sisyphe",
+         "url": "https://fr.wikipedia.org/wiki/Le_Mythe_de_Sisyphe"
+        },
+        {
+         "label": "Wikipédia : La Peste",
+         "url": "https://fr.wikipedia.org/wiki/La_Peste"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle notion Camus définit-il dans Le Mythe de Sisyphe ?",
+         "choices": [
+          "L'absurde",
+          "L'existentialisme",
+          "Le surréalisme",
+          "Le stoïcisme"
+         ],
+         "answer": 0,
+         "explain": "Camus refusait d'être classé existentialiste.",
+         "source": {
+          "label": "Wikipédia : Le Mythe de Sisyphe",
+          "url": "https://fr.wikipedia.org/wiki/Le_Mythe_de_Sisyphe"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quoi Sisyphe est-il condamné par les dieux ?",
+         "choices": [
+          "Pousser éternellement un rocher qui retombe",
+          "Avoir le foie dévoré par un aigle",
+          "Remplir un tonneau percé",
+          "Avoir toujours soif"
+         ],
+         "answer": 0,
+         "explain": "Le foie dévoré est le supplice de Prométhée.",
+         "source": {
+          "label": "Wikipédia : Sisyphe",
+          "url": "https://fr.wikipedia.org/wiki/Sisyphe"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Camus conclut-il Le Mythe de Sisyphe ?",
+         "choices": [
+          "Il faut imaginer Sisyphe heureux",
+          "Sisyphe doit se révolter contre les dieux",
+          "Sisyphe finit par réussir",
+          "Sisyphe est un lâche"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Mythe de Sisyphe",
+          "url": "https://fr.wikipedia.org/wiki/Le_Mythe_de_Sisyphe"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît La Peste ?",
+         "answer": 1947,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Peste",
+          "url": "https://fr.wikipedia.org/wiki/La_Peste"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville se déroule La Peste ?",
+         "choices": [
+          "Oran",
+          "Alger",
+          "Marseille",
+          "Constantine"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Peste",
+          "url": "https://fr.wikipedia.org/wiki/La_Peste"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le métier de Bernard Rieux ?",
+         "choices": [
+          "Médecin",
+          "Journaliste",
+          "Prêtre",
+          "Fonctionnaire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Peste",
+          "url": "https://fr.wikipedia.org/wiki/La_Peste"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est le narrateur de La Peste, révélé à la fin ?",
+         "choices": [
+          "Le docteur Rieux",
+          "Tarrou",
+          "Rambert",
+          "Le père Paneloux"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Peste",
+          "url": "https://fr.wikipedia.org/wiki/La_Peste"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : de quoi La Peste est-elle souvent lue comme une allégorie ?",
+         "choices": [
+          "De l'Occupation et de la Résistance",
+          "De la guerre de Cent Ans",
+          "De la révolution russe",
+          "De la crise de 1929"
+         ],
+         "answer": 0,
+         "explain": "Le nazisme était surnommé la « peste brune ».",
+         "source": {
+          "label": "Wikipédia : La Peste",
+          "url": "https://fr.wikipedia.org/wiki/La_Peste"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel journal clandestin Camus dirige-t-il à la Libération ?",
+         "choices": [
+          "Combat",
+          "Libération",
+          "L'Humanité",
+          "Le Canard enchaîné"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Combat (journal)",
+          "url": "https://fr.wikipedia.org/wiki/Combat_(journal)"
+         }
+        }
+       ]
+      },
+      {
+       "id": "cam-3",
+       "title": "Le Nobel, la rupture avec Sartre et la mort",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>L'Homme révolté</b> (1951), Camus critique les révolutions qui justifient la terreur au nom de l'histoire, visant notamment le communisme soviétique. L'essai provoque en <b>1952</b> une violente <b>rupture avec Jean-Paul Sartre</b>, alors proche des communistes, et avec la revue <i>Les Temps modernes</i>.</p><p>Il publie <b>La Chute</b> en 1956, monologue d'un ancien avocat parisien, Jean-Baptiste Clamence, dans un bar d'Amsterdam. Il écrit aussi pour le théâtre, notamment <b>Caligula</b> et <b>Les Justes</b>. En <b>1957</b>, à <b>44 ans</b>, il reçoit le <b>prix Nobel de littérature</b>, l'un des plus jeunes lauréats de l'histoire du prix.</p><p>Le <b>4 janvier 1960</b>, Camus meurt dans un accident de voiture près de <b>Villeblevin</b>, dans l'Yonne ; la voiture était conduite par son ami l'éditeur Michel Gallimard. On retrouve dans sa sacoche le manuscrit inachevé du <b>Premier Homme</b>, roman autobiographique sur son enfance en Algérie, publié en <b>1994</b>.</p><p class=\"key\">L'Homme révolté (1951) : critique des révolutions qui justifient la terreur ; rupture avec Sartre (1952). La Chute (1956) : Clamence, Amsterdam. Théâtre : Caligula, Les Justes. Nobel en 1957, à 44 ans. Mort le 4 janvier 1960 dans un accident de voiture (Villeblevin). Le Premier Homme, inachevé, publié en 1994.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Albert Camus",
+         "url": "https://fr.wikipedia.org/wiki/Albert_Camus"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Avec quel philosophe Camus rompt-il en 1952 ?",
+         "choices": [
+          "Jean-Paul Sartre",
+          "Raymond Aron",
+          "Michel Foucault",
+          "Simone Weil"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Albert Camus",
+          "url": "https://fr.wikipedia.org/wiki/Albert_Camus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel essai provoque cette rupture ?",
+         "choices": [
+          "L'Homme révolté",
+          "Le Mythe de Sisyphe",
+          "L'Être et le Néant",
+          "Noces"
+         ],
+         "answer": 0,
+         "explain": "L'Être et le Néant est de Sartre.",
+         "source": {
+          "label": "Wikipédia : L'Homme révolté",
+          "url": "https://fr.wikipedia.org/wiki/L'Homme_révolté"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Camus reçoit-il le prix Nobel de littérature ?",
+         "answer": 1957,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Albert Camus",
+          "url": "https://fr.wikipedia.org/wiki/Albert_Camus"
+         }
+        },
+        {
+         "type": "number",
+         "q": "À quel âge Camus reçoit-il le prix Nobel ?",
+         "answer": 44,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Albert Camus",
+          "url": "https://fr.wikipedia.org/wiki/Albert_Camus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville se déroule le monologue de La Chute ?",
+         "choices": [
+          "Amsterdam",
+          "Paris",
+          "Alger",
+          "Prague"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Chute (roman)",
+          "url": "https://fr.wikipedia.org/wiki/La_Chute_(roman)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Laquelle de ces pièces est de Camus ?",
+         "choices": [
+          "Caligula",
+          "Huis clos",
+          "Les Mains sales",
+          "La Cantatrice chauve"
+         ],
+         "answer": 0,
+         "explain": "Huis clos et Les Mains sales sont de Sartre, La Cantatrice chauve d'Ionesco.",
+         "source": {
+          "label": "Wikipédia : Caligula (Camus)",
+          "url": "https://fr.wikipedia.org/wiki/Caligula_(Camus)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment meurt Albert Camus ?",
+         "choices": [
+          "Dans un accident de voiture",
+          "D'une tuberculose",
+          "Assassiné",
+          "Dans un accident d'avion"
+         ],
+         "answer": 0,
+         "explain": "Le 4 janvier 1960.",
+         "source": {
+          "label": "Wikipédia : Albert Camus",
+          "url": "https://fr.wikipedia.org/wiki/Albert_Camus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel manuscrit inachevé est retrouvé après sa mort ?",
+         "choices": [
+          "Le Premier Homme",
+          "La Chute",
+          "L'Exil et le Royaume",
+          "Noces"
+         ],
+         "answer": 0,
+         "explain": "Publié en 1994.",
+         "source": {
+          "label": "Wikipédia : Le Premier Homme",
+          "url": "https://fr.wikipedia.org/wiki/Le_Premier_Homme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que reproche Camus aux révolutions dans L'Homme révolté ?",
+         "choices": [
+          "De justifier la terreur au nom de l'histoire",
+          "D'être trop lentes",
+          "De ne pas être assez violentes",
+          "D'être menées par des artistes"
+         ],
+         "answer": 0,
+         "explain": "Il oppose la révolte, qui pose des limites, à la révolution sans limites.",
+         "source": {
+          "label": "Wikipédia : L'Homme révolté",
+          "url": "https://fr.wikipedia.org/wiki/L'Homme_révolté"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Camus%2C_gagnant_de_prix_Nobel%2C_portrait_en_buste%2C_pos%C3%A9_au_bureau%2C_faisant_face_%C3%A0_gauche%2C_cigarette_de_tabagisme.jpg?width=960",
+         "caption": "Albert Camus en 1957, l'année de son prix Nobel (United Press International).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Albert_Camus%2C_gagnant_de_prix_Nobel%2C_portrait_en_buste%2C_pos%C3%A9_au_bureau%2C_faisant_face_%C3%A0_gauche%2C_cigarette_de_tabagisme.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "shakespeare",
+     "title": "William Shakespeare",
+     "emoji": "💀",
+     "bonus": 20,
+     "description": "Roméo et Juliette, Hamlet, Macbeth, Othello et La Tempête.",
+     "lessons": [
+      {
+       "id": "shk-1",
+       "title": "Roméo et Juliette",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>William Shakespeare</b> naît en <b>1564</b> à <b>Stratford-upon-Avon</b>. Acteur et auteur à Londres, il écrit une quarantaine de pièces et 154 sonnets. Sa troupe joue au <b>Globe</b>, un théâtre en bois ouvert en 1599. <b>Roméo et Juliette</b> est écrit vers <b>1595</b>.<p>À <b>Vérone</b>, deux familles se haïssent : les <b>Montaigu</b> et les <b>Capulet</b>. Roméo Montaigu et Juliette Capulet tombent amoureux lors d'un bal et se marient en secret grâce à <b>frère Laurent</b>. Mais Roméo tue <b>Tybalt</b>, cousin de Juliette, pour venger son ami <b>Mercutio</b>, et il est banni.</p><p>Pour échapper à un mariage forcé, Juliette boit une potion qui la fait passer pour morte. Roméo, mal informé, la croit réellement morte et s'empoisonne près d'elle ; à son réveil, Juliette se poignarde. Leur mort réconcilie les deux familles. La scène du <b>balcon</b> est l'une des plus célèbres du théâtre.</p><p class=\"key\">Shakespeare : né en 1564 à Stratford-upon-Avon, une quarantaine de pièces, 154 sonnets, théâtre du Globe (1599). Roméo et Juliette (vers 1595) : Vérone, Montaigu contre Capulet, frère Laurent, Mercutio, Tybalt, scène du balcon, potion, double suicide, réconciliation.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Roméo et Juliette",
+         "url": "https://fr.wikipedia.org/wiki/Roméo_et_Juliette"
+        },
+        {
+         "label": "Wikipédia : William Shakespeare",
+         "url": "https://fr.wikipedia.org/wiki/William_Shakespeare"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année naît Shakespeare ?",
+         "answer": 1564,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : William Shakespeare",
+          "url": "https://fr.wikipedia.org/wiki/William_Shakespeare"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville naît Shakespeare ?",
+         "choices": [
+          "Stratford-upon-Avon",
+          "Londres",
+          "Oxford",
+          "Édimbourg"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : William Shakespeare",
+          "url": "https://fr.wikipedia.org/wiki/William_Shakespeare"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le théâtre de la troupe de Shakespeare ?",
+         "choices": [
+          "Le Globe",
+          "Le Rose",
+          "L'Old Vic",
+          "Le Covent Garden"
+         ],
+         "answer": 0,
+         "explain": "Ouvert en 1599.",
+         "source": {
+          "label": "Wikipédia : Théâtre du Globe",
+          "url": "https://fr.wikipedia.org/wiki/Théâtre_du_Globe"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville se déroule Roméo et Juliette ?",
+         "choices": [
+          "Vérone",
+          "Venise",
+          "Florence",
+          "Padoue"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Roméo et Juliette",
+          "url": "https://fr.wikipedia.org/wiki/Roméo_et_Juliette"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle famille appartient Juliette ?",
+         "choices": [
+          "Les Capulet",
+          "Les Montaigu",
+          "Les Médicis",
+          "Les Sforza"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Roméo et Juliette",
+          "url": "https://fr.wikipedia.org/wiki/Roméo_et_Juliette"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui marie secrètement Roméo et Juliette ?",
+         "choices": [
+          "Frère Laurent",
+          "Mercutio",
+          "La nourrice",
+          "Le prince de Vérone"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Roméo et Juliette",
+          "url": "https://fr.wikipedia.org/wiki/Roméo_et_Juliette"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi Roméo est-il banni ?",
+         "choices": [
+          "Il a tué Tybalt",
+          "Il a épousé Juliette",
+          "Il a volé le prince",
+          "Il a insulté les Capulet"
+         ],
+         "answer": 0,
+         "explain": "Pour venger Mercutio.",
+         "source": {
+          "label": "Wikipédia : Roméo et Juliette",
+          "url": "https://fr.wikipedia.org/wiki/Roméo_et_Juliette"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment meurt Roméo ?",
+         "choices": [
+          "Il s'empoisonne",
+          "Il se poignarde",
+          "Tué en duel",
+          "Noyé"
+         ],
+         "answer": 0,
+         "explain": "Juliette, elle, se poignarde.",
+         "source": {
+          "label": "Wikipédia : Roméo et Juliette",
+          "url": "https://fr.wikipedia.org/wiki/Roméo_et_Juliette"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : quelle est la cause du drame final ?",
+         "choices": [
+          "Roméo croit Juliette réellement morte",
+          "Les parents découvrent le mariage",
+          "Tybalt revient à la vie",
+          "Le prince les condamne"
+         ],
+         "answer": 0,
+         "explain": "Le message de frère Laurent n'est jamais arrivé.",
+         "source": {
+          "label": "Wikipédia : Roméo et Juliette",
+          "url": "https://fr.wikipedia.org/wiki/Roméo_et_Juliette"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakespeare.jpg?width=960",
+         "caption": "Le portrait dit « Chandos », attribué à John Taylor, seul portrait peint qui pourrait avoir été fait du vivant de Shakespeare.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Shakespeare.jpg"
+        }
+       ]
+      },
+      {
+       "id": "shk-2",
+       "title": "Hamlet",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Hamlet</b>, écrit vers <b>1600</b>, se passe au château d'<b>Elseneur</b>, au <b>Danemark</b>. Le prince Hamlet voit apparaître le <b>spectre</b> de son père, le roi, qui lui révèle avoir été empoisonné par son frère <b>Claudius</b>. Celui-ci a pris le trône et épousé la reine <b>Gertrude</b>, mère d'Hamlet.<p>Pour gagner du temps, Hamlet simule la <b>folie</b>. Il fait jouer devant la cour une pièce qui reproduit le meurtre, pour observer la réaction de Claudius : c'est le « théâtre dans le théâtre ». Il tue par erreur <b>Polonius</b>, caché derrière une tapisserie ; sa fille <b>Ophélie</b>, que Hamlet aimait, devient folle et se noie.</p><p>La pièce contient le monologue le plus célèbre du théâtre, « <b>Être ou ne pas être</b> », et la scène où Hamlet tient le crâne du bouffon <b>Yorick</b>. Elle s'achève par un duel truqué où meurent presque tous les personnages : Gertrude, Claudius, Laërte et Hamlet lui-même.</p><p class=\"key\">Vers 1600. Elseneur, Danemark. Spectre du père, empoisonné par Claudius, qui a épousé Gertrude. Folie simulée, théâtre dans le théâtre. Polonius tué derrière une tapisserie, Ophélie se noie. « Être ou ne pas être », crâne de Yorick. Duel final : presque tous meurent.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Hamlet",
+         "url": "https://fr.wikipedia.org/wiki/Hamlet"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quel pays se déroule Hamlet ?",
+         "choices": [
+          "Le Danemark",
+          "L'Écosse",
+          "La Norvège",
+          "L'Angleterre"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Hamlet",
+          "url": "https://fr.wikipedia.org/wiki/Hamlet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le château d'Hamlet ?",
+         "choices": [
+          "Elseneur",
+          "Dunsinane",
+          "Glamis",
+          "Windsor"
+         ],
+         "answer": 0,
+         "explain": "Dunsinane et Glamis sont dans Macbeth.",
+         "source": {
+          "label": "Wikipédia : Hamlet",
+          "url": "https://fr.wikipedia.org/wiki/Hamlet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui révèle à Hamlet le meurtre de son père ?",
+         "choices": [
+          "Le spectre de son père",
+          "Ophélie",
+          "Horatio",
+          "Gertrude"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Hamlet",
+          "url": "https://fr.wikipedia.org/wiki/Hamlet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a tué le père d'Hamlet ?",
+         "choices": [
+          "Son frère Claudius",
+          "Polonius",
+          "Laërte",
+          "Gertrude"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Hamlet",
+          "url": "https://fr.wikipedia.org/wiki/Hamlet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel personnage Hamlet tue-t-il par erreur derrière une tapisserie ?",
+         "choices": [
+          "Polonius",
+          "Claudius",
+          "Laërte",
+          "Horatio"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Hamlet",
+          "url": "https://fr.wikipedia.org/wiki/Hamlet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment meurt Ophélie ?",
+         "choices": [
+          "Noyée",
+          "Empoisonnée",
+          "Poignardée",
+          "Dans un duel"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Ophélie",
+          "url": "https://fr.wikipedia.org/wiki/Ophélie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel crâne Hamlet tient-il dans la scène du cimetière ?",
+         "choices": [
+          "Celui de Yorick, le bouffon",
+          "Celui de son père",
+          "Celui de Polonius",
+          "Celui d'un soldat inconnu"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Hamlet",
+          "url": "https://fr.wikipedia.org/wiki/Hamlet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Hamlet fait-il jouer une pièce reproduisant le meurtre ?",
+         "choices": [
+          "Pour observer la réaction de Claudius et confirmer sa culpabilité",
+          "Pour distraire sa mère",
+          "Pour se moquer d'Ophélie",
+          "Pour célébrer le couronnement"
+         ],
+         "answer": 0,
+         "explain": "Il doute encore de la parole du spectre.",
+         "source": {
+          "label": "Wikipédia : Hamlet",
+          "url": "https://fr.wikipedia.org/wiki/Hamlet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le monologue le plus célèbre d'Hamlet ?",
+         "choices": [
+          "« Être ou ne pas être »",
+          "« Mon royaume pour un cheval »",
+          "« Et toi, Brutus »",
+          "« Le monde entier est un théâtre »"
+         ],
+         "answer": 0,
+         "explain": "« Mon royaume pour un cheval » est dans Richard III.",
+         "source": {
+          "label": "Wikipédia : To be, or not to be",
+          "url": "https://fr.wikipedia.org/wiki/To_be,_or_not_to_be"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg?width=960",
+         "caption": "Ophélie, par John Everett Millais (1851-1852), Tate Britain.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg"
+        }
+       ]
+      },
+      {
+       "id": "shk-3",
+       "title": "Macbeth, Othello et Le Roi Lear",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>Macbeth</b> (vers 1606), en <b>Écosse</b>, trois <b>sorcières</b> prédisent au général Macbeth qu'il sera roi. Poussé par sa femme, la terrible <b>Lady Macbeth</b>, il assassine le roi Duncan. Hanté par le spectre de <b>Banquo</b>, qu'il a aussi fait tuer, il sombre dans la tyrannie ; Lady Macbeth, rongée par la culpabilité, tente en somnambule d'effacer une tache de sang imaginaire de ses mains. Macbeth se croit invincible jusqu'à ce que la forêt de Birnam « marche » vers son château.</p><p>Dans <b>Othello</b> (vers 1604), le général <b>maure</b> de Venise épouse <b>Desdémone</b>. Son enseigne <b>Iago</b>, jaloux et manipulateur, lui fait croire qu'elle le trompe, en utilisant un <b>mouchoir</b> qu'il a fait voler. Fou de jalousie, Othello étouffe Desdémone, puis se tue en découvrant la vérité.</p><p>Dans <b>Le Roi Lear</b> (vers 1606), un vieux roi partage son royaume entre ses filles selon l'amour qu'elles lui déclarent. Il récompense les flatteuses <b>Goneril</b> et <b>Régane</b> et déshérite la sincère <b>Cordélia</b>. Trahi, il erre fou dans la tempête.</p><p class=\"key\">Macbeth (vers 1606) : Écosse, trois sorcières, Lady Macbeth, meurtre de Duncan, spectre de Banquo, tache de sang, forêt de Birnam. Othello (vers 1604) : général maure de Venise, Desdémone, Iago, le mouchoir. Le Roi Lear (vers 1606) : Goneril, Régane, Cordélia la sincère.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Macbeth (Shakespeare)",
+         "url": "https://fr.wikipedia.org/wiki/Macbeth_(Shakespeare)"
+        },
+        {
+         "label": "Wikipédia : Othello ou le Maure de Venise",
+         "url": "https://fr.wikipedia.org/wiki/Othello_ou_le_Maure_de_Venise"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quel pays se déroule Macbeth ?",
+         "choices": [
+          "L'Écosse",
+          "L'Irlande",
+          "Le Danemark",
+          "Le pays de Galles"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Macbeth (Shakespeare)",
+          "url": "https://fr.wikipedia.org/wiki/Macbeth_(Shakespeare)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui prédit à Macbeth qu'il sera roi ?",
+         "choices": [
+          "Trois sorcières",
+          "Un spectre",
+          "Lady Macbeth",
+          "Un devin romain"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Macbeth (Shakespeare)",
+          "url": "https://fr.wikipedia.org/wiki/Macbeth_(Shakespeare)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel roi Macbeth assassine-t-il ?",
+         "choices": [
+          "Duncan",
+          "Lear",
+          "Claudius",
+          "Richard III"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Macbeth (Shakespeare)",
+          "url": "https://fr.wikipedia.org/wiki/Macbeth_(Shakespeare)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'essaie d'effacer Lady Macbeth dans la scène du somnambulisme ?",
+         "choices": [
+          "Une tache de sang imaginaire sur ses mains",
+          "Une lettre compromettante",
+          "Un portrait",
+          "Son nom d'un registre"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Lady Macbeth",
+          "url": "https://fr.wikipedia.org/wiki/Lady_Macbeth"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui manipule Othello ?",
+         "choices": [
+          "Iago",
+          "Cassio",
+          "Roderigo",
+          "Brabantio"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Othello ou le Maure de Venise",
+          "url": "https://fr.wikipedia.org/wiki/Othello_ou_le_Maure_de_Venise"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel objet sert de fausse preuve contre Desdémone ?",
+         "choices": [
+          "Un mouchoir",
+          "Une bague",
+          "Une lettre",
+          "Un collier"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Othello ou le Maure de Venise",
+          "url": "https://fr.wikipedia.org/wiki/Othello_ou_le_Maure_de_Venise"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville commence Othello ?",
+         "choices": [
+          "Venise",
+          "Vérone",
+          "Rome",
+          "Naples"
+         ],
+         "answer": 0,
+         "explain": "La suite se passe à Chypre.",
+         "source": {
+          "label": "Wikipédia : Othello ou le Maure de Venise",
+          "url": "https://fr.wikipedia.org/wiki/Othello_ou_le_Maure_de_Venise"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle fille du roi Lear est sincère et déshéritée ?",
+         "choices": [
+          "Cordélia",
+          "Goneril",
+          "Régane",
+          "Ophélie"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Roi Lear",
+          "url": "https://fr.wikipedia.org/wiki/Le_Roi_Lear"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : quel sentiment est au cœur de la tragédie d'Othello ?",
+         "choices": [
+          "La jalousie",
+          "L'avarice",
+          "L'ambition politique",
+          "La vengeance d'un fils"
+         ],
+         "answer": 0,
+         "explain": "Iago parle du « monstre aux yeux verts ».",
+         "source": {
+          "label": "Wikipédia : Othello ou le Maure de Venise",
+          "url": "https://fr.wikipedia.org/wiki/Othello_ou_le_Maure_de_Venise"
+         }
+        }
+       ]
+      },
+      {
+       "id": "shk-4",
+       "title": "Comédies, Tempête et héritage",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>Le Songe d'une nuit d'été</b> (vers 1595), des amoureux athéniens se perdent dans une forêt peuplée de fées. Le lutin <b>Puck</b>, au service du roi <b>Obéron</b>, sème la confusion avec un philtre d'amour ; la reine des fées <b>Titania</b> tombe amoureuse de <b>Bottom</b>, un artisan affublé d'une tête d'<b>âne</b>.</p><p>Dans <b>La Tempête</b> (vers 1611), l'une de ses dernières pièces, le magicien <b>Prospero</b>, duc de Milan détrôné, vit sur une île avec sa fille <b>Miranda</b>, l'esprit <b>Ariel</b> et le sauvage <b>Caliban</b>. Il provoque un naufrage pour se venger de ses ennemis, puis choisit le pardon et renonce à la magie. Dans <b>Jules César</b> (1599), César, poignardé, découvre son protégé parmi les conjurés : « Et toi, Brutus ? »</p><p>Shakespeare meurt le <b>23 avril 1616</b>. Cervantès meurt à la même date, mais pas le même jour : l'Angleterre utilise encore le calendrier julien, en retard de dix jours. L'UNESCO a fait du 23 avril la <b>Journée mondiale du livre</b>.</p><p class=\"key\">Le Songe d'une nuit d'été (vers 1595) : Puck, Obéron, Titania, Bottom à tête d'âne. La Tempête (vers 1611) : Prospero, Miranda, Ariel, Caliban, le pardon. Jules César (1599) : « Et toi, Brutus ? ». Mort le 23 avril 1616 ; Cervantès à la même date mais pas le même jour (calendriers). Journée mondiale du livre.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Le Songe d'une nuit d'été",
+         "url": "https://fr.wikipedia.org/wiki/Le_Songe_d'une_nuit_d'été"
+        },
+        {
+         "label": "Wikipédia : La Tempête (Shakespeare)",
+         "url": "https://fr.wikipedia.org/wiki/La_Tempête_(Shakespeare)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel lutin sème la confusion dans Le Songe d'une nuit d'été ?",
+         "choices": [
+          "Puck",
+          "Ariel",
+          "Obéron",
+          "Caliban"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Songe d'une nuit d'été",
+          "url": "https://fr.wikipedia.org/wiki/Le_Songe_d'une_nuit_d'été"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "En quel animal la tête de Bottom est-elle transformée ?",
+         "choices": [
+          "Un âne",
+          "Un lion",
+          "Un cochon",
+          "Un bouc"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Songe d'une nuit d'été",
+          "url": "https://fr.wikipedia.org/wiki/Le_Songe_d'une_nuit_d'été"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui tombe amoureuse de Bottom ?",
+         "choices": [
+          "Titania, la reine des fées",
+          "Hermia",
+          "Juliette",
+          "Miranda"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Songe d'une nuit d'été",
+          "url": "https://fr.wikipedia.org/wiki/Le_Songe_d'une_nuit_d'été"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le magicien de La Tempête ?",
+         "choices": [
+          "Prospero",
+          "Obéron",
+          "Merlin",
+          "Lear"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Tempête (Shakespeare)",
+          "url": "https://fr.wikipedia.org/wiki/La_Tempête_(Shakespeare)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle la fille de Prospero ?",
+         "choices": [
+          "Miranda",
+          "Cordélia",
+          "Ophélie",
+          "Desdémone"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Tempête (Shakespeare)",
+          "url": "https://fr.wikipedia.org/wiki/La_Tempête_(Shakespeare)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment se termine La Tempête ?",
+         "choices": [
+          "Prospero pardonne et renonce à la magie",
+          "Prospero tue tous ses ennemis",
+          "Prospero devient roi de Naples",
+          "L'île est engloutie"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Tempête (Shakespeare)",
+          "url": "https://fr.wikipedia.org/wiki/La_Tempête_(Shakespeare)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle pièce de Shakespeare entend-on « Et toi, Brutus ? » ?",
+         "choices": [
+          "Jules César",
+          "Antoine et Cléopâtre",
+          "Coriolan",
+          "Titus Andronicus"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jules César (Shakespeare)",
+          "url": "https://fr.wikipedia.org/wiki/Jules_César_(Shakespeare)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année meurt Shakespeare ?",
+         "answer": 1616,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : William Shakespeare",
+          "url": "https://fr.wikipedia.org/wiki/William_Shakespeare"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : Shakespeare et Cervantès sont-ils vraiment morts le même jour ?",
+         "choices": [
+          "Non : même date, mais calendriers différents",
+          "Oui, à la même heure",
+          "Oui, dans la même ville",
+          "Non, à cent ans d'écart"
+         ],
+         "answer": 0,
+         "explain": "L'Angleterre utilisait le calendrier julien, l'Espagne le grégorien.",
+         "source": {
+          "label": "Wikipédia : Journée mondiale du livre et du droit d'auteur",
+          "url": "https://fr.wikipedia.org/wiki/Journée_mondiale_du_livre_et_du_droit_d'auteur"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
      "id": "mythologie",
      "title": "La mythologie grecque",
      "emoji": "🏛️",
@@ -18873,7 +23073,8 @@
         }
        ]
       }
-     ]
+     ],
+     "group": "Vues d'ensemble"
     },
     {
      "id": "theatre-classique",
@@ -19526,7 +23727,8 @@
         }
        ]
       }
-     ]
+     ],
+     "group": "Vues d'ensemble"
     },
     {
      "id": "ecrivains-xixe",
@@ -20181,7 +24383,8 @@
         }
        ]
       }
-     ]
+     ],
+     "group": "Vues d'ensemble"
     },
     {
      "id": "romans-etrangers",
@@ -21007,7 +25210,8 @@
         }
        ]
       }
-     ]
+     ],
+     "group": "Vues d'ensemble"
     },
     {
      "id": "poesie",
@@ -21676,7 +25880,8 @@
         }
        ]
       }
-     ]
+     ],
+     "group": "Vues d'ensemble"
     }
    ]
   },

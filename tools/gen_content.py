@@ -22,6 +22,8 @@ from packs_guerres import gb1, fp1, gb2, pac, GUERRES_IMG
 from packs_hist3 import gre, rin, HIST3_IMG
 from packs_politique import inst, dg, pom, vge, mit, chi, sar, hol, mac, POL_IMG
 from packs_anecdotes import d14, d39, leg, ins, ANEC_IMG
+from packs_auteurs1 import hugo, moliere, zola, flaubert, AUT1_IMG
+from packs_auteurs2 import maupassant, verne, camus, shakespeare, AUT2_IMG
 from packs_cinema4 import sco, tar, nol, miy, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
@@ -278,12 +280,12 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG, GUERRES_IMG, HIST3_IMG, POL_IMG, ANEC_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf+gb1+fp1+gb2+pac+gre+rin+inst+dg+pom+vge+mit+chi+sar+hol+mac+d14+d39+leg+ins:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG, GUERRES_IMG, HIST3_IMG, POL_IMG, ANEC_IMG, AUT1_IMG, AUT2_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf+gb1+fp1+gb2+pac+gre+rin+inst+dg+pom+vge+mit+chi+sar+hol+mac+d14+d39+leg+ins+hugo+moliere+zola+flaubert+maupassant+verne+camus+shakespeare:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 content = {
- "version": 14,
+ "version": 15,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
   {"id":"histoire","title":"Histoire","emoji":"📜","description":"De l'Égypte des pharaons à la révolution industrielle, jusqu'en 1914.","themes":[
@@ -318,11 +320,19 @@ content = {
     {"id":"fleuves-montagnes","title":"Fleuves et montagnes","emoji":"🏔️","bonus":20,"description":"Du Nil à l'Everest, de la Loire au mont Blanc.","lessons":fm},
     {"id":"regions-france","title":"Les régions de France","emoji":"🇫🇷","bonus":20,"description":"Les 18 régions, leurs chefs-lieux et ce qui les rend célèbres.","lessons":reg}]},
   {"id":"litterature","title":"Littérature","emoji":"📖","description":"Mythes, théâtre, romans et poésie.","themes":[
-    {"id":"mythologie","title":"La mythologie grecque","emoji":"🏛️","bonus":20,"description":"Dieux, héros et épopées d'Homère : les histoires qui irriguent encore notre langue.","lessons":myth},
-    {"id":"theatre-classique","title":"Molière et le théâtre classique","emoji":"🎭","bonus":20,"description":"Molière, Corneille, Racine et les règles du Grand Siècle.","lessons":tc},
-    {"id":"ecrivains-xixe","title":"Les grands écrivains du XIXᵉ siècle","emoji":"🖋️","bonus":20,"description":"Hugo, Balzac, Flaubert, Baudelaire, Zola : le siècle d'or du roman français.","lessons":lit},
-    {"id":"romans-etrangers","title":"Les grands romans étrangers","emoji":"📚","bonus":20,"description":"De Don Quichotte à Cent ans de solitude : les romans que le monde entier a lus.","lessons":rom},
-    {"id":"poesie","title":"La poésie","emoji":"🪶","bonus":20,"description":"Des Fables de La Fontaine à Apollinaire, en passant par Verlaine et Rimbaud.","lessons":poe}]},
+    {"id":"hugo","title":"Victor Hugo","emoji":"🖋️","bonus":20,"description":"Notre-Dame de Paris, Les Misérables, Hernani et Les Contemplations.","lessons":hugo,"group":"Par auteur"},
+    {"id":"moliere","title":"Molière","emoji":"🎭","bonus":20,"description":"Tartuffe, Dom Juan, Le Misanthrope, L'Avare et Le Malade imaginaire.","lessons":moliere,"group":"Par auteur"},
+    {"id":"zola","title":"Émile Zola","emoji":"⛏️","bonus":20,"description":"Les Rougon-Macquart, Germinal et « J'accuse...! ».","lessons":zola,"group":"Par auteur"},
+    {"id":"flaubert","title":"Gustave Flaubert","emoji":"🦜","bonus":20,"description":"Madame Bovary, Salammbô, L'Éducation sentimentale et Un cœur simple.","lessons":flaubert,"group":"Par auteur"},
+    {"id":"maupassant","title":"Guy de Maupassant","emoji":"🚃","bonus":20,"description":"Boule de suif, La Parure, Le Horla et Bel-Ami.","lessons":maupassant,"group":"Par auteur"},
+    {"id":"jules-verne","title":"Jules Verne","emoji":"🚀","bonus":20,"description":"Voyage au centre de la Terre, Vingt mille lieues sous les mers, Le Tour du monde en 80 jours.","lessons":verne,"group":"Par auteur"},
+    {"id":"camus","title":"Albert Camus","emoji":"☀️","bonus":20,"description":"L'Étranger, Le Mythe de Sisyphe, La Peste et le Nobel.","lessons":camus,"group":"Par auteur"},
+    {"id":"shakespeare","title":"William Shakespeare","emoji":"💀","bonus":20,"description":"Roméo et Juliette, Hamlet, Macbeth, Othello et La Tempête.","lessons":shakespeare,"group":"Par auteur"},
+    {"id":"mythologie","title":"La mythologie grecque","emoji":"🏛️","bonus":20,"description":"Dieux, héros et épopées d'Homère : les histoires qui irriguent encore notre langue.","lessons":myth,"group":"Vues d\'ensemble"},
+    {"id":"theatre-classique","title":"Molière et le théâtre classique","emoji":"🎭","bonus":20,"description":"Molière, Corneille, Racine et les règles du Grand Siècle.","lessons":tc,"group":"Vues d\'ensemble"},
+    {"id":"ecrivains-xixe","title":"Les grands écrivains du XIXᵉ siècle","emoji":"🖋️","bonus":20,"description":"Hugo, Balzac, Flaubert, Baudelaire, Zola : le siècle d'or du roman français.","lessons":lit,"group":"Vues d\'ensemble"},
+    {"id":"romans-etrangers","title":"Les grands romans étrangers","emoji":"📚","bonus":20,"description":"De Don Quichotte à Cent ans de solitude : les romans que le monde entier a lus.","lessons":rom,"group":"Vues d\'ensemble"},
+    {"id":"poesie","title":"La poésie","emoji":"🪶","bonus":20,"description":"Des Fables de La Fontaine à Apollinaire, en passant par Verlaine et Rimbaud.","lessons":poe,"group":"Vues d\'ensemble"}]},
   {"id":"beaux-arts","title":"Beaux-arts","emoji":"🎨","description":"Les grands peintres et sculpteurs, de la Renaissance à l'art moderne.","themes":[
     {"id":"renaissance-italienne","title":"La Renaissance italienne","emoji":"🖌️","bonus":20,"description":"Botticelli, Léonard de Vinci, Michel-Ange, Raphaël et Titien.","lessons":ri},
     {"id":"impressionnisme","title":"L'impressionnisme","emoji":"🎨","bonus":20,"description":"Le mouvement qui a fait sortir la peinture de l'atelier pour capter la lumière.","lessons":imp},
