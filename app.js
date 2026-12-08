@@ -89,6 +89,7 @@ function viewHome() {
   if (state.news?.length) h += `<div class="card news"><b>🎉 Nouveautés</b>${state.news.slice(0, 6).map(n => `<p>${n}</p>`).join('')}${state.news.length > 6 ? `<details><summary>… et ${state.news.length - 6} autres</summary>${state.news.slice(6).map(n => `<p>${n}</p>`).join('')}</details>` : ''}
     <button class="btn secondary" onclick="state.news=[];saveState();viewHome()">OK</button></div>`;
   h += pathCard() + dailyCard();
+  h += `<a class="tile" href="jeu/" style="text-decoration:none"><span>🃏 <b>Les Gardiens de la Mémoire</b><small>Le jeu de cartes nourri par tes leçons d'Histoire (bêta, sur ordinateur)</small></span><span class="tag">Jouer</span></a>`;
   h += `<h2>Les sections</h2><div class="sections">`;
   for (const ch of content.chapters) {
     if (!ch.themes.length) continue; // section sans pack pour l'instant

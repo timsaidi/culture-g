@@ -1,0 +1,671 @@
+'use strict';
+/* Les Gardiens de la Mémoire — premier jet (salle d'Histoire).
+   Lit la progression de l'app de quiz (localStorage cg-state-v1) sans jamais l'écrire.
+   Sa propre sauvegarde est dans cg-jeu-v1. */
+
+const QUIZ_KEY = 'cg-state-v1';
+const SAVE_KEY = 'cg-jeu-v1';
+const MAX_SIECLE = 5;
+const MULTS = [1, 1, 1.5, 2, 3]; // multiplicateur selon la longueur de la chaîne (1re carte ×1, 2e ×1,5, 3e ×2, 4e et + ×3)
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const rnd = n => Math.floor(Math.random() * n);
+const pick = a => a[rnd(a.length)];
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = rnd(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const CARD = Object.fromEntries(CARDS.map(c => [c.id, c]));
+const HIST = CARDS.filter(c => c.l);
+
+/* ---------- progression des quiz (lecture seule) ---------- */
+function readQuiz() {
+  try { return Object.assign({ lessons: {}, stars: {}, crowns: {}, daily: {} }, JSON.parse(localStorage.getItem(QUIZ_KEY))); }
+  catch { return { lessons: {}, stars: {}, crowns: {}, daily: {} }; }
+}
+let Q = readQuiz();
+// tier : 0 = ébauche, 1 = complète, 2 = dorée
+const tierOf = def => !def.l ? 1 : Q.stars[def.l] ? 2 : Q.lessons[def.l]?.passed ? 1 : 0;
+const heritages = () => Object.keys(HERITAGES).filter(id => Q.crowns[id]);
+
+/* ---------- sauvegarde du jeu ---------- */
+function loadMeta() {
+  const base = { run: null, wins: 0, runs: 0, maxSiecle: 0, insp: 0, inspSeen: {}, best: 0 };
+  try { return Object.assign(base, JSON.parse(localStorage.getItem(SAVE_KEY))); } catch { return base; }
+}
+let M = loadMeta();
+const save = () => localStorage.setItem(SAVE_KEY, JSON.stringify(M));
+function syncInspirations() {
+  // chaque défi du jour réussi (4/5) donne une Inspiration, stock de 3 au plus
+  for (const [day, d] of Object.entries(Q.daily || {})) if (d && d.score >= 4 && !M.inspSeen[day]) {
+    M.inspSeen[day] = 1; M.insp = Math.min(3, M.insp + 1);
+  }
+  save();
+}
+
+/* ---------- valeurs des cartes ---------- */
+function scaled(v, tier, up) {
+  if (!v) return 0;
+  let x = tier === 0 ? Math.max(1, Math.floor(v * 0.7)) : tier === 2 ? Math.ceil(v * 1.25) : v;
+  if (up) x += Math.max(1, Math.ceil(v * 0.3));
+  return x;
+}
+function eff(card) { // effets réels d'une carte du deck {id, up}
+  const def = CARD[card.id], t = tierOf(def), e = Object.assign({}, def.e), up = card.up;
+  for (const k of ['dmg', 'block', 'heal']) if (e[k]) e[k] = scaled(e[k], t, up);
+  if (e.cb) e.cb = { min: e.cb.min, dmg: scaled(e.cb.dmg, t, up) };
+  if (up && !def.e.dmg && !def.e.block && !def.e.heal) {
+    if (e.draw) e.draw++; else if (e.nextInk) e.nextInk++; else if (e.ink) e.ink++; else if (e.elan) e.elan++;
+    else if (e.weak) e.weak++; else if (e.vuln) e.vuln++;
+  }
+  return e;
+}
+function cardText(card) {
+  const def = CARD[card.id]; if (def.txt) return def.txt;
+  const e = eff(card), p = [];
+  const tous = e.aoe ? ' à tous' : '';
+  if (e.dmg) p.push(`${e.dmg} dégâts${e.hits ? ` ×${e.hits}` : ''}${tous}`);
+  if (e.cb) p.push(`Chaîne ≥ ${e.cb.min} : +${e.cb.dmg} dégâts`);
+  if (e.block) p.push(`${e.block} armure`);
+  if (e.weak) p.push(`Affaiblit${e.dmg ? '' : tous} (${e.weak})`);
+  if (e.vuln) p.push(`Ébranle${e.dmg || e.weak ? '' : tous} (${e.vuln})`);
+  if (e.elan) p.push(`+${e.elan} Élan`);
+  if (e.draw) p.push(`Pioche ${e.draw}`);
+  if (e.ink) p.push(`+${e.ink} Encre`);
+  if (e.nextInk) p.push(`+${e.nextInk} Encre au prochain tour`);
+  if (e.heal) p.push(`Soigne ${e.heal}`);
+  if (e.self) p.push(`Tu perds ${e.self} PV`);
+  if (e.reveal) p.push('Révèle les dates de ta main pour ce combat');
+  if (def.x) p.push('<i>Épuisée</i>');
+  return p.join('. ') + '.';
+}
+const costOf = card => CARD[card.id].c;
+
+/* rendu d'une carte ; opts : {revealed, playable, onclick, small, price} */
+function cardHtml(card, o = {}) {
+  const def = CARD[card.id], t = tierOf(def);
+  const cls = ['gcard', def.r === 'curse' ? 'curse' : def.l ? 'hist' : 'base', t === 0 ? 'ebauche' : t === 2 ? 'gold' : '',
+    o.playable === false ? 'off' : '', o.small ? 'small' : '', card.up ? 'up' : ''].join(' ');
+  const showDate = def.y == null ? 'hors du temps' : (t === 2 || o.revealed) ? def.d : '????';
+  const tierLbl = def.l ? (t === 0 ? 'Ébauche' : t === 2 ? 'Sans-faute ⭐' : '') : '';
+  return `<div class="${cls}" ${o.onclick ? `onclick="${o.onclick}"` : ''} ${o.key ? `data-key="${o.key}"` : ''}>
+    ${def.c >= 0 ? `<div class="cost"><span>${def.c}</span></div>` : ''}
+    <div class="cname">${esc(def.n)}${card.up ? ' +' : ''}</div>
+    <div class="cart">${def.em}</div>
+    <div class="ctype">${esc(def.t)}${tierLbl ? ` · ${tierLbl}` : ''}</div>
+    <div class="ctext">${cardText(card)}</div>
+    ${def.l || def.y === null ? `<div class="cdate ${def.y == null ? 'none' : ''}">${esc(showDate)}</div>` : ''}
+    ${o.price ? `<div class="price">${o.price} 📄</div>` : ''}
+  </div>`;
+}
+
+/* ---------- nouvelle partie ---------- */
+let uidSeq = 1;
+const mk = (id, up = false) => ({ uid: uidSeq++, id, up });
+function newRun(siecle) {
+  Q = readQuiz(); syncInspirations();
+  const her = heritages();
+  const maxHp = 70 + (her.includes('egypte') ? 8 : 0);
+  const deck = [...Array(5)].map(() => mk('plume')).concat([...Array(4)].map(() => mk('reliure')), [mk('index')]);
+  if (siecle >= 3) deck.push(mk('rature'));
+  M.run = { siecle, hp: maxHp, maxHp, gold: 60, deck, her, map: genMap(), pos: null, layer: -1, screen: 'map',
+    combat: null, reward: null, floor: 0 };
+  M.runs++; inRun = true; save(); render();
+}
+const R = () => M.run;
+
+/* ---------- carte de la salle ---------- */
+const LAYERS = 9; // couches 0..8, puis le boss
+function genMap() {
+  const layers = [];
+  for (let L = 0; L < LAYERS; L++) {
+    const n = L === 0 ? 3 : L === LAYERS - 1 ? 2 : 3 + rnd(2);
+    const nodes = [];
+    for (let i = 0; i < n; i++) {
+      let type;
+      if (L === 0) type = 'combat';
+      else if (L === LAYERS - 1) type = 'repos';
+      else if (L === 4) type = pick(['bouquiniste', 'combat', 'event', 'repos']);
+      else {
+        const r = Math.random();
+        type = L >= 3 && r < 0.16 ? 'elite' : r < 0.55 ? 'combat' : r < 0.78 ? 'event' : r < 0.89 ? 'bouquiniste' : 'repos';
+      }
+      nodes.push({ type, next: [] });
+    }
+    layers.push(nodes);
+  }
+  // liens : chaque nœud va vers le nœud « en face » et parfois un voisin ; chaque nœud a au moins une entrée
+  for (let L = 0; L < LAYERS - 1; L++) {
+    const a = layers[L], b = layers[L + 1];
+    a.forEach((node, i) => {
+      const j = Math.round(i * (b.length - 1) / Math.max(1, a.length - 1));
+      node.next.push(j);
+      const k = j + (Math.random() < 0.5 ? -1 : 1);
+      if (k >= 0 && k < b.length && Math.random() < 0.45) node.next.push(k);
+    });
+    b.forEach((_, j) => { if (!a.some(n => n.next.includes(j))) a[Math.min(a.length - 1, Math.round(j * (a.length - 1) / Math.max(1, b.length - 1)))].next.push(j); });
+    a.forEach(n => n.next = [...new Set(n.next)].sort());
+  }
+  // pas deux élites de suite sur un même chemin : on adoucit
+  for (let L = 1; L < LAYERS; L++) layers[L].forEach((n, j) => {
+    if (n.type === 'elite' && layers[L - 1].some(p => p.type === 'elite' && p.next.includes(j))) n.type = 'combat';
+  });
+  return layers;
+}
+const NODE = { combat: ['⚔️', 'Combat'], elite: ['💀', 'Élite'], event: ['❓', 'Événement'], bouquiniste: ['📚', 'Bouquiniste'],
+  repos: ['🕯️', 'Salle de lecture'], boss: ['⌛', "L'Anachronisme"] };
+function reachable(L, i) {
+  const r = R();
+  if (L !== r.layer + 1) return false;
+  if (r.layer === -1) return true;
+  if (r.layer === LAYERS - 1) return false;
+  return r.map[r.layer][r.pos].next.includes(i);
+}
+function viewMap() {
+  const r = R(), W = 1100, H = 460, colW = W / (LAYERS + 1);
+  const pos = (L, i, n) => [colW * (L + 0.5), H * (i + 1) / (n + 1)];
+  let lines = '', nodes = '';
+  r.map.forEach((layer, L) => layer.forEach((node, i) => {
+    const [x, y] = pos(L, i, layer.length);
+    if (L < LAYERS - 1) node.next.forEach(j => { const [x2, y2] = pos(L + 1, j, r.map[L + 1].length);
+      lines += `<line x1="${x}" y1="${y}" x2="${x2}" y2="${y2}" class="${L === r.layer && i === r.pos ? 'live' : ''}"/>`; });
+    else { const [x2, y2] = [colW * (LAYERS + 0.5), H / 2]; lines += `<line x1="${x}" y1="${y}" x2="${x2}" y2="${y2}" class="${L === r.layer && i === r.pos ? 'live' : ''}"/>`; }
+    const done = L < r.layer || (L === r.layer && i === r.pos), ok = reachable(L, i);
+    nodes += `<div class="node ${node.type} ${ok ? 'ok' : ''} ${L === r.layer && i === r.pos ? 'here' : ''} ${done && !(L === r.layer && i === r.pos) ? 'past' : ''}"
+      style="left:${x}px;top:${y}px" ${ok ? `onclick="enter(${L},${i})"` : ''} title="${NODE[node.type][1]}">${NODE[node.type][0]}</div>`;
+  }));
+  const bossOk = r.layer === LAYERS - 1;
+  nodes += `<div class="node boss ${bossOk ? 'ok' : ''}" style="left:${colW * (LAYERS + 0.5)}px;top:${H / 2}px" ${bossOk ? 'onclick="enterBoss()"' : ''} title="Boss">⌛</div>`;
+  $('app').innerHTML = `${topbar()}
+    <div class="panel"><h2>Salle des Annales</h2><p class="muted">Choisis ta route de gauche à droite. Le boss t'attend au bout.</p>
+    <div class="map" style="width:${W}px;height:${H}px"><svg width="${W}" height="${H}">${lines}</svg>${nodes}</div>
+    <div class="legend">${Object.entries(NODE).map(([, [e, n]]) => `<span>${e} ${n}</span>`).join('')}</div></div>`;
+}
+function enter(L, i) {
+  const r = R(); r.layer = L; r.pos = i; r.floor++;
+  const t = r.map[L][i].type;
+  if (t === 'combat') startCombat(pick(L < 3 ? ENCOUNTERS.easy : ENCOUNTERS.hard), 'combat');
+  else if (t === 'elite') startCombat(pick(ENCOUNTERS.elite), 'elite');
+  else if (t === 'event') startEvent();
+  else if (t === 'bouquiniste') startShop();
+  else if (t === 'repos') { r.screen = 'repos'; save(); render(); }
+}
+function enterBoss() { R().floor++; startCombat(ENCOUNTERS.boss[0], 'boss'); }
+
+/* ---------- combat ---------- */
+function mkEnemy(key, i) {
+  const d = ENEMIES[key], s = R().siecle;
+  const hp = Math.round((d.hp[0] + rnd(d.hp[1] - d.hp[0] + 1)) * (1 + 0.08 * s));
+  const e = { key, hp, max: hp, block: 0, weak: 0, vuln: 0, elan: 0, step: rnd(d.moves.length), uid: i };
+  if (d.pat === 'cycle') e.step = d.boss ? 0 : rnd(d.moves.length);
+  e.intent = d.moves[e.step];
+  return e;
+}
+function startCombat(keys, kind) {
+  const r = R();
+  const draw = shuffle(r.deck.map(c => ({ ...c })));
+  r.combat = { kind, enemies: keys.map(mkEnemy), draw, hand: [], discard: [], exhaust: [], ink: 0, block: 0,
+    weak: 0, vuln: 0, elan: 0, turn: 0, frise: [], chain: 0, lastY: null, inverted: false, pendingInv: false,
+    cap: false, pendingCap: false, nextInk: 0, revealed: {}, revision: null, target: 0, played: 0, firstAtk: true, msg: '' };
+  const c = r.combat;
+  if (r.her.includes('rome')) c.block = 6;
+  if (r.her.includes('moyen-age')) c.elan = 1;
+  r.screen = 'combat';
+  startTurn();
+}
+function drawCards(n) {
+  const c = R().combat;
+  for (let i = 0; i < n; i++) {
+    if (!c.draw.length) { if (!c.discard.length) break; c.draw = shuffle(c.discard); c.discard = []; }
+    if (c.hand.length >= 10) break;
+    c.hand.push(c.draw.pop());
+  }
+}
+function startTurn() {
+  const r = R(), c = r.combat;
+  c.turn++;
+  if (c.turn > 1 || !r.her.includes('rome')) c.block = 0;
+  c.ink = 3 + c.nextInk + (c.turn === 1 && r.her.includes('revolution-industrielle') ? 1 : 0); c.nextInk = 0;
+  c.frise = []; c.chain = 0; c.lastY = null;
+  c.inverted = c.pendingInv; c.pendingInv = false; c.cap = c.pendingCap; c.pendingCap = false;
+  drawCards(5 + (c.turn === 1 && r.her.includes('renaissance-decouvertes') ? 2 : 0));
+  save(); render();
+}
+const alive = () => R().combat.enemies.filter(e => e.hp > 0);
+function mult(chain) { const c = R().combat; let m = MULTS[Math.min(chain, 4)]; if (c.cap) m = Math.min(m, 1.5); return m; }
+
+function playCard(handIdx) {
+  const r = R(), c = r.combat; if (!c || c.over) return;
+  const card = c.hand[handIdx]; if (!card) return;
+  const def = CARD[card.id];
+  let cost = def.c;
+  if (cost < 0) { flash('Une Rature ne se joue pas.'); return; }
+  if (c.played === 0 && r.her.includes('grece-antique')) cost = 0;
+  if (cost > c.ink) { flash("Pas assez d'Encre."); return; }
+  c.ink -= cost; c.played++;
+  c.hand.splice(handIdx, 1);
+  const e = eff(card);
+  // la Frise
+  let m = 1, note = '';
+  if (def.y != null) {
+    if (c.lastY == null) c.chain = 1;
+    else if (def.y === c.lastY) { /* même date : neutre */ }
+    else if (c.inverted ? def.y < c.lastY : def.y > c.lastY) c.chain++;
+    else { c.chain = 1; note = 'broken'; }
+    c.lastY = def.y; m = mult(c.chain);
+    c.frise.push({ id: card.id, d: def.d, y: def.y, m, broken: note === 'broken' });
+  } else if (def.y === null) c.frise.push({ id: card.id, d: 'hors du temps', y: null, m: 1 });
+  // cible
+  let tgt = c.enemies[c.target]; if (!tgt || tgt.hp <= 0) { tgt = alive()[0]; c.target = c.enemies.indexOf(tgt); }
+  const targets = e.aoe ? alive() : [tgt];
+  // effets
+  if (e.self) hurtPlayer(e.self, true);
+  if (e.dmg) {
+    let base = e.dmg + (e.cb && c.chain >= e.cb.min ? e.cb.dmg : 0);
+    if (c.firstAtk && r.her.includes('napoleon')) base += 6;
+    c.firstAtk = false;
+    for (let h = 0; h < (e.hits || 1); h++) for (const t of targets) if (t.hp > 0) {
+      let d = Math.floor((base * m + c.elan) * (c.weak ? 0.75 : 1));
+      if (t.vuln) d = Math.floor(d * 1.5);
+      hitEnemy(t, d);
+    }
+  }
+  if (e.block) c.block += Math.floor(e.block * m);
+  for (const t of targets) { if (e.weak) t.weak += e.weak; if (e.vuln) t.vuln += e.vuln; }
+  if (e.elan) c.elan += e.elan;
+  if (e.ink) c.ink += e.ink;
+  if (e.nextInk) c.nextInk += e.nextInk;
+  if (e.heal) r.hp = Math.min(r.maxHp, r.hp + e.heal);
+  if (e.reveal) c.hand.forEach(h => c.revealed[h.uid] = 1);
+  (def.x ? c.exhaust : c.discard).push(card);
+  if (e.draw) drawCards(e.draw);
+  if (e.reveal) c.hand.forEach(h => c.revealed[h.uid] = 1);
+  if (note === 'broken') flash('Chaîne cassée !');
+  checkEnd(); save(); render();
+}
+function hitEnemy(t, d) {
+  const a = Math.min(t.block, d); t.block -= a; t.hp = Math.max(0, t.hp - (d - a));
+  pop(t.uid, d - a, a);
+}
+function hurtPlayer(d, direct) {
+  const r = R(), c = r.combat;
+  if (!direct) { const a = Math.min(c.block, d); c.block -= a; d -= a; }
+  r.hp = Math.max(0, r.hp - d);
+}
+function checkEnd() {
+  const r = R(), c = r.combat;
+  if (!alive().length) { c.over = true; setTimeout(winCombat, 450); return true; }
+  if (r.hp <= 0) { c.over = true; setTimeout(loseCombat, 450); return true; }
+  return false;
+}
+function endTurn() {
+  const r = R(), c = r.combat; if (!c || c.over) return;
+  c.discard.push(...c.hand); c.hand = [];
+  if (c.weak) c.weak--; if (c.vuln) c.vuln--;
+  const bonus = Math.floor(r.siecle / 2);
+  for (const e of alive()) {
+    const d = ENEMIES[e.key], mv = e.intent;
+    e.block = 0;
+    if (mv.b) e.block += mv.b + bonus * 2;
+    if (mv.s) e.elan += mv.s;
+    if (mv.a) {
+      const phase2 = d.boss && e.hp <= e.max / 2 ? 4 : 0;
+      for (let h = 0; h < (mv.h || 1); h++) {
+        let dmg = Math.floor((mv.a + bonus + phase2 + e.elan) * (e.weak ? 0.75 : 1));
+        if (c.vuln) dmg = Math.floor(dmg * 1.5);
+        hurtPlayer(dmg);
+      }
+    }
+    if (mv.w) c.weak += mv.w;
+    if (mv.v) c.vuln += mv.v;
+    if (mv.k) for (let i = 0; i < mv.k; i++) c.discard.push(mk('rature'));
+    if (mv.inv) c.pendingInv = true;
+    if (mv.cap) c.pendingCap = true;
+    if (e.weak) e.weak--; if (e.vuln) e.vuln--;
+    e.step = d.pat === 'cycle' ? (e.step + 1) % d.moves.length : rnd(d.moves.length);
+    e.intent = d.moves[e.step];
+    if (r.hp <= 0) break;
+  }
+  c.played = 0;
+  if (checkEnd()) { save(); render(); return; }
+  startTurn();
+}
+function intentHtml(e) {
+  const mv = e.intent, bonus = Math.floor(R().siecle / 2), d = ENEMIES[e.key], p = [];
+  const phase2 = d.boss && e.hp <= e.max / 2 ? 4 : 0;
+  if (mv.a) { let x = Math.floor((mv.a + bonus + phase2 + e.elan) * (e.weak ? 0.75 : 1)); if (R().combat.vuln) x = Math.floor(x * 1.5);
+    p.push(`<span class="i-atk">🗡️ ${x}${mv.h ? `×${mv.h}` : ''}</span>`); }
+  if (mv.b) p.push(`<span title="Armure">🛡️ ${mv.b + bonus * 2}</span>`);
+  if (mv.s) p.push(`<span title="Gagne de l'Élan">💪 +${mv.s}</span>`);
+  if (mv.w) p.push(`<span title="T'affaiblit">🌫️ Affaibli ${mv.w}</span>`);
+  if (mv.v) p.push(`<span title="T'ébranle">💢 Ébranlé ${mv.v}</span>`);
+  if (mv.k) p.push(`<span title="Ajoute des Ratures à ta défausse">✖️ Rature ×${mv.k}</span>`);
+  if (mv.inv) p.push(`<span class="i-spec" title="Pendant ton prochain tour, la Frise se lit à l'envers : il faudra jouer du plus récent au plus ancien">🔄 Inversion</span>`);
+  if (mv.cap) p.push(`<span class="i-spec" title="Pendant ton prochain tour, le multiplicateur de la Frise ne dépasse pas ×1,5">✂️ Réécriture</span>`);
+  return p.join(' ');
+}
+function blob(seed, col) {
+  let s = 0; for (const ch of seed) s = (s * 31 + ch.charCodeAt(0)) % 9973;
+  const pts = [], N = 10;
+  for (let i = 0; i < N; i++) { s = (s * 73 + 41) % 9973; const r = 60 + (s % 22); const a = i / N * Math.PI * 2; pts.push([100 + r * Math.cos(a), 105 + r * Math.sin(a) * 0.9]); }
+  let d = `M${pts[0][0]},${pts[0][1]}`;
+  for (let i = 0; i < N; i++) { const p1 = pts[(i + 1) % N], p0 = pts[i]; d += ` Q${p0[0] + (p1[0] - p0[0]) * 0.5 + (s % 9 - 4)},${p0[1] + (p1[1] - p0[1]) * 0.5 + (s % 7 - 3)} ${p1[0]},${p1[1]}`; }
+  return `<svg viewBox="0 0 200 210" class="blob"><path d="${d}Z" fill="${col}" opacity=".92"/>
+    <path d="M70,180 q4,22 8,0 M120,185 q3,18 7,0" stroke="${col}" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <circle cx="80" cy="95" r="11" fill="#f3e9d2"/><circle cx="122" cy="95" r="11" fill="#f3e9d2"/>
+    <circle cx="82" cy="98" r="5" fill="#111"/><circle cx="120" cy="98" r="5" fill="#111"/></svg>`;
+}
+function viewCombat() {
+  const r = R(), c = r.combat;
+  const enemies = c.enemies.map((e, i) => {
+    const d = ENEMIES[e.key];
+    if (e.hp <= 0) return `<div class="enemy dead"><div class="ename">${esc(d.n)}</div><div class="gone">Effacé</div></div>`;
+    return `<div class="enemy ${i === c.target ? 'target' : ''} ${d.boss ? 'boss' : ''}" onclick="setTarget(${i})" data-uid="${e.uid}">
+      <div class="intent">${intentHtml(e)}</div>${blob(e.key + i, d.col)}
+      <div class="ename">${esc(d.n)}</div>
+      <div class="hpbar"><div style="width:${100 * e.hp / e.max}%"></div><span>${e.hp}/${e.max}${e.block ? ` · 🛡️${e.block}` : ''}</span></div>
+      <div class="status">${e.weak ? `<span title="Affaibli : inflige 25 % de dégâts en moins">🌫️${e.weak}</span>` : ''}${e.vuln ? `<span title="Ébranlé : subit 50 % de dégâts en plus">💢${e.vuln}</span>` : ''}${e.elan ? `<span title="Élan : + dégâts par coup">💪${e.elan}</span>` : ''}</div></div>`;
+  }).join('');
+  const frise = c.frise.map(f => `<div class="fslot ${f.y == null ? 'none' : ''} ${f.broken ? 'broken' : ''}">
+      <b>${esc(CARD[f.id].n)}</b><span>${esc(f.d)}</span>${f.y != null ? `<i>×${String(f.m).replace('.', ',')}</i>` : ''}</div>`).join('<div class="farrow">→</div>');
+  const nextM = mult(c.chain + 1);
+  const hand = c.hand.map((card, i) => {
+    const def = CARD[card.id]; let cost = def.c; if (c.played === 0 && r.her.includes('grece-antique')) cost = Math.min(cost, 0);
+    return cardHtml(card, { revealed: c.revealed[card.uid], playable: cost >= 0 && cost <= c.ink, onclick: `playCard(${i})`, key: i + 1 });
+  }).join('');
+  const rev = c.revision;
+  $('app').innerHTML = `${topbar()}
+  <div class="arena">
+    <div class="enemies">${enemies}</div>
+    <div class="frise ${c.inverted ? 'inv' : ''}">
+      <div class="flabel">Frise ${c.inverted ? '<b>inversée</b> (du plus récent au plus ancien)' : '(du plus ancien au plus récent)'}
+        ${c.cap ? ' · <b>bridée à ×1,5</b>' : ''} · chaîne ${c.chain} · prochaine carte datée dans l'ordre : ×${String(nextM).replace('.', ',')}</div>
+      <div class="frow">${frise || '<span class="muted">Joue des cartes datées dans l\'ordre chronologique pour multiplier leurs effets.</span>'}</div>
+    </div>
+    <div class="player">
+      <div class="pstats">
+        <div class="ink" title="Encre : l'énergie pour jouer tes cartes">${c.ink}<small>Encre</small></div>
+        <div>❤️ <b>${r.hp}</b>/${r.maxHp}</div>
+        <div>🛡️ <b>${c.block}</b></div>
+        ${c.elan ? `<div title="Élan : + dégâts par coup">💪 ${c.elan}</div>` : ''}
+        ${c.weak ? `<div title="Affaibli : tu infliges 25 % de dégâts en moins">🌫️ ${c.weak}</div>` : ''}
+        ${c.vuln ? `<div title="Ébranlé : tu subis 50 % de dégâts en plus">💢 ${c.vuln}</div>` : ''}
+        ${c.nextInk ? `<div>Encre au prochain tour : +${c.nextInk}</div>` : ''}
+      </div>
+      <div class="pbtns">
+        <button class="btn secondary" onclick="openRevision()" ${rev || !hasRevision() ? 'disabled' : ''} title="${hasRevision() ? 'Une question tirée de tes leçons réussies : bonne réponse = +1 Encre et pioche 1' : 'Réussis des leçons dans l\'app pour débloquer la révision'}">📖 Révision${rev ? ' (faite)' : ''}</button>
+        <button class="btn secondary" onclick="showPile('draw')">Pioche ${c.draw.length}</button>
+        <button class="btn secondary" onclick="showPile('discard')">Défausse ${c.discard.length}</button>
+        <button class="btn" onclick="endTurn()">Fin du tour <small>(Espace)</small></button>
+      </div>
+    </div>
+    <div class="hand">${hand}</div>
+  </div><div id="flash" class="flash">${esc(c.msg || '')}</div>`;
+}
+function setTarget(i) { R().combat.target = i; render(); }
+let flashT;
+function flash(t) { const el = $('flash'); if (!el) return; el.textContent = t; el.classList.add('show'); clearTimeout(flashT); flashT = setTimeout(() => el.classList.remove('show'), 1400); }
+function pop(uid, d, a) {
+  setTimeout(() => { const el = document.querySelector(`.enemy[data-uid="${uid}"]`); if (!el) return;
+    const p = document.createElement('div'); p.className = 'dmgpop'; p.textContent = d ? `-${d}` : `🛡️-${a}`; el.appendChild(p);
+    setTimeout(() => p.remove(), 900); }, 30);
+}
+function showPile(which) {
+  const c = R().combat, list = which === 'draw' ? [...c.draw].sort((a, b) => CARD[a.id].n.localeCompare(CARD[b.id].n)) : c.discard;
+  modal(`<h3>${which === 'draw' ? 'Pioche (ordre caché)' : 'Défausse'}</h3><div class="grid">${list.map(x => cardHtml(x, { small: 1, revealed: c.revealed[x.uid] })).join('') || '<p class="muted">Vide.</p>'}</div>`);
+}
+
+/* ---------- révision (une question par combat, tirée des leçons réussies) ---------- */
+let CONTENT = null;
+fetch('../data/content.json').then(r => r.json()).then(j => { CONTENT = j; if (!inRun) viewHome(); }).catch(() => {});
+function revisionPool() {
+  if (!CONTENT) return [];
+  const out = [];
+  for (const ch of CONTENT.chapters) for (const th of ch.themes) for (const l of th.lessons)
+    if (Q.lessons[l.id]?.passed) for (const q of l.questions) if (q.type === 'qcm') out.push({ q, lesson: l.title, theme: th.title });
+  return out;
+}
+const hasRevision = () => revisionPool().length > 0;
+function openRevision() {
+  const c = R().combat; if (c.revision || c.over) return;
+  const pool = revisionPool(); if (!pool.length) return;
+  const it = pick(pool), order = shuffle(it.q.choices.map((_, i) => i));
+  c.revision = { done: false }; save();
+  window._rev = { it, order };
+  modal(`<h3>📖 Révision</h3><p class="muted">Tirée de : <b>${esc(it.lesson)}</b> (${esc(it.theme)})</p><p class="q">${esc(it.q.q)}</p>
+    ${order.map(k => `<button class="choice" onclick="answerRevision(${k})">${esc(it.q.choices[k])}</button>`).join('')}<div id="revfb"></div>`, true);
+}
+function answerRevision(k) {
+  const { it } = window._rev, c = R().combat; if (c.revision.done) return;
+  const ok = k === it.q.answer; c.revision = { done: true, ok };
+  document.querySelectorAll('.modal .choice').forEach(b => { b.disabled = true;
+    if (b.textContent === it.q.choices[it.q.answer]) b.classList.add('right'); else if (b.textContent === it.q.choices[k]) b.classList.add('wrong'); });
+  if (ok) { c.ink += 1; drawCards(1); }
+  $('revfb').innerHTML = `<div class="feedback ${ok ? '' : 'ko'}"><b>${ok ? 'Bonne réponse : +1 Encre et une carte piochée.' : `Raté. La réponse : ${esc(it.q.choices[it.q.answer])}.`}</b>
+    ${it.q.explain ? `<p>${esc(it.q.explain)}</p>` : ''}</div><button class="btn" onclick="closeModal();render()">Continuer</button>`;
+  save();
+}
+
+/* ---------- fin de combat ---------- */
+function winCombat() {
+  const r = R(), c = r.combat; if (!c) return;
+  if (r.her.includes('revolution')) r.hp = Math.min(r.maxHp, r.hp + 4);
+  if (c.kind === 'boss') { M.wins++; if (r.siecle === M.maxSiecle && M.maxSiecle < MAX_SIECLE) M.maxSiecle++;
+    M.best = Math.max(M.best, r.siecle); r.screen = 'victory'; r.combat = null; save(); render(); return; }
+  const gold = c.kind === 'elite' ? 35 + rnd(10) : 14 + rnd(8);
+  r.gold += gold;
+  r.reward = { gold, cards: rollCards(3, c.kind === 'elite'), rerolled: false };
+  r.combat = null; r.screen = 'reward'; save(); render();
+}
+function loseCombat() {
+  const r = R(); r.screen = 'defeat'; save(); render();
+}
+function revive() {
+  const r = R(); if (M.insp < 1) return; M.insp--;
+  r.hp = Math.ceil(r.maxHp * 0.3); r.combat.over = false; r.screen = 'combat'; save(); startTurnAfterRevive();
+}
+function startTurnAfterRevive() { const c = R().combat; c.discard.push(...c.hand); c.hand = []; startTurn(); }
+function giveUp() { M.run = null; inRun = false; save(); render(); }
+
+function rollCards(n, rare) {
+  // cartes d'Histoire débloquées : poids fort ; ébauches et cartes génériques : poids faible
+  const pool = [];
+  for (const def of CARDS) {
+    if (def.r === 'base' || def.r === 'curse') continue;
+    const t = tierOf(def);
+    let w = def.l ? (t === 0 ? 1.2 : 4) : 1.6;
+    if (def.r === 'r') w *= rare ? 1.6 : 0.5;
+    pool.push([def.id, w]);
+  }
+  const out = [];
+  while (out.length < n) {
+    const tot = pool.reduce((s, [, w]) => s + w, 0); let x = Math.random() * tot;
+    const k = pool.findIndex(([, w]) => (x -= w) < 0); out.push(pool[k][0]); pool.splice(k, 1);
+  }
+  return out;
+}
+function viewReward() {
+  const r = R(), rw = r.reward;
+  $('app').innerHTML = `${topbar()}<div class="panel center"><h2>Victoire</h2><p>+${rw.gold} feuillets 📄</p>
+    <p class="muted">Choisis une carte à ajouter à ton deck, ou passe.</p>
+    <div class="choices">${rw.cards.map((id, i) => cardHtml({ id }, { onclick: `takeCard(${i})` })).join('')}</div>
+    <button class="btn secondary" onclick="takeCard(-1)">Passer</button>
+    ${M.insp > 0 && !rw.rerolled ? `<button class="btn secondary" onclick="rerollReward()">✨ Relancer (1 Inspiration, il t'en reste ${M.insp})</button>` : ''}
+    ${ebaucheHint(rw.cards)}</div>`;
+}
+function ebaucheHint(ids) {
+  const eb = ids.map(id => CARD[id]).filter(d => d.l && tierOf(d) === 0);
+  if (!eb.length) return '';
+  return `<p class="muted small">Les Ébauches sont plus faibles : réussis la leçon dans l'app pour obtenir la carte complète, et fais un sans-faute pour la carte dorée (date visible).</p>`;
+}
+function rerollReward() { if (M.insp < 1) return; M.insp--; const rw = R().reward; rw.cards = rollCards(3, false); rw.rerolled = true; save(); render(); }
+function takeCard(i) { const r = R(); if (i >= 0) r.deck.push(mk(r.reward.cards[i])); r.reward = null; r.screen = 'map'; save(); render(); }
+
+/* ---------- événements ---------- */
+const EVENTS = [
+  { id: 'etagere', t: 'Étagère effondrée', txt: 'Une étagère s\'est effondrée. Sous les décombres, un ouvrage rare dépasse.',
+    opts: [['Dégager l\'ouvrage (perds 7 PV, choisis une carte rare)', 'ev_etagere'], ['Passer ton chemin', 'ev_leave']] },
+  { id: 'biblio', t: 'Le Bibliothécaire', txt: 'Un vieux bibliothécaire t\'arrête : « Réponds juste, et je t\'aiderai. »',
+    opts: [['Répondre à sa question', 'ev_biblio'], ['Décliner poliment', 'ev_leave']] },
+  { id: 'palimp', t: 'Le grattoir', txt: 'Un grattoir de copiste traîne sur un pupitre : il permet d\'effacer une page pour la réécrire.',
+    opts: [['Effacer une carte de ton deck (perds 4 PV)', 'ev_remove'], ['Passer ton chemin', 'ev_leave']] },
+  { id: 'source', t: "Source d'encre", txt: 'Une vasque d\'encre pure, encore intacte malgré l\'Oubli.',
+    opts: [['Y puiser des forces (soigne 15 PV)', 'ev_heal'], ['La conserver (+5 PV maximum)', 'ev_maxhp']] },
+];
+function startEvent() { const r = R(); r.event = pick(EVENTS).id; r.screen = 'event'; save(); render(); }
+function viewEvent() {
+  const r = R(), ev = EVENTS.find(e => e.id === r.event);
+  $('app').innerHTML = `${topbar()}<div class="panel center narrow"><h2>${esc(ev.t)}</h2><p>${esc(ev.txt)}</p>
+    ${ev.opts.map(([l, f]) => `<button class="btn ${f === 'ev_leave' ? 'secondary' : ''}" onclick="${f}()">${esc(l)}</button>`).join('<br>')}</div>`;
+}
+const toMap = () => { const r = R(); r.screen = 'map'; r.event = null; save(); render(); };
+function ev_leave() { toMap(); }
+function ev_heal() { const r = R(); r.hp = Math.min(r.maxHp, r.hp + 15); toMap(); }
+function ev_maxhp() { const r = R(); r.maxHp += 5; r.hp += 5; toMap(); }
+function ev_etagere() {
+  const r = R(); r.hp = Math.max(1, r.hp - 7);
+  const rares = shuffle(CARDS.filter(d => d.r === 'r').map(d => d.id)).sort((a, b) => tierOf(CARD[b]) - tierOf(CARD[a])).slice(0, 3);
+  r.reward = { gold: 0, cards: shuffle(rares), rerolled: true }; r.screen = 'reward'; r.event = null; save(); render();
+}
+function ev_remove() { R().hp = Math.max(1, R().hp - 4); deckPicker('Effacer quelle carte ?', 'removeCard'); }
+function removeCard(uid) { const r = R(); r.deck = r.deck.filter(c => c.uid !== uid); closeModal(); r.screen === 'shop' ? render() : toMap(); }
+function ev_biblio() {
+  const pool = revisionPool();
+  if (!pool.length) { R().gold += 15; modal(`<p>« Tu n'as encore rien lu ? Tiens, quelques feuillets pour commencer. » (+15 📄)</p><button class="btn" onclick="closeModal();toMap()">Continuer</button>`, true); return; }
+  const it = pick(pool), order = shuffle(it.q.choices.map((_, i) => i)); window._bib = it;
+  modal(`<h3>Le Bibliothécaire</h3><p class="muted">Tirée de : <b>${esc(it.lesson)}</b></p><p class="q">${esc(it.q.q)}</p>
+    ${order.map(k => `<button class="choice" onclick="bibAnswer(${k})">${esc(it.q.choices[k])}</button>`).join('')}<div id="revfb"></div>`, true);
+}
+function bibAnswer(k) {
+  const it = window._bib, r = R(), ok = k === it.q.answer;
+  document.querySelectorAll('.modal .choice').forEach(b => { b.disabled = true; if (b.textContent === it.q.choices[it.q.answer]) b.classList.add('right'); else if (b.textContent === it.q.choices[k]) b.classList.add('wrong'); });
+  let gain = '';
+  if (ok) { r.gold += 25; const cands = r.deck.filter(c => !c.up && CARD[c.id].r !== 'curse'); if (cands.length) { const c = pick(cands); c.up = true; gain = ` Il annote ta carte « ${CARD[c.id].n} » (améliorée).`; } }
+  $('revfb').innerHTML = `<div class="feedback ${ok ? '' : 'ko'}"><b>${ok ? `Bravo : +25 feuillets.${esc(gain)}` : `Raté. La réponse : ${esc(it.q.choices[it.q.answer])}.`}</b>${it.q.explain ? `<p>${esc(it.q.explain)}</p>` : ''}</div>
+    <button class="btn" onclick="closeModal();toMap()">Continuer</button>`;
+  save();
+}
+
+/* ---------- bouquiniste ---------- */
+function startShop() {
+  const r = R();
+  const ids = rollCards(5, true);
+  r.shop = { items: ids.map(id => ({ id, price: (CARD[id].r === 'r' ? 70 : 45) + rnd(15), sold: false })), removed: false };
+  r.screen = 'shop'; save(); render();
+}
+function viewShop() {
+  const r = R(), s = r.shop;
+  $('app').innerHTML = `${topbar()}<div class="panel center"><h2>📚 Le Bouquiniste</h2><p class="muted">Tu as ${r.gold} feuillets.</p>
+    <div class="choices">${s.items.map((it, i) => it.sold ? '<div class="gcard sold">Vendu</div>' : cardHtml({ id: it.id }, { price: it.price, playable: r.gold >= it.price, onclick: `buy(${i})` })).join('')}</div>
+    <button class="btn secondary" ${s.removed || r.gold < 60 ? 'disabled' : ''} onclick="shopRemove()">Effacer une carte (60 📄)</button>
+    <button class="btn secondary" ${r.gold < 30 || r.hp >= r.maxHp ? 'disabled' : ''} onclick="shopHeal()">Soigner 15 PV (30 📄)</button>
+    <button class="btn" onclick="toMap()">Repartir</button>${ebaucheHint(s.items.map(i => i.id))}</div>`;
+}
+function buy(i) { const r = R(), it = r.shop.items[i]; if (it.sold || r.gold < it.price) return; r.gold -= it.price; it.sold = true; r.deck.push(mk(it.id)); save(); render(); }
+function shopRemove() { const r = R(); if (r.gold < 60) return; deckPicker('Effacer quelle carte ? (60 📄)', 'shopRemoveCard'); }
+function shopRemoveCard(uid) { const r = R(); r.gold -= 60; r.shop.removed = true; removeCard(uid); }
+function shopHeal() { const r = R(); if (r.gold < 30) return; r.gold -= 30; r.hp = Math.min(r.maxHp, r.hp + 15); save(); render(); }
+
+/* ---------- salle de lecture ---------- */
+function viewRepos() {
+  const r = R(), heal = Math.ceil(r.maxHp * 0.3);
+  $('app').innerHTML = `${topbar()}<div class="panel center narrow"><h2>🕯️ Salle de lecture</h2><p>Un instant de calme entre les rayonnages.</p>
+    <button class="btn" onclick="restHeal()">Se reposer (soigne ${heal} PV)</button><br>
+    <button class="btn" onclick="deckPicker('Annoter quelle carte ? (elle devient plus forte)','upgradeCard', true)">Annoter une carte (l'améliorer)</button></div>`;
+}
+function restHeal() { const r = R(); r.hp = Math.min(r.maxHp, r.hp + Math.ceil(r.maxHp * 0.3)); toMap(); }
+function upgradeCard(uid) { const c = R().deck.find(x => x.uid === uid); if (c) c.up = true; closeModal(); toMap(); }
+
+/* ---------- écrans divers ---------- */
+function deckPicker(title, fn, onlyUp) {
+  const deck = R().deck.filter(c => !onlyUp || (!c.up && CARD[c.id].r !== 'curse'));
+  modal(`<h3>${esc(title)}</h3><div class="grid">${deck.map(c => cardHtml(c, { small: 1, onclick: `${fn}(${c.uid})` })).join('')}</div>
+    <button class="btn secondary" onclick="closeModal()">Annuler</button>`, true);
+}
+function showDeck() {
+  const d = [...R().deck].sort((a, b) => (CARD[a.id].y ?? 1e9) - (CARD[b.id].y ?? 1e9));
+  modal(`<h3>Ton deck (${d.length} cartes)</h3><div class="grid">${d.map(c => cardHtml(c, { small: 1 })).join('')}</div>`);
+}
+function modal(html, locked) {
+  closeModal();
+  const m = document.createElement('div'); m.className = 'overlay'; m.id = 'overlay';
+  m.innerHTML = `<div class="modal">${locked ? '' : '<button class="x" onclick="closeModal()">✕</button>'}${html}</div>`;
+  if (!locked) m.onclick = e => { if (e.target === m) closeModal(); };
+  document.body.appendChild(m);
+}
+function closeModal() { $('overlay')?.remove(); }
+function topbar() {
+  const r = R();
+  return `<div class="topbar"><b class="logo">Les Gardiens de la Mémoire</b>
+    <span>❤️ ${r.hp}/${r.maxHp}</span><span>📄 ${r.gold}</span><span>Siècle ${r.siecle}</span><span>✨ ${M.insp}</span>
+    ${r.her.length ? `<span title="${r.her.map(h => HERITAGES[h].n + ' : ' + HERITAGES[h].txt).join('\n')}">${r.her.map(h => HERITAGES[h].em).join('')}</span>` : ''}
+    <button class="link" onclick="showDeck()">Deck (${r.deck.length})</button>
+    <button class="link" onclick="showHelp()">Règles</button>
+    <button class="link" onclick="if(confirmQuit())giveUp()">Abandonner</button></div>`;
+}
+function confirmQuit() { return window.confirm('Abandonner cette partie ?'); }
+function showHelp() {
+  modal(`<h3>Règles</h3>
+  <p><b>Combat.</b> Chaque tour : 3 Encre et 5 cartes. Une carte coûte de 0 à 3 Encre. L'ennemi montre ce qu'il va faire. Ton armure disparaît au début de ton tour.</p>
+  <p><b>La Frise.</b> Les cartes datées jouées dans un même tour se posent sur la Frise. Si chacune est plus récente que la précédente, la chaîne monte : ×1, ×1,5, ×2, puis ×3 sur les dégâts et l'armure. Une carte plus ancienne casse la chaîne. Les cartes « hors du temps » ne comptent pas.</p>
+  <p><b>Les dates.</b> Elles ne sont visibles que sur les cartes dorées (leçon en sans-faute). Pour les autres, à toi de t'en souvenir ; la date s'affiche sur la Frise une fois la carte jouée.</p>
+  <p><b>Les quiz.</b> Leçon pas faite : la carte n'existe qu'en Ébauche, plus faible. Leçon réussie : carte complète, plus souvent proposée. Sans-faute : carte dorée, plus forte et datée. Couronne d'un thème : un Héritage. Défi du jour réussi : une Inspiration ✨ (relancer un choix de cartes, ou revenir d'une défaite), 3 au plus.</p>
+  <p><b>Révision.</b> Une fois par combat, une question tirée de tes leçons réussies : bonne réponse = +1 Encre et une carte.</p>
+  <p><b>États.</b> Affaibli 🌫️ : 25 % de dégâts en moins. Ébranlé 💢 : 50 % de dégâts subis en plus. Élan 💪 : + dégâts par coup.</p>
+  <p><b>Clavier.</b> 1 à 9 : jouer une carte. Tab : changer de cible. Espace : fin du tour.</p>`);
+}
+function viewEnd(win) {
+  const r = R();
+  $('app').innerHTML = `<div class="panel center narrow end"><h1>${win ? '⌛ L\'Anachronisme est vaincu' : 'L\'Oubli t\'a rattrapé'}</h1>
+    <p>${win ? `La Salle des Annales est sauvée. ${r.siecle === M.maxSiecle - 1 ? `Le Siècle ${M.maxSiecle} est débloqué.` : ''}` : `Tu es tombé au ${r.floor}ᵉ lieu de la salle.`}</p>
+    ${!win && M.insp > 0 ? `<button class="btn" onclick="revive()">✨ Utiliser une Inspiration (revenir avec 30 % de PV)</button><br>` : ''}
+    <button class="btn ${!win && M.insp > 0 ? 'secondary' : ''}" onclick="giveUp()">Retour à l'accueil</button></div>`;
+}
+function viewHome() {
+  Q = readQuiz(); syncInspirations();
+  const passed = HIST.filter(d => tierOf(d) >= 1).length, gold = HIST.filter(d => tierOf(d) === 2).length;
+  const her = heritages();
+  const sie = [...Array(M.maxSiecle + 1).keys()];
+  $('app').innerHTML = `<div class="home">
+    <h1>Les Gardiens de la Mémoire</h1>
+    <p class="tagline">L'Oubli ronge les archives du monde. Défends la Salle des Annales avec ce que tu sais.</p>
+    ${M.run ? `<div class="panel"><h2>Partie en cours</h2><p>Siècle ${M.run.siecle} · ${M.run.hp}/${M.run.maxHp} PV · ${M.run.deck.length} cartes</p>
+      <button class="btn" onclick="resume()">Reprendre</button> <button class="btn secondary" onclick="if(confirmQuit())giveUp()">Abandonner</button></div>`
+    : `<div class="panel"><h2>Nouvelle partie</h2><p class="muted">Les Siècles rendent le jeu plus dur. Gagne au Siècle le plus haut pour débloquer le suivant.</p>
+      ${sie.map(s => `<button class="btn ${s === M.maxSiecle ? '' : 'secondary'}" onclick="newRun(${s})">Siècle ${s}</button>`).join(' ')}</div>`}
+    <div class="panel"><h2>Ce que tes quiz t'apportent</h2>
+      <p>🃏 Cartes d'Histoire complètes : <b>${passed}</b> / ${HIST.length} · dorées : <b>${gold}</b> · les autres restent des Ébauches.</p>
+      <p>👑 Héritages : ${her.length ? her.map(h => `<b>${HERITAGES[h].em} ${HERITAGES[h].n}</b> (${HERITAGES[h].txt})`).join(', ') : 'aucun pour l\'instant. Fais un sans-faute à toutes les leçons d\'un thème d\'Histoire pour en gagner un.'}</p>
+      <p>✨ Inspirations : <b>${M.insp}</b> / 3 (une par défi du jour réussi).</p>
+      <p>📖 Révision en combat : ${revisionPool().length ? `<b>${revisionPool().length}</b> questions disponibles.` : CONTENT ? 'réussis des leçons pour la débloquer.' : 'chargement…'}</p>
+      <p class="muted"><a href="../">Retour à l'app de quiz</a></p></div>
+    <div class="panel"><p class="muted">Parties : ${M.runs} · victoires : ${M.wins}${M.wins ? ` · meilleur Siècle gagné : ${M.best}` : ''}</p>
+      <button class="btn secondary" onclick="showHelp()">Règles</button></div></div>`;
+}
+let inRun = false; // l'accueil s'affiche au chargement ; « Reprendre » ou « Nouvelle partie » ouvre la partie
+function resume() { inRun = true; render(); }
+function render() {
+  const r = M.run;
+  if (!r || !inRun) return viewHome();
+  switch (r.screen) {
+    case 'map': return viewMap();
+    case 'combat': return viewCombat();
+    case 'reward': return viewReward();
+    case 'event': return viewEvent();
+    case 'shop': return viewShop();
+    case 'repos': return viewRepos();
+    case 'victory': return viewEnd(true);
+    case 'defeat': return viewEnd(false);
+  }
+}
+
+document.addEventListener('keydown', ev => {
+  if ($('overlay')) { if (ev.key === 'Escape') closeModal(); return; }
+  const r = M.run; if (!r || !inRun || r.screen !== 'combat') return;
+  if (ev.key === ' ') { ev.preventDefault(); endTurn(); }
+  else if (/^[1-9]$/.test(ev.key)) playCard(+ev.key - 1);
+  else if (ev.key === 'Tab') { ev.preventDefault(); const c = r.combat, n = c.enemies.length;
+    for (let k = 1; k <= n; k++) { const j = (c.target + k) % n; if (c.enemies[j].hp > 0) { c.target = j; break; } } render(); }
+});
+window.addEventListener('storage', e => { if (e.key === QUIZ_KEY) { Q = readQuiz(); render(); } });
+if (M.run) { const c = M.run.combat, all = M.run.deck.concat(c ? [...c.draw, ...c.hand, ...c.discard, ...c.exhaust] : []);
+  uidSeq = Math.max(1, ...all.map(x => x.uid + 1)); }
+render();
