@@ -131,3 +131,4 @@ a { color: var(--hist); }
 .feedback.ko { border-left-color: var(--ko); }
 .home .panel { max-width: 860px; }
 .end h1 { font-size: 32px; }
+.modal h4 { margin: 14px 0 4px; color: var(--hist); font-size: 16px; } .modal ul { margin: 4px 0; padding-left: 22px; }
