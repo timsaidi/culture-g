@@ -73,18 +73,17 @@ function cardText(card) {
   if (e.nextInk) p.push(`+${e.nextInk} Encre au prochain tour`);
   if (e.heal) p.push(`Soigne ${e.heal}`);
   if (e.self) p.push(`Tu perds ${e.self} PV`);
-  if (e.reveal) p.push('Révèle les dates de ta main pour ce combat');
   if (def.x) p.push('<i>Épuisée</i>');
   return p.join('. ') + '.';
 }
 const costOf = card => CARD[card.id].c;
 
-/* rendu d'une carte ; opts : {revealed, playable, onclick, small, price} */
+/* rendu d'une carte ; opts : {playable, onclick, small, price}. La date n'est jamais montrée : elle se révèle sur la Frise. */
 function cardHtml(card, o = {}) {
   const def = CARD[card.id], t = tierOf(def);
   const cls = ['gcard', def.r === 'curse' ? 'curse' : def.l ? 'hist' : 'base', t === 0 ? 'ebauche' : t === 2 ? 'gold' : '',
     o.playable === false ? 'off' : '', o.small ? 'small' : '', card.up ? 'up' : ''].join(' ');
-  const showDate = def.y == null ? 'hors du temps' : (t === 2 || o.revealed) ? def.d : '????';
+  const showDate = def.y == null ? 'hors du temps' : '????';
   const tierLbl = def.l ? (t === 0 ? 'Ébauche' : t === 2 ? 'Sans-faute ⭐' : '') : '';
   return `<div class="${cls}" ${o.onclick ? `onclick="${o.onclick}"` : ''} ${o.key ? `data-key="${o.key}"` : ''}>
     ${def.c >= 0 ? `<div class="cost"><span>${def.c}</span></div>` : ''}
@@ -204,7 +203,7 @@ function startCombat(keys, kind) {
   const draw = shuffle(r.deck.map(c => ({ ...c })));
   r.combat = { kind, enemies: keys.map(mkEnemy), draw, hand: [], discard: [], exhaust: [], ink: 0, block: 0,
     weak: 0, vuln: 0, elan: 0, turn: 0, frise: [], chain: 0, lastY: null, inverted: false, pendingInv: false,
-    cap: false, pendingCap: false, nextInk: 0, revealed: {}, revision: null, target: 0, played: 0, firstAtk: true, msg: '' };
+    cap: false, pendingCap: false, nextInk: 0, revision: null, target: 0, played: 0, firstAtk: true, msg: '' };
   const c = r.combat;
   if (r.her.includes('rome')) c.block = 6;
   if (r.her.includes('moyen-age')) c.elan = 1;
@@ -274,10 +273,8 @@ function playCard(handIdx) {
   if (e.ink) c.ink += e.ink;
   if (e.nextInk) c.nextInk += e.nextInk;
   if (e.heal) r.hp = Math.min(r.maxHp, r.hp + e.heal);
-  if (e.reveal) c.hand.forEach(h => c.revealed[h.uid] = 1);
   (def.x ? c.exhaust : c.discard).push(card);
   if (e.draw) drawCards(e.draw);
-  if (e.reveal) c.hand.forEach(h => c.revealed[h.uid] = 1);
   if (note === 'broken') flash('Chaîne cassée !');
   checkEnd(); save(); render();
 }
@@ -369,7 +366,7 @@ function viewCombat() {
   const nextM = mult(c.chain + 1);
   const hand = c.hand.map((card, i) => {
     const def = CARD[card.id]; let cost = def.c; if (c.played === 0 && r.her.includes('grece-antique')) cost = Math.min(cost, 0);
-    return cardHtml(card, { revealed: c.revealed[card.uid], playable: cost >= 0 && cost <= c.ink, onclick: `playCard(${i})`, key: i + 1 });
+    return cardHtml(card, { playable: cost >= 0 && cost <= c.ink, onclick: `playCard(${i})`, key: i + 1 });
   }).join('');
   const rev = c.revision;
   $('app').innerHTML = `${topbar()}
@@ -391,7 +388,7 @@ function viewCombat() {
         ${c.nextInk ? `<div>Encre au prochain tour : +${c.nextInk}</div>` : ''}
       </div>
       <div class="pbtns">
-        <button class="btn secondary" onclick="openRevision()" ${rev || !hasRevision() ? 'disabled' : ''} title="${hasRevision() ? 'Une question tirée de tes leçons réussies : bonne réponse = +1 Encre et pioche 1' : 'Réussis des leçons dans l\'app pour débloquer la révision'}">📖 Révision${rev ? ' (faite)' : ''}</button>
+        <button class="btn secondary" onclick="openRevision()" ${rev || !hasRevision() ? 'disabled' : ''} title="${hasRevision() ? 'Une question tirée de tes leçons réussies. Bonne réponse : +1 Encre et tu pioches 1 carte. Mauvaise réponse : rien. Une seule par combat.' : 'Réussis des leçons dans l\'app pour débloquer la révision'}">📖 ${rev ? (rev.ok ? 'Révision réussie' : 'Révision faite') : 'Révision : +1 Encre, +1 carte'}</button>
         <button class="btn secondary" onclick="showPile('draw')">Pioche ${c.draw.length}</button>
         <button class="btn secondary" onclick="showPile('discard')">Défausse ${c.discard.length}</button>
         <button class="btn" onclick="endTurn()">Fin du tour <small>(Espace)</small></button>
@@ -410,7 +407,7 @@ function pop(uid, d, a) {
 }
 function showPile(which) {
   const c = R().combat, list = which === 'draw' ? [...c.draw].sort((a, b) => CARD[a.id].n.localeCompare(CARD[b.id].n)) : c.discard;
-  modal(`<h3>${which === 'draw' ? 'Pioche (ordre caché)' : 'Défausse'}</h3><div class="grid">${list.map(x => cardHtml(x, { small: 1, revealed: c.revealed[x.uid] })).join('') || '<p class="muted">Vide.</p>'}</div>`);
+  modal(`<h3>${which === 'draw' ? 'Pioche (ordre caché)' : 'Défausse'}</h3><div class="grid">${list.map(x => cardHtml(x, { small: 1 })).join('') || '<p class="muted">Vide.</p>'}</div>`);
 }
 
 /* ---------- révision (une question par combat, tirée des leçons réussies) ---------- */
@@ -430,7 +427,7 @@ function openRevision() {
   const it = pick(pool), order = shuffle(it.q.choices.map((_, i) => i));
   c.revision = { done: false }; save();
   window._rev = { it, order };
-  modal(`<h3>📖 Révision</h3><p class="muted">Tirée de : <b>${esc(it.lesson)}</b> (${esc(it.theme)})</p><p class="q">${esc(it.q.q)}</p>
+  modal(`<h3>📖 Révision</h3><p><b>Bonne réponse : +1 Encre tout de suite et tu pioches 1 carte.</b> Mauvaise réponse : rien, mais tu vois la bonne réponse. Une seule révision par combat.</p><p class="muted">Tirée de : <b>${esc(it.lesson)}</b> (${esc(it.theme)})</p><p class="q">${esc(it.q.q)}</p>
     ${order.map(k => `<button class="choice" onclick="answerRevision(${k})">${esc(it.q.choices[k])}</button>`).join('')}<div id="revfb"></div>`, true);
 }
 function answerRevision(k) {
@@ -494,7 +491,7 @@ function viewReward() {
 function ebaucheHint(ids) {
   const eb = ids.map(id => CARD[id]).filter(d => d.l && tierOf(d) === 0);
   if (!eb.length) return '';
-  return `<p class="muted small">Les Ébauches sont plus faibles : réussis la leçon dans l'app pour obtenir la carte complète, et fais un sans-faute pour la carte dorée (date visible).</p>`;
+  return `<p class="muted small">Les Ébauches sont plus faibles : réussis la leçon dans l'app pour obtenir la carte complète, et fais un sans-faute pour la carte dorée (25 % plus forte).</p>`;
 }
 function rerollReward() { if (M.insp < 1) return; M.insp--; const rw = R().reward; rw.cards = rollCards(3, false); rw.rerolled = true; save(); render(); }
 function takeCard(i) { const r = R(); if (i >= 0) r.deck.push(mk(r.reward.cards[i])); r.reward = null; r.screen = 'map'; save(); render(); }
@@ -603,14 +600,36 @@ function topbar() {
 }
 function confirmQuit() { return window.confirm('Abandonner cette partie ?'); }
 function showHelp() {
-  modal(`<h3>Règles</h3>
-  <p><b>Combat.</b> Chaque tour : 3 Encre et 5 cartes. Une carte coûte de 0 à 3 Encre. L'ennemi montre ce qu'il va faire. Ton armure disparaît au début de ton tour.</p>
-  <p><b>La Frise.</b> Les cartes datées jouées dans un même tour se posent sur la Frise. Si chacune est plus récente que la précédente, la chaîne monte : ×1, ×1,5, ×2, puis ×3 sur les dégâts et l'armure. Une carte plus ancienne casse la chaîne. Les cartes « hors du temps » ne comptent pas.</p>
-  <p><b>Les dates.</b> Elles ne sont visibles que sur les cartes dorées (leçon en sans-faute). Pour les autres, à toi de t'en souvenir ; la date s'affiche sur la Frise une fois la carte jouée.</p>
-  <p><b>Les quiz.</b> Leçon pas faite : la carte n'existe qu'en Ébauche, plus faible. Leçon réussie : carte complète, plus souvent proposée. Sans-faute : carte dorée, plus forte et datée. Couronne d'un thème : un Héritage. Défi du jour réussi : une Inspiration ✨ (relancer un choix de cartes, ou revenir d'une défaite), 3 au plus.</p>
-  <p><b>Révision.</b> Une fois par combat, une question tirée de tes leçons réussies : bonne réponse = +1 Encre et une carte.</p>
-  <p><b>États.</b> Affaibli 🌫️ : 25 % de dégâts en moins. Ébranlé 💢 : 50 % de dégâts subis en plus. Élan 💪 : + dégâts par coup.</p>
-  <p><b>Clavier.</b> 1 à 9 : jouer une carte. Tab : changer de cible. Espace : fin du tour.</p>`);
+  modal(`<h3>Règles des Gardiens de la Mémoire</h3>
+  <h4>Le but</h4>
+  <p>Traverser la Salle des Annales de gauche à droite, puis vaincre le boss, l'Anachronisme. Si tes PV tombent à 0, la partie est perdue et tout recommence (sauf ce que tu as débloqué grâce aux quiz). Tes PV ne remontent pas tout seuls entre deux combats.</p>
+  <h4>La carte de la salle</h4>
+  <p>⚔️ <b>Combat</b> : un ou plusieurs ennemis ; une victoire rapporte des feuillets 📄 et le choix d'une carte parmi trois (tu peux passer). 💀 <b>Élite</b> : ennemi bien plus dur, meilleure récompense (plus de feuillets, plus de cartes rares). ❓ <b>Événement</b> : une rencontre avec un choix. 📚 <b>Bouquiniste</b> : acheter des cartes, effacer une carte de ton deck, se soigner, avec tes feuillets. 🕯️ <b>Salle de lecture</b> : te soigner de 30 % de tes PV max, ou annoter une carte. ⌛ <b>Boss</b>.</p>
+  <h4>Un tour de combat</h4>
+  <p>Au début de ton tour, tu as <b>3 Encre</b> et tu pioches <b>5 cartes</b>. Chaque carte coûte le nombre d'Encre indiqué dans la goutte, en haut à gauche. Clique une carte (ou tape 1 à 9) pour la jouer. Quand tu as fini, « Fin du tour » (Espace) : les cartes restantes vont à la défausse, puis les ennemis agissent. Quand la pioche est vide, la défausse est mélangée pour former une nouvelle pioche.</p>
+  <p><b>Armure</b> 🛡️ : elle absorbe les dégâts avant tes PV. Elle disparaît au début de ton tour suivant. Les ennemis ont aussi de l'armure.</p>
+  <p><b>Cible</b> : clique un ennemi (ou Tab) pour le viser. Les cartes « à tous » touchent tous les ennemis.</p>
+  <p><b>Intention</b> : au-dessus de chaque ennemi s'affiche ce qu'il fera à la fin de ton tour : 🗡️ attaque (dégâts déjà calculés, ×2 = deux coups), 🛡️ armure, 💪 il gagne de l'Élan, et les effets spéciaux ci-dessous. Passe la souris dessus pour le détail.</p>
+  <h4>La Frise (le cœur du jeu)</h4>
+  <p>Les cartes d'Histoire sont datées. Chaque carte datée que tu joues se pose sur la Frise de ce tour, et sa date s'y affiche. Si chaque carte est <b>plus récente</b> que la précédente, la chaîne monte et multiplie <b>les dégâts et l'armure</b> de la carte jouée : 1re carte ×1, 2e ×1,5, 3e ×2, 4e et suivantes ×3. Une carte <b>plus ancienne</b> que la précédente casse la chaîne : elle repart à ×1. Une carte de <b>même date</b> ne fait ni monter ni casser la chaîne. La Frise se vide à chaque nouveau tour.</p>
+  <p><b>Les dates ne sont jamais affichées sur les cartes</b> en main, au deck ou à la boutique (« ???? ») : à toi de t'en souvenir. Elles se révèlent sur la Frise quand tu joues la carte.</p>
+  <p><b>Hors du temps</b> : quelques cartes d'Histoire n'ont pas de date (une idée, un rite). Elles se posent sur la Frise sans compter ni casser la chaîne, et ne sont pas multipliées. Les cartes de base (Plume, Reliure…) ne vont pas sur la Frise.</p>
+  <h4>Les effets spéciaux des ennemis</h4>
+  <p>🔄 <b>Inversion</b> (l'Anachronisme) : pendant ton tour suivant, la Frise se lit à l'envers. Il faut jouer du plus <b>récent</b> au plus <b>ancien</b> pour faire monter la chaîne ; jouer dans l'ordre habituel la casse. La Frise devient violette tant que l'inversion dure.</p>
+  <p>✂️ <b>Réécriture</b> (le Révisionniste) : pendant ton tour suivant, le multiplicateur de la Frise ne dépasse pas ×1,5.</p>
+  <p>✖️ <b>Rature</b> : l'ennemi glisse des cartes Rature dans ta défausse. Une Rature ne se joue pas : elle prend une place dans ta main quand tu la pioches, jusqu'à la fin du combat. Les Ratures disparaissent après le combat. Au Siècle 3 et plus, tu commences avec une Rature dans ton deck (efface-la chez le Bouquiniste ou avec le grattoir).</p>
+  <h4>Les états</h4>
+  <p>🌫️ <b>Affaibli</b> : inflige 25 % de dégâts en moins. 💢 <b>Ébranlé</b> : subit 50 % de dégâts en plus. 💪 <b>Élan</b> : ajoute ce nombre aux dégâts de chaque coup, jusqu'à la fin du combat. Le chiffre d'Affaibli et d'Ébranlé est un nombre de tours : il baisse de 1 à la fin de chaque tour de celui qui le porte.</p>
+  <h4>Les mots sur les cartes</h4>
+  <p><b>Pioche N</b> : tu tires N cartes. <b>+N Encre</b> : utilisable tout de suite. <b>Encre au prochain tour</b> : s'ajoute aux 3 Encre du tour suivant. <b>Soigne N</b> : rend des PV. <b>Tu perds N PV</b> : ignore ton armure. <b>Chaîne ≥ N</b> : bonus si la carte arrive à ce rang de la Frise ou plus loin. <b>Épuisée</b> : après usage, la carte est retirée jusqu'à la fin du combat. <b>Annotée (+)</b> : carte améliorée à la Salle de lecture ou par le Bibliothécaire (environ 30 % plus forte).</p>
+  <h4>Ce que tes quiz t'apportent</h4>
+  <p><b>Leçon pas faite</b> : sa carte n'existe qu'en <b>Ébauche</b> (bordure en pointillés, 30 % plus faible, rarement proposée). <b>Leçon réussie</b> : la carte complète, proposée bien plus souvent. <b>Sans-faute</b> ⭐ : la carte <b>dorée</b>, 25 % plus forte.</p>
+  <p><b>Héritages</b> 👑 : une couronne (toutes les leçons d'un thème d'Histoire en sans-faute) donne un pouvoir permanent, actif à chaque partie :</p>
+  <ul>${Object.values(HERITAGES).map(h => `<li>${h.em} <b>${esc(h.n)}</b> : ${esc(h.txt)}</li>`).join('')}</ul>
+  <p><b>Inspirations</b> ✨ : chaque défi du jour réussi (4/5) dans l'app t'en donne une, 3 au plus. Une Inspiration sert à relancer les trois cartes proposées après un combat, ou à revenir d'une défaite avec 30 % de tes PV.</p>
+  <p><b>Révision</b> 📖 : une fois par combat, le bouton Révision te pose une question tirée de tes leçons réussies (toutes sections). <b>Bonne réponse : +1 Encre tout de suite et tu pioches 1 carte.</b> Mauvaise réponse : rien, mais la bonne réponse et son explication s'affichent. Le Bibliothécaire (événement) pose aussi une question : bonne réponse = 25 feuillets et une carte annotée.</p>
+  <h4>Les Siècles (difficulté)</h4>
+  <p>Gagner au Siècle le plus haut débloque le suivant (jusqu'au Siècle 5). Chaque Siècle donne 8 % de PV en plus aux ennemis ; tous les deux Siècles, leurs attaques font +1 et leur armure +2. Dès le Siècle 3, une Rature dans ton deck de départ.</p>`);
 }
 function viewEnd(win) {
   const r = R();

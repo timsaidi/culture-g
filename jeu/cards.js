@@ -1,11 +1,11 @@
 'use strict';
 /* Cartes du jeu. Les cartes d'Histoire viennent des leçons de l'app (champ l = id de la leçon) :
-   leçon pas faite = Ébauche (plus faible), leçon réussie = carte complète, sans-faute = carte dorée (date visible).
+   leçon pas faite = Ébauche (plus faible), leçon réussie = carte complète, sans-faute = carte dorée (25 % plus forte). Aucune date n'est affichée en main : elle se révèle sur la Frise.
    y = clé de tri chronologique (années, négatives avant J.-C. ; décimales = mois), d = date affichée.
    y null = carte « hors du temps » : elle ne compte pas dans la Frise et ne la casse pas.
    Effets : dmg (dégâts), hits (nombre de coups), aoe (tous les ennemis), block (armure), draw (pioche),
    ink (Encre tout de suite), nextInk (Encre au prochain tour), weak (Affaibli), vuln (Ébranlé), elan (Élan),
-   heal (soin), self (PV perdus), cb {min, dmg} (bonus si la chaîne atteint min), reveal (dates de la main visibles). */
+   heal (soin), self (PV perdus), cb {min, dmg} (bonus si la chaîne atteint min). */
 
 const CARDS = [
   // ---- Cartes de base (domaine public) ----
@@ -20,7 +20,7 @@ const CARDS = [
   { id: 'renvoi', n: 'Renvoi', t: 'Outil', em: '↪️', c: 1, r: 'c', e: { dmg: 5, aoe: 1 } },
   { id: 'glose', n: 'Glose', t: 'Outil', em: '🖋️', c: 1, r: 'c', e: { weak: 2, block: 4 } },
   { id: 'encrefraiche', n: 'Encre fraîche', t: 'Outil', em: '🫙', c: 0, r: 'r', x: 1, e: { ink: 1, draw: 1 } },
-  { id: 'rature', n: 'Rature', t: 'Malédiction', em: '✖️', c: -1, r: 'curse', e: {}, txt: 'Injouable. Encombre ta main.' },
+  { id: 'rature', n: 'Rature', t: 'Malédiction', em: '✖️', c: -1, r: 'curse', e: {}, txt: 'Injouable. Prend une place dans ta main. Disparaît après le combat.' },
 
   // ---- Histoire : l'Égypte antique ----
   { id: 'unif', l: 'eg-1', y: -3100, d: 'vers 3100 av. J.-C.', n: 'Unification des Deux Terres', t: 'Événement', em: '👑', c: 1, r: 'c', e: { block: 7 } },
@@ -29,7 +29,7 @@ const CARDS = [
   { id: 'toutankhamon', l: 'eg-2', y: 1922, d: '1922 (découverte)', n: 'Tombe de Toutânkhamon', t: 'Lieu', em: '⚱️', c: 1, r: 'r', x: 1, e: { draw: 1, heal: 4 } },
   { id: 'pesee', l: 'eg-3', y: null, n: 'Pesée du cœur', t: 'Idée', em: '⚖️', c: 1, r: 'c', e: { dmg: 3, vuln: 2 } },
   { id: 'akhenaton', l: 'eg-3', y: -1350, d: 'vers 1350 av. J.-C.', n: 'Akhenaton', t: 'Personnage', em: '☀️', c: 1, r: 'r', e: { elan: 1, draw: 1 } },
-  { id: 'rosette', l: 'eg-4', y: 1799, d: '1799', n: 'Pierre de Rosette', t: 'Objet', em: '🪨', c: 0, r: 'r', e: { reveal: 1, draw: 1 } },
+  { id: 'rosette', l: 'eg-4', y: 1799, d: '1799', n: 'Pierre de Rosette', t: 'Objet', em: '🪨', c: 0, r: 'r', e: { draw: 1, nextInk: 1 } },
   { id: 'champollion', l: 'eg-4', y: 1822, d: '1822', n: 'Champollion', t: 'Personnage', em: '𓂀', c: 1, r: 'c', e: { dmg: 6, cb: { min: 3, dmg: 8 } } },
 
   // ---- La Grèce antique ----
