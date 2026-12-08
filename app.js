@@ -312,7 +312,11 @@ function viewQuiz() {
   if (!quiz) return go('#/');
   const q = quiz.qs[quiz.i];
   let body = '';
-  if (q.type === 'qcm') {
+  const hide = q.type === 'qcm' && localStorage.getItem('cg-hide') === '1' && !quiz.revealed;
+  if (hide) {
+    body = `<div class="hidden-choices"><p class="muted">🤔 Cherche la réponse de tête, puis affiche les choix.</p>
+      <button class="btn secondary" id="reveal" onclick="revealChoices()">Voir les réponses</button></div>`;
+  } else if (q.type === 'qcm') {
     body = q.order.map(k => `<button class="choice${k === quiz.picked ? ' picked' : ''}" data-k="${k}" onclick="pick(${k})">${esc(q.choices[k])}</button>`).join('');
   } else if (q.type === 'number') {
     body = `<input class="answer" id="ans" inputmode="numeric" autocomplete="off" placeholder="Un nombre${q.unit ? ' (' + esc(q.unit) + ')' : ''}">`;
@@ -321,13 +325,17 @@ function viewQuiz() {
   } else if (q.type === 'order') {
     body = `<p class="muted">${esc(q.hint || 'Du plus ancien (en haut) au plus récent (en bas).')}</p><div id="order">${orderHtml(q)}</div>`;
   }
-  $app.innerHTML = `<p class="muted">${quiz.daily ? '📅 Défi du jour · ' : quiz.practice ? 'Entraînement · ' : ''}Question ${quiz.i + 1}/${quiz.qs.length}</p>
+  $app.innerHTML = `<p class="muted">${quiz.daily ? '📅 Défi du jour · ' : quiz.practice ? 'Entraînement · ' : ''}Question ${quiz.i + 1}/${quiz.qs.length}
+    <label class="hide-toggle"><input type="checkbox" ${localStorage.getItem('cg-hide') === '1' ? 'checked' : ''} onchange="toggleHide(this.checked)"> Chercher avant de voir les choix</label></p>
     ${quiz.daily && q.from && idx.lesson[q.from] ? `<p class="muted">Tirée de : <b>${esc(idx.lesson[q.from].title)}</b> (${esc(idx.themeOfLesson[q.from].title)})</p>` : ''}
     <div class="card"><h3>${esc(q.q)}</h3>${body}<div id="fb"></div>
-    <button class="btn" id="validate" onclick="validate()">Valider</button></div>`;
+    ${hide ? '' : '<button class="btn" id="validate" onclick="validate()">Valider</button>'}</div>`;
   const inp = document.getElementById('ans');
   if (inp) { inp.focus(); inp.addEventListener('keydown', e => { if (e.key === 'Enter') validate(); }); }
 }
+// Option « chercher d'abord » : les choix d'un QCM restent cachés jusqu'au clic (réglage gardé dans cg-hide).
+function revealChoices() { quiz.revealed = true; viewQuiz(); }
+function toggleHide(on) { localStorage.setItem('cg-hide', on ? '1' : '0'); if (!quiz.answered) viewQuiz(); }
 function orderHtml(q) {
   return q.current.map((k, pos) => `<div class="order-item"><span>${esc(q.items[k])}</span>
     <button aria-label="Monter" onclick="moveItem(${pos},-1)" ${pos === 0 || quiz.answered ? 'disabled' : ''}>↑</button>
@@ -347,6 +355,7 @@ function pick(k) {
 
 function validate() {
   if (quiz.answered) return next();
+  if (document.getElementById('reveal')) return revealChoices();
   const q = quiz.qs[quiz.i];
   let ok = false, expected = '';
   if (q.type === 'qcm') {
@@ -392,7 +401,7 @@ function reportUrl(q) {
 }
 
 function next() {
-  quiz.i++; quiz.answered = false; quiz.picked = null;
+  quiz.i++; quiz.answered = false; quiz.picked = null; quiz.revealed = false;
   if (quiz.i < quiz.qs.length) return viewQuiz();
   finishQuiz();
 }
@@ -505,7 +514,8 @@ document.getElementById('theme-btn').onclick = () => {
 document.addEventListener('keydown', e => {
   if (!quiz || e.target.tagName === 'INPUT') return;
   const q = quiz.qs[quiz.i];
-  if (q.type === 'qcm' && /^[1-9]$/.test(e.key) && +e.key <= q.order.length) pick(q.order[+e.key - 1]);
+  if (q.type === 'qcm' && !quiz.answered && document.getElementById('reveal') && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); revealChoices(); }
+  else if (q.type === 'qcm' && !document.getElementById('reveal') && /^[1-9]$/.test(e.key) && +e.key <= q.order.length) pick(q.order[+e.key - 1]);
   else if (e.key === 'Enter' && document.activeElement?.tagName !== 'BUTTON') { e.preventDefault(); validate(); }
 });
 window.addEventListener('hashchange', route);

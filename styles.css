@@ -94,3 +94,7 @@ a { color: var(--link); text-decoration-color: color-mix(in srgb, var(--link) 40
 .title-chip small { color: var(--muted); }
 .title-chip[disabled] { opacity: .6; cursor: default; }
 .title-chip.chosen { border: 2px solid var(--gold); font-weight: 600; }
+
+.hide-toggle { display: block; margin-top: 6px; font-size: .9em; cursor: pointer; }
+.hide-toggle input { vertical-align: middle; margin-right: 6px; }
+.hidden-choices { padding: 18px; border: 2px dashed var(--line, #ddd); border-radius: 12px; text-align: center; margin: 10px 0; }
