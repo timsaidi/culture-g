@@ -21,6 +21,7 @@ from packs_eco import ecn, ecm, ecc, ecb, ecw, ecf, ECO_IMG
 from packs_guerres import gb1, fp1, gb2, pac, GUERRES_IMG
 from packs_hist3 import gre, rin, HIST3_IMG
 from packs_politique import inst, dg, pom, vge, mit, chi, sar, hol, mac, POL_IMG
+from packs_anecdotes import d14, d39, leg, ins, ANEC_IMG
 from packs_cinema4 import sco, tar, nol, miy, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
@@ -277,12 +278,12 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG, GUERRES_IMG, HIST3_IMG, POL_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf+gb1+fp1+gb2+pac+gre+rin+inst+dg+pom+vge+mit+chi+sar+hol+mac:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG, GUERRES_IMG, HIST3_IMG, POL_IMG, ANEC_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf+gb1+fp1+gb2+pac+gre+rin+inst+dg+pom+vge+mit+chi+sar+hol+mac+d14+d39+leg+ins:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 content = {
- "version": 13,
+ "version": 14,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
   {"id":"histoire","title":"Histoire","emoji":"📜","description":"De l'Égypte des pharaons à la révolution industrielle, jusqu'en 1914.","themes":[
@@ -368,6 +369,11 @@ content = {
     {"id":"sarkozy","title":"Nicolas Sarkozy (2007-2012)","emoji":"⚡","bonus":20,"description":"L'hyperprésident face à la crise de 2008.","lessons":sar,"group":"Les présidents"},
     {"id":"hollande","title":"François Hollande (2012-2017)","emoji":"🛵","bonus":20,"description":"Mariage pour tous, attentats et renoncement.","lessons":hol,"group":"Les présidents"},
     {"id":"macron","title":"Emmanuel Macron (depuis 2017)","emoji":"🚀","bonus":20,"description":"Gilets jaunes, Covid, retraites et dissolution de 2024.","lessons":mac,"group":"Les présidents"}]},
+  {"id":"anecdotes","title":"Anecdotes historiques","emoji":"🗝️","description":"Histoires vraies et étonnantes, et légendes passées au crible des sources.","themes":[
+    {"id":"destins-14-18","title":"Destins incroyables de 14-18","emoji":"🎖️","bonus":20,"description":"Alvin York, Eugene Bullard, le chien Stubby, la trêve de Noël et les taxis de la Marne.","lessons":d14,"group":"Destins incroyables"},
+    {"id":"destins-39-45","title":"Destins incroyables de 39-45","emoji":"🕵️","bonus":20,"description":"L'agent double Garbo, Pilecki à Auschwitz, Onoda dans la jungle et l'ours Wojtek.","lessons":d39,"group":"Destins incroyables"},
+    {"id":"legendes-demelees","title":"Légendes démêlées","emoji":"🔍","bonus":20,"description":"Napoléon petit, Néron et sa lyre, les casques à cornes : le vrai et le faux.","lessons":leg,"group":"Vrai ou faux ?"},
+    {"id":"histoires-insolites","title":"Histoires insolites","emoji":"🦤","bonus":20,"description":"La guerre la plus courte, la guerre des émeus, le vol de La Joconde.","lessons":ins,"group":"Insolite"}]},
   {"id":"economie","title":"Économie","emoji":"📈","description":"Comprendre l'inflation, le chômage, la monnaie, les crises et la mondialisation.","themes":[
     {"id":"notions-economie","title":"Les notions de base","emoji":"⚖️","bonus":20,"description":"Offre et demande, PIB, inflation, chômage, impôts et dette.","lessons":ecn},
     {"id":"economistes","title":"Les grands économistes","emoji":"🧐","bonus":20,"description":"Smith, Marx, Keynes, Hayek et Friedman : les idées qui ont façonné le monde.","lessons":ecm},

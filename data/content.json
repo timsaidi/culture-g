@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "settings": {
   "passRatio": 0.8,
   "retryDelayMinutes": 1
@@ -45481,6 +45481,1492 @@
       }
      ],
      "group": "Les présidents"
+    }
+   ]
+  },
+  {
+   "id": "anecdotes",
+   "title": "Anecdotes historiques",
+   "emoji": "🗝️",
+   "description": "Histoires vraies et étonnantes, et légendes passées au crible des sources.",
+   "themes": [
+    {
+     "id": "destins-14-18",
+     "title": "Destins incroyables de 14-18",
+     "emoji": "🎖️",
+     "bonus": 20,
+     "description": "Alvin York, Eugene Bullard, le chien Stubby, la trêve de Noël et les taxis de la Marne.",
+     "lessons": [
+      {
+       "id": "an14-1",
+       "title": "Héros improbables de la Grande Guerre",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Alvin York</b>, fermier du Tennessee très croyant, demande d'abord à être exempté comme <b>objecteur de conscience</b>, sans succès. Le <b>8 octobre 1918</b>, dans la forêt d'<b>Argonne</b>, son unité tombe sous le feu de mitrailleuses allemandes. Avec une poignée d'hommes, il neutralise les tireurs et ramène <b>132 prisonniers</b>. Il reçoit la <b>Medal of Honor</b> et la Croix de guerre française. Hollywood en tire le film <i>Sergent York</i> (1941), avec Gary Cooper.<b>Eugene Bullard</b>, né en 1895 en Géorgie (États-Unis), fuit le racisme du Sud et arrive en France, où il devient boxeur. En 1914, il s'engage dans la <b>Légion étrangère</b>, est grièvement blessé à <b>Verdun</b>, puis devient pilote dans l'aviation française : il est le <b>premier pilote de chasse afro-américain</b>. L'armée américaine refuse de l'intégrer à cause de sa couleur de peau. Il est nommé sous-lieutenant à titre posthume par l'US Air Force en 1994.<b>Stubby</b>, un chien errant recueilli par des soldats américains, suit le 102ᵉ régiment d'infanterie sur le front. Il aurait averti les hommes des <b>attaques au gaz</b> et des tirs d'artillerie, qu'il percevait avant eux. Il devient la mascotte la plus célèbre de l'armée américaine et reçoit le surnom de « <b>Sergent Stubby</b> », un grade honorifique et non officiel.<p class=\"key\">Alvin York : objecteur de conscience refusé, Argonne (8 octobre 1918), 132 prisonniers, Medal of Honor, film Sergent York (1941). Eugene Bullard : Américain, Légion étrangère, blessé à Verdun, premier pilote de chasse afro-américain, dans l'aviation française. Stubby : chien mascotte du 102ᵉ d'infanterie américain, alerte au gaz, « sergent » honorifique.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Alvin Cullum York",
+         "url": "https://fr.wikipedia.org/wiki/Alvin_Cullum_York"
+        },
+        {
+         "label": "Wikipédia : Eugene Bullard",
+         "url": "https://fr.wikipedia.org/wiki/Eugene_Bullard"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Que demande d'abord Alvin York lorsqu'il est appelé sous les drapeaux ?",
+         "choices": [
+          "À être exempté comme objecteur de conscience",
+          "À devenir pilote",
+          "À servir dans la marine",
+          "À rester instructeur aux États-Unis"
+         ],
+         "answer": 0,
+         "explain": "Sa demande est rejetée ; son officier le convainc ensuite de combattre.",
+         "source": {
+          "label": "Wikipédia : Alvin Cullum York",
+          "url": "https://fr.wikipedia.org/wiki/Alvin_Cullum_York"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de prisonniers Alvin York et ses hommes ramènent-ils le 8 octobre 1918 ?",
+         "answer": 132,
+         "tolerance": 5,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Alvin Cullum York",
+          "url": "https://fr.wikipedia.org/wiki/Alvin_Cullum_York"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle forêt se déroule l'exploit d'Alvin York ?",
+         "choices": [
+          "L'Argonne",
+          "Les Ardennes",
+          "La forêt de Compiègne",
+          "La forêt Noire"
+         ],
+         "answer": 0,
+         "explain": "Pendant l'offensive Meuse-Argonne.",
+         "source": {
+          "label": "Wikipédia : Alvin Cullum York",
+          "url": "https://fr.wikipedia.org/wiki/Alvin_Cullum_York"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel acteur incarne Alvin York au cinéma en 1941 ?",
+         "choices": [
+          "Gary Cooper",
+          "John Wayne",
+          "James Stewart",
+          "Humphrey Bogart"
+         ],
+         "answer": 0,
+         "explain": "Le rôle lui vaut l'Oscar du meilleur acteur.",
+         "source": {
+          "label": "Wikipédia : Sergent York",
+          "url": "https://fr.wikipedia.org/wiki/Sergent_York"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle armée Eugene Bullard combat-il pendant la Première Guerre mondiale ?",
+         "choices": [
+          "L'armée française",
+          "L'armée américaine",
+          "L'armée britannique",
+          "L'armée canadienne"
+         ],
+         "answer": 0,
+         "explain": "D'abord à la Légion étrangère, puis dans l'aviation.",
+         "source": {
+          "label": "Wikipédia : Eugene Bullard",
+          "url": "https://fr.wikipedia.org/wiki/Eugene_Bullard"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle « première » est associée à Eugene Bullard ?",
+         "choices": [
+          "Premier pilote de chasse afro-américain",
+          "Premier Américain mort au combat en 1917",
+          "Premier soldat décoré de la Légion d'honneur",
+          "Premier as de l'aviation"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Eugene Bullard",
+          "url": "https://fr.wikipedia.org/wiki/Eugene_Bullard"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Bullard ne rejoint-il pas l'aviation américaine en 1917, alors que les États-Unis entrent en guerre ?",
+         "choices": [
+          "Elle refuse alors les pilotes noirs",
+          "Il est trop âgé",
+          "Il a perdu sa nationalité",
+          "Il est blessé et réformé"
+         ],
+         "answer": 0,
+         "explain": "La ségrégation règne dans l'armée américaine ; il reste dans l'armée française.",
+         "source": {
+          "label": "Wikipédia : Eugene Bullard",
+          "url": "https://fr.wikipedia.org/wiki/Eugene_Bullard"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel animal est Stubby, célèbre mascotte américaine de 14-18 ?",
+         "choices": [
+          "Un chien",
+          "Un pigeon",
+          "Un chat",
+          "Un cheval"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Stubby",
+          "url": "https://fr.wikipedia.org/wiki/Stubby"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel danger Stubby aurait-il permis de détecter avant les soldats ?",
+         "choices": [
+          "Les attaques au gaz",
+          "Les mines sous-marines",
+          "Les avions de reconnaissance",
+          "Les tunnels de sape"
+         ],
+         "answer": 0,
+         "explain": "Son odorat percevait le gaz avant les hommes, selon les récits de l'époque.",
+         "source": {
+          "label": "Wikipédia : Stubby",
+          "url": "https://fr.wikipedia.org/wiki/Stubby"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alvin_C._York_1919.jpg?width=960",
+         "caption": "Alvin York en 1919, de retour aux États-Unis.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Alvin_C._York_1919.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eugene_Bullard_in_Legionnaire_Uniform.jpg?width=960",
+         "caption": "Eugene Bullard en uniforme de la Légion étrangère, vers 1914-1916.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Eugene_Bullard_in_Legionnaire_Uniform.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sergeant_Stubby.jpg?width=960",
+         "caption": "Stubby, le chien mascotte du 102ᵉ régiment d'infanterie américain, avec son manteau couvert de médailles.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Sergeant_Stubby.jpg"
+        }
+       ]
+      },
+      {
+       "id": "an14-2",
+       "title": "Trêves, taxis et coups du sort",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>À <b>Noël 1914</b>, sur une partie du front, notamment en Flandre entre Britanniques et Allemands, des soldats sortent des tranchées, échangent des cigarettes, chantent et enterrent leurs morts : c'est la <b>trêve de Noël</b>. Quelques lettres de soldats évoquent même des parties de football. Les états-majors interdisent ensuite ces fraternisations.</p><p>En <b>septembre 1914</b>, le général <b>Gallieni</b> réquisitionne environ <b>600 taxis parisiens</b> pour envoyer des renforts vers la <b>Marne</b>. Ils transportent quelques milliers de soldats, et les chauffeurs sont payés au compteur. Leur rôle militaire est modeste, comparé aux trains, mais l'effet sur le moral est immense : c'est la naissance d'une légende.</p><p>Le lieutenant-colonel britannique <b>Adrian Carton de Wiart</b> traverse les guerres comme un personnage de roman : il perd un <b>œil</b> en Somalie, puis sa <b>main gauche</b> en 1915. Le médecin refusant d'amputer ses doigts abîmés, il les arrache lui-même. Blessé une dizaine de fois, il reçoit la <b>Croix de Victoria</b> en 1916 et sert encore pendant la Seconde Guerre mondiale.</p><p class=\"key\">Trêve de Noël 1914 : fraternisations, surtout entre Britanniques et Allemands en Flandre, quelques matchs de football. Taxis de la Marne (septembre 1914) : environ 600 taxis, quelques milliers d'hommes, payés au compteur, effet surtout moral. Adrian Carton de Wiart : un œil perdu, une main perdue, Croix de Victoria (1916).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Trêve de Noël",
+         "url": "https://fr.wikipedia.org/wiki/Trêve_de_Noël"
+        },
+        {
+         "label": "Wikipédia : Taxis de la Marne",
+         "url": "https://fr.wikipedia.org/wiki/Taxis_de_la_Marne"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Entre quelles armées la trêve de Noël 1914 est-elle la plus répandue ?",
+         "choices": [
+          "Britanniques et Allemands",
+          "Français et Austro-Hongrois",
+          "Russes et Allemands",
+          "Italiens et Autrichiens"
+         ],
+         "answer": 0,
+         "explain": "Notamment en Flandre.",
+         "source": {
+          "label": "Wikipédia : Trêve de Noël",
+          "url": "https://fr.wikipedia.org/wiki/Trêve_de_Noël"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que font certains soldats pendant la trêve de Noël 1914, d'après leurs lettres ?",
+         "choices": [
+          "Ils jouent au football",
+          "Ils signent la paix",
+          "Ils changent de camp",
+          "Ils organisent des élections"
+         ],
+         "answer": 0,
+         "explain": "Les témoignages sont rares mais existent.",
+         "source": {
+          "label": "Wikipédia : Trêve de Noël",
+          "url": "https://fr.wikipedia.org/wiki/Trêve_de_Noël"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment réagissent les états-majors aux fraternisations ?",
+         "choices": [
+          "Ils les interdisent",
+          "Ils les rendent obligatoires chaque mois",
+          "Ils les filment pour la propagande",
+          "Ils décorent les participants"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Trêve de Noël",
+          "url": "https://fr.wikipedia.org/wiki/Trêve_de_Noël"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel général réquisitionne les taxis parisiens en 1914 ?",
+         "choices": [
+          "Gallieni",
+          "Pétain",
+          "Foch",
+          "Nivelle"
+         ],
+         "answer": 0,
+         "explain": "Gouverneur militaire de Paris.",
+         "source": {
+          "label": "Wikipédia : Taxis de la Marne",
+          "url": "https://fr.wikipedia.org/wiki/Taxis_de_la_Marne"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Environ combien de taxis parisiens sont réquisitionnés ?",
+         "answer": 600,
+         "tolerance": 100,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Taxis de la Marne",
+          "url": "https://fr.wikipedia.org/wiki/Taxis_de_la_Marne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi les historiens disent-ils que l'importance des taxis de la Marne est surtout symbolique ?",
+         "choices": [
+          "Ils ne transportent que quelques milliers d'hommes, bien moins que les trains",
+          "Ils arrivent après la fin de la bataille",
+          "Ils transportent des Allemands",
+          "Ils ne quittent jamais Paris"
+         ],
+         "answer": 0,
+         "explain": "L'effet sur le moral, lui, est réel.",
+         "source": {
+          "label": "Wikipédia : Taxis de la Marne",
+          "url": "https://fr.wikipedia.org/wiki/Taxis_de_la_Marne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Les chauffeurs de taxi de la Marne travaillent-ils gratuitement ?",
+         "choices": [
+          "Non, ils sont payés au compteur",
+          "Oui, par patriotisme",
+          "Oui, sous la menace",
+          "Non, ils sont payés en médailles"
+         ],
+         "answer": 0,
+         "explain": "L'armée règle ensuite la course.",
+         "source": {
+          "label": "Wikipédia : Taxis de la Marne",
+          "url": "https://fr.wikipedia.org/wiki/Taxis_de_la_Marne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que fait Adrian Carton de Wiart quand un médecin refuse de lui amputer ses doigts abîmés ?",
+         "choices": [
+          "Il les arrache lui-même",
+          "Il change d'hôpital",
+          "Il les garde bandés pendant dix ans",
+          "Il demande à un camarade de le faire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Adrian Carton de Wiart",
+          "url": "https://fr.wikipedia.org/wiki/Adrian_Carton_de_Wiart"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle décoration britannique suprême Carton de Wiart reçoit-il en 1916 ?",
+         "choices": [
+          "La Croix de Victoria",
+          "L'ordre de la Jarretière",
+          "La Légion d'honneur",
+          "La Medal of Honor"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Adrian Carton de Wiart",
+          "url": "https://fr.wikipedia.org/wiki/Adrian_Carton_de_Wiart"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Destins incroyables"
+    },
+    {
+     "id": "destins-39-45",
+     "title": "Destins incroyables de 39-45",
+     "emoji": "🕵️",
+     "bonus": 20,
+     "description": "L'agent double Garbo, Pilecki à Auschwitz, Onoda dans la jungle et l'ours Wojtek.",
+     "lessons": [
+      {
+       "id": "an39-1",
+       "title": "Espions et soldats hors normes",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le Catalan <b>Joan Pujol García</b>, nom de code « <b>Garbo</b> », se fait recruter par les Allemands... pour mieux les tromper au profit des Britanniques. Il leur invente tout un réseau d'une vingtaine d'<b>agents imaginaires</b>. En 1944, il les persuade que le débarquement de <b>Normandie</b> n'est qu'une diversion et que la vraie attaque viendra dans le Pas-de-Calais. Il reçoit à la fois la <b>Croix de fer</b> allemande et une décoration britannique.</p><p>Le Polonais <b>Witold Pilecki</b> se laisse volontairement arrêter en 1940 pour entrer à <b>Auschwitz</b>. Il y organise une résistance et envoie des rapports sur le camp, parmi les premiers à alerter les Alliés. Il s'évade en 1943. Après la guerre, il est exécuté en 1948 par le régime communiste polonais.</p><p>Le Britannique <b>Jack Churchill</b>, surnommé « Mad Jack », part au combat avec une <b>épée écossaise</b>, une <b>cornemuse</b> et un <b>arc</b>. En 1940, il abat un soldat allemand d'une flèche : c'est le seul cas connu d'un ennemi tué à l'arc pendant la guerre. Il n'a aucun lien de parenté connu avec Winston Churchill.</p><p class=\"key\">Joan Pujol García (« Garbo ») : agent double, une vingtaine d'agents imaginaires, fait croire que la Normandie est une diversion ; Croix de fer et décoration britannique. Witold Pilecki : entre volontairement à Auschwitz (1940), rapports, évasion (1943), exécuté en 1948. Jack Churchill : épée, cornemuse et arc, un ennemi tué à l'arc en 1940.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Joan Pujol Garcia",
+         "url": "https://fr.wikipedia.org/wiki/Joan_Pujol_Garcia"
+        },
+        {
+         "label": "Wikipédia : Witold Pilecki",
+         "url": "https://fr.wikipedia.org/wiki/Witold_Pilecki"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Pour qui Joan Pujol García travaille-t-il vraiment ?",
+         "choices": [
+          "Les Britanniques",
+          "Les Allemands",
+          "Les Soviétiques",
+          "Le régime de Franco"
+         ],
+         "answer": 0,
+         "explain": "Les Allemands le croient de leur côté.",
+         "source": {
+          "label": "Wikipédia : Joan Pujol Garcia",
+          "url": "https://fr.wikipedia.org/wiki/Joan_Pujol_Garcia"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'invente Garbo pour tromper les Allemands ?",
+         "choices": [
+          "Un réseau d'agents imaginaires",
+          "Une fausse bombe atomique",
+          "Un faux Hitler",
+          "Une fausse capitale"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Joan Pujol Garcia",
+          "url": "https://fr.wikipedia.org/wiki/Joan_Pujol_Garcia"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quoi Garbo persuade-t-il les Allemands en 1944 ?",
+         "choices": [
+          "Que la Normandie n'est qu'une diversion",
+          "Que le débarquement aura lieu en Norvège en 1946",
+          "Que les Américains renoncent à la guerre",
+          "Que Londres va capituler"
+         ],
+         "answer": 0,
+         "explain": "La vraie attaque devait, croyaient-ils, viser le Pas-de-Calais.",
+         "source": {
+          "label": "Wikipédia : Joan Pujol Garcia",
+          "url": "https://fr.wikipedia.org/wiki/Joan_Pujol_Garcia"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi les Allemands décorent-ils Garbo de la Croix de fer ?",
+         "choices": [
+          "Ils le croient leur meilleur espion",
+          "Il a sauvé un général allemand",
+          "Ils veulent le démasquer",
+          "Ils décorent tous les Espagnols"
+         ],
+         "answer": 0,
+         "explain": "Signe que la tromperie a parfaitement fonctionné.",
+         "source": {
+          "label": "Wikipédia : Joan Pujol Garcia",
+          "url": "https://fr.wikipedia.org/wiki/Joan_Pujol_Garcia"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Witold Pilecki entre-t-il à Auschwitz ?",
+         "choices": [
+          "En se laissant arrêter volontairement",
+          "En s'y faisant embaucher comme gardien",
+          "Par un tunnel",
+          "En tant que journaliste"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Witold Pilecki",
+          "url": "https://fr.wikipedia.org/wiki/Witold_Pilecki"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Pilecki s'évade-t-il d'Auschwitz ?",
+         "answer": 1943,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Witold Pilecki",
+          "url": "https://fr.wikipedia.org/wiki/Witold_Pilecki"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui exécute Witold Pilecki en 1948 ?",
+         "choices": [
+          "Le régime communiste polonais",
+          "Les nazis",
+          "Les Britanniques",
+          "La Résistance française"
+         ],
+         "answer": 0,
+         "explain": "Il est réhabilité après 1989.",
+         "source": {
+          "label": "Wikipédia : Witold Pilecki",
+          "url": "https://fr.wikipedia.org/wiki/Witold_Pilecki"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec quelle arme Jack Churchill tue-t-il un soldat allemand en 1940 ?",
+         "choices": [
+          "Un arc",
+          "Un lance-flammes",
+          "Une cornemuse",
+          "Un sabre de cavalerie"
+         ],
+         "answer": 0,
+         "explain": "Seul cas connu de la guerre.",
+         "source": {
+          "label": "Wikipédia : Jack Churchill",
+          "url": "https://fr.wikipedia.org/wiki/Jack_Churchill"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel instrument Jack Churchill emporte-t-il au combat ?",
+         "choices": [
+          "Une cornemuse",
+          "Un violon",
+          "Un clairon",
+          "Un tambour"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jack Churchill",
+          "url": "https://fr.wikipedia.org/wiki/Jack_Churchill"
+         }
+        }
+       ]
+      },
+      {
+       "id": "an39-2",
+       "title": "Survivants et irréductibles",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le lieutenant japonais <b>Hirō Onoda</b> est envoyé en 1944 sur l'île de <b>Lubang</b>, aux Philippines, avec l'ordre de ne jamais se rendre. Refusant de croire que la guerre est finie, il continue la guérilla dans la jungle pendant <b>29 ans</b>, et des civils philippins sont tués lors de ses raids. Il ne dépose les armes qu'en <b>1974</b>, quand son ancien supérieur vient en personne le relever de sa mission.</p><p>L'ingénieur <b>Tsutomu Yamaguchi</b> est en déplacement à <b>Hiroshima</b> le 6 août 1945 quand la bombe explose. Blessé, il rentre chez lui à <b>Nagasaki</b>... où tombe la seconde bombe le 9 août. Il survit encore. Le Japon le reconnaît officiellement en 2009 comme survivant des <b>deux bombardements</b>.</p><b>Wojtek</b> est un ours brun adopté en Iran par des soldats polonais de l'armée d'Anders. Pour pouvoir l'emmener, ils l'enrôlent comme soldat. Selon les témoignages, il aide à porter des caisses d'obus lors de la bataille du <b>Mont-Cassin</b> (1944). Il finit sa vie au zoo d'<b>Édimbourg</b>. Quant à <b>Joséphine Baker</b>, star du music-hall, elle s'engage dans la Résistance et transporte des renseignements, parfois à l'encre invisible sur ses partitions. Elle entre au <b>Panthéon</b> en 2021.<p class=\"key\">Hirō Onoda : île de Lubang (Philippines), se rend en 1974 sur ordre de son ancien supérieur, 29 ans de guérilla. Tsutomu Yamaguchi : survivant d'Hiroshima puis de Nagasaki, reconnu en 2009. Wojtek : ours des soldats polonais, Mont-Cassin (1944), zoo d'Édimbourg. Joséphine Baker : résistante, Panthéon (2021).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Hirō Onoda",
+         "url": "https://fr.wikipedia.org/wiki/Hirō_Onoda"
+        },
+        {
+         "label": "Wikipédia : Tsutomu Yamaguchi",
+         "url": "https://fr.wikipedia.org/wiki/Tsutomu_Yamaguchi"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Sur quelle île Hirō Onoda poursuit-il la guerre ?",
+         "choices": [
+          "Lubang, aux Philippines",
+          "Okinawa, au Japon",
+          "Guadalcanal",
+          "Bornéo"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Hirō Onoda",
+          "url": "https://fr.wikipedia.org/wiki/Hirō_Onoda"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Hirō Onoda se rend-il ?",
+         "answer": 1974,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Hirō Onoda",
+          "url": "https://fr.wikipedia.org/wiki/Hirō_Onoda"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Onoda accepte-t-il enfin de se rendre en 1974 ?",
+         "choices": [
+          "Son ancien supérieur vient lui en donner l'ordre",
+          "Il est capturé dans son sommeil",
+          "Il apprend la mort de l'empereur",
+          "Il tombe gravement malade"
+         ],
+         "answer": 0,
+         "explain": "Fidèle à ses ordres, il n'obéissait qu'à sa hiérarchie.",
+         "source": {
+          "label": "Wikipédia : Hirō Onoda",
+          "url": "https://fr.wikipedia.org/wiki/Hirō_Onoda"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la particularité de Tsutomu Yamaguchi ?",
+         "choices": [
+          "Il a survécu aux deux bombes atomiques",
+          "Il a piloté le bombardier d'Hiroshima",
+          "Il a inventé l'abri antiatomique",
+          "Il a filmé l'explosion de Nagasaki"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Tsutomu Yamaguchi",
+          "url": "https://fr.wikipedia.org/wiki/Tsutomu_Yamaguchi"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets dans l'ordre le parcours de Tsutomu Yamaguchi.",
+         "items": [
+          "Bombe sur Hiroshima",
+          "Retour à Nagasaki",
+          "Bombe sur Nagasaki",
+          "Reconnaissance officielle comme double survivant"
+         ],
+         "explain": "6 août 1945, puis 9 août 1945, puis 2009.",
+         "source": {
+          "label": "Wikipédia : Tsutomu Yamaguchi",
+          "url": "https://fr.wikipedia.org/wiki/Tsutomu_Yamaguchi"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel animal est Wojtek ?",
+         "choices": [
+          "Un ours",
+          "Un chien",
+          "Un aigle",
+          "Un chameau"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Wojtek",
+          "url": "https://fr.wikipedia.org/wiki/Wojtek"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi les soldats polonais enrôlent-ils Wojtek ?",
+         "choices": [
+          "Pour avoir le droit de l'emmener",
+          "Pour toucher sa solde",
+          "Pour impressionner les Allemands",
+          "Par erreur administrative"
+         ],
+         "answer": 0,
+         "explain": "Les animaux n'étaient pas admis sur les navires de transport.",
+         "source": {
+          "label": "Wikipédia : Wojtek",
+          "url": "https://fr.wikipedia.org/wiki/Wojtek"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où Wojtek finit-il sa vie ?",
+         "choices": [
+          "Au zoo d'Édimbourg",
+          "À Varsovie",
+          "À Rome",
+          "Au zoo de Vincennes"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Wojtek",
+          "url": "https://fr.wikipedia.org/wiki/Wojtek"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Joséphine Baker entre-t-elle au Panthéon ?",
+         "answer": 2021,
+         "tolerance": 0,
+         "explain": "Première femme noire à y entrer.",
+         "source": {
+          "label": "Wikipédia : Joséphine Baker",
+          "url": "https://fr.wikipedia.org/wiki/Joséphine_Baker"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hiroo_Onoda_young.jpg?width=960",
+         "caption": "Hirō Onoda jeune, vers 1944.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Hiroo_Onoda_young.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wojtek_the_bear.jpg?width=960",
+         "caption": "L'ours Wojtek avec un soldat polonais (Imperial War Museum).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Wojtek_the_bear.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Destins incroyables"
+    },
+    {
+     "id": "legendes-demelees",
+     "title": "Légendes démêlées",
+     "emoji": "🔍",
+     "bonus": 20,
+     "description": "Napoléon petit, Néron et sa lyre, les casques à cornes : le vrai et le faux.",
+     "lessons": [
+      {
+       "id": "leg-1",
+       "title": "Les grands hommes et leurs légendes",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Napoléon était-il petit ?</b> Non. Il mesurait environ <b>1,68 m</b>, soit un peu plus que la moyenne des Français de son temps. La confusion vient en partie des unités (le pouce français était plus long que le pouce anglais), du surnom affectueux de « Petit Caporal » et surtout des <b>caricatures britanniques</b> de <b>James Gillray</b>, qui le dessinaient minuscule et colérique.<b>Néron a-t-il joué de la lyre pendant l'incendie de Rome ?</b> Lors du grand incendie de <b>64</b>, l'historien <b>Tacite</b> rapporte que Néron était à <b>Antium</b>, à une cinquantaine de kilomètres, et qu'il rentra organiser des secours. La rumeur selon laquelle il aurait chanté la chute de Troie circulait déjà, mais Tacite la présente comme une rumeur. Quant au « violon » de la version anglaise, il n'existait pas encore.<b>Marie-Antoinette a-t-elle dit « Qu'ils mangent de la brioche » ?</b> Aucune preuve. La phrase figure dans les <b>Confessions</b> de <b>Rousseau</b>, attribuée à « une grande princesse », dans un passage écrit alors que Marie-Antoinette était encore une enfant en Autriche. <b>Galilée</b> n'a sans doute jamais dit « <b>Et pourtant elle tourne</b> » : la phrase apparaît pour la première fois en <b>1757</b>, plus d'un siècle après son procès.<p class=\"key\">Napoléon : environ 1,68 m, dans la moyenne ; légende née des caricatures de Gillray et des unités. Néron : à Antium pendant l'incendie de 64 selon Tacite ; la lyre est une rumeur. « Qu'ils mangent de la brioche » : chez Rousseau (Confessions), sans lien prouvé avec Marie-Antoinette. « Et pourtant elle tourne » : attesté seulement en 1757.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Napoléon Ier",
+         "url": "https://fr.wikipedia.org/wiki/Napoléon_Ier"
+        },
+        {
+         "label": "Wikipédia : Grand incendie de Rome",
+         "url": "https://fr.wikipedia.org/wiki/Grand_incendie_de_Rome"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Combien mesurait environ Napoléon ?",
+         "choices": [
+          "1,68 m",
+          "1,52 m",
+          "1,85 m",
+          "1,45 m"
+         ],
+         "answer": 0,
+         "explain": "Un peu au-dessus de la moyenne de son époque.",
+         "source": {
+          "label": "Wikipédia : Napoléon Ier",
+          "url": "https://fr.wikipedia.org/wiki/Napoléon_Ier"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel caricaturiste britannique a popularisé l'image d'un Napoléon minuscule ?",
+         "choices": [
+          "James Gillray",
+          "William Hogarth",
+          "Honoré Daumier",
+          "Gustave Doré"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : James Gillray",
+          "url": "https://fr.wikipedia.org/wiki/James_Gillray"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi convertir la taille de Napoléon a-t-il entretenu le mythe ?",
+         "choices": [
+          "Le pouce français était plus long que le pouce anglais",
+          "Les Français mesuraient en mètres",
+          "Napoléon trichait sur sa taille",
+          "On le mesurait toujours assis"
+         ],
+         "answer": 0,
+         "explain": "5 pieds 2 pouces français ne font pas 5 pieds 2 pouces anglais.",
+         "source": {
+          "label": "Wikipédia : Napoléon Ier",
+          "url": "https://fr.wikipedia.org/wiki/Napoléon_Ier"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année a lieu le grand incendie de Rome ?",
+         "answer": 64,
+         "tolerance": 0,
+         "explain": "Sous Néron.",
+         "source": {
+          "label": "Wikipédia : Grand incendie de Rome",
+          "url": "https://fr.wikipedia.org/wiki/Grand_incendie_de_Rome"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où se trouvait Néron au début de l'incendie, selon Tacite ?",
+         "choices": [
+          "À Antium",
+          "Sur le Palatin, une lyre à la main",
+          "En Grèce",
+          "À Alexandrie"
+         ],
+         "answer": 0,
+         "explain": "Il rentra ensuite à Rome.",
+         "source": {
+          "label": "Wikipédia : Grand incendie de Rome",
+          "url": "https://fr.wikipedia.org/wiki/Grand_incendie_de_Rome"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle œuvre trouve-t-on la phrase « Qu'ils mangent de la brioche » ?",
+         "choices": [
+          "Les Confessions de Rousseau",
+          "Les Mémoires de Saint-Simon",
+          "Le Mariage de Figaro",
+          "L'Encyclopédie"
+         ],
+         "answer": 0,
+         "explain": "Attribuée à « une grande princesse » anonyme.",
+         "source": {
+          "label": "Wikipédia : Qu'ils mangent de la brioche",
+          "url": "https://fr.wikipedia.org/wiki/Qu'ils_mangent_de_la_brioche"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi la phrase de Rousseau ne peut-elle pas viser Marie-Antoinette reine ?",
+         "choices": [
+          "Le passage a été écrit quand elle était encore enfant en Autriche",
+          "Rousseau ne parlait pas français",
+          "Elle n'a jamais été reine",
+          "Rousseau est mort avant sa naissance"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Qu'ils mangent de la brioche",
+          "url": "https://fr.wikipedia.org/wiki/Qu'ils_mangent_de_la_brioche"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année apparaît pour la première fois la phrase « Et pourtant elle tourne » ?",
+         "answer": 1757,
+         "tolerance": 2,
+         "explain": "Plus d'un siècle après le procès de Galilée (1633).",
+         "source": {
+          "label": "Wikipédia : E pur si muove!",
+          "url": "https://fr.wikipedia.org/wiki/E_pur_si_muove!"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Caricature_gillray_plumpudding.jpg?width=960",
+         "caption": "« The Plumb-pudding in danger », caricature de James Gillray (1805) : Pitt et un Napoléon chétif se partagent le monde.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Caricature_gillray_plumpudding.jpg"
+        }
+       ]
+      },
+      {
+       "id": "leg-2",
+       "title": "Le Moyen Âge et l'Antiquité revisités",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Au Moyen Âge, croyait-on la Terre plate ?</b> Non. Les savants médiévaux savaient qu'elle était <b>ronde</b>, comme les Grecs depuis l'Antiquité ; Ératosthène avait même estimé sa circonférence. Le débat autour de <b>Christophe Colomb</b> portait sur la <b>taille</b> de la Terre, que Colomb sous-estimait. Le mythe de la Terre plate médiévale a été popularisé au XIXᵉ siècle, notamment par une biographie romancée de Colomb écrite par <b>Washington Irving</b> (1828).<b>Les Vikings portaient-ils des casques à cornes ?</b> Non. Le seul casque viking presque complet retrouvé, celui de <b>Gjermundbu</b> en Norvège, n'en a pas. L'image vient du XIXᵉ siècle, en particulier des costumes de l'opéra de <b>Wagner</b>, <i>L'Anneau du Nibelung</i> (1876). Et ce ne sont pas eux les premiers Européens en Amérique ? Si : vers l'an mil, des Vikings s'installent à <b>L'Anse aux Meadows</b>, à Terre-Neuve.<b>Les pyramides ont-elles été bâties par des esclaves ?</b> Les fouilles des années 1990 près de <b>Gizeh</b> ont mis au jour un village et des tombes d'<b>ouvriers</b>, nourris et soignés, enterrés avec honneur près des pyramides. Les historiens pensent aujourd'hui à une main-d'œuvre organisée, en partie réquisitionnée, plutôt qu'à des esclaves. Enfin, la <b>vierge de fer</b>, ce sarcophage hérissé de pointes, n'est pas un instrument de torture médiéval : les exemplaires connus ont été fabriqués à partir du XIXᵉ siècle.<p class=\"key\">Terre plate : les savants médiévaux la savaient ronde ; débat de Colomb = taille de la Terre ; mythe popularisé par Washington Irving (1828). Casques à cornes : jamais chez les Vikings (casque de Gjermundbu), image née des costumes de Wagner (1876). Vikings à L'Anse aux Meadows vers l'an mil. Pyramides : ouvriers organisés, pas des esclaves (fouilles de Gizeh). Vierge de fer : invention du XIXᵉ siècle.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Mythe de la Terre plate",
+         "url": "https://fr.wikipedia.org/wiki/Mythe_de_la_Terre_plate"
+        },
+        {
+         "label": "Wikipédia : Casque à cornes",
+         "url": "https://fr.wikipedia.org/wiki/Casque_à_cornes"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Que savaient les savants du Moyen Âge sur la forme de la Terre ?",
+         "choices": [
+          "Qu'elle était ronde",
+          "Qu'elle était plate",
+          "Qu'elle était cubique",
+          "Ils l'ignoraient complètement"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Mythe de la Terre plate",
+          "url": "https://fr.wikipedia.org/wiki/Mythe_de_la_Terre_plate"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quoi portait vraiment le débat autour du projet de Christophe Colomb ?",
+         "choices": [
+          "La taille de la Terre",
+          "La forme de la Terre",
+          "L'existence de l'Inde",
+          "La position du Soleil"
+         ],
+         "answer": 0,
+         "explain": "Colomb pensait l'Asie bien plus proche qu'elle ne l'est.",
+         "source": {
+          "label": "Wikipédia : Mythe de la Terre plate",
+          "url": "https://fr.wikipedia.org/wiki/Mythe_de_la_Terre_plate"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel écrivain américain a popularisé, en 1828, le mythe d'une Terre plate médiévale ?",
+         "choices": [
+          "Washington Irving",
+          "Mark Twain",
+          "Edgar Allan Poe",
+          "Herman Melville"
+         ],
+         "answer": 0,
+         "explain": "Dans une biographie romancée de Colomb.",
+         "source": {
+          "label": "Wikipédia : Mythe de la Terre plate",
+          "url": "https://fr.wikipedia.org/wiki/Mythe_de_la_Terre_plate"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "D'où vient l'image des Vikings à casques à cornes ?",
+         "choices": [
+          "Des costumes d'opéra du XIXᵉ siècle",
+          "Des sagas islandaises",
+          "Des tapisseries du XIᵉ siècle",
+          "Des casques retrouvés en Norvège"
+         ],
+         "answer": 0,
+         "explain": "Notamment pour L'Anneau du Nibelung de Wagner.",
+         "source": {
+          "label": "Wikipédia : Casque à cornes",
+          "url": "https://fr.wikipedia.org/wiki/Casque_à_cornes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le seul casque viking presque complet retrouvé ?",
+         "choices": [
+          "Le casque de Gjermundbu",
+          "Le casque de Sutton Hoo",
+          "Le casque d'Agris",
+          "Le casque de Coppergate"
+         ],
+         "answer": 0,
+         "explain": "Il est sans cornes.",
+         "source": {
+          "label": "Wikipédia : Casque de Gjermundbu",
+          "url": "https://fr.wikipedia.org/wiki/Casque_de_Gjermundbu"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où des Vikings s'installent-ils en Amérique vers l'an mil ?",
+         "choices": [
+          "À L'Anse aux Meadows, à Terre-Neuve",
+          "En Floride",
+          "Au Mexique",
+          "En Californie"
+         ],
+         "answer": 0,
+         "explain": "Des siècles avant Colomb.",
+         "source": {
+          "label": "Wikipédia : L'Anse aux Meadows",
+          "url": "https://fr.wikipedia.org/wiki/L'Anse_aux_Meadows"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'ont révélé les fouilles des années 1990 près de Gizeh ?",
+         "choices": [
+          "Des tombes d'ouvriers enterrés avec honneur",
+          "Des chaînes d'esclaves",
+          "Une rampe en spirale intacte",
+          "Des plans des pyramides"
+         ],
+         "answer": 0,
+         "explain": "Une main-d'œuvre organisée, nourrie et soignée.",
+         "source": {
+          "label": "Wikipédia : Pyramides de Gizeh",
+          "url": "https://fr.wikipedia.org/wiki/Pyramides_de_Gizeh"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi des tombes d'ouvriers près des pyramides contredisent-elles l'idée d'esclaves ?",
+         "choices": [
+          "On n'aurait pas offert une sépulture d'honneur à des esclaves",
+          "Les esclaves n'avaient pas le droit de mourir",
+          "Les tombes sont plus anciennes que les pyramides",
+          "Les esclaves étaient enterrés à Rome"
+         ],
+         "answer": 0,
+         "explain": "C'est un indice parmi d'autres, pas une preuve absolue sur chaque travailleur.",
+         "source": {
+          "label": "Wikipédia : Pyramides de Gizeh",
+          "url": "https://fr.wikipedia.org/wiki/Pyramides_de_Gizeh"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quand datent les vierges de fer exposées dans les musées ?",
+         "choices": [
+          "Du XIXᵉ siècle",
+          "Du Xᵉ siècle",
+          "De l'Antiquité romaine",
+          "De l'époque des croisades"
+         ],
+         "answer": 0,
+         "explain": "Aucun usage médiéval n'est attesté.",
+         "source": {
+          "label": "Wikipédia : Vierge de fer",
+          "url": "https://fr.wikipedia.org/wiki/Vierge_de_fer"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gjermundbu_helmet_-_cropped.jpg?width=960",
+         "caption": "Le casque de Gjermundbu (Xᵉ siècle), seul casque viking presque complet connu : sans cornes.",
+         "credit": "NTNU Vitenskapsmuseet, CC BY 2.0, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Gjermundbu_helmet_-_cropped.jpg"
+        }
+       ]
+      },
+      {
+       "id": "leg-3",
+       "title": "Idées reçues modernes",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Einstein était-il nul en maths ?</b> Non. Il excellait en mathématiques et en physique dès l'adolescence. À 16 ans, il échoue à l'examen d'entrée de l'École polytechnique de <b>Zurich</b> à cause des matières générales, alors qu'il avait deux ans d'avance, mais ses notes de maths et de physique sont excellentes. Il réussit l'année suivante.<b>Les « sorcières » de Salem ont-elles été brûlées ?</b> Non. En <b>1692</b>, dans le Massachusetts, <b>19 personnes</b> sont <b>pendues</b> et un homme meurt écrasé sous des pierres. Le bûcher était plutôt une pratique européenne. <b>George Washington</b> n'avait pas de dentier en bois : ses prothèses étaient faites d'ivoire, de métal et de dents humaines et animales.<b>Le Titanic était-il présenté comme « insubmersible » ?</b> En partie : des revues techniques le disaient « <b>pratiquement insubmersible</b> », mais la formule absolue s'est surtout répandue après le naufrage. Enfin, les <b>Gaulois</b> portaient rarement des casques ailés : cette image vient elle aussi du XIXᵉ siècle, qui a réinventé « nos ancêtres les Gaulois ».<p class=\"key\">Einstein : excellent en maths ; échoue à 16 ans à l'entrée de Zurich sur les matières générales. Salem (1692) : 19 pendus, aucun brûlé. Washington : prothèses en ivoire, métal et dents, pas en bois. Titanic : « pratiquement insubmersible » dans la presse spécialisée. Gaulois à casques ailés : image du XIXᵉ siècle.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Albert Einstein",
+         "url": "https://fr.wikipedia.org/wiki/Albert_Einstein"
+        },
+        {
+         "label": "Wikipédia : Procès des sorcières de Salem",
+         "url": "https://fr.wikipedia.org/wiki/Procès_des_sorcières_de_Salem"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Einstein était-il mauvais en mathématiques ?",
+         "choices": [
+          "Non, il y excellait",
+          "Oui, il a raté son bac de maths",
+          "Oui, jusqu'à 30 ans",
+          "Il n'en a jamais fait"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Albert Einstein",
+          "url": "https://fr.wikipedia.org/wiki/Albert_Einstein"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi Einstein échoue-t-il à l'examen de l'École polytechnique de Zurich à 16 ans ?",
+         "choices": [
+          "À cause des matières générales",
+          "À cause des maths",
+          "À cause de la physique",
+          "Il était absent"
+         ],
+         "answer": 0,
+         "explain": "Il avait deux ans d'avance sur l'âge normal.",
+         "source": {
+          "label": "Wikipédia : Albert Einstein",
+          "url": "https://fr.wikipedia.org/wiki/Albert_Einstein"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année a lieu le procès des sorcières de Salem ?",
+         "answer": 1692,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Procès des sorcières de Salem",
+          "url": "https://fr.wikipedia.org/wiki/Procès_des_sorcières_de_Salem"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment les condamnés de Salem sont-ils exécutés ?",
+         "choices": [
+          "Par pendaison",
+          "Au bûcher",
+          "Par noyade",
+          "Par décapitation"
+         ],
+         "answer": 0,
+         "explain": "19 pendus ; un homme meurt écrasé sous des pierres.",
+         "source": {
+          "label": "Wikipédia : Procès des sorcières de Salem",
+          "url": "https://fr.wikipedia.org/wiki/Procès_des_sorcières_de_Salem"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de personnes sont pendues à Salem ?",
+         "answer": 19,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Procès des sorcières de Salem",
+          "url": "https://fr.wikipedia.org/wiki/Procès_des_sorcières_de_Salem"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "En quoi étaient faites les prothèses dentaires de George Washington ?",
+         "choices": [
+          "Ivoire, métal et dents",
+          "Bois de chêne",
+          "Porcelaine uniquement",
+          "Or massif"
+         ],
+         "answer": 0,
+         "explain": "Le mythe du dentier en bois est tenace.",
+         "source": {
+          "label": "Wikipédia : George Washington",
+          "url": "https://fr.wikipedia.org/wiki/George_Washington"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment certaines revues présentaient-elles le Titanic avant le naufrage ?",
+         "choices": [
+          "« Pratiquement insubmersible »",
+          "« Le plus rapide du monde »",
+          "« Absolument insubmersible » par contrat",
+          "« Le premier paquebot à vapeur »"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Titanic",
+          "url": "https://fr.wikipedia.org/wiki/Titanic"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : quel point commun ont les casques à cornes des Vikings et les casques ailés des Gaulois ?",
+         "choices": [
+          "Ce sont des images popularisées au XIXᵉ siècle",
+          "Ils viennent de fouilles récentes",
+          "Ils sont décrits par Jules César",
+          "Ils étaient portés au combat"
+         ],
+         "answer": 0,
+         "explain": "Le XIXᵉ siècle romantique et nationaliste a réinventé ces peuples.",
+         "source": {
+          "label": "Wikipédia : Casque à cornes",
+          "url": "https://fr.wikipedia.org/wiki/Casque_à_cornes"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Vrai ou faux ?"
+    },
+    {
+     "id": "histoires-insolites",
+     "title": "Histoires insolites",
+     "emoji": "🦤",
+     "bonus": 20,
+     "description": "La guerre la plus courte, la guerre des émeus, le vol de La Joconde.",
+     "lessons": [
+      {
+       "id": "ins-1",
+       "title": "Les guerres les plus étranges",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>La <b>guerre anglo-zanzibarite</b> du <b>27 août 1896</b> est la plus courte de l'histoire : elle dure moins d'<b>une heure</b>, environ 38 à 45 minutes selon les sources. La flotte britannique bombarde le palais du sultan de <b>Zanzibar</b>, qui refusait de céder la place au candidat soutenu par Londres.</p><p>En <b>1932</b>, en <b>Australie</b>, l'armée est envoyée avec des <b>mitrailleuses</b> contre des milliers d'<b>émeus</b> qui ravagent les cultures de blé. Les oiseaux, rapides et dispersés, se révèlent très difficiles à abattre : l'opération, surnommée la « <b>guerre des émeus</b> », est jugée comme un échec et tournée en dérision.</p><p>En <b>897</b>, le pape <b>Étienne VI</b> fait exhumer le corps de son prédécesseur <b>Formose</b>, mort depuis plusieurs mois, l'habille, l'installe sur un trône et lui fait un procès : c'est le « <b>concile cadavérique</b> ». Le mort est condamné. En <b>1386</b>, à <b>Falaise</b>, en Normandie, une <b>truie</b> qui avait tué un nourrisson est jugée et pendue, habillée en homme : les procès d'animaux étaient courants au Moyen Âge.</p><p class=\"key\">Guerre anglo-zanzibarite (27 août 1896) : moins d'une heure, la plus courte de l'histoire. Guerre des émeus (Australie, 1932) : mitrailleuses contre émeus, échec. Concile cadavérique (897) : le pape Étienne VI juge le corps de Formose. Truie de Falaise (1386) : procès et pendaison d'un animal.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Guerre anglo-zanzibarite",
+         "url": "https://fr.wikipedia.org/wiki/Guerre_anglo-zanzibarite"
+        },
+        {
+         "label": "Wikipédia : Guerre des émeus",
+         "url": "https://fr.wikipedia.org/wiki/Guerre_des_émeus"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle est la guerre la plus courte de l'histoire ?",
+         "choices": [
+          "La guerre anglo-zanzibarite",
+          "La guerre des Six Jours",
+          "La drôle de guerre",
+          "La guerre du Football"
+         ],
+         "answer": 0,
+         "explain": "Moins d'une heure, en 1896.",
+         "source": {
+          "label": "Wikipédia : Guerre anglo-zanzibarite",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_anglo-zanzibarite"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année a lieu la guerre anglo-zanzibarite ?",
+         "answer": 1896,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Guerre anglo-zanzibarite",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_anglo-zanzibarite"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de temps dure environ la guerre anglo-zanzibarite ?",
+         "choices": [
+          "Moins d'une heure",
+          "Six jours",
+          "Un mois",
+          "Cent jours"
+         ],
+         "answer": 0,
+         "explain": "Environ 38 à 45 minutes selon les sources.",
+         "source": {
+          "label": "Wikipédia : Guerre anglo-zanzibarite",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_anglo-zanzibarite"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Contre quels animaux l'armée australienne part-elle en guerre en 1932 ?",
+         "choices": [
+          "Des émeus",
+          "Des kangourous",
+          "Des lapins",
+          "Des dingos"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Guerre des émeus",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_des_émeus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi les mitrailleuses sont-elles peu efficaces contre les émeus ?",
+         "choices": [
+          "Les oiseaux sont rapides et se dispersent",
+          "Les émeus sont blindés",
+          "Les munitions sont interdites en Australie",
+          "Les soldats refusent de tirer"
+         ],
+         "answer": 0,
+         "explain": "Un tir de mitrailleuse est efficace contre des cibles groupées.",
+         "source": {
+          "label": "Wikipédia : Guerre des émeus",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_des_émeus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que le « concile cadavérique » de 897 ?",
+         "choices": [
+          "Le procès d'un pape mort, exhumé pour l'occasion",
+          "Un concile sur la résurrection",
+          "L'enterrement collectif de cardinaux",
+          "Une épidémie au Vatican"
+         ],
+         "answer": 0,
+         "explain": "Étienne VI juge le corps de Formose.",
+         "source": {
+          "label": "Wikipédia : Concile cadavérique",
+          "url": "https://fr.wikipedia.org/wiki/Concile_cadavérique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pape est jugé après sa mort lors du concile cadavérique ?",
+         "choices": [
+          "Formose",
+          "Grégoire le Grand",
+          "Léon III",
+          "Urbain II"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Concile cadavérique",
+          "url": "https://fr.wikipedia.org/wiki/Concile_cadavérique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel animal est jugé et pendu à Falaise en 1386 ?",
+         "choices": [
+          "Une truie",
+          "Un loup",
+          "Un taureau",
+          "Un chien"
+         ],
+         "answer": 0,
+         "explain": "Elle avait tué un nourrisson ; on l'habilla en homme pour l'exécution.",
+         "source": {
+          "label": "Wikipédia : Procès d'animaux",
+          "url": "https://fr.wikipedia.org/wiki/Procès_d'animaux"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ins-2",
+       "title": "Faits divers qui ont marqué l'histoire",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>21 août 1911</b>, <b>La Joconde</b> disparaît du Louvre. Le voleur est un vitrier italien, <b>Vincenzo Peruggia</b>, qui avait travaillé au musée : il est reparti avec le tableau sous sa blouse. Pendant l'enquête, le poète <b>Guillaume Apollinaire</b> est brièvement emprisonné et <b>Picasso</b> interrogé, à tort. Le tableau est retrouvé à <b>Florence</b> en décembre <b>1913</b>. Ce vol a fait de La Joconde le tableau le plus célèbre du monde.</p><p>En juillet <b>1518</b>, à <b>Strasbourg</b>, une femme se met à danser dans la rue sans pouvoir s'arrêter. En quelques semaines, des dizaines d'autres personnes la rejoignent : c'est l'« <b>épidémie dansante</b> ». Les autorités font même installer des estrades et des musiciens, pensant qu'il fallait laisser les malades danser jusqu'à la guérison.</p><p>Le <b>15 janvier 1919</b>, à <b>Boston</b>, une cuve géante de <b>mélasse</b> se rompt. Une vague sucrée de plusieurs mètres de haut déferle sur le quartier et tue <b>21 personnes</b>. Enfin, avant d'être président, <b>Abraham Lincoln</b> était un <b>lutteur</b> réputé : il est entré au Panthéon national de la lutte américaine.</p><p class=\"key\">Vol de La Joconde : 21 août 1911, Vincenzo Peruggia, Apollinaire emprisonné, Picasso interrogé, retrouvée à Florence en 1913. Épidémie dansante de Strasbourg (1518) : des dizaines de danseurs, estrades et musiciens. Inondation de mélasse de Boston (15 janvier 1919) : 21 morts. Lincoln : lutteur réputé.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Vol de La Joconde",
+         "url": "https://fr.wikipedia.org/wiki/Vol_de_La_Joconde"
+        },
+        {
+         "label": "Wikipédia : Épidémie dansante de 1518",
+         "url": "https://fr.wikipedia.org/wiki/Épidémie_dansante_de_1518"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année La Joconde est-elle volée au Louvre ?",
+         "answer": 1911,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Vol de La Joconde",
+          "url": "https://fr.wikipedia.org/wiki/Vol_de_La_Joconde"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui vole La Joconde ?",
+         "choices": [
+          "Vincenzo Peruggia, un vitrier italien",
+          "Arsène Lupin",
+          "Guillaume Apollinaire",
+          "Un gardien du Louvre"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Vol de La Joconde",
+          "url": "https://fr.wikipedia.org/wiki/Vol_de_La_Joconde"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel poète est brièvement emprisonné pendant l'enquête sur le vol de La Joconde ?",
+         "choices": [
+          "Guillaume Apollinaire",
+          "Paul Verlaine",
+          "Arthur Rimbaud",
+          "Jean Cocteau"
+         ],
+         "answer": 0,
+         "explain": "Picasso est lui aussi interrogé, à tort.",
+         "source": {
+          "label": "Wikipédia : Vol de La Joconde",
+          "url": "https://fr.wikipedia.org/wiki/Vol_de_La_Joconde"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville La Joconde est-elle retrouvée ?",
+         "choices": [
+          "Florence",
+          "Rome",
+          "Milan",
+          "Venise"
+         ],
+         "answer": 0,
+         "explain": "En décembre 1913.",
+         "source": {
+          "label": "Wikipédia : Vol de La Joconde",
+          "url": "https://fr.wikipedia.org/wiki/Vol_de_La_Joconde"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : quelle conséquence inattendue le vol a-t-il eue sur La Joconde ?",
+         "choices": [
+          "Elle est devenue le tableau le plus célèbre du monde",
+          "Elle a été coupée en deux",
+          "Elle est restée en Italie",
+          "Elle a été repeinte"
+         ],
+         "answer": 0,
+         "explain": "La presse du monde entier a parlé du vol pendant deux ans.",
+         "source": {
+          "label": "Wikipédia : Vol de La Joconde",
+          "url": "https://fr.wikipedia.org/wiki/Vol_de_La_Joconde"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville a lieu l'« épidémie dansante » de 1518 ?",
+         "choices": [
+          "Strasbourg",
+          "Paris",
+          "Venise",
+          "Bruges"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Épidémie dansante de 1518",
+          "url": "https://fr.wikipedia.org/wiki/Épidémie_dansante_de_1518"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que font les autorités pour soigner les danseurs de 1518 ?",
+         "choices": [
+          "Elles installent des estrades et des musiciens",
+          "Elles les enferment dans des cages",
+          "Elles les envoient en pèlerinage à Rome",
+          "Elles interdisent la musique"
+         ],
+         "answer": 0,
+         "explain": "On pensait qu'il fallait les laisser danser jusqu'à la guérison.",
+         "source": {
+          "label": "Wikipédia : Épidémie dansante de 1518",
+          "url": "https://fr.wikipedia.org/wiki/Épidémie_dansante_de_1518"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel liquide inonde un quartier de Boston en 1919 ?",
+         "choices": [
+          "De la mélasse",
+          "Du lait",
+          "De la bière",
+          "Du pétrole"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Grande inondation de mélasse de Boston",
+          "url": "https://fr.wikipedia.org/wiki/Grande_inondation_de_mélasse_de_Boston"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de morts fait l'inondation de mélasse de Boston ?",
+         "answer": 21,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Grande inondation de mélasse de Boston",
+          "url": "https://fr.wikipedia.org/wiki/Grande_inondation_de_mélasse_de_Boston"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel sport pratiquait Abraham Lincoln avant sa carrière politique ?",
+         "choices": [
+          "La lutte",
+          "La boxe",
+          "L'escrime",
+          "Le base-ball"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Abraham Lincoln",
+          "url": "https://fr.wikipedia.org/wiki/Abraham_Lincoln"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa_stolen-1911.jpg?width=960",
+         "caption": "Le mur vide du Louvre après le vol de La Joconde, août 1911.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_stolen-1911.jpg"
+        },
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/BostonMolassesDisaster.jpg?width=960",
+         "caption": "Les ruines du quartier de North End à Boston après l'inondation de mélasse, janvier 1919.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Insolite"
     }
    ]
   },
