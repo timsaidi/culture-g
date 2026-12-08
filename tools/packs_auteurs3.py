@@ -16,7 +16,7 @@ L("bal-1","La Comédie humaine et Le Père Goriot (1835)", P(
   N("En quelle année paraît Le Père Goriot ?",1835,"",W("Le Père Goriot")),
   Q("Dans quelle pension vit le père Goriot ?",["La pension Vauquer","La pension Mimosa","L'auberge des Thénardier","La pension Rastignac"],0,"",W("Le Père Goriot")),
   Q("Pour qui le père Goriot se ruine-t-il ?",["Ses deux filles","Son fils","Sa maîtresse","Son associé"],0,"Anastasie et Delphine.",W("Le Père Goriot")),
-  Q("Quel est le surnom de Vautrin ?",["Trompe-la-Mort","Bras-de-Fer","Le Chourineur","Fantômas"],0,"Un bagnard évadé.",W("Vautrin")),
+  Q("Quel est le surnom de Vautrin ?",["Trompe-la-Mort","Bras-de-Fer","Le Chourineur","Fantômas"],0,"Un bagnard évadé.",W("Vautrin (personnage de Balzac)")),
   Q("Qui lance « À nous deux maintenant ! » à la fin du Père Goriot ?",["Rastignac","Vautrin","Goriot","Lucien de Rubempré"],0,"Depuis le cimetière du Père-Lachaise.",W("Eugène de Rastignac")),
   Q(R+"que signifie aujourd'hui « être un Rastignac » ?",["Être un jeune ambitieux prêt à tout pour réussir","Être un père trop généreux","Être un bagnard repenti","Être un rentier oisif"],0,"",W("Eugène de Rastignac")),
   Q("Dans quelle ville est né Balzac ?",["Tours","Paris","Angoulême","Saumur"],0,"",W("Honoré de Balzac")),
@@ -66,7 +66,7 @@ L("pro-2","De Balbec au Temps retrouvé", P(
  [Q("Quel prix Proust reçoit-il en 1919 ?",["Le prix Goncourt","Le prix Nobel","Le prix Femina","Le prix Renaudot"],0,"Pour À l'ombre des jeunes filles en fleurs.",W("À l'ombre des jeunes filles en fleurs")),
   Q("Quelle ville réelle a inspiré Balbec ?",["Cabourg","Deauville","Étretat","Biarritz"],0,"",W("Balbec")),
   Q("Quelle jeune fille le narrateur aime-t-il d'un amour jaloux ?",["Albertine","Odette","Gilberte","Oriane"],0,"",W("Albertine Simonet")),
-  Q("Quelle famille aristocratique domine le roman ?",["Les Guermantes","Les Verdurin","Les Swann","Les Rougon"],0,"Les Verdurin sont des bourgeois snobs.",W("Famille de Guermantes")),
+  Q("Quelle famille aristocratique domine le roman ?",["Les Guermantes","Les Verdurin","Les Swann","Les Rougon"],0,"Les Verdurin sont des bourgeois snobs.",W("Oriane de Guermantes")),
   Q("De quoi étaient tapissés les murs de la chambre de Proust ?",["De liège","De velours","De soie","De papier journal"],0,"Pour s'isoler du bruit.",W("Marcel Proust")),
   N("En quelle année meurt Proust ?",1922,"",W("Marcel Proust")),
   Q("Quel est le dernier volume de la Recherche ?",["Le Temps retrouvé","Albertine disparue","La Prisonnière","Sodome et Gomorrhe"],0,"Publié en 1927.",W("Le Temps retrouvé")),
@@ -83,10 +83,10 @@ L("bau-1","Les Fleurs du mal (1857)", P(
  K("Les Fleurs du mal (1857), unique recueil en vers. « Au lecteur » : « hypocrite lecteur ». Section « Spleen et Idéal ». « L'Albatros » (le poète maladroit sur terre), « Correspondances » (synesthésies), « L'Invitation au voyage ». Procès en 1857 : amende, six poèmes retirés, réhabilitation en 1949. Hugo : « un frisson nouveau ».")),
  [W("Les Fleurs du mal")],
  [N("En quelle année paraissent Les Fleurs du mal ?",1857,"La même année que Madame Bovary.",W("Les Fleurs du mal")),
-  Q("Quel mot désigne chez Baudelaire un ennui mélancolique et angoissé ?",["Le spleen","Le blues","La saudade","Le mal du siècle"],0,"Le « mal du siècle » est celui des romantiques.",W("Spleen")),
+  Q("Quel mot désigne chez Baudelaire un ennui mélancolique et angoissé ?",["Le spleen","Le blues","La saudade","Le mal du siècle"],0,"Le « mal du siècle » est celui des romantiques.",W("Spleen baudelairien")),
   Q("Quelle est la plus longue section des Fleurs du mal ?",["Spleen et Idéal","Tableaux parisiens","Le Vin","La Mort"],0,"",W("Les Fleurs du mal")),
-  Q("À quoi le poète est-il comparé dans « L'Albatros » ?",["Un oiseau magnifique en vol mais maladroit sur le pont","Un aigle qui domine le monde","Un corbeau de malheur","Un cygne dans un lac"],0,"",W("L'Albatros")),
-  Q("Quelle idée le poème « Correspondances » met-il en avant ?",["Les liens entre les sens et entre le visible et l'invisible","La correspondance amoureuse","Le courrier entre poètes","Les voyages en train"],0,"Les parfums, les couleurs et les sons se répondent.",W("Correspondances (poème)")),
+  Q("À quoi le poète est-il comparé dans « L'Albatros » ?",["Un oiseau magnifique en vol mais maladroit sur le pont","Un aigle qui domine le monde","Un corbeau de malheur","Un cygne dans un lac"],0,"",W("L'Albatros (poème)")),
+  Q("Quelle idée le poème « Correspondances » met-il en avant ?",["Les liens entre les sens et entre le visible et l'invisible","La correspondance amoureuse","Le courrier entre poètes","Les voyages en train"],0,"Les parfums, les couleurs et les sons se répondent.",W("Correspondances (sonnet)")),
   Q("Combien de poèmes doivent être retirés après le procès de 1857 ?",["Six","Un","Douze","Tous"],0,"",W("Les Fleurs du mal")),
   N("En quelle année la condamnation des Fleurs du mal est-elle annulée ?",1949,"",W("Les Fleurs du mal")),
   Q("Comment Baudelaire désigne-t-il le lecteur dans le poème d'ouverture ?",["« Hypocrite lecteur »","« Cher lecteur »","« Lecteur innocent »","« Ô mon ami »"],0,"« Mon semblable, mon frère ! »",W("Au lecteur")),
@@ -197,7 +197,7 @@ L("vol-1","Candide (1759) et les contes", P(
   Q("Quel pays idéal Candide découvre-t-il ?",["L'Eldorado","L'Utopie","L'Atlantide","Le pays de Cocagne"],0,"",W("Candide")),
   Q("Comment se termine Candide ?",["« Il faut cultiver notre jardin »","Candide devient roi","Pangloss a raison","Candide meurt en Eldorado"],0,"",W("Candide")),
   Q(R+"que signifie « cultiver notre jardin » à la fin de Candide ?",["Travailler et agir concrètement plutôt que spéculer","Devenir agriculteur","Se retirer du monde pour prier","Planter des fleurs pour être heureux"],0,"",W("Candide")),
-  Q("Lequel de ces contes est aussi de Voltaire ?",["Zadig","Jacques le Fataliste","Paul et Virginie","Les Liaisons dangereuses"],0,"Jacques le Fataliste est de Diderot.",W("Zadig")),
+  Q("Lequel de ces contes est aussi de Voltaire ?",["Zadig","Jacques le Fataliste","Paul et Virginie","Les Liaisons dangereuses"],0,"Jacques le Fataliste est de Diderot.",W("Zadig (livre)")),
  ]),
 L("vol-2","L'affaire Calas et le combat pour la tolérance", P(
  "En <b>1762</b>, à <b>Toulouse</b>, le commerçant protestant <b>Jean Calas</b> est accusé d'avoir tué son fils pour l'empêcher de se convertir au catholicisme. Malgré l'absence de preuves, il est condamné et exécuté sur la roue. Convaincu de son innocence, Voltaire mène une campagne acharnée et publie le <b>Traité sur la tolérance</b> (1763). Calas est <b>réhabilité</b> en 1765.",
@@ -217,4 +217,13 @@ L("vol-2","L'affaire Calas et le combat pour la tolérance", P(
  ]),
 ]
 
-AUT3_IMG = {}
+AUT3_IMG = {
+ "bal-1":[IMG("Balzac Bisson Nadar.png","Honoré de Balzac, d'après le daguerréotype de Louis-Auguste Bisson (1842).")],
+ "pro-1":[IMG("Marcel Proust vers 1895.jpg","Marcel Proust vers 1895, photographié par Otto Wegener.")],
+ "bau-1":[IMG("Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg","Charles Baudelaire photographié par Étienne Carjat, vers 1862.")],
+ "rac-1":[IMG("Jean Racine - Versailles MV 2926.jpg","Jean Racine, d'après Jean-Baptiste Santerre (château de Versailles).")],
+ "dum-1":[IMG("Alexander Dumas père par Nadar - Google Art Project.jpg","Alexandre Dumas photographié par Nadar, 1855.")],
+ "dum-2":[IMG("Château d'If Alexandre Dumas.jpg","Le château d'If, au large de Marseille, où Dumas enferme Edmond Dantès.","CC0")],
+ "vol-1":[IMG("Atelier de Nicolas de Largillière, portrait de Voltaire, détail (musée Carnavalet) -001.jpg","Voltaire à 24 ans, atelier de Nicolas de Largillière, vers 1718 (musée Carnavalet).")],
+ "vol-2":[IMG("Afscheid van Jean Calas in de gevangenis, RP-P-OB-13.435.jpg","Les adieux de Jean Calas à sa famille, gravure de 1767 (Rijksmuseum).","CC0")],
+}

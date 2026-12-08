@@ -1,5 +1,5 @@
 {
- "version": 17,
+ "version": 18,
  "settings": {
   "passRatio": 0.8,
   "retryDelayMinutes": 1
@@ -19224,6 +19224,172 @@
          "page": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876.jpg"
         }
        ]
+      },
+      {
+       "id": "hug-5",
+       "title": "Hugo poète : des Orientales à La Légende des siècles",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Avant d'être romancier, Hugo est un poète précoce et prolifique. <b>Les Orientales</b> (1829) font rêver d'un Orient coloré, en pleine mode du philhellénisme. Pendant l'exil, <b>Les Châtiments</b> (1853) attaquent Napoléon III. Dans « <b>L'Expiation</b> », Hugo raconte la retraite de Russie et Waterloo (« morne plaine »), pour montrer que le coup d'État de 1851 est le vrai châtiment de Napoléon Iᵉʳ.</p><p>Dans <b>Les Contemplations</b> (1856), à côté du deuil de Léopoldine, il dénonce le travail des enfants dans « <b>Melancholia</b> ». Son grand projet épique, <b>La Légende des siècles</b> (1859-1883), veut raconter l'histoire de l'humanité en poèmes, de la Bible au XIXᵉ siècle. On y lit « <b>La Conscience</b> », où Caïn fuit en vain l'œil de Dieu qui le suit jusque dans la tombe, et « <b>Booz endormi</b> », inspiré du livre de Ruth.</p><p>À la fin de sa vie, il publie <b>L'Art d'être grand-père</b> (1877), consacré à ses petits-enfants Georges et Jeanne. Hugo a écrit plus de 150 000 vers, et son œuvre poétique couvre presque tout le siècle.</p><p class=\"key\">Les Orientales (1829). Les Châtiments (1853) : « L'Expiation », Waterloo « morne plaine ». Les Contemplations (1856) : « Melancholia » contre le travail des enfants. La Légende des siècles (1859-1883) : l'histoire de l'humanité ; « La Conscience » (Caïn), « Booz endormi ». L'Art d'être grand-père (1877).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : La Légende des siècles",
+         "url": "https://fr.wikipedia.org/wiki/La_Légende_des_siècles"
+        },
+        {
+         "label": "Wikipédia : Les Châtiments",
+         "url": "https://fr.wikipedia.org/wiki/Les_Châtiments"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraissent Les Orientales ?",
+         "answer": 1829,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Orientales",
+          "url": "https://fr.wikipedia.org/wiki/Les_Orientales"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel recueil de 1853 attaque Napoléon III ?",
+         "choices": [
+          "Les Châtiments",
+          "Les Contemplations",
+          "Les Orientales",
+          "Les Feuilles d'automne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Châtiments",
+          "url": "https://fr.wikipedia.org/wiki/Les_Châtiments"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle bataille Hugo décrit-il comme une « morne plaine » dans « L'Expiation » ?",
+         "choices": [
+          "Waterloo",
+          "Austerlitz",
+          "Iéna",
+          "Sedan"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Expiation (poème)",
+          "url": "https://fr.wikipedia.org/wiki/L'Expiation_(poème)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon « L'Expiation », quel est le vrai châtiment de Napoléon Iᵉʳ ?",
+         "choices": [
+          "Le coup d'État de son neveu en 1851",
+          "La défaite de Waterloo",
+          "L'exil à Sainte-Hélène",
+          "La retraite de Russie"
+         ],
+         "answer": 0,
+         "explain": "Les défaites ne sont que des étapes ; le neveu « déshonore » le nom.",
+         "source": {
+          "label": "Wikipédia : L'Expiation (poème)",
+          "url": "https://fr.wikipedia.org/wiki/L'Expiation_(poème)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que dénonce Hugo dans « Melancholia » ?",
+         "choices": [
+          "Le travail des enfants",
+          "La peine de mort",
+          "L'esclavage",
+          "La guerre"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Contemplations",
+          "url": "https://fr.wikipedia.org/wiki/Les_Contemplations"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le projet de La Légende des siècles ?",
+         "choices": [
+          "Raconter l'histoire de l'humanité en poèmes",
+          "Raconter la vie de Napoléon",
+          "Décrire les paysages de Guernesey",
+          "Célébrer ses petits-enfants"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Légende des siècles",
+          "url": "https://fr.wikipedia.org/wiki/La_Légende_des_siècles"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel personnage biblique est poursuivi par l'œil de Dieu dans « La Conscience » ?",
+         "choices": [
+          "Caïn",
+          "Abel",
+          "Noé",
+          "Moïse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Légende des siècles",
+          "url": "https://fr.wikipedia.org/wiki/La_Légende_des_siècles"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel livre de la Bible s'inspire « Booz endormi » ?",
+         "choices": [
+          "Le livre de Ruth",
+          "La Genèse",
+          "L'Exode",
+          "Le livre de Job"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Booz endormi",
+          "url": "https://fr.wikipedia.org/wiki/Booz_endormi"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À qui Hugo consacre-t-il L'Art d'être grand-père ?",
+         "choices": [
+          "À ses petits-enfants Georges et Jeanne",
+          "À Léopoldine",
+          "À Juliette Drouet",
+          "Au peuple de Paris"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Art d'être grand-père",
+          "url": "https://fr.wikipedia.org/wiki/L'Art_d'être_grand-père"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/La_L%C3%A9gende_des_si%C3%A8cles_par_Victor_Hugo._2017.0.105.2.jpg?width=960",
+         "caption": "Image populaire illustrant La Légende des siècles, vers 1859 (Paris Musées).",
+         "credit": "CC0, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:La_L%C3%A9gende_des_si%C3%A8cles_par_Victor_Hugo._2017.0.105.2.jpg"
+        }
+       ]
       }
      ],
      "group": "Par auteur"
@@ -22895,8 +23061,8 @@
          "answer": 0,
          "explain": "Un bagnard évadé.",
          "source": {
-          "label": "Wikipédia : Vautrin",
-          "url": "https://fr.wikipedia.org/wiki/Vautrin"
+          "label": "Wikipédia : Vautrin (personnage de Balzac)",
+          "url": "https://fr.wikipedia.org/wiki/Vautrin_(personnage_de_Balzac)"
          }
         },
         {
@@ -22946,6 +23112,14 @@
           "label": "Wikipédia : Honoré de Balzac",
           "url": "https://fr.wikipedia.org/wiki/Honoré_de_Balzac"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Balzac_Bisson_Nadar.png?width=960",
+         "caption": "Honoré de Balzac, d'après le daguerréotype de Louis-Auguste Bisson (1842).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Balzac_Bisson_Nadar.png"
         }
        ]
       },
@@ -23272,6 +23446,14 @@
           "url": "https://fr.wikipedia.org/wiki/Madeleine_de_Proust"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel_Proust_vers_1895.jpg?width=960",
+         "caption": "Marcel Proust vers 1895, photographié par Otto Wegener.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Marcel_Proust_vers_1895.jpg"
+        }
        ]
       },
       {
@@ -23351,8 +23533,8 @@
          "answer": 0,
          "explain": "Les Verdurin sont des bourgeois snobs.",
          "source": {
-          "label": "Wikipédia : Famille de Guermantes",
-          "url": "https://fr.wikipedia.org/wiki/Famille_de_Guermantes"
+          "label": "Wikipédia : Oriane de Guermantes",
+          "url": "https://fr.wikipedia.org/wiki/Oriane_de_Guermantes"
          }
         },
         {
@@ -23462,8 +23644,8 @@
          "answer": 0,
          "explain": "Le « mal du siècle » est celui des romantiques.",
          "source": {
-          "label": "Wikipédia : Spleen",
-          "url": "https://fr.wikipedia.org/wiki/Spleen"
+          "label": "Wikipédia : Spleen baudelairien",
+          "url": "https://fr.wikipedia.org/wiki/Spleen_baudelairien"
          }
         },
         {
@@ -23494,8 +23676,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : L'Albatros",
-          "url": "https://fr.wikipedia.org/wiki/L'Albatros"
+          "label": "Wikipédia : L'Albatros (poème)",
+          "url": "https://fr.wikipedia.org/wiki/L'Albatros_(poème)"
          }
         },
         {
@@ -23510,8 +23692,8 @@
          "answer": 0,
          "explain": "Les parfums, les couleurs et les sons se répondent.",
          "source": {
-          "label": "Wikipédia : Correspondances (poème)",
-          "url": "https://fr.wikipedia.org/wiki/Correspondances_(poème)"
+          "label": "Wikipédia : Correspondances (sonnet)",
+          "url": "https://fr.wikipedia.org/wiki/Correspondances_(sonnet)"
          }
         },
         {
@@ -23572,6 +23754,14 @@
           "label": "Wikipédia : Les Fleurs du mal",
           "url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?width=960",
+         "caption": "Charles Baudelaire photographié par Étienne Carjat, vers 1862.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg"
         }
        ]
       },
@@ -23894,6 +24084,14 @@
           "url": "https://fr.wikipedia.org/wiki/Tite_et_Bérénice"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Racine_-_Versailles_MV_2926.jpg?width=960",
+         "caption": "Jean Racine, d'après Jean-Baptiste Santerre (château de Versailles).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Jean_Racine_-_Versailles_MV_2926.jpg"
+        }
        ]
       },
       {
@@ -24204,6 +24402,14 @@
           "url": "https://fr.wikipedia.org/wiki/Vingt_ans_après"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Dumas_p%C3%A8re_par_Nadar_-_Google_Art_Project.jpg?width=960",
+         "caption": "Alexandre Dumas photographié par Nadar, 1855.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Alexander_Dumas_p%C3%A8re_par_Nadar_-_Google_Art_Project.jpg"
+        }
        ]
       },
       {
@@ -24352,6 +24558,14 @@
           "label": "Wikipédia : Alexandre Dumas",
           "url": "https://fr.wikipedia.org/wiki/Alexandre_Dumas"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ch%C3%A2teau_d%27If_Alexandre_Dumas.jpg?width=960",
+         "caption": "Le château d'If, au large de Marseille, où Dumas enferme Edmond Dantès.",
+         "credit": "CC0, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_d%27If_Alexandre_Dumas.jpg"
         }
        ]
       }
@@ -24517,9 +24731,17 @@
          "answer": 0,
          "explain": "Jacques le Fataliste est de Diderot.",
          "source": {
-          "label": "Wikipédia : Zadig",
-          "url": "https://fr.wikipedia.org/wiki/Zadig"
+          "label": "Wikipédia : Zadig (livre)",
+          "url": "https://fr.wikipedia.org/wiki/Zadig_(livre)"
          }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Atelier_de_Nicolas_de_Largilli%C3%A8re%2C_portrait_de_Voltaire%2C_d%C3%A9tail_%28mus%C3%A9e_Carnavalet%29_-001.jpg?width=960",
+         "caption": "Voltaire à 24 ans, atelier de Nicolas de Largillière, vers 1718 (musée Carnavalet).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Atelier_de_Nicolas_de_Largilli%C3%A8re%2C_portrait_de_Voltaire%2C_d%C3%A9tail_%28mus%C3%A9e_Carnavalet%29_-001.jpg"
         }
        ]
       },
@@ -24672,6 +24894,1320 @@
          "source": {
           "label": "Wikipédia : François-Jean Lefebvre de La Barre",
           "url": "https://fr.wikipedia.org/wiki/François-Jean_Lefebvre_de_La_Barre"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Afscheid_van_Jean_Calas_in_de_gevangenis%2C_RP-P-OB-13.435.jpg?width=960",
+         "caption": "Les adieux de Jean Calas à sa famille, gravure de 1767 (Rijksmuseum).",
+         "credit": "CC0, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Afscheid_van_Jean_Calas_in_de_gevangenis%2C_RP-P-OB-13.435.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "montaigne",
+     "title": "Michel de Montaigne",
+     "emoji": "🗼",
+     "bonus": 20,
+     "description": "Les Essais, « Que sais-je ? », La Boétie et les cannibales.",
+     "lessons": [
+      {
+       "id": "mtg-1",
+       "title": "Les Essais : « Que sais-je ? »",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Michel de Montaigne</b> (1533-1592), noble du Périgord, apprend le <b>latin</b> comme langue maternelle : son père avait interdit qu'on lui parle autrement. En <b>1571</b>, il se retire dans la tour de son château, au milieu de sa <b>bibliothèque</b>, dont il fait graver les poutres de maximes. Il y écrit les <b>Essais</b>, publiés en 1580 (livres I et II), complétés en 1588 (livre III) et réédités après sa mort, en 1595, par sa « fille d'alliance » <b>Marie de Gournay</b>.<p>Le mot « essai » veut dire tentative, mise à l'épreuve : Montaigne essaie son jugement sur tous les sujets. Dans l'avis « Au lecteur », il prévient qu'il est lui-même la matière de son livre : c'est une œuvre de connaissance de soi, sans plan rigide. Sa devise, « <b>Que sais-je ?</b> », résume son <b>scepticisme</b> : il se méfie des certitudes et fait graver une balance en équilibre.</p><p>Il réfléchit à l'éducation (mieux vaut une tête « bien faite » que « bien pleine »), à la mort (« philosopher, c'est apprendre à mourir ») et aux coutumes. Il est aussi un homme public : il est <b>maire de Bordeaux</b> de 1581 à 1585.</p><p class=\"key\">Montaigne (1533-1592) : latin comme langue maternelle, retraite dans sa tour-bibliothèque (1571). Essais : 1580, 1588, édition posthume de 1595 par Marie de Gournay. « Essai » = tentative ; « je suis moi-même la matière de mon livre ». Devise « Que sais-je ? », scepticisme. Tête bien faite plutôt que bien pleine. Maire de Bordeaux (1581-1585).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Essais (Montaigne)",
+         "url": "https://fr.wikipedia.org/wiki/Essais_(Montaigne)"
+        },
+        {
+         "label": "Wikipédia : Michel de Montaigne",
+         "url": "https://fr.wikipedia.org/wiki/Michel_de_Montaigne"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle langue Montaigne apprend-il comme langue maternelle ?",
+         "choices": [
+          "Le latin",
+          "Le grec",
+          "L'occitan",
+          "L'italien"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Michel de Montaigne",
+          "url": "https://fr.wikipedia.org/wiki/Michel_de_Montaigne"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraissent les deux premiers livres des Essais ?",
+         "answer": 1580,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Essais (Montaigne)",
+          "url": "https://fr.wikipedia.org/wiki/Essais_(Montaigne)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que signifie le mot « essai » pour Montaigne ?",
+         "choices": [
+          "Une tentative, une mise à l'épreuve de son jugement",
+          "Un traité scientifique",
+          "Un roman",
+          "Un recueil de lois"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Essais (Montaigne)",
+          "url": "https://fr.wikipedia.org/wiki/Essais_(Montaigne)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la devise de Montaigne ?",
+         "choices": [
+          "« Que sais-je ? »",
+          "« Je pense donc je suis »",
+          "« Connais-toi toi-même »",
+          "« Écrasons l'infâme »"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Michel de Montaigne",
+          "url": "https://fr.wikipedia.org/wiki/Michel_de_Montaigne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle attitude philosophique résume cette devise ?",
+         "choices": [
+          "Le scepticisme",
+          "Le stoïcisme pur",
+          "Le fanatisme",
+          "Le matérialisme"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Michel de Montaigne",
+          "url": "https://fr.wikipedia.org/wiki/Michel_de_Montaigne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ville Montaigne administre-t-il comme maire ?",
+         "choices": [
+          "Bordeaux",
+          "Périgueux",
+          "Toulouse",
+          "Paris"
+         ],
+         "answer": 0,
+         "explain": "De 1581 à 1585.",
+         "source": {
+          "label": "Wikipédia : Michel de Montaigne",
+          "url": "https://fr.wikipedia.org/wiki/Michel_de_Montaigne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui publie l'édition posthume des Essais en 1595 ?",
+         "choices": [
+          "Marie de Gournay",
+          "Étienne de La Boétie",
+          "Henri IV",
+          "Pascal"
+         ],
+         "answer": 0,
+         "explain": "Sa « fille d'alliance ».",
+         "source": {
+          "label": "Wikipédia : Marie de Gournay",
+          "url": "https://fr.wikipedia.org/wiki/Marie_de_Gournay"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la matière des Essais, selon Montaigne lui-même ?",
+         "choices": [
+          "Lui-même",
+          "L'histoire de France",
+          "La religion",
+          "Les sciences"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Essais (Montaigne)",
+          "url": "https://fr.wikipedia.org/wiki/Essais_(Montaigne)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que veut dire préférer une tête « bien faite » à une tête « bien pleine » ?",
+         "choices": [
+          "Former le jugement plutôt qu'accumuler des connaissances",
+          "Faire du sport",
+          "Apprendre par cœur",
+          "Lire beaucoup de livres"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Michel de Montaigne",
+          "url": "https://fr.wikipedia.org/wiki/Michel_de_Montaigne"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Montaigne-Dumonstier.jpg?width=960",
+         "caption": "Michel de Montaigne, portrait attribué à Daniel Dumonstier, vers 1578.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Montaigne-Dumonstier.jpg"
+        }
+       ]
+      },
+      {
+       "id": "mtg-2",
+       "title": "La Boétie, les cannibales et l'autre",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Montaigne a vécu une amitié exceptionnelle avec <b>Étienne de La Boétie</b>, auteur du <b>Discours de la servitude volontaire</b>, qui se demande pourquoi les peuples obéissent à un tyran. La Boétie meurt en 1563, à 32 ans. Pour expliquer leur amitié, Montaigne écrit : « Parce que c'était lui, parce que c'était moi. »</p><p>Dans le chapitre « <b>Des cannibales</b> » (livre I), il évoque des Indiens du Brésil amenés à Rouen. Il renverse le regard : les Européens qui torturent au nom de la religion, en pleines guerres de Religion, sont-ils moins barbares que des peuples qui mangent leurs ennemis morts ? Il conclut que chacun appelle barbarie ce qui n'est pas de son usage. C'est l'une des premières réflexions sur le <b>relativisme culturel</b>.</p><p>Dans « Des coches » (livre III), il dénonce les violences des conquistadors au Nouveau Monde. Ces réflexions influenceront les philosophes des Lumières et plus tard l'anthropologie, notamment Claude Lévi-Strauss.</p><p class=\"key\">Amitié avec La Boétie (Discours de la servitude volontaire), mort en 1563 : « Parce que c'était lui, parce que c'était moi. » « Des cannibales » : Indiens du Brésil, chacun appelle barbarie ce qui n'est pas de son usage, relativisme culturel. « Des coches » : violences des conquistadors.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Des cannibales",
+         "url": "https://fr.wikipedia.org/wiki/Des_cannibales"
+        },
+        {
+         "label": "Wikipédia : Étienne de La Boétie",
+         "url": "https://fr.wikipedia.org/wiki/Étienne_de_La_Boétie"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel ami de Montaigne a écrit le Discours de la servitude volontaire ?",
+         "choices": [
+          "Étienne de La Boétie",
+          "Pierre de Ronsard",
+          "Joachim du Bellay",
+          "François Rabelais"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Étienne de La Boétie",
+          "url": "https://fr.wikipedia.org/wiki/Étienne_de_La_Boétie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle question pose le Discours de la servitude volontaire ?",
+         "choices": [
+          "Pourquoi les peuples obéissent-ils à un tyran ?",
+          "Comment cultiver son jardin ?",
+          "La Terre tourne-t-elle ?",
+          "Faut-il croire en Dieu ?"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Discours de la servitude volontaire",
+          "url": "https://fr.wikipedia.org/wiki/Discours_de_la_servitude_volontaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Montaigne explique-t-il son amitié avec La Boétie ?",
+         "choices": [
+          "« Parce que c'était lui, parce que c'était moi »",
+          "« Qui se ressemble s'assemble »",
+          "« Les amis de mes amis sont mes amis »",
+          "« L'amitié est une âme en deux corps »"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Étienne de La Boétie",
+          "url": "https://fr.wikipedia.org/wiki/Étienne_de_La_Boétie"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année meurt La Boétie ?",
+         "answer": 1563,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Étienne de La Boétie",
+          "url": "https://fr.wikipedia.org/wiki/Étienne_de_La_Boétie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel peuple parle le chapitre « Des cannibales » ?",
+         "choices": [
+          "Des Indiens du Brésil",
+          "Des Aztèques",
+          "Des Turcs",
+          "Des Vikings"
+         ],
+         "answer": 0,
+         "explain": "Rencontrés à Rouen.",
+         "source": {
+          "label": "Wikipédia : Des cannibales",
+          "url": "https://fr.wikipedia.org/wiki/Des_cannibales"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : quelle est la leçon principale de « Des cannibales » ?",
+         "choices": [
+          "Chacun appelle barbarie ce qui n'est pas de son usage",
+          "Les cannibales doivent être convertis",
+          "L'Europe est la seule civilisation",
+          "Il faut coloniser le Brésil"
+         ],
+         "answer": 0,
+         "explain": "Une pensée du relativisme culturel.",
+         "source": {
+          "label": "Wikipédia : Des cannibales",
+          "url": "https://fr.wikipedia.org/wiki/Des_cannibales"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pendant quelles guerres Montaigne écrit-il, qui donnent du poids à sa critique de la barbarie européenne ?",
+         "choices": [
+          "Les guerres de Religion",
+          "La guerre de Cent Ans",
+          "Les guerres d'Italie uniquement",
+          "La Fronde"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Guerres de Religion (France)",
+          "url": "https://fr.wikipedia.org/wiki/Guerres_de_Religion_(France)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel chapitre dénonce les violences des conquistadors ?",
+         "choices": [
+          "« Des coches »",
+          "« Des cannibales »",
+          "« De l'amitié »",
+          "« De l'institution des enfants »"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Essais (Montaigne)",
+          "url": "https://fr.wikipedia.org/wiki/Essais_(Montaigne)"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "rousseau",
+     "title": "Jean-Jacques Rousseau",
+     "emoji": "🌿",
+     "bonus": 20,
+     "description": "Les Discours, Du contrat social, Émile et Les Confessions.",
+     "lessons": [
+      {
+       "id": "rou-1",
+       "title": "Les Discours et Du contrat social (1762)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Jean-Jacques Rousseau</b> (1712-1778), né à <b>Genève</b>, devient célèbre en 1750 avec le <b>Discours sur les sciences et les arts</b>, qui remporte le concours de l'académie de Dijon en soutenant que le progrès des arts a corrompu les mœurs. Dans le <b>Discours sur l'origine de l'inégalité</b> (1755), il imagine un <b>état de nature</b> où l'homme était libre et bon ; c'est la <b>propriété</b>, quand le premier homme enclôt un terrain et dit « ceci est à moi », qui fait naître l'inégalité.<b>Du contrat social</b> (1762) s'ouvre sur une phrase célèbre : « L'homme est né libre, et partout il est dans les fers. » Rousseau cherche une forme d'association où chacun, en s'unissant à tous, reste aussi libre qu'avant. La solution est le <b>contrat social</b> : chacun se soumet à la <b>volonté générale</b>, qui vise l'intérêt commun et n'est pas la somme des intérêts particuliers. Le peuple est <b>souverain</b>.<p>Rousseau se brouille avec les autres philosophes des Lumières, notamment <b>Voltaire</b>, qui se moque de son éloge de l'état de nature. Ses idées inspireront les révolutionnaires de 1789.</p><p class=\"key\">Rousseau (1712-1778), né à Genève. Discours sur les sciences et les arts (1750, prix de Dijon). Discours sur l'origine de l'inégalité (1755) : état de nature, la propriété source de l'inégalité. Du contrat social (1762) : « L'homme est né libre, et partout il est dans les fers », volonté générale, souveraineté du peuple. Brouille avec Voltaire.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Du contrat social",
+         "url": "https://fr.wikipedia.org/wiki/Du_contrat_social"
+        },
+        {
+         "label": "Wikipédia : Discours sur l'origine et les fondements de l'inégalité parmi les hommes",
+         "url": "https://fr.wikipedia.org/wiki/Discours_sur_l'origine_et_les_fondements_de_l'inégalité_parmi_les_hommes"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville est né Rousseau ?",
+         "choices": [
+          "Genève",
+          "Paris",
+          "Lausanne",
+          "Lyon"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jean-Jacques Rousseau",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que soutient le Discours sur les sciences et les arts ?",
+         "choices": [
+          "Le progrès des arts et des sciences a corrompu les mœurs",
+          "Les sciences rendent l'homme meilleur",
+          "Il faut supprimer la monarchie",
+          "La religion est inutile"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Discours sur les sciences et les arts",
+          "url": "https://fr.wikipedia.org/wiki/Discours_sur_les_sciences_et_les_arts"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Selon le second Discours, qu'est-ce qui fait naître l'inégalité ?",
+         "choices": [
+          "La propriété",
+          "La religion",
+          "La nature",
+          "Le climat"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Discours sur l'origine et les fondements de l'inégalité parmi les hommes",
+          "url": "https://fr.wikipedia.org/wiki/Discours_sur_l'origine_et_les_fondements_de_l'inégalité_parmi_les_hommes"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît Du contrat social ?",
+         "answer": 1762,
+         "tolerance": 0,
+         "explain": "La même année qu'Émile.",
+         "source": {
+          "label": "Wikipédia : Du contrat social",
+          "url": "https://fr.wikipedia.org/wiki/Du_contrat_social"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'ouvre Du contrat social ?",
+         "choices": [
+          "« L'homme est né libre, et partout il est dans les fers »",
+          "« Que sais-je ? »",
+          "« Il faut cultiver notre jardin »",
+          "« Je pense, donc je suis »"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Du contrat social",
+          "url": "https://fr.wikipedia.org/wiki/Du_contrat_social"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quoi chacun se soumet-il dans le contrat social ?",
+         "choices": [
+          "À la volonté générale",
+          "À la volonté du roi",
+          "À la loi divine",
+          "À la majorité des riches"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Volonté générale",
+          "url": "https://fr.wikipedia.org/wiki/Volonté_générale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : la volonté générale est-elle la somme des intérêts particuliers ?",
+         "choices": [
+          "Non, elle vise l'intérêt commun",
+          "Oui, exactement",
+          "Oui, si tout le monde vote",
+          "Non, c'est la volonté du chef"
+         ],
+         "answer": 0,
+         "explain": "Rousseau distingue volonté générale et « volonté de tous ».",
+         "source": {
+          "label": "Wikipédia : Volonté générale",
+          "url": "https://fr.wikipedia.org/wiki/Volonté_générale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui détient la souveraineté selon Rousseau ?",
+         "choices": [
+          "Le peuple",
+          "Le roi",
+          "Les philosophes",
+          "L'Église"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Du contrat social",
+          "url": "https://fr.wikipedia.org/wiki/Du_contrat_social"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec quel philosophe des Lumières Rousseau est-il célèbrement brouillé ?",
+         "choices": [
+          "Voltaire",
+          "Montesquieu",
+          "Condorcet",
+          "Kant"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jean-Jacques Rousseau",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_WGA12360.jpg?width=960",
+         "caption": "Jean-Jacques Rousseau au pastel par Maurice Quentin de La Tour, 1753.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_WGA12360.jpg"
+        }
+       ]
+      },
+      {
+       "id": "rou-2",
+       "title": "Émile, La Nouvelle Héloïse et Les Confessions",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Julie ou la Nouvelle Héloïse</b> (1761), roman par lettres, raconte l'amour impossible entre Julie et son précepteur <b>Saint-Preux</b> sur les rives du lac Léman. C'est l'un des plus grands succès de librairie du siècle. <b>Émile ou De l'éducation</b> (1762) décrit l'éducation idéale d'un enfant, au plus près de la nature, en suivant ses étapes de développement.<b>Émile</b>, à cause de la « Profession de foi du vicaire savoyard », jugée contraire à la religion, est condamné et brûlé. Rousseau doit fuir et vit des années d'errance. Paradoxe souvent relevé : ce penseur de l'éducation a abandonné ses <b>cinq enfants</b>, nés de sa compagne <b>Thérèse Levasseur</b>, à l'hospice des Enfants-Trouvés.<p>Dans <b>Les Confessions</b>, publiées après sa mort, il raconte sa vie avec une sincérité nouvelle, jusqu'à ses fautes : c'est l'un des textes fondateurs de l'<b>autobiographie</b> moderne. <b>Les Rêveries du promeneur solitaire</b>, son dernier livre, célèbrent la nature et la méditation. Il meurt en 1778 à Ermenonville et entre au <b>Panthéon</b> en 1794.</p><p class=\"key\">La Nouvelle Héloïse (1761) : roman par lettres, Julie et Saint-Preux, immense succès. Émile ou De l'éducation (1762) : éducation selon la nature ; condamné et brûlé, fuite. Cinq enfants abandonnés (Thérèse Levasseur). Les Confessions (posthumes) : autobiographie moderne. Les Rêveries du promeneur solitaire. Panthéon (1794).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Les Confessions (Rousseau)",
+         "url": "https://fr.wikipedia.org/wiki/Les_Confessions_(Rousseau)"
+        },
+        {
+         "label": "Wikipédia : Émile ou De l'éducation",
+         "url": "https://fr.wikipedia.org/wiki/Émile_ou_De_l'éducation"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle forme a La Nouvelle Héloïse ?",
+         "choices": [
+          "Un roman par lettres",
+          "Un poème épique",
+          "Une pièce de théâtre",
+          "Un traité politique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Julie ou la Nouvelle Héloïse",
+          "url": "https://fr.wikipedia.org/wiki/Julie_ou_la_Nouvelle_Héloïse"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle l'amant de Julie dans La Nouvelle Héloïse ?",
+         "choices": [
+          "Saint-Preux",
+          "Émile",
+          "Candide",
+          "Valmont"
+         ],
+         "answer": 0,
+         "explain": "Valmont est dans Les Liaisons dangereuses.",
+         "source": {
+          "label": "Wikipédia : Julie ou la Nouvelle Héloïse",
+          "url": "https://fr.wikipedia.org/wiki/Julie_ou_la_Nouvelle_Héloïse"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quoi traite Émile ?",
+         "choices": [
+          "De l'éducation",
+          "De la politique",
+          "De la religion uniquement",
+          "De la botanique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Émile ou De l'éducation",
+          "url": "https://fr.wikipedia.org/wiki/Émile_ou_De_l'éducation"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel passage d'Émile provoque sa condamnation ?",
+         "choices": [
+          "La Profession de foi du vicaire savoyard",
+          "La description de l'état de nature",
+          "Le portrait de Sophie",
+          "Le chapitre sur les sciences"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Émile ou De l'éducation",
+          "url": "https://fr.wikipedia.org/wiki/Émile_ou_De_l'éducation"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : quel paradoxe reproche-t-on souvent à Rousseau ?",
+         "choices": [
+          "Penseur de l'éducation, il a abandonné ses cinq enfants",
+          "Ennemi des livres, il en a beaucoup écrit",
+          "Genevois, il détestait la Suisse",
+          "Philosophe, il ne savait pas lire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jean-Jacques Rousseau",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel genre littéraire Les Confessions contribuent-elles à fonder ?",
+         "choices": [
+          "L'autobiographie moderne",
+          "Le roman policier",
+          "La science-fiction",
+          "Le conte philosophique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Confessions (Rousseau)",
+          "url": "https://fr.wikipedia.org/wiki/Les_Confessions_(Rousseau)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le dernier livre de Rousseau ?",
+         "choices": [
+          "Les Rêveries du promeneur solitaire",
+          "Du contrat social",
+          "Émile",
+          "La Nouvelle Héloïse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Rêveries du promeneur solitaire",
+          "url": "https://fr.wikipedia.org/wiki/Les_Rêveries_du_promeneur_solitaire"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Rousseau entre-t-il au Panthéon ?",
+         "answer": 1794,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jean-Jacques Rousseau",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où se déroule La Nouvelle Héloïse ?",
+         "choices": [
+          "Au bord du lac Léman",
+          "À Paris",
+          "En Italie",
+          "Sur une île déserte"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Julie ou la Nouvelle Héloïse",
+          "url": "https://fr.wikipedia.org/wiki/Julie_ou_la_Nouvelle_Héloïse"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "stendhal",
+     "title": "Stendhal",
+     "emoji": "🟥",
+     "bonus": 20,
+     "description": "Le Rouge et le Noir, La Chartreuse de Parme et la cristallisation.",
+     "lessons": [
+      {
+       "id": "std-1",
+       "title": "Le Rouge et le Noir (1830)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Stendhal</b>, de son vrai nom <b>Henri Beyle</b> (1783-1842), né à Grenoble, a suivi Napoléon dans ses campagnes. <b>Le Rouge et le Noir</b> (1830), sous-titré « Chronique de 1830 », s'inspire d'un fait divers réel, l'affaire Berthet. <b>Julien Sorel</b>, fils ambitieux d'un charpentier de Verrières, admirateur secret de Napoléon, devient précepteur chez le maire, M. de Rênal, et séduit sa femme, <b>Madame de Rênal</b>.<p>Il passe ensuite par le séminaire de Besançon, puis devient secrétaire du marquis de La Mole à Paris et séduit sa fille, l'orgueilleuse <b>Mathilde</b>. Sur le point d'épouser Mathilde, il est dénoncé par une lettre de Madame de Rênal. Fou de rage, il lui tire dessus dans une église. Condamné à mort, il refuse de se défendre et est <b>guillotiné</b>.</p><p>Le titre est souvent interprété comme l'opposition entre l'armée (le rouge) et l'Église (le noir), deux voies d'ascension sociale. Stendhal y définit aussi le roman comme « un miroir qu'on promène le long d'un chemin ».</p><p class=\"key\">Stendhal (Henri Beyle, 1783-1842), né à Grenoble. Le Rouge et le Noir (1830), « Chronique de 1830 », inspiré de l'affaire Berthet. Julien Sorel, fils de charpentier, Verrières, Madame de Rênal, séminaire de Besançon, Mathilde de La Mole. Coup de feu, guillotine. Rouge (armée) et noir (Église). Le roman comme miroir.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Le Rouge et le Noir",
+         "url": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel est le vrai nom de Stendhal ?",
+         "choices": [
+          "Henri Beyle",
+          "Henri Brulard",
+          "Marie-Henri de La Mole",
+          "Julien Sorel"
+         ],
+         "answer": 0,
+         "explain": "Henri Brulard est le héros de son autobiographie.",
+         "source": {
+          "label": "Wikipédia : Stendhal",
+          "url": "https://fr.wikipedia.org/wiki/Stendhal"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît Le Rouge et le Noir ?",
+         "answer": 1830,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Rouge et le Noir",
+          "url": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le métier du père de Julien Sorel ?",
+         "choices": [
+          "Charpentier",
+          "Paysan",
+          "Notaire",
+          "Soldat"
+         ],
+         "answer": 0,
+         "explain": "Il possède une scierie.",
+         "source": {
+          "label": "Wikipédia : Le Rouge et le Noir",
+          "url": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel héros Julien Sorel admire-t-il en secret ?",
+         "choices": [
+          "Napoléon",
+          "Louis XVIII",
+          "Robespierre",
+          "Charlemagne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Julien Sorel",
+          "url": "https://fr.wikipedia.org/wiki/Julien_Sorel"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle femme Julien séduit-il en premier, comme précepteur ?",
+         "choices": [
+          "Madame de Rênal",
+          "Mathilde de La Mole",
+          "Clélia Conti",
+          "La Sanseverina"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Rouge et le Noir",
+          "url": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment finit Julien Sorel ?",
+         "choices": [
+          "Guillotiné",
+          "Tué en duel",
+          "Marié à Mathilde",
+          "Évêque de Besançon"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Julien Sorel",
+          "url": "https://fr.wikipedia.org/wiki/Julien_Sorel"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que symbolisent souvent le rouge et le noir du titre ?",
+         "choices": [
+          "L'armée et l'Église, deux voies d'ascension sociale",
+          "Le sang et la mort",
+          "Le jour et la nuit",
+          "La roulette et le jeu"
+         ],
+         "answer": 0,
+         "explain": "L'interprétation la plus courante, Stendhal ne l'a pas expliquée.",
+         "source": {
+          "label": "Wikipédia : Le Rouge et le Noir",
+          "url": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Stendhal définit-il le roman ?",
+         "choices": [
+          "Un miroir qu'on promène le long d'un chemin",
+          "Une lampe dans la nuit",
+          "Un tableau de famille",
+          "Une fenêtre sur le rêve"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Rouge et le Noir",
+          "url": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quoi s'inspire Le Rouge et le Noir ?",
+         "choices": [
+          "D'un fait divers réel, l'affaire Berthet",
+          "De la vie de Napoléon",
+          "D'une pièce de Shakespeare",
+          "D'un conte de Voltaire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Rouge et le Noir",
+          "url": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stendhal.jpg?width=960",
+         "caption": "Stendhal peint par Olof Johan Södermark, 1840.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Stendhal.jpg"
+        }
+       ]
+      },
+      {
+       "id": "std-2",
+       "title": "La Chartreuse de Parme et la cristallisation",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>La Chartreuse de Parme</b> (1839), dictée en une cinquantaine de jours, suit le jeune Italien <b>Fabrice del Dongo</b>. Enthousiaste, il part rejoindre Napoléon et assiste à la bataille de <b>Waterloo</b> sans rien y comprendre : Stendhal décrit la bataille du point de vue confus d'un individu, une scène célèbre. À Parme, protégé par sa tante, la <b>duchesse Sanseverina</b>, et le comte Mosca, il est emprisonné dans la tour Farnèse, où il tombe amoureux de <b>Clélia Conti</b>, la fille du gouverneur. Balzac salue le roman dans un long article.<p>Dans l'essai <b>De l'amour</b> (1822), Stendhal décrit la <b>cristallisation</b> : comme un rameau jeté dans une mine de sel de Salzbourg se couvre de cristaux brillants, l'amoureux pare l'être aimé de mille perfections imaginaires.</p><p>Lors d'un voyage à <b>Florence</b> en 1817, il raconte avoir été pris de vertiges devant tant de chefs-d'œuvre : on parle depuis du « <b>syndrome de Stendhal</b> ». Consul de France à Civitavecchia, il aimait tant l'Italie qu'il fit graver sur sa tombe : « Arrigo Beyle, Milanese ».</p><p class=\"key\">La Chartreuse de Parme (1839), écrite en une cinquantaine de jours : Fabrice del Dongo, Waterloo vu de l'intérieur, la Sanseverina, Mosca, la tour Farnèse, Clélia Conti. De l'amour (1822) : la cristallisation (rameau de Salzbourg). Syndrome de Stendhal (Florence, 1817). Épitaphe « Arrigo Beyle, Milanese ».</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : La Chartreuse de Parme",
+         "url": "https://fr.wikipedia.org/wiki/La_Chartreuse_de_Parme"
+        },
+        {
+         "label": "Wikipédia : Syndrome de Stendhal",
+         "url": "https://fr.wikipedia.org/wiki/Syndrome_de_Stendhal"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraît La Chartreuse de Parme ?",
+         "answer": 1839,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Chartreuse de Parme",
+          "url": "https://fr.wikipedia.org/wiki/La_Chartreuse_de_Parme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le héros de La Chartreuse de Parme ?",
+         "choices": [
+          "Fabrice del Dongo",
+          "Julien Sorel",
+          "Lucien Leuwen",
+          "Octave de Malivert"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Chartreuse de Parme",
+          "url": "https://fr.wikipedia.org/wiki/La_Chartreuse_de_Parme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle bataille Fabrice assiste-t-il sans la comprendre ?",
+         "choices": [
+          "Waterloo",
+          "Austerlitz",
+          "Marengo",
+          "Wagram"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Chartreuse de Parme",
+          "url": "https://fr.wikipedia.org/wiki/La_Chartreuse_de_Parme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : qu'a de novateur la scène de Waterloo dans La Chartreuse de Parme ?",
+         "choices": [
+          "Elle montre la bataille du point de vue confus d'un individu",
+          "Elle est racontée par Napoléon",
+          "Elle est écrite en vers",
+          "Elle décrit une victoire française"
+         ],
+         "answer": 0,
+         "explain": "Tolstoï s'en inspirera pour Guerre et Paix.",
+         "source": {
+          "label": "Wikipédia : La Chartreuse de Parme",
+          "url": "https://fr.wikipedia.org/wiki/La_Chartreuse_de_Parme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De qui Fabrice tombe-t-il amoureux dans la tour Farnèse ?",
+         "choices": [
+          "Clélia Conti",
+          "La Sanseverina",
+          "Mathilde de La Mole",
+          "Madame de Rênal"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Chartreuse de Parme",
+          "url": "https://fr.wikipedia.org/wiki/La_Chartreuse_de_Parme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "En combien de temps environ Stendhal dicte-t-il La Chartreuse de Parme ?",
+         "choices": [
+          "Une cinquantaine de jours",
+          "Dix ans",
+          "Une semaine",
+          "Trois ans"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Chartreuse de Parme",
+          "url": "https://fr.wikipedia.org/wiki/La_Chartreuse_de_Parme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que désigne la « cristallisation » chez Stendhal ?",
+         "choices": [
+          "Le fait de parer l'être aimé de perfections imaginaires",
+          "La fin d'un amour",
+          "Un procédé chimique",
+          "Le style de ses phrases"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : De l'amour (Stendhal)",
+          "url": "https://fr.wikipedia.org/wiki/De_l'amour_(Stendhal)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que le « syndrome de Stendhal » ?",
+         "choices": [
+          "Un malaise devant une profusion d'œuvres d'art",
+          "Une passion pour Napoléon",
+          "Une peur des voyages",
+          "Une maladie des écrivains"
+         ],
+         "answer": 0,
+         "explain": "Ressenti à Florence en 1817.",
+         "source": {
+          "label": "Wikipédia : Syndrome de Stendhal",
+          "url": "https://fr.wikipedia.org/wiki/Syndrome_de_Stendhal"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel écrivain salue La Chartreuse de Parme dans un long article ?",
+         "choices": [
+          "Balzac",
+          "Hugo",
+          "Flaubert",
+          "Zola"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Chartreuse de Parme",
+          "url": "https://fr.wikipedia.org/wiki/La_Chartreuse_de_Parme"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "rimbaud",
+     "title": "Arthur Rimbaud",
+     "emoji": "🚣",
+     "bonus": 20,
+     "description": "Du Dormeur du val aux Illuminations, puis le silence.",
+     "lessons": [
+      {
+       "id": "rim-1",
+       "title": "Les poèmes de l'adolescence et la Lettre du voyant",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Arthur Rimbaud</b> (1854-1891), né à <b>Charleville</b>, écrit presque toute son œuvre entre 15 et 20 ans. En 1870, il fugue plusieurs fois et compose « <b>Le Dormeur du val</b> » : un jeune soldat semble dormir dans un vallon paisible, mais le dernier vers révèle « deux trous rouges au côté droit ». Il écrit aussi « <b>Ma Bohème</b> », sur ses vagabondages.<p>Le <b>15 mai 1871</b>, dans la « <b>Lettre du voyant</b> » adressée à Paul Demeny, il affirme que le poète doit se faire <b>voyant</b> par un long « dérèglement de tous les sens », et lance : « <b>Je est un autre</b> ». Dans le sonnet « <b>Voyelles</b> », il attribue une couleur à chaque voyelle : A noir, E blanc, I rouge, U vert, O bleu.</p><p>Il envoie ses poèmes à <b>Verlaine</b>, qui l'invite à Paris en septembre 1871. Il y apporte « <b>Le Bateau ivre</b> », cent alexandrins où un bateau qui a perdu ses haleurs dérive dans des visions éblouissantes.</p><p class=\"key\">Rimbaud (1854-1891), Charleville, œuvre écrite entre 15 et 20 ans. « Le Dormeur du val » (1870) : le soldat mort, « deux trous rouges ». « Ma Bohème ». Lettre du voyant (15 mai 1871) : dérèglement de tous les sens, « Je est un autre ». « Voyelles » : A noir, E blanc, I rouge, U vert, O bleu. « Le Bateau ivre », 100 alexandrins, arrivée chez Verlaine (1871).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Arthur Rimbaud",
+         "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+        },
+        {
+         "label": "Wikipédia : Le Dormeur du val",
+         "url": "https://fr.wikipedia.org/wiki/Le_Dormeur_du_val"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville est né Rimbaud ?",
+         "choices": [
+          "Charleville",
+          "Metz",
+          "Reims",
+          "Paris"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Arthur Rimbaud",
+          "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que découvre-t-on à la fin du « Dormeur du val » ?",
+         "choices": [
+          "Le soldat est mort",
+          "Le soldat rêve de sa mère",
+          "Le soldat est un enfant",
+          "Le val est en feu"
+         ],
+         "answer": 0,
+         "explain": "« Deux trous rouges au côté droit ».",
+         "source": {
+          "label": "Wikipédia : Le Dormeur du val",
+          "url": "https://fr.wikipedia.org/wiki/Le_Dormeur_du_val"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Rimbaud écrit-il la Lettre du voyant ?",
+         "answer": 1871,
+         "tolerance": 0,
+         "explain": "Le 15 mai 1871.",
+         "source": {
+          "label": "Wikipédia : Lettres du voyant",
+          "url": "https://fr.wikipedia.org/wiki/Lettres_du_voyant"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle formule célèbre figure dans la Lettre du voyant ?",
+         "choices": [
+          "« Je est un autre »",
+          "« Que sais-je ? »",
+          "« L'enfer, c'est les autres »",
+          "« Changer la vie »"
+         ],
+         "answer": 0,
+         "explain": "« Changer la vie » est aussi de Rimbaud, mais dans Une saison en enfer.",
+         "source": {
+          "label": "Wikipédia : Lettres du voyant",
+          "url": "https://fr.wikipedia.org/wiki/Lettres_du_voyant"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment le poète doit-il se faire voyant, selon Rimbaud ?",
+         "choices": [
+          "Par un long dérèglement de tous les sens",
+          "Par la prière",
+          "Par l'étude du latin",
+          "Par le voyage en Orient"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Lettres du voyant",
+          "url": "https://fr.wikipedia.org/wiki/Lettres_du_voyant"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle couleur Rimbaud attribue-t-il au A dans « Voyelles » ?",
+         "choices": [
+          "Noir",
+          "Rouge",
+          "Bleu",
+          "Blanc"
+         ],
+         "answer": 0,
+         "explain": "A noir, E blanc, I rouge, U vert, O bleu.",
+         "source": {
+          "label": "Wikipédia : Voyelles (sonnet)",
+          "url": "https://fr.wikipedia.org/wiki/Voyelles_(sonnet)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel poète invite Rimbaud à Paris en 1871 ?",
+         "choices": [
+          "Paul Verlaine",
+          "Victor Hugo",
+          "Stéphane Mallarmé",
+          "Théophile Gautier"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Paul Verlaine",
+          "url": "https://fr.wikipedia.org/wiki/Paul_Verlaine"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de vers compte « Le Bateau ivre » ?",
+         "answer": 100,
+         "tolerance": 0,
+         "explain": "25 quatrains d'alexandrins.",
+         "source": {
+          "label": "Wikipédia : Le Bateau ivre",
+          "url": "https://fr.wikipedia.org/wiki/Le_Bateau_ivre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : quel effet produit la fin du « Dormeur du val » ?",
+         "choices": [
+          "Un retournement brutal qui dénonce la guerre",
+          "Une fin heureuse",
+          "Une énigme sans réponse",
+          "Un appel à la vengeance"
+         ],
+         "answer": 0,
+         "explain": "Toute la douceur du poème prépare ce choc.",
+         "source": {
+          "label": "Wikipédia : Le Dormeur du val",
+          "url": "https://fr.wikipedia.org/wiki/Le_Dormeur_du_val"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Carjat_Arthur_Rimbaud_1872.jpg?width=960",
+         "caption": "Arthur Rimbaud photographié par Étienne Carjat, vers 1872.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Carjat_Arthur_Rimbaud_1872.jpg"
+        }
+       ]
+      },
+      {
+       "id": "rim-2",
+       "title": "Une saison en enfer, les Illuminations et le silence",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>La liaison tumultueuse de Rimbaud et Verlaine les mène à Londres et à Bruxelles. En <b>juillet 1873</b>, à Bruxelles, Verlaine, ivre, tire deux coups de revolver sur Rimbaud et le blesse au poignet. Verlaine est condamné à <b>deux ans de prison</b>.</p><p>La même année, Rimbaud publie à compte d'auteur <b>Une saison en enfer</b>, le seul livre qu'il ait lui-même fait éditer, récit en prose poétique d'une crise intérieure. Les <b>Illuminations</b>, poèmes en prose visionnaires, sont publiées en 1886 par les soins de Verlaine, sans que Rimbaud s'en soucie.</p><p>Car vers <b>20 ans</b>, Rimbaud cesse d'écrire. Il voyage, puis devient commerçant en Afrique de l'Est, à <b>Harar</b>, en Éthiopie, où il fait notamment du commerce d'armes. Atteint d'une tumeur au genou, il est rapatrié, amputé de la jambe et meurt à <b>Marseille</b> en <b>1891</b>, à 37 ans, sans connaître la célébrité qui grandissait à Paris.</p><p class=\"key\">Juillet 1873, Bruxelles : Verlaine tire sur Rimbaud (poignet), deux ans de prison. Une saison en enfer (1873) : seul livre publié par Rimbaud lui-même. Illuminations : poèmes en prose publiés par Verlaine en 1886. Silence vers 20 ans, commerce à Harar (Éthiopie). Amputé, mort à Marseille (1891), à 37 ans.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Une saison en enfer",
+         "url": "https://fr.wikipedia.org/wiki/Une_saison_en_enfer"
+        },
+        {
+         "label": "Wikipédia : Illuminations (Rimbaud)",
+         "url": "https://fr.wikipedia.org/wiki/Illuminations_(Rimbaud)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Où Verlaine tire-t-il sur Rimbaud en 1873 ?",
+         "choices": [
+          "À Bruxelles",
+          "À Londres",
+          "À Paris",
+          "À Charleville"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Arthur Rimbaud",
+          "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle peine Verlaine est-il condamné ?",
+         "choices": [
+          "Deux ans de prison",
+          "Une amende",
+          "L'exil",
+          "Six mois avec sursis"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Paul Verlaine",
+          "url": "https://fr.wikipedia.org/wiki/Paul_Verlaine"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît Une saison en enfer ?",
+         "answer": 1873,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Une saison en enfer",
+          "url": "https://fr.wikipedia.org/wiki/Une_saison_en_enfer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle particularité a Une saison en enfer ?",
+         "choices": [
+          "C'est le seul livre publié par Rimbaud lui-même",
+          "C'est un recueil de sonnets",
+          "Il a été écrit par Verlaine",
+          "Il a été brûlé avant publication"
+         ],
+         "answer": 0,
+         "explain": "À compte d'auteur.",
+         "source": {
+          "label": "Wikipédia : Une saison en enfer",
+          "url": "https://fr.wikipedia.org/wiki/Une_saison_en_enfer"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui publie les Illuminations en 1886 ?",
+         "choices": [
+          "Verlaine",
+          "Rimbaud lui-même",
+          "Mallarmé",
+          "Hugo"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Illuminations (Rimbaud)",
+          "url": "https://fr.wikipedia.org/wiki/Illuminations_(Rimbaud)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle forme ont les Illuminations ?",
+         "choices": [
+          "Des poèmes en prose",
+          "Des sonnets",
+          "Une tragédie",
+          "Un roman"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Illuminations (Rimbaud)",
+          "url": "https://fr.wikipedia.org/wiki/Illuminations_(Rimbaud)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville d'Éthiopie Rimbaud fait-il du commerce ?",
+         "choices": [
+          "Harar",
+          "Addis-Abeba",
+          "Aden",
+          "Djibouti"
+         ],
+         "answer": 0,
+         "explain": "Aden, au Yémen, fut aussi une étape.",
+         "source": {
+          "label": "Wikipédia : Arthur Rimbaud",
+          "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+         }
+        },
+        {
+         "type": "number",
+         "q": "À quel âge Rimbaud meurt-il ?",
+         "answer": 37,
+         "tolerance": 0,
+         "explain": "À Marseille, en 1891.",
+         "source": {
+          "label": "Wikipédia : Arthur Rimbaud",
+          "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : qu'a de singulier la carrière littéraire de Rimbaud ?",
+         "choices": [
+          "Il cesse d'écrire vers 20 ans et devient commerçant",
+          "Il n'a écrit qu'après 40 ans",
+          "Il a écrit uniquement en latin",
+          "Il a été académicien"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Arthur Rimbaud",
+          "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
          }
         }
        ]
@@ -53609,6 +55145,14 @@
           "url": "https://fr.wikipedia.org/wiki/Essai_sur_le_don"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Emile_Durkheim_in_%22a_collection_of_essays%2C_with_translations_and_a_bibliography%22_%28cropped%29.jpg?width=960",
+         "caption": "Émile Durkheim.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Emile_Durkheim_in_%22a_collection_of_essays%2C_with_translations_and_a_bibliography%22_%28cropped%29.jpg"
+        }
        ]
       },
       {
@@ -53757,8 +55301,8 @@
        "html": "<p>Dans <b>Le Suicide</b> (1897), Durkheim choisit l'acte qui semble le plus individuel pour montrer la force du social. À partir de <b>statistiques</b>, il constate que les <b>taux de suicide</b> sont stables d'une année sur l'autre et varient selon les groupes : les protestants se suicident alors plus que les catholiques, les célibataires plus que les gens mariés, et le taux baisse en temps de guerre.</p><p>Il en conclut que le suicide dépend de l'<b>intégration</b> de l'individu dans des groupes et de la <b>régulation</b> de ses désirs par des normes. Il distingue le suicide <b>égoïste</b> (trop peu d'intégration), <b>altruiste</b> (trop d'intégration, comme le soldat qui se sacrifie), <b>anomique</b> (trop peu de régulation, par exemple lors de crises économiques) et, dans une note, <b>fataliste</b> (trop de régulation).</p><p>Dans <b>Les Formes élémentaires de la vie religieuse</b> (1912), il étudie le <b>totémisme</b> des Aborigènes d'Australie. La religion repose sur la séparation entre le <b>sacré</b> et le <b>profane</b> ; en adorant le totem, le groupe se célèbre lui-même. Durkheim meurt en 1917, très affecté par la mort de son fils au front.</p><p class=\"key\">Le Suicide (1897) : statistiques, taux stables, variations selon les groupes (protestants plus que catholiques, célibataires plus que mariés). Intégration et régulation. Suicide égoïste, altruiste, anomique, fataliste. Les Formes élémentaires de la vie religieuse (1912) : totémisme australien, sacré et profane.</p>",
        "sources": [
         {
-         "label": "Wikipédia : Le Suicide (Durkheim)",
-         "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+         "label": "Wikipédia : Le Suicide",
+         "url": "https://fr.wikipedia.org/wiki/Le_Suicide"
         },
         {
          "label": "Wikipédia : Les Formes élémentaires de la vie religieuse",
@@ -53773,8 +55317,8 @@
          "tolerance": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Le Suicide (Durkheim)",
-          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+          "label": "Wikipédia : Le Suicide",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide"
          }
         },
         {
@@ -53789,8 +55333,8 @@
          "answer": 0,
          "explain": "S'il montre que même le suicide a des causes sociales, sa méthode est prouvée.",
          "source": {
-          "label": "Wikipédia : Le Suicide (Durkheim)",
-          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+          "label": "Wikipédia : Le Suicide",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide"
          }
         },
         {
@@ -53805,8 +55349,8 @@
          "answer": 0,
          "explain": "Il l'explique par une intégration religieuse plus faible.",
          "source": {
-          "label": "Wikipédia : Le Suicide (Durkheim)",
-          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+          "label": "Wikipédia : Le Suicide",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide"
          }
         },
         {
@@ -53821,8 +55365,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Le Suicide (Durkheim)",
-          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+          "label": "Wikipédia : Le Suicide",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide"
          }
         },
         {
@@ -53837,8 +55381,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Le Suicide (Durkheim)",
-          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+          "label": "Wikipédia : Le Suicide",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide"
          }
         },
         {
@@ -53853,8 +55397,8 @@
          "answer": 0,
          "explain": "Excès d'intégration : le groupe passe avant la vie de l'individu.",
          "source": {
-          "label": "Wikipédia : Le Suicide (Durkheim)",
-          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+          "label": "Wikipédia : Le Suicide",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide"
          }
         },
         {
@@ -53869,8 +55413,8 @@
          "answer": 0,
          "explain": "Les normes ne règlent plus les désirs.",
          "source": {
-          "label": "Wikipédia : Le Suicide (Durkheim)",
-          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+          "label": "Wikipédia : Le Suicide",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide"
          }
         },
         {
@@ -54062,6 +55606,14 @@
           "url": "https://fr.wikipedia.org/wiki/L'Éthique_protestante_et_l'esprit_du_capitalisme"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Max_Weber%2C_1918.jpg?width=960",
+         "caption": "Max Weber en 1918, photographié par Ernst Gottmann.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Max_Weber%2C_1918.jpg"
+        }
        ]
       },
       {
@@ -54093,8 +55645,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Domination (sociologie)",
-          "url": "https://fr.wikipedia.org/wiki/Domination_(sociologie)"
+          "label": "Wikipédia : Max Weber",
+          "url": "https://fr.wikipedia.org/wiki/Max_Weber"
          }
         },
         {
@@ -54109,8 +55661,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Domination (sociologie)",
-          "url": "https://fr.wikipedia.org/wiki/Domination_(sociologie)"
+          "label": "Wikipédia : Max Weber",
+          "url": "https://fr.wikipedia.org/wiki/Max_Weber"
          }
         },
         {
@@ -54125,8 +55677,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Domination (sociologie)",
-          "url": "https://fr.wikipedia.org/wiki/Domination_(sociologie)"
+          "label": "Wikipédia : Max Weber",
+          "url": "https://fr.wikipedia.org/wiki/Max_Weber"
          }
         },
         {
@@ -54141,8 +55693,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Domination (sociologie)",
-          "url": "https://fr.wikipedia.org/wiki/Domination_(sociologie)"
+          "label": "Wikipédia : Max Weber",
+          "url": "https://fr.wikipedia.org/wiki/Max_Weber"
          }
         },
         {
@@ -54514,6 +56066,14 @@
           "url": "https://fr.wikipedia.org/wiki/De_la_démocratie_en_Amérique"
          }
         }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexis_de_tocqueville.jpg?width=960",
+         "caption": "Alexis de Tocqueville peint par Théodore Chassériau, 1850.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Alexis_de_tocqueville.jpg"
+        }
        ]
       },
       {
@@ -54671,8 +56231,8 @@
          "url": "https://fr.wikipedia.org/wiki/Pierre_Bourdieu"
         },
         {
-         "label": "Wikipédia : Les Héritiers (essai)",
-         "url": "https://fr.wikipedia.org/wiki/Les_Héritiers_(essai)"
+         "label": "Wikipédia : Les Héritiers (sociologie)",
+         "url": "https://fr.wikipedia.org/wiki/Les_Héritiers_(sociologie)"
         }
        ],
        "questions": [
@@ -54699,8 +56259,8 @@
          "tolerance": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Les Héritiers (essai)",
-          "url": "https://fr.wikipedia.org/wiki/Les_Héritiers_(essai)"
+          "label": "Wikipédia : Les Héritiers (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/Les_Héritiers_(sociologie)"
          }
         },
         {
@@ -54779,8 +56339,8 @@
          "answer": 0,
          "explain": "L'héritage social est transformé en mérite apparent.",
          "source": {
-          "label": "Wikipédia : Les Héritiers (essai)",
-          "url": "https://fr.wikipedia.org/wiki/Les_Héritiers_(essai)"
+          "label": "Wikipédia : Les Héritiers (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/Les_Héritiers_(sociologie)"
          }
         },
         {
@@ -54813,8 +56373,8 @@
          "url": "https://fr.wikipedia.org/wiki/La_Distinction"
         },
         {
-         "label": "Wikipédia : Habitus",
-         "url": "https://fr.wikipedia.org/wiki/Habitus"
+         "label": "Wikipédia : Habitus (sociologie)",
+         "url": "https://fr.wikipedia.org/wiki/Habitus_(sociologie)"
         }
        ],
        "questions": [
@@ -54857,8 +56417,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Habitus",
-          "url": "https://fr.wikipedia.org/wiki/Habitus"
+          "label": "Wikipédia : Habitus (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/Habitus_(sociologie)"
          }
         },
         {
@@ -54921,8 +56481,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Habitus",
-          "url": "https://fr.wikipedia.org/wiki/Habitus"
+          "label": "Wikipédia : Habitus (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/Habitus_(sociologie)"
          }
         },
         {
@@ -55108,12 +56668,12 @@
        "html": "<p>Pour écrire <b>Asiles</b> (1961), Goffman passe un an dans un grand hôpital psychiatrique de Washington, en se faisant passer pour un assistant. Il y définit l'<b>institution totale</b> : un lieu où des personnes, coupées du monde extérieur, vivent ensemble selon des règles imposées et un emploi du temps strict. Prisons, casernes, internats, monastères et hôpitaux psychiatriques en sont des exemples.</p><p>À l'entrée, l'institution totale dépouille le nouveau venu de son identité antérieure (vêtements, nom, objets personnels) : Goffman parle de « mortification ». Les reclus développent alors des « <b>adaptations secondaires</b> », des petites ruses pour préserver un peu d'autonomie.</p><p>Dans <b>Stigmate</b> (1963), il étudie les personnes porteuses d'un attribut qui les disqualifie aux yeux des autres : handicap, maladie, casier judiciaire, appartenance à un groupe méprisé. Il montre comment elles gèrent l'information sur ce <b>stigmate</b>, en le cachant ou en le révélant selon les situations.</p><p class=\"key\">Asiles (1961) : enquête dans un hôpital psychiatrique de Washington ; institution totale (prison, caserne, internat, monastère, hôpital) ; mortification ; adaptations secondaires. Stigmate (1963) : attribut qui disqualifie, gestion de l'information sur le stigmate.</p>",
        "sources": [
         {
-         "label": "Wikipédia : Asiles (livre)",
-         "url": "https://fr.wikipedia.org/wiki/Asiles_(livre)"
+         "label": "Wikipédia : Asiles",
+         "url": "https://fr.wikipedia.org/wiki/Asiles"
         },
         {
-         "label": "Wikipédia : Stigmate (livre)",
-         "url": "https://fr.wikipedia.org/wiki/Stigmate_(livre)"
+         "label": "Wikipédia : Stigmate (Erving Goffman)",
+         "url": "https://fr.wikipedia.org/wiki/Stigmate_(Erving_Goffman)"
         }
        ],
        "questions": [
@@ -55124,8 +56684,8 @@
          "tolerance": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Asiles (livre)",
-          "url": "https://fr.wikipedia.org/wiki/Asiles_(livre)"
+          "label": "Wikipédia : Asiles",
+          "url": "https://fr.wikipedia.org/wiki/Asiles"
          }
         },
         {
@@ -55140,8 +56700,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Asiles (livre)",
-          "url": "https://fr.wikipedia.org/wiki/Asiles_(livre)"
+          "label": "Wikipédia : Asiles",
+          "url": "https://fr.wikipedia.org/wiki/Asiles"
          }
         },
         {
@@ -55188,8 +56748,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Asiles (livre)",
-          "url": "https://fr.wikipedia.org/wiki/Asiles_(livre)"
+          "label": "Wikipédia : Asiles",
+          "url": "https://fr.wikipedia.org/wiki/Asiles"
          }
         },
         {
@@ -55204,8 +56764,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Stigmate (livre)",
-          "url": "https://fr.wikipedia.org/wiki/Stigmate_(livre)"
+          "label": "Wikipédia : Stigmate (Erving Goffman)",
+          "url": "https://fr.wikipedia.org/wiki/Stigmate_(Erving_Goffman)"
          }
         },
         {
@@ -55220,8 +56780,8 @@
          "answer": 0,
          "explain": "Goffman parle de « mortification ».",
          "source": {
-          "label": "Wikipédia : Asiles (livre)",
-          "url": "https://fr.wikipedia.org/wiki/Asiles_(livre)"
+          "label": "Wikipédia : Asiles",
+          "url": "https://fr.wikipedia.org/wiki/Asiles"
          }
         },
         {
@@ -55231,8 +56791,8 @@
          "tolerance": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : Stigmate (livre)",
-          "url": "https://fr.wikipedia.org/wiki/Stigmate_(livre)"
+          "label": "Wikipédia : Stigmate (Erving Goffman)",
+          "url": "https://fr.wikipedia.org/wiki/Stigmate_(Erving_Goffman)"
          }
         }
        ]
@@ -55549,8 +57109,8 @@
        "html": "<p>Dans <b>La Société de cour</b> (thèse écrite dans les années 1930, publiée en 1969), Elias analyse la cour de <b>Louis XIV</b> à <b>Versailles</b>. L'<b>étiquette</b>, qui règle minutieusement chaque geste autour du roi (le lever, le coucher, le droit d'être assis ou non), n'est pas une futilité : c'est un instrument de <b>pouvoir</b>.</p><p>En distribuant faveurs et rangs, le roi tient la noblesse sous sa dépendance. Les anciens guerriers deviennent des courtisans qui rivalisent par la conversation, l'élégance et la maîtrise d'eux-mêmes : Elias parle de « <b>curialisation des guerriers</b> ». Le courtisan doit observer les autres et contrôler ses émotions, préfigurant l'autocontrainte moderne.</p><p>Elias propose aussi la notion de <b>configuration</b> : la société n'est ni une somme d'individus ni une entité au-dessus d'eux, mais un réseau d'<b>interdépendances</b>, comparable à une danse ou à une partie d'échecs. Avec Eric Dunning, il applique ensuite ses idées au <b>sport</b>, qu'il voit comme une violence contrôlée et ritualisée.</p><p class=\"key\">La Société de cour (publiée en 1969) : Versailles, l'étiquette comme instrument de pouvoir, la noblesse dépendante du roi. Curialisation des guerriers. Configuration : réseau d'interdépendances (danse, échecs). Sport et civilisation (avec Eric Dunning) : violence contrôlée.</p>",
        "sources": [
         {
-         "label": "Wikipédia : La Société de cour",
-         "url": "https://fr.wikipedia.org/wiki/La_Société_de_cour"
+         "label": "Wikipédia : Norbert Elias",
+         "url": "https://fr.wikipedia.org/wiki/Norbert_Elias"
         }
        ],
        "questions": [
@@ -55566,8 +57126,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : La Société de cour",
-          "url": "https://fr.wikipedia.org/wiki/La_Société_de_cour"
+          "label": "Wikipédia : Norbert Elias",
+          "url": "https://fr.wikipedia.org/wiki/Norbert_Elias"
          }
         },
         {
@@ -55577,8 +57137,8 @@
          "tolerance": 0,
          "explain": "Une thèse écrite dans les années 1930.",
          "source": {
-          "label": "Wikipédia : La Société de cour",
-          "url": "https://fr.wikipedia.org/wiki/La_Société_de_cour"
+          "label": "Wikipédia : Norbert Elias",
+          "url": "https://fr.wikipedia.org/wiki/Norbert_Elias"
          }
         },
         {
@@ -55593,8 +57153,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : La Société de cour",
-          "url": "https://fr.wikipedia.org/wiki/La_Société_de_cour"
+          "label": "Wikipédia : Norbert Elias",
+          "url": "https://fr.wikipedia.org/wiki/Norbert_Elias"
          }
         },
         {
@@ -55609,8 +57169,8 @@
          "answer": 0,
          "explain": "",
          "source": {
-          "label": "Wikipédia : La Société de cour",
-          "url": "https://fr.wikipedia.org/wiki/La_Société_de_cour"
+          "label": "Wikipédia : Norbert Elias",
+          "url": "https://fr.wikipedia.org/wiki/Norbert_Elias"
          }
         },
         {
@@ -55673,14 +57233,1150 @@
          "answer": 0,
          "explain": "Une préfiguration de l'autocontrainte moderne.",
          "source": {
-          "label": "Wikipédia : La Société de cour",
-          "url": "https://fr.wikipedia.org/wiki/La_Société_de_cour"
+          "label": "Wikipédia : Norbert Elias",
+          "url": "https://fr.wikipedia.org/wiki/Norbert_Elias"
          }
         }
        ]
       }
      ],
      "group": "Sociologie"
+    },
+    {
+     "id": "marx-sociologue",
+     "title": "Karl Marx sociologue",
+     "emoji": "⚒️",
+     "bonus": 20,
+     "description": "Classes sociales, lutte des classes et aliénation.",
+     "lessons": [
+      {
+       "id": "mxs-1",
+       "title": "Marx sociologue : classes et lutte des classes",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Karl Marx</b> (1818-1883) est souvent présenté comme économiste, mais il est aussi l'un des pères de la sociologie. Pour lui, les <b>classes sociales</b> se définissent par leur place dans les <b>rapports de production</b> : la <b>bourgeoisie</b> possède les moyens de production (usines, machines), le <b>prolétariat</b> n'a que sa force de travail à vendre. Le <b>Manifeste du parti communiste</b> (1848), écrit avec <b>Engels</b>, affirme que l'histoire de toute société est l'histoire de <b>luttes de classes</b>.<p>Marx distingue une classe qui existe objectivement par sa situation commune, la classe « <b>en soi</b> », et une classe qui prend conscience de ses intérêts et s'organise pour lutter, la classe « <b>pour soi</b> ». Dans <b>Le 18 Brumaire de Louis Bonaparte</b> (1852), il explique que les paysans parcellaires français, isolés les uns des autres, ne forment pas une classe pour soi : il les compare à un sac de pommes de terre.</p><p>Selon lui, l'<b>infrastructure</b> économique conditionne la <b>superstructure</b> (droit, politique, religion, idées) et les idées dominantes d'une époque sont celles de la classe dominante. Il décrit aussi l'<b>aliénation</b> du travailleur, dépossédé du produit et du sens de son travail.</p><p class=\"key\">Classes définies par la place dans les rapports de production : bourgeoisie (moyens de production) et prolétariat (force de travail). Manifeste (1848, avec Engels) : la lutte des classes. Classe en soi et classe pour soi. Le 18 Brumaire (1852) : les paysans comme un « sac de pommes de terre ». Infrastructure et superstructure, idéologie dominante, aliénation.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Lutte des classes",
+         "url": "https://fr.wikipedia.org/wiki/Lutte_des_classes"
+        },
+        {
+         "label": "Wikipédia : Karl Marx",
+         "url": "https://fr.wikipedia.org/wiki/Karl_Marx"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment Marx définit-il les classes sociales ?",
+         "choices": [
+          "Par leur place dans les rapports de production",
+          "Par leur revenu uniquement",
+          "Par leur religion",
+          "Par leur lieu d'habitation"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Classe sociale",
+          "url": "https://fr.wikipedia.org/wiki/Classe_sociale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que possède la bourgeoisie selon Marx ?",
+         "choices": [
+          "Les moyens de production",
+          "Seulement sa force de travail",
+          "Des terres héritées du Moyen Âge",
+          "Des titres de noblesse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Lutte des classes",
+          "url": "https://fr.wikipedia.org/wiki/Lutte_des_classes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec qui Marx écrit-il le Manifeste du parti communiste ?",
+         "choices": [
+          "Friedrich Engels",
+          "Pierre-Joseph Proudhon",
+          "Lénine",
+          "Max Weber"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Manifeste du parti communiste",
+          "url": "https://fr.wikipedia.org/wiki/Manifeste_du_parti_communiste"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît le Manifeste du parti communiste ?",
+         "answer": 1848,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Manifeste du parti communiste",
+          "url": "https://fr.wikipedia.org/wiki/Manifeste_du_parti_communiste"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle différence y a-t-il entre classe « en soi » et classe « pour soi » ?",
+         "choices": [
+          "La seconde a pris conscience de ses intérêts et s'organise",
+          "La première est plus riche",
+          "La seconde vit à la campagne",
+          "Aucune"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Classe sociale",
+          "url": "https://fr.wikipedia.org/wiki/Classe_sociale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quoi Marx compare-t-il les paysans parcellaires français ?",
+         "choices": [
+          "Un sac de pommes de terre",
+          "Une armée",
+          "Une ruche",
+          "Un troupeau"
+         ],
+         "answer": 0,
+         "explain": "Ils sont isolés, sans organisation commune.",
+         "source": {
+          "label": "Wikipédia : Le 18 Brumaire de Louis Bonaparte",
+          "url": "https://fr.wikipedia.org/wiki/Le_18_Brumaire_de_Louis_Bonaparte"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi, selon Marx, les paysans de 1850 ne forment-ils pas une classe « pour soi » ?",
+         "choices": [
+          "Ils sont isolés et ne s'organisent pas collectivement",
+          "Ils sont trop riches",
+          "Ils sont trop peu nombreux",
+          "Ils vivent en ville"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le 18 Brumaire de Louis Bonaparte",
+          "url": "https://fr.wikipedia.org/wiki/Le_18_Brumaire_de_Louis_Bonaparte"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui conditionne la superstructure selon Marx ?",
+         "choices": [
+          "L'infrastructure économique",
+          "La religion",
+          "Le climat",
+          "Les grands hommes"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Infrastructure et superstructure",
+          "url": "https://fr.wikipedia.org/wiki/Infrastructure_et_superstructure"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que désigne l'aliénation du travailleur ?",
+         "choices": [
+          "Il est dépossédé du produit et du sens de son travail",
+          "Il devient fou",
+          "Il quitte son pays",
+          "Il devient propriétaire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Aliénation (Marx)",
+          "url": "https://fr.wikipedia.org/wiki/Aliénation_(Marx)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Marx_001.jpg?width=960",
+         "caption": "Karl Marx photographié par John Mayall, vers 1875.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Karl_Marx_001.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Sociologie"
+    },
+    {
+     "id": "simmel",
+     "title": "Georg Simmel",
+     "emoji": "🏙️",
+     "bonus": 20,
+     "description": "L'argent, la grande ville, l'étranger et la mode.",
+     "lessons": [
+      {
+       "id": "sim-1",
+       "title": "Georg Simmel : l'argent, la ville et l'étranger",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>L'Allemand <b>Georg Simmel</b> (1858-1918), contemporain de Weber, veut étudier les <b>formes de socialisation</b> : les manières dont les individus entrent en relation (conflit, échange, domination, sociabilité), quel que soit leur contenu. Dans <b>Philosophie de l'argent</b> (1900), il montre que l'argent, moyen d'échange universel, rend les relations plus impersonnelles mais libère aussi l'individu des liens de dépendance personnelle.</p><p>Dans « <b>Les grandes villes et la vie de l'esprit</b> » (1903), il explique que le citadin, assailli de stimulations, se protège par une attitude <b>blasée</b> et une <b>réserve</b> vis-à-vis des autres, mais gagne une liberté inconnue dans les petites communautés.</p><p>Il décrit aussi la figure de l'<b>étranger</b>, à la fois proche et lointain, présent dans le groupe sans en faire pleinement partie, et la <b>mode</b>, qui combine imitation (se rattacher à un groupe) et distinction (s'écarter des autres) : dès qu'une mode est adoptée par tous, les élites l'abandonnent. Simmel influence fortement l'école de Chicago.</p><p class=\"key\">Simmel (1858-1918) : les formes de socialisation. Philosophie de l'argent (1900) : relations impersonnelles mais libération des dépendances personnelles. Les grandes villes (1903) : attitude blasée, réserve, liberté. L'étranger : proche et lointain. La mode : imitation et distinction. Influence sur l'école de Chicago.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Georg Simmel",
+         "url": "https://fr.wikipedia.org/wiki/Georg_Simmel"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Que veut étudier Simmel en priorité ?",
+         "choices": [
+          "Les formes de socialisation",
+          "Les statistiques du suicide",
+          "Les religions primitives",
+          "Les prix des marchandises"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Georg Simmel",
+          "url": "https://fr.wikipedia.org/wiki/Georg_Simmel"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît Philosophie de l'argent ?",
+         "answer": 1900,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Philosophie de l'argent",
+          "url": "https://fr.wikipedia.org/wiki/Philosophie_de_l'argent"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel double effet Simmel attribue-t-il à l'argent ?",
+         "choices": [
+          "Relations plus impersonnelles, mais libération des dépendances personnelles",
+          "Plus d'égalité et plus de religion",
+          "Plus de guerres et plus d'art",
+          "Aucun effet social"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Philosophie de l'argent",
+          "url": "https://fr.wikipedia.org/wiki/Philosophie_de_l'argent"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle attitude le citadin adopte-t-il face à l'excès de stimulations ?",
+         "choices": [
+          "Une attitude blasée",
+          "Une attitude violente",
+          "Une attitude religieuse",
+          "Une curiosité permanente"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Georg Simmel",
+          "url": "https://fr.wikipedia.org/wiki/Georg_Simmel"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Simmel caractérise-t-il l'étranger ?",
+         "choices": [
+          "À la fois proche et lointain",
+          "Toujours hostile",
+          "Totalement intégré",
+          "Toujours de passage"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Georg Simmel",
+          "url": "https://fr.wikipedia.org/wiki/Georg_Simmel"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles deux tendances la mode combine-t-elle selon Simmel ?",
+         "choices": [
+          "Imitation et distinction",
+          "Richesse et pauvreté",
+          "Tradition et religion",
+          "Hasard et nécessité"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Georg Simmel",
+          "url": "https://fr.wikipedia.org/wiki/Georg_Simmel"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi, selon Simmel, les élites abandonnent-elles une mode devenue générale ?",
+         "choices": [
+          "Elle ne leur permet plus de se distinguer",
+          "Elle devient trop chère",
+          "Elle est interdite",
+          "Elle est démodée à l'étranger"
+         ],
+         "answer": 0,
+         "explain": "Une idée proche de La Distinction de Bourdieu, bien plus tard.",
+         "source": {
+          "label": "Wikipédia : Georg Simmel",
+          "url": "https://fr.wikipedia.org/wiki/Georg_Simmel"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle école américaine Simmel a-t-il fortement influencée ?",
+         "choices": [
+          "L'école de Chicago",
+          "L'école de Francfort",
+          "L'école de Vienne",
+          "L'école des Annales"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : École de Chicago (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/École_de_Chicago_(sociologie)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Georg_Simmel.jpg?width=960",
+         "caption": "Georg Simmel vers 1901, par Julius Cornelius Schaarwächter.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Georg_Simmel.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Sociologie"
+    },
+    {
+     "id": "aron",
+     "title": "Raymond Aron",
+     "emoji": "📰",
+     "bonus": 20,
+     "description": "L'Opium des intellectuels et le spectateur engagé.",
+     "lessons": [
+      {
+       "id": "aro-1",
+       "title": "Raymond Aron, le spectateur engagé",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Raymond Aron</b> (1905-1983), camarade de <b>Sartre</b> à l'École normale supérieure, découvre en Allemagne dans les années 1930 la sociologie de <b>Weber</b>, qu'il fait connaître en France. Pendant la guerre, il rejoint la France libre à Londres et y dirige la rédaction de la revue <i>La France libre</i>.<p>Après 1945, il est à contre-courant des intellectuels de son temps, souvent proches du communisme. Dans <b>L'Opium des intellectuels</b> (1955), il critique leur fascination pour le marxisme et l'URSS, en retournant la formule de Marx sur la religion « opium du peuple ». Libéral, il défend la démocratie et l'alliance atlantique. On prête alors à une partie de la gauche la formule : « Mieux vaut avoir tort avec Sartre que raison avec Aron. »</p><p>Professeur à la Sorbonne puis au Collège de France, il publie <b>Les Étapes de la pensée sociologique</b> (1967), une présentation des grands sociologues de Montesquieu à Weber, et réfléchit aux relations internationales dans <b>Paix et guerre entre les nations</b> (1962). Éditorialiste au <i>Figaro</i> puis à <i>L'Express</i>, il se définit comme un « <b>spectateur engagé</b> », titre de ses entretiens de 1981.</p><p class=\"key\">Raymond Aron (1905-1983), camarade de Sartre à Normale sup, introduit Weber en France. France libre à Londres. L'Opium des intellectuels (1955) : critique de la fascination pour le marxisme. « Mieux vaut avoir tort avec Sartre que raison avec Aron. » Les Étapes de la pensée sociologique (1967), Paix et guerre entre les nations (1962). Éditorialiste (Le Figaro, L'Express), « spectateur engagé ».</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Raymond Aron",
+         "url": "https://fr.wikipedia.org/wiki/Raymond_Aron"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Avec quel philosophe Aron a-t-il été camarade à l'École normale supérieure ?",
+         "choices": [
+          "Jean-Paul Sartre",
+          "Michel Foucault",
+          "Albert Camus",
+          "Claude Lévi-Strauss"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Raymond Aron",
+          "url": "https://fr.wikipedia.org/wiki/Raymond_Aron"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel sociologue Aron fait-il connaître en France ?",
+         "choices": [
+          "Max Weber",
+          "Émile Durkheim",
+          "Pierre Bourdieu",
+          "Erving Goffman"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Raymond Aron",
+          "url": "https://fr.wikipedia.org/wiki/Raymond_Aron"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que critique Aron dans L'Opium des intellectuels ?",
+         "choices": [
+          "La fascination des intellectuels pour le marxisme",
+          "La religion catholique",
+          "Le capitalisme américain",
+          "Le général de Gaulle"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Opium des intellectuels",
+          "url": "https://fr.wikipedia.org/wiki/L'Opium_des_intellectuels"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît L'Opium des intellectuels ?",
+         "answer": 1955,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Opium des intellectuels",
+          "url": "https://fr.wikipedia.org/wiki/L'Opium_des_intellectuels"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : à quelle formule de Marx le titre L'Opium des intellectuels fait-il écho ?",
+         "choices": [
+          "La religion est « l'opium du peuple »",
+          "« Prolétaires de tous les pays, unissez-vous »",
+          "« Le capital est du travail mort »",
+          "« L'histoire se répète »"
+         ],
+         "answer": 0,
+         "explain": "Aron suggère que le marxisme joue pour les intellectuels le rôle d'une religion.",
+         "source": {
+          "label": "Wikipédia : L'Opium des intellectuels",
+          "url": "https://fr.wikipedia.org/wiki/L'Opium_des_intellectuels"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle formule résume l'isolement d'Aron face à la gauche intellectuelle ?",
+         "choices": [
+          "« Mieux vaut avoir tort avec Sartre que raison avec Aron »",
+          "« L'enfer, c'est les autres »",
+          "« Il est interdit d'interdire »",
+          "« Tout est politique »"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Raymond Aron",
+          "url": "https://fr.wikipedia.org/wiki/Raymond_Aron"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel ouvrage d'Aron présente les grands sociologues de Montesquieu à Weber ?",
+         "choices": [
+          "Les Étapes de la pensée sociologique",
+          "Le Spectateur engagé",
+          "Paix et guerre entre les nations",
+          "La Sociologie allemande"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Étapes de la pensée sociologique",
+          "url": "https://fr.wikipedia.org/wiki/Les_Étapes_de_la_pensée_sociologique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Aron se définit-il ?",
+         "choices": [
+          "Un « spectateur engagé »",
+          "Un « intellectuel organique »",
+          "Un « homme révolté »",
+          "Un « savant neutre »"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Raymond Aron",
+          "url": "https://fr.wikipedia.org/wiki/Raymond_Aron"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où Aron passe-t-il la guerre ?",
+         "choices": [
+          "À Londres, dans la France libre",
+          "Dans un camp de prisonniers",
+          "À New York",
+          "À Vichy"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Raymond Aron",
+          "url": "https://fr.wikipedia.org/wiki/Raymond_Aron"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Sociologie"
+    },
+    {
+     "id": "levi-strauss",
+     "title": "Claude Lévi-Strauss",
+     "emoji": "🪶",
+     "bonus": 20,
+     "description": "Tristes Tropiques, la parenté, la pensée sauvage et Race et histoire.",
+     "lessons": [
+      {
+       "id": "lvs-1",
+       "title": "Tristes Tropiques et la parenté",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Claude Lévi-Strauss</b> (1908-2009), professeur de philosophie, part enseigner au <b>Brésil</b> dans les années 1930 et mène des expéditions chez plusieurs peuples amérindiens, dont les <b>Bororo</b>, les <b>Caduveo</b> et les <b>Nambikwara</b>. Il en tire <b>Tristes Tropiques</b> (1955), récit de voyage et réflexion philosophique, qui s'ouvre paradoxalement sur un rejet des voyages et des explorateurs. Le livre est un succès immense.<p>Dans <b>Les Structures élémentaires de la parenté</b> (1949), il part d'une règle présente dans toutes les sociétés, la <b>prohibition de l'inceste</b>. Pour lui, elle n'est pas d'abord biologique : en obligeant les groupes à chercher des conjoints ailleurs, elle les force à <b>échanger</b> et à nouer des <b>alliances</b>. C'est le passage de la nature à la culture.</p><p>Exilé aux États-Unis pendant la guerre, il y rencontre le linguiste <b>Roman Jakobson</b>, dont il adapte les méthodes : il fonde l'<b>anthropologie structurale</b>, qui cherche les structures cachées derrière la diversité des coutumes et des mythes.</p><p class=\"key\">Lévi-Strauss (1908-2009). Brésil dans les années 1930 : Bororo, Caduveo, Nambikwara. Tristes Tropiques (1955). Les Structures élémentaires de la parenté (1949) : la prohibition de l'inceste, règle universelle qui impose l'échange et l'alliance, passage de la nature à la culture. Rencontre de Jakobson à New York, anthropologie structurale.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Claude Lévi-Strauss",
+         "url": "https://fr.wikipedia.org/wiki/Claude_Lévi-Strauss"
+        },
+        {
+         "label": "Wikipédia : Tristes Tropiques",
+         "url": "https://fr.wikipedia.org/wiki/Tristes_Tropiques"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quel pays Lévi-Strauss mène-t-il ses premières enquêtes ?",
+         "choices": [
+          "Le Brésil",
+          "Le Mexique",
+          "L'Australie",
+          "Le Canada"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Claude Lévi-Strauss",
+          "url": "https://fr.wikipedia.org/wiki/Claude_Lévi-Strauss"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît Tristes Tropiques ?",
+         "answer": 1955,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Tristes Tropiques",
+          "url": "https://fr.wikipedia.org/wiki/Tristes_Tropiques"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Lequel de ces peuples Lévi-Strauss a-t-il étudié ?",
+         "choices": [
+          "Les Nambikwara",
+          "Les Inuits",
+          "Les Maoris",
+          "Les Touareg"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Tristes Tropiques",
+          "url": "https://fr.wikipedia.org/wiki/Tristes_Tropiques"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : quel paradoxe ouvre Tristes Tropiques ?",
+         "choices": [
+          "Un récit de voyage qui commence par rejeter les voyages et les explorateurs",
+          "Un livre d'anthropologie écrit en vers",
+          "Un roman sans personnage",
+          "Un récit sans aucun voyage"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Tristes Tropiques",
+          "url": "https://fr.wikipedia.org/wiki/Tristes_Tropiques"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle règle universelle Lévi-Strauss place-t-il au cœur de la parenté ?",
+         "choices": [
+          "La prohibition de l'inceste",
+          "Le mariage religieux",
+          "L'héritage par le fils aîné",
+          "La polygamie"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Structures élémentaires de la parenté",
+          "url": "https://fr.wikipedia.org/wiki/Les_Structures_élémentaires_de_la_parenté"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon Lévi-Strauss, quelle est la fonction principale de la prohibition de l'inceste ?",
+         "choices": [
+          "Obliger les groupes à échanger et à nouer des alliances",
+          "Éviter les maladies héréditaires uniquement",
+          "Renforcer le pouvoir des prêtres",
+          "Limiter la population"
+         ],
+         "answer": 0,
+         "explain": "Une explication sociale, non biologique.",
+         "source": {
+          "label": "Wikipédia : Prohibition de l'inceste",
+          "url": "https://fr.wikipedia.org/wiki/Prohibition_de_l'inceste"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraissent Les Structures élémentaires de la parenté ?",
+         "answer": 1949,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Structures élémentaires de la parenté",
+          "url": "https://fr.wikipedia.org/wiki/Les_Structures_élémentaires_de_la_parenté"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel linguiste Lévi-Strauss rencontre-t-il à New York ?",
+         "choices": [
+          "Roman Jakobson",
+          "Ferdinand de Saussure",
+          "Noam Chomsky",
+          "Émile Benveniste"
+         ],
+         "answer": 0,
+         "explain": "Saussure était mort en 1913.",
+         "source": {
+          "label": "Wikipédia : Roman Jakobson",
+          "url": "https://fr.wikipedia.org/wiki/Roman_Jakobson"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel courant Lévi-Strauss fonde-t-il ?",
+         "choices": [
+          "L'anthropologie structurale",
+          "L'existentialisme",
+          "La phénoménologie",
+          "Le fonctionnalisme"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Anthropologie structurale",
+          "url": "https://fr.wikipedia.org/wiki/Anthropologie_structurale"
+         }
+        }
+       ]
+      },
+      {
+       "id": "lvs-2",
+       "title": "La pensée sauvage, les mythes et Race et histoire",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>La Pensée sauvage</b> (1962), Lévi-Strauss refuse l'idée d'une mentalité « primitive » inférieure. La pensée des sociétés sans écriture est aussi logique que la nôtre, mais elle procède autrement : il la compare au <b>bricolage</b>, qui compose avec les éléments disponibles, là où l'ingénieur conçoit ses outils pour un projet.</p><p>Dans les quatre volumes des <b>Mythologiques</b> (1964-1971), dont le premier s'intitule <b>Le Cru et le Cuit</b>, il analyse plusieurs centaines de mythes amérindiens et montre qu'ils se répondent comme des variations d'une même structure, organisée en oppositions (cru et cuit, ciel et terre...).</p><p>Dans <b>Race et histoire</b> (1952), écrit pour l'<b>UNESCO</b>, il combat le racisme et l'<b>ethnocentrisme</b> : aucune culture n'est supérieure, et le progrès naît de la <b>diversité</b> et de la collaboration entre cultures. Élu au Collège de France en 1959 et à l'Académie française en 1973, il meurt en 2009, à presque 101 ans.</p><p class=\"key\">La Pensée sauvage (1962) : pas de mentalité primitive, la pensée « bricoleuse » est aussi logique. Mythologiques (1964-1971), Le Cru et le Cuit : les mythes comme variations d'une structure d'oppositions. Race et histoire (1952, UNESCO) : contre l'ethnocentrisme, la diversité comme source du progrès. Collège de France (1959), Académie française (1973), mort en 2009.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : La Pensée sauvage",
+         "url": "https://fr.wikipedia.org/wiki/La_Pensée_sauvage"
+        },
+        {
+         "label": "Wikipédia : Race et histoire",
+         "url": "https://fr.wikipedia.org/wiki/Race_et_histoire"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraît La Pensée sauvage ?",
+         "answer": 1962,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Pensée sauvage",
+          "url": "https://fr.wikipedia.org/wiki/La_Pensée_sauvage"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle activité Lévi-Strauss compare-t-il la « pensée sauvage » ?",
+         "choices": [
+          "Le bricolage",
+          "L'ingénierie",
+          "La cuisine",
+          "La chasse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Pensée sauvage",
+          "url": "https://fr.wikipedia.org/wiki/La_Pensée_sauvage"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que veut montrer Lévi-Strauss dans La Pensée sauvage ?",
+         "choices": [
+          "La pensée des sociétés sans écriture est aussi logique que la nôtre",
+          "Les peuples primitifs ne raisonnent pas",
+          "La science occidentale est inutile",
+          "Les mythes sont des mensonges"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Pensée sauvage",
+          "url": "https://fr.wikipedia.org/wiki/La_Pensée_sauvage"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le titre du premier volume des Mythologiques ?",
+         "choices": [
+          "Le Cru et le Cuit",
+          "Du miel aux cendres",
+          "L'Origine des manières de table",
+          "L'Homme nu"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Claude Lévi-Strauss",
+          "url": "https://fr.wikipedia.org/wiki/Claude_Lévi-Strauss"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pour quelle organisation Lévi-Strauss écrit-il Race et histoire ?",
+         "choices": [
+          "L'UNESCO",
+          "L'ONU",
+          "L'OTAN",
+          "Le CNRS"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Race et histoire",
+          "url": "https://fr.wikipedia.org/wiki/Race_et_histoire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que combat Race et histoire ?",
+         "choices": [
+          "Le racisme et l'ethnocentrisme",
+          "Le colonialisme uniquement",
+          "Le capitalisme",
+          "La religion"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Race et histoire",
+          "url": "https://fr.wikipedia.org/wiki/Race_et_histoire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "D'où vient le progrès selon Race et histoire ?",
+         "choices": [
+          "De la diversité et de la collaboration entre cultures",
+          "D'une race supérieure",
+          "De l'isolement des peuples",
+          "De la guerre"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Race et histoire",
+          "url": "https://fr.wikipedia.org/wiki/Race_et_histoire"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Lévi-Strauss est-il élu à l'Académie française ?",
+         "answer": 1973,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Claude Lévi-Strauss",
+          "url": "https://fr.wikipedia.org/wiki/Claude_Lévi-Strauss"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quel âge environ meurt Lévi-Strauss ?",
+         "choices": [
+          "Presque 101 ans",
+          "70 ans",
+          "85 ans",
+          "60 ans"
+         ],
+         "answer": 0,
+         "explain": "En 2009.",
+         "source": {
+          "label": "Wikipédia : Claude Lévi-Strauss",
+          "url": "https://fr.wikipedia.org/wiki/Claude_Lévi-Strauss"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Anthropologie et philosophie"
+    },
+    {
+     "id": "foucault",
+     "title": "Michel Foucault",
+     "emoji": "👁️",
+     "bonus": 20,
+     "description": "Surveiller et punir, la folie, les savoirs et le biopouvoir.",
+     "lessons": [
+      {
+       "id": "fou-1",
+       "title": "Surveiller et punir (1975)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Michel Foucault</b> (1926-1984), né à Poitiers, philosophe et historien, élu au <b>Collège de France</b> en 1970, s'intéresse aux liens entre <b>savoir</b> et <b>pouvoir</b>. <b>Surveiller et punir</b> (1975) s'ouvre sur le récit du supplice de <b>Damiens</b>, écartelé en 1757 pour avoir tenté de tuer Louis XV, puis sur un règlement de prison des années 1830 : en moins d'un siècle, la punition passe du spectacle du corps supplicié à l'enfermement discret.<p>Pour Foucault, ce changement n'est pas seulement un progrès humaniste : il marque l'avènement d'un nouveau pouvoir, le pouvoir <b>disciplinaire</b>. Prisons, casernes, écoles, usines et hôpitaux dressent les corps par la surveillance, l'emploi du temps et l'examen.</p><p>Son modèle est le <b>panoptique</b> imaginé par le philosophe anglais <b>Jeremy Bentham</b> : une tour centrale d'où un surveillant peut voir toutes les cellules sans être vu. Les détenus, ne sachant jamais s'ils sont observés, finissent par se surveiller eux-mêmes. Foucault y voit le symbole d'une <b>société disciplinaire</b>.</p><p class=\"key\">Foucault (1926-1984), Collège de France (1970), savoir et pouvoir. Surveiller et punir (1975) : du supplice de Damiens (1757) à la prison. Pouvoir disciplinaire : prisons, casernes, écoles, usines, hôpitaux. Le panoptique de Bentham : voir sans être vu, les détenus se surveillent eux-mêmes. Société disciplinaire.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Surveiller et punir",
+         "url": "https://fr.wikipedia.org/wiki/Surveiller_et_punir"
+        },
+        {
+         "label": "Wikipédia : Panoptique",
+         "url": "https://fr.wikipedia.org/wiki/Panoptique"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraît Surveiller et punir ?",
+         "answer": 1975,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Surveiller et punir",
+          "url": "https://fr.wikipedia.org/wiki/Surveiller_et_punir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quel supplice s'ouvre Surveiller et punir ?",
+         "choices": [
+          "Celui de Damiens, en 1757",
+          "Celui de Ravaillac, en 1610",
+          "L'exécution de Louis XVI",
+          "Le procès de Jeanne d'Arc"
+         ],
+         "answer": 0,
+         "explain": "Damiens avait tenté de tuer Louis XV.",
+         "source": {
+          "label": "Wikipédia : Robert-François Damiens",
+          "url": "https://fr.wikipedia.org/wiki/Robert-François_Damiens"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel nouveau type de pouvoir Foucault décrit-il ?",
+         "choices": [
+          "Le pouvoir disciplinaire",
+          "Le pouvoir charismatique",
+          "Le pouvoir divin",
+          "Le pouvoir féodal"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Surveiller et punir",
+          "url": "https://fr.wikipedia.org/wiki/Surveiller_et_punir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui a imaginé le panoptique ?",
+         "choices": [
+          "Jeremy Bentham",
+          "John Locke",
+          "Thomas Hobbes",
+          "Adam Smith"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Panoptique",
+          "url": "https://fr.wikipedia.org/wiki/Panoptique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le principe du panoptique ?",
+         "choices": [
+          "Un surveillant voit tout sans être vu",
+          "Chaque détenu a sa propre tour",
+          "Les gardiens sont invisibles et absents",
+          "Les cellules sont souterraines"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Panoptique",
+          "url": "https://fr.wikipedia.org/wiki/Panoptique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi les détenus du panoptique finissent-ils par se surveiller eux-mêmes ?",
+         "choices": [
+          "Ils ne savent jamais s'ils sont observés",
+          "Ils sont payés pour cela",
+          "Ils élisent un chef",
+          "Ils sont drogués"
+         ],
+         "answer": 0,
+         "explain": "Le pouvoir s'intériorise.",
+         "source": {
+          "label": "Wikipédia : Panoptique",
+          "url": "https://fr.wikipedia.org/wiki/Panoptique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Laquelle de ces institutions n'est PAS citée par Foucault comme disciplinaire ?",
+         "choices": [
+          "Le marché aux puces",
+          "L'école",
+          "La caserne",
+          "L'usine"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Surveiller et punir",
+          "url": "https://fr.wikipedia.org/wiki/Surveiller_et_punir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : Foucault voit-il la prison comme un simple progrès humaniste ?",
+         "choices": [
+          "Non, il y voit l'avènement d'un nouveau pouvoir sur les corps",
+          "Oui, sans réserve",
+          "Oui, il la propose comme modèle",
+          "Il n'en parle pas"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Surveiller et punir",
+          "url": "https://fr.wikipedia.org/wiki/Surveiller_et_punir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle institution Foucault est-il élu en 1970 ?",
+         "choices": [
+          "Le Collège de France",
+          "L'Académie française",
+          "L'Assemblée nationale",
+          "La Sorbonne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Michel Foucault",
+          "url": "https://fr.wikipedia.org/wiki/Michel_Foucault"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Reveley_Plan_of_Houses_of_Inspection_c._1791.png?width=960",
+         "caption": "Plan du panoptique de Jeremy Bentham, dessiné par Willey Reveley, vers 1791.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Reveley_Plan_of_Houses_of_Inspection_c._1791.png"
+        }
+       ]
+      },
+      {
+       "id": "fou-2",
+       "title": "Folie, savoirs et biopouvoir",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>Histoire de la folie à l'âge classique</b> (1961), Foucault raconte comment l'Occident a séparé raison et déraison. Au XVIIᵉ siècle, avec la création de l'<b>Hôpital général</b> à Paris en 1656, commence ce qu'il appelle le « <b>grand renfermement</b> » : fous, mendiants, vagabonds et libertins sont enfermés ensemble. La folie devient ensuite une maladie mentale, objet de la psychiatrie.</p><b>Les Mots et les Choses</b> (1966), succès inattendu, étudie les grandes configurations du savoir (les « <b>épistémès</b> ») et s'achève sur l'image célèbre d'un visage dessiné dans le sable au bord de la mer, que la vague efface. Foucault annonce la « mort de l'homme », c'est-à-dire la fin d'une certaine figure du savoir.<p>Dans <b>La Volonté de savoir</b> (1976), premier tome de l'<b>Histoire de la sexualité</b>, il conteste l'idée d'une simple répression du sexe et montre qu'on n'a jamais tant parlé de sexualité. Il y définit le <b>biopouvoir</b> : un pouvoir qui gère la vie des populations (natalité, santé, hygiène). Engagé, il fonde en 1971 le Groupe d'information sur les prisons. Il meurt du sida en 1984.</p><p class=\"key\">Histoire de la folie à l'âge classique (1961) : l'Hôpital général (1656), le grand renfermement. Les Mots et les Choses (1966) : épistémès, « mort de l'homme ». La Volonté de savoir (1976), Histoire de la sexualité : pas de simple répression ; biopouvoir. Groupe d'information sur les prisons (1971). Mort en 1984.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Histoire de la folie à l'âge classique",
+         "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_folie_à_l'âge_classique"
+        },
+        {
+         "label": "Wikipédia : Michel Foucault",
+         "url": "https://fr.wikipedia.org/wiki/Michel_Foucault"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraît Histoire de la folie à l'âge classique ?",
+         "answer": 1961,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Histoire de la folie à l'âge classique",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_folie_à_l'âge_classique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Foucault appelle-t-il l'enfermement massif des fous, mendiants et vagabonds au XVIIᵉ siècle ?",
+         "choices": [
+          "Le grand renfermement",
+          "La grande peur",
+          "La grande transformation",
+          "Le grand partage"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Histoire de la folie à l'âge classique",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_folie_à_l'âge_classique"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année est créé l'Hôpital général de Paris ?",
+         "answer": 1656,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Hôpital général de Paris",
+          "url": "https://fr.wikipedia.org/wiki/Hôpital_général_de_Paris"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel livre de 1966 annonce la « mort de l'homme » ?",
+         "choices": [
+          "Les Mots et les Choses",
+          "Surveiller et punir",
+          "L'Archéologie du savoir",
+          "Naissance de la clinique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Mots et les Choses",
+          "url": "https://fr.wikipedia.org/wiki/Les_Mots_et_les_Choses"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Foucault appelle-t-il les grandes configurations du savoir d'une époque ?",
+         "choices": [
+          "Les épistémès",
+          "Les paradigmes",
+          "Les idéaux-types",
+          "Les champs"
+         ],
+         "answer": 0,
+         "explain": "Les « paradigmes » sont de Thomas Kuhn.",
+         "source": {
+          "label": "Wikipédia : Épistémè",
+          "url": "https://fr.wikipedia.org/wiki/Épistémè"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que désigne le biopouvoir ?",
+         "choices": [
+          "Un pouvoir qui gère la vie des populations",
+          "Un pouvoir fondé sur la biologie des chefs",
+          "Le pouvoir des médecins seuls",
+          "Une énergie renouvelable"
+         ],
+         "answer": 0,
+         "explain": "Natalité, santé, hygiène.",
+         "source": {
+          "label": "Wikipédia : Biopouvoir",
+          "url": "https://fr.wikipedia.org/wiki/Biopouvoir"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : quelle idée reçue La Volonté de savoir conteste-t-elle ?",
+         "choices": [
+          "Que la sexualité aurait été simplement réprimée",
+          "Que la sexualité existe",
+          "Que la médecine soigne",
+          "Que l'Église a existé"
+         ],
+         "answer": 0,
+         "explain": "Foucault montre au contraire une multiplication des discours.",
+         "source": {
+          "label": "Wikipédia : Histoire de la sexualité",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_sexualité"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel groupe Foucault fonde-t-il en 1971 ?",
+         "choices": [
+          "Le Groupe d'information sur les prisons",
+          "Le Mouvement de libération des femmes",
+          "Médecins sans frontières",
+          "SOS Racisme"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Groupe d'information sur les prisons",
+          "url": "https://fr.wikipedia.org/wiki/Groupe_d'information_sur_les_prisons"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année meurt Michel Foucault ?",
+         "answer": 1984,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Michel Foucault",
+          "url": "https://fr.wikipedia.org/wiki/Michel_Foucault"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Anthropologie et philosophie"
     }
    ]
   },

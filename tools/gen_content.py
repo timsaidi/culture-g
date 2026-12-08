@@ -27,6 +27,8 @@ from packs_auteurs2 import maupassant, verne, camus, shakespeare, AUT2_IMG
 from packs_difficile import apply_hard, sept, SEPT_IMG
 from packs_socio import durkheim, weber, tocqueville, bourdieu, goffman, becker, elias, SOCIO_IMG
 from packs_auteurs3 import balzac, proust, baudelaire, racine, dumas, voltaire, AUT3_IMG
+from packs_auteurs4 import hugo_poete, montaigne, rousseau, stendhal, rimbaud, AUT4_IMG
+from packs_socio2 import marx_socio, simmel, aron, levistrauss, foucault, SOCIO2_IMG
 from packs_cinema4 import sco, tar, nol, miy, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
@@ -283,13 +285,13 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG, GUERRES_IMG, HIST3_IMG, POL_IMG, ANEC_IMG, AUT1_IMG, AUT2_IMG, SEPT_IMG, SOCIO_IMG, AUT3_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf+gb1+fp1+gb2+pac+gre+rin+inst+dg+pom+vge+mit+chi+sar+hol+mac+d14+d39+leg+ins+hugo+moliere+zola+flaubert+maupassant+verne+camus+shakespeare+sept+durkheim+weber+tocqueville+bourdieu+goffman+becker+elias+balzac+proust+baudelaire+racine+dumas+voltaire:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG, GUERRES_IMG, HIST3_IMG, POL_IMG, ANEC_IMG, AUT1_IMG, AUT2_IMG, SEPT_IMG, SOCIO_IMG, AUT3_IMG, AUT4_IMG, SOCIO2_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf+gb1+fp1+gb2+pac+gre+rin+inst+dg+pom+vge+mit+chi+sar+hol+mac+d14+d39+leg+ins+hugo+moliere+zola+flaubert+maupassant+verne+camus+shakespeare+sept+durkheim+weber+tocqueville+bourdieu+goffman+becker+elias+balzac+proust+baudelaire+racine+dumas+voltaire+hugo_poete+montaigne+rousseau+stendhal+rimbaud+marx_socio+simmel+aron+levistrauss+foucault:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 apply_hard(rev+ww+gm)
 content = {
- "version": 17,
+ "version": 18,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
   {"id":"histoire","title":"Histoire","emoji":"📜","description":"De l'Égypte des pharaons à la révolution industrielle, jusqu'en 1914.","themes":[
@@ -325,7 +327,7 @@ content = {
     {"id":"fleuves-montagnes","title":"Fleuves et montagnes","emoji":"🏔️","bonus":20,"description":"Du Nil à l'Everest, de la Loire au mont Blanc.","lessons":fm},
     {"id":"regions-france","title":"Les régions de France","emoji":"🇫🇷","bonus":20,"description":"Les 18 régions, leurs chefs-lieux et ce qui les rend célèbres.","lessons":reg}]},
   {"id":"litterature","title":"Littérature","emoji":"📖","description":"Mythes, théâtre, romans et poésie.","themes":[
-    {"id":"hugo","title":"Victor Hugo","emoji":"🖋️","bonus":20,"description":"Notre-Dame de Paris, Les Misérables, Hernani et Les Contemplations.","lessons":hugo,"group":"Par auteur"},
+    {"id":"hugo","title":"Victor Hugo","emoji":"🖋️","bonus":20,"description":"Notre-Dame de Paris, Les Misérables, Hernani et Les Contemplations.","lessons":hugo+hugo_poete,"group":"Par auteur"},
     {"id":"moliere","title":"Molière","emoji":"🎭","bonus":20,"description":"Tartuffe, Dom Juan, Le Misanthrope, L'Avare et Le Malade imaginaire.","lessons":moliere,"group":"Par auteur"},
     {"id":"zola","title":"Émile Zola","emoji":"⛏️","bonus":20,"description":"Les Rougon-Macquart, Germinal et « J'accuse...! ».","lessons":zola,"group":"Par auteur"},
     {"id":"flaubert","title":"Gustave Flaubert","emoji":"🦜","bonus":20,"description":"Madame Bovary, Salammbô, L'Éducation sentimentale et Un cœur simple.","lessons":flaubert,"group":"Par auteur"},
@@ -339,6 +341,10 @@ content = {
     {"id":"racine","title":"Jean Racine","emoji":"👑","bonus":20,"description":"Andromaque, Britannicus, Bérénice et Phèdre.","lessons":racine,"group":"Par auteur"},
     {"id":"dumas","title":"Alexandre Dumas","emoji":"⚔️","bonus":20,"description":"Les Trois Mousquetaires et Le Comte de Monte-Cristo.","lessons":dumas,"group":"Par auteur"},
     {"id":"voltaire","title":"Voltaire","emoji":"🪶","bonus":20,"description":"Candide, l'affaire Calas et le combat pour la tolérance.","lessons":voltaire,"group":"Par auteur"},
+    {"id":"montaigne","title":"Michel de Montaigne","emoji":"🗼","bonus":20,"description":"Les Essais, « Que sais-je ? », La Boétie et les cannibales.","lessons":montaigne,"group":"Par auteur"},
+    {"id":"rousseau","title":"Jean-Jacques Rousseau","emoji":"🌿","bonus":20,"description":"Les Discours, Du contrat social, Émile et Les Confessions.","lessons":rousseau,"group":"Par auteur"},
+    {"id":"stendhal","title":"Stendhal","emoji":"🟥","bonus":20,"description":"Le Rouge et le Noir, La Chartreuse de Parme et la cristallisation.","lessons":stendhal,"group":"Par auteur"},
+    {"id":"rimbaud","title":"Arthur Rimbaud","emoji":"🚣","bonus":20,"description":"Du Dormeur du val aux Illuminations, puis le silence.","lessons":rimbaud,"group":"Par auteur"},
     {"id":"mythologie","title":"La mythologie grecque","emoji":"🏛️","bonus":20,"description":"Dieux, héros et épopées d'Homère : les histoires qui irriguent encore notre langue.","lessons":myth,"group":"Vues d\'ensemble"},
     {"id":"theatre-classique","title":"Molière et le théâtre classique","emoji":"🎭","bonus":20,"description":"Molière, Corneille, Racine et les règles du Grand Siècle.","lessons":tc,"group":"Vues d\'ensemble"},
     {"id":"ecrivains-xixe","title":"Les grands écrivains du XIXᵉ siècle","emoji":"🖋️","bonus":20,"description":"Hugo, Balzac, Flaubert, Baudelaire, Zola : le siècle d'or du roman français.","lessons":lit,"group":"Vues d\'ensemble"},
@@ -402,7 +408,12 @@ content = {
     {"id":"bourdieu","title":"Pierre Bourdieu","emoji":"🎓","bonus":20,"description":"La reproduction scolaire, les capitaux, l'habitus et La Distinction.","lessons":bourdieu,"group":"Sociologie"},
     {"id":"goffman","title":"Erving Goffman","emoji":"🎭","bonus":20,"description":"La mise en scène de la vie quotidienne, les institutions totales et le stigmate.","lessons":goffman,"group":"Sociologie"},
     {"id":"becker","title":"Howard Becker","emoji":"🎹","bonus":20,"description":"Outsiders : la déviance comme étiquette.","lessons":becker,"group":"Sociologie"},
-    {"id":"elias","title":"Norbert Elias","emoji":"🍴","bonus":20,"description":"La civilisation des mœurs et la société de cour.","lessons":elias,"group":"Sociologie"}]},
+    {"id":"elias","title":"Norbert Elias","emoji":"🍴","bonus":20,"description":"La civilisation des mœurs et la société de cour.","lessons":elias,"group":"Sociologie"},
+    {"id":"marx-sociologue","title":"Karl Marx sociologue","emoji":"⚒️","bonus":20,"description":"Classes sociales, lutte des classes et aliénation.","lessons":marx_socio,"group":"Sociologie"},
+    {"id":"simmel","title":"Georg Simmel","emoji":"🏙️","bonus":20,"description":"L'argent, la grande ville, l'étranger et la mode.","lessons":simmel,"group":"Sociologie"},
+    {"id":"aron","title":"Raymond Aron","emoji":"📰","bonus":20,"description":"L'Opium des intellectuels et le spectateur engagé.","lessons":aron,"group":"Sociologie"},
+    {"id":"levi-strauss","title":"Claude Lévi-Strauss","emoji":"🪶","bonus":20,"description":"Tristes Tropiques, la parenté, la pensée sauvage et Race et histoire.","lessons":levistrauss,"group":"Anthropologie et philosophie"},
+    {"id":"foucault","title":"Michel Foucault","emoji":"👁️","bonus":20,"description":"Surveiller et punir, la folie, les savoirs et le biopouvoir.","lessons":foucault,"group":"Anthropologie et philosophie"}]},
   {"id":"economie","title":"Économie","emoji":"📈","description":"Comprendre l'inflation, le chômage, la monnaie, les crises et la mondialisation.","themes":[
     {"id":"notions-economie","title":"Les notions de base","emoji":"⚖️","bonus":20,"description":"Offre et demande, PIB, inflation, chômage, impôts et dette.","lessons":ecn},
     {"id":"economistes","title":"Les grands économistes","emoji":"🧐","bonus":20,"description":"Smith, Marx, Keynes, Hayek et Friedman : les idées qui ont façonné le monde.","lessons":ecm},
