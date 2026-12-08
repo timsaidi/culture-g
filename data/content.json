@@ -1,5 +1,5 @@
 {
- "version": 16,
+ "version": 17,
  "settings": {
   "passRatio": 0.8,
   "retryDelayMinutes": 1
@@ -22777,6 +22777,1901 @@
          "source": {
           "label": "Wikipédia : Journée mondiale du livre et du droit d'auteur",
           "url": "https://fr.wikipedia.org/wiki/Journée_mondiale_du_livre_et_du_droit_d'auteur"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "balzac",
+     "title": "Honoré de Balzac",
+     "emoji": "☕",
+     "bonus": 20,
+     "description": "La Comédie humaine : Le Père Goriot, Eugénie Grandet, La Peau de chagrin, Illusions perdues.",
+     "lessons": [
+      {
+       "id": "bal-1",
+       "title": "La Comédie humaine et Le Père Goriot (1835)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Honoré de Balzac</b> (1799-1850), né à <b>Tours</b>, réunit l'essentiel de ses romans sous un titre d'ensemble, <b>La Comédie humaine</b> : près de <b>90</b> œuvres qui veulent peindre toute la société française de son temps. Dans l'<b>Avant-Propos</b> de 1842, il compare les types sociaux aux espèces animales étudiées par les naturalistes. Il invente le procédé des <b>personnages reparaissants</b>, qui passent d'un roman à l'autre.<b>Le Père Goriot</b> (1835) se déroule dans la miteuse <b>pension Vauquer</b>, à Paris. Le vieux Goriot, ancien vermicellier, se ruine pour ses deux filles, <b>Anastasie</b> et <b>Delphine</b>, mariées dans la haute société, qui le délaissent ; il meurt seul. Le jeune étudiant <b>Eugène de Rastignac</b>, venu d'Angoulême, découvre la dureté du monde parisien.<p>Le mystérieux pensionnaire <b>Vautrin</b>, en réalité un bagnard évadé surnommé « <b>Trompe-la-Mort</b> », lui enseigne le cynisme de la réussite. À la fin, après l'enterrement de Goriot, Rastignac contemple Paris depuis le cimetière du Père-Lachaise et lance son défi : « À nous deux maintenant ! ». Son nom est devenu synonyme d'ambitieux.</p><p class=\"key\">Balzac (1799-1850), né à Tours. La Comédie humaine : près de 90 œuvres, Avant-Propos (1842), personnages reparaissants. Le Père Goriot (1835) : pension Vauquer, Goriot ruiné par ses filles Anastasie et Delphine, Rastignac, Vautrin (« Trompe-la-Mort »), « À nous deux maintenant ! ».</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Le Père Goriot",
+         "url": "https://fr.wikipedia.org/wiki/Le_Père_Goriot"
+        },
+        {
+         "label": "Wikipédia : La Comédie humaine",
+         "url": "https://fr.wikipedia.org/wiki/La_Comédie_humaine"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel titre d'ensemble Balzac donne-t-il à ses romans ?",
+         "choices": [
+          "La Comédie humaine",
+          "Les Rougon-Macquart",
+          "À la recherche du temps perdu",
+          "Les Voyages extraordinaires"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Comédie humaine",
+          "url": "https://fr.wikipedia.org/wiki/La_Comédie_humaine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel procédé Balzac invente-t-il pour relier ses romans ?",
+         "choices": [
+          "Les personnages reparaissants",
+          "Le monologue intérieur",
+          "Le roman par lettres",
+          "La narration au futur"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Comédie humaine",
+          "url": "https://fr.wikipedia.org/wiki/La_Comédie_humaine"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît Le Père Goriot ?",
+         "answer": 1835,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Père Goriot",
+          "url": "https://fr.wikipedia.org/wiki/Le_Père_Goriot"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle pension vit le père Goriot ?",
+         "choices": [
+          "La pension Vauquer",
+          "La pension Mimosa",
+          "L'auberge des Thénardier",
+          "La pension Rastignac"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Père Goriot",
+          "url": "https://fr.wikipedia.org/wiki/Le_Père_Goriot"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pour qui le père Goriot se ruine-t-il ?",
+         "choices": [
+          "Ses deux filles",
+          "Son fils",
+          "Sa maîtresse",
+          "Son associé"
+         ],
+         "answer": 0,
+         "explain": "Anastasie et Delphine.",
+         "source": {
+          "label": "Wikipédia : Le Père Goriot",
+          "url": "https://fr.wikipedia.org/wiki/Le_Père_Goriot"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le surnom de Vautrin ?",
+         "choices": [
+          "Trompe-la-Mort",
+          "Bras-de-Fer",
+          "Le Chourineur",
+          "Fantômas"
+         ],
+         "answer": 0,
+         "explain": "Un bagnard évadé.",
+         "source": {
+          "label": "Wikipédia : Vautrin",
+          "url": "https://fr.wikipedia.org/wiki/Vautrin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui lance « À nous deux maintenant ! » à la fin du Père Goriot ?",
+         "choices": [
+          "Rastignac",
+          "Vautrin",
+          "Goriot",
+          "Lucien de Rubempré"
+         ],
+         "answer": 0,
+         "explain": "Depuis le cimetière du Père-Lachaise.",
+         "source": {
+          "label": "Wikipédia : Eugène de Rastignac",
+          "url": "https://fr.wikipedia.org/wiki/Eugène_de_Rastignac"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que signifie aujourd'hui « être un Rastignac » ?",
+         "choices": [
+          "Être un jeune ambitieux prêt à tout pour réussir",
+          "Être un père trop généreux",
+          "Être un bagnard repenti",
+          "Être un rentier oisif"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Eugène de Rastignac",
+          "url": "https://fr.wikipedia.org/wiki/Eugène_de_Rastignac"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville est né Balzac ?",
+         "choices": [
+          "Tours",
+          "Paris",
+          "Angoulême",
+          "Saumur"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Honoré de Balzac",
+          "url": "https://fr.wikipedia.org/wiki/Honoré_de_Balzac"
+         }
+        }
+       ]
+      },
+      {
+       "id": "bal-2",
+       "title": "Eugénie Grandet, La Peau de chagrin, Illusions perdues",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>La Peau de chagrin</b> (1831), le jeune <b>Raphaël de Valentin</b>, ruiné et prêt à se suicider, reçoit d'un antiquaire un <b>talisman</b> : une peau d'onagre qui exauce tous ses vœux, mais <b>rétrécit</b> à chaque désir, et sa vie avec elle. Le roman mêle fantastique et réflexion sur le désir qui consume.</p><b>Eugénie Grandet</b> (1833) se passe à <b>Saumur</b>. Le père Grandet, ancien tonnelier enrichi, est un <b>avare</b> légendaire qui tyrannise sa femme et sa fille. Eugénie tombe amoureuse de son cousin <b>Charles</b> et lui donne ses économies ; il part faire fortune aux Indes et l'oublie. Elle finit seule, immensément riche.<b>Illusions perdues</b> (1837-1843) suit <b>Lucien de Rubempré</b>, jeune poète d'<b>Angoulême</b> qui monte à Paris pour devenir célèbre. Il découvre le monde corrompu du <b>journalisme</b> et de l'édition, s'y compromet et revient vaincu. Balzac, criblé de dettes et grand buveur de <b>café</b>, épouse en 1850 Ewelina Hańska, sa correspondante de longue date, quelques mois avant sa mort.<p class=\"key\">La Peau de chagrin (1831) : Raphaël de Valentin, talisman qui exauce les vœux et rétrécit. Eugénie Grandet (1833) : Saumur, le père Grandet avare, le cousin Charles. Illusions perdues (1837-1843) : Lucien de Rubempré, d'Angoulême à Paris, journalisme. Balzac : dettes, café, mariage avec Mme Hańska (1850).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : La Peau de chagrin",
+         "url": "https://fr.wikipedia.org/wiki/La_Peau_de_chagrin"
+        },
+        {
+         "label": "Wikipédia : Eugénie Grandet",
+         "url": "https://fr.wikipedia.org/wiki/Eugénie_Grandet"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Que se passe-t-il quand Raphaël formule un vœu grâce à la peau de chagrin ?",
+         "choices": [
+          "La peau rétrécit, et sa vie avec elle",
+          "La peau grandit",
+          "Il rajeunit",
+          "Il perd la mémoire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Peau de chagrin",
+          "url": "https://fr.wikipedia.org/wiki/La_Peau_de_chagrin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le héros de La Peau de chagrin ?",
+         "choices": [
+          "Raphaël de Valentin",
+          "Lucien de Rubempré",
+          "Eugène de Rastignac",
+          "Charles Grandet"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Peau de chagrin",
+          "url": "https://fr.wikipedia.org/wiki/La_Peau_de_chagrin"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville se déroule Eugénie Grandet ?",
+         "choices": [
+          "Saumur",
+          "Tours",
+          "Angoulême",
+          "Nantes"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Eugénie Grandet",
+          "url": "https://fr.wikipedia.org/wiki/Eugénie_Grandet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le défaut principal du père Grandet ?",
+         "choices": [
+          "L'avarice",
+          "La jalousie",
+          "L'alcoolisme",
+          "La paresse"
+         ],
+         "answer": 0,
+         "explain": "Un cousin littéraire d'Harpagon.",
+         "source": {
+          "label": "Wikipédia : Eugénie Grandet",
+          "url": "https://fr.wikipedia.org/wiki/Eugénie_Grandet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De qui Eugénie Grandet tombe-t-elle amoureuse ?",
+         "choices": [
+          "Son cousin Charles",
+          "Rastignac",
+          "Un notaire de Saumur",
+          "Le curé"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Eugénie Grandet",
+          "url": "https://fr.wikipedia.org/wiki/Eugénie_Grandet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel jeune poète est le héros d'Illusions perdues ?",
+         "choices": [
+          "Lucien de Rubempré",
+          "Raphaël de Valentin",
+          "Frédéric Moreau",
+          "Julien Sorel"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Illusions perdues",
+          "url": "https://fr.wikipedia.org/wiki/Illusions_perdues"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel milieu Lucien découvre-t-il à Paris ?",
+         "choices": [
+          "Le journalisme et l'édition",
+          "L'armée",
+          "La banque",
+          "L'Église"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Illusions perdues",
+          "url": "https://fr.wikipedia.org/wiki/Illusions_perdues"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle boisson est associée à la frénésie de travail de Balzac ?",
+         "choices": [
+          "Le café",
+          "Le thé",
+          "L'absinthe",
+          "Le vin"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Honoré de Balzac",
+          "url": "https://fr.wikipedia.org/wiki/Honoré_de_Balzac"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Remets ces romans de Balzac dans l'ordre de parution.",
+         "items": [
+          "La Peau de chagrin",
+          "Eugénie Grandet",
+          "Le Père Goriot",
+          "Illusions perdues"
+         ],
+         "explain": "1831, 1833, 1835, 1837-1843.",
+         "source": {
+          "label": "Wikipédia : La Comédie humaine",
+          "url": "https://fr.wikipedia.org/wiki/La_Comédie_humaine"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "proust",
+     "title": "Marcel Proust",
+     "emoji": "🧁",
+     "bonus": 20,
+     "description": "À la recherche du temps perdu, de la madeleine au Temps retrouvé.",
+     "lessons": [
+      {
+       "id": "pro-1",
+       "title": "Du côté de chez Swann et la madeleine",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Marcel Proust</b> (1871-1922) consacre la fin de sa vie à un immense roman en <b>sept volumes</b>, <b>À la recherche du temps perdu</b>, l'un des plus longs de la littérature. Le premier, <b>Du côté de chez Swann</b>, est refusé par plusieurs éditeurs, dont la NRF où André Gide le lit trop vite ; Proust le publie <b>à compte d'auteur</b> chez Grasset en <b>1913</b>. Gide le regrettera.<p>Le narrateur raconte qu'un jour d'hiver, en trempant un morceau de <b>madeleine</b> dans du thé, il sent remonter tout le souvenir de son enfance à <b>Combray</b>, où sa tante Léonie lui en offrait trempée dans du tilleul. C'est la <b>mémoire involontaire</b>, déclenchée par une sensation, bien plus vivante que la mémoire volontaire.</p><p>Combray est inspiré du village d'<b>Illiers</b>, en Eure-et-Loir, rebaptisé <b>Illiers-Combray</b> en 1971. Le volume contient aussi « <b>Un amour de Swann</b> », récit de la passion jalouse de Charles Swann, homme du monde raffiné, pour <b>Odette de Crécy</b>, une demi-mondaine qu'il finit par épouser.</p><p class=\"key\">Proust (1871-1922). À la recherche du temps perdu : 7 volumes. Du côté de chez Swann (1913), refusé (Gide, NRF), publié à compte d'auteur chez Grasset. La madeleine : mémoire involontaire, Combray, tante Léonie. Illiers devenu Illiers-Combray (1971). Un amour de Swann : Swann et Odette.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Du côté de chez Swann",
+         "url": "https://fr.wikipedia.org/wiki/Du_côté_de_chez_Swann"
+        },
+        {
+         "label": "Wikipédia : Madeleine de Proust",
+         "url": "https://fr.wikipedia.org/wiki/Madeleine_de_Proust"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "Combien de volumes compte À la recherche du temps perdu ?",
+         "answer": 7,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : À la recherche du temps perdu",
+          "url": "https://fr.wikipedia.org/wiki/À_la_recherche_du_temps_perdu"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît Du côté de chez Swann ?",
+         "answer": 1913,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Du côté de chez Swann",
+          "url": "https://fr.wikipedia.org/wiki/Du_côté_de_chez_Swann"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Proust publie-t-il Du côté de chez Swann ?",
+         "choices": [
+          "À compte d'auteur chez Grasset",
+          "Chez Gallimard, qui l'a tout de suite accepté",
+          "En feuilleton dans Le Figaro",
+          "Sous pseudonyme en Belgique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Du côté de chez Swann",
+          "url": "https://fr.wikipedia.org/wiki/Du_côté_de_chez_Swann"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel écrivain a refusé le manuscrit pour la NRF, avant de le regretter ?",
+         "choices": [
+          "André Gide",
+          "Paul Valéry",
+          "Anatole France",
+          "Jean Cocteau"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Du côté de chez Swann",
+          "url": "https://fr.wikipedia.org/wiki/Du_côté_de_chez_Swann"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quoi le narrateur trempe-t-il sa madeleine ?",
+         "choices": [
+          "Du thé",
+          "Du café",
+          "Du lait",
+          "Du vin"
+         ],
+         "answer": 0,
+         "explain": "Enfant, sa tante Léonie la trempait dans du tilleul.",
+         "source": {
+          "label": "Wikipédia : Madeleine de Proust",
+          "url": "https://fr.wikipedia.org/wiki/Madeleine_de_Proust"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel type de mémoire la madeleine illustre-t-elle ?",
+         "choices": [
+          "La mémoire involontaire",
+          "La mémoire volontaire",
+          "La mémoire collective",
+          "La mémoire écrite"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Madeleine de Proust",
+          "url": "https://fr.wikipedia.org/wiki/Madeleine_de_Proust"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel village a été rebaptisé en hommage à Proust ?",
+         "choices": [
+          "Illiers-Combray",
+          "Cabourg-Balbec",
+          "Méséglise",
+          "Guermantes"
+         ],
+         "answer": 0,
+         "explain": "En 1971.",
+         "source": {
+          "label": "Wikipédia : Illiers-Combray",
+          "url": "https://fr.wikipedia.org/wiki/Illiers-Combray"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De qui Charles Swann est-il passionnément amoureux ?",
+         "choices": [
+          "Odette de Crécy",
+          "Albertine",
+          "Gilberte",
+          "La duchesse de Guermantes"
+         ],
+         "answer": 0,
+         "explain": "Gilberte est leur fille.",
+         "source": {
+          "label": "Wikipédia : Un amour de Swann",
+          "url": "https://fr.wikipedia.org/wiki/Un_amour_de_Swann"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi dit-on « c'est ma madeleine de Proust » ?",
+         "choices": [
+          "Pour parler d'une sensation qui fait resurgir un souvenir d'enfance",
+          "Pour parler d'un gâteau préféré",
+          "Pour parler d'un livre trop long",
+          "Pour parler d'un rêve"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Madeleine de Proust",
+          "url": "https://fr.wikipedia.org/wiki/Madeleine_de_Proust"
+         }
+        }
+       ]
+      },
+      {
+       "id": "pro-2",
+       "title": "De Balbec au Temps retrouvé",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le deuxième volume, <b>À l'ombre des jeunes filles en fleurs</b>, reçoit le <b>prix Goncourt</b> en <b>1919</b>, ce qui rend Proust célèbre. Le narrateur y découvre la station balnéaire de <b>Balbec</b>, inspirée de <b>Cabourg</b>, et la bande de jeunes filles parmi lesquelles <b>Albertine</b>, qu'il aimera d'un amour jaloux et possessif.</p><p>Le roman peint aussi l'aristocratie, avec la famille des <b>Guermantes</b> et l'inquiétant <b>baron de Charlus</b>, et la bourgeoisie snob du salon des <b>Verdurin</b>. L'affaire Dreyfus et la Première Guerre mondiale traversent l'œuvre. La servante <b>Françoise</b> est l'un des personnages les plus savoureux.</p><p>Malade, asthmatique, Proust écrit la nuit dans sa chambre aux murs tapissés de <b>liège</b>, boulevard Haussmann, pour se protéger du bruit. Il meurt en <b>1922</b> ; les derniers volumes sont publiés après sa mort, jusqu'au <b>Temps retrouvé</b> (1927), où le narrateur comprend que l'art peut sauver le temps perdu et décide d'écrire le livre que l'on vient de lire.</p><p class=\"key\">À l'ombre des jeunes filles en fleurs : prix Goncourt 1919. Balbec (Cabourg), Albertine. Les Guermantes, le baron de Charlus, les Verdurin, la servante Françoise. Chambre tapissée de liège, boulevard Haussmann. Mort en 1922. Le Temps retrouvé (1927) : l'art sauve le temps, le narrateur décide d'écrire.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : À l'ombre des jeunes filles en fleurs",
+         "url": "https://fr.wikipedia.org/wiki/À_l'ombre_des_jeunes_filles_en_fleurs"
+        },
+        {
+         "label": "Wikipédia : Le Temps retrouvé",
+         "url": "https://fr.wikipedia.org/wiki/Le_Temps_retrouvé"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel prix Proust reçoit-il en 1919 ?",
+         "choices": [
+          "Le prix Goncourt",
+          "Le prix Nobel",
+          "Le prix Femina",
+          "Le prix Renaudot"
+         ],
+         "answer": 0,
+         "explain": "Pour À l'ombre des jeunes filles en fleurs.",
+         "source": {
+          "label": "Wikipédia : À l'ombre des jeunes filles en fleurs",
+          "url": "https://fr.wikipedia.org/wiki/À_l'ombre_des_jeunes_filles_en_fleurs"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ville réelle a inspiré Balbec ?",
+         "choices": [
+          "Cabourg",
+          "Deauville",
+          "Étretat",
+          "Biarritz"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Balbec",
+          "url": "https://fr.wikipedia.org/wiki/Balbec"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle jeune fille le narrateur aime-t-il d'un amour jaloux ?",
+         "choices": [
+          "Albertine",
+          "Odette",
+          "Gilberte",
+          "Oriane"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Albertine Simonet",
+          "url": "https://fr.wikipedia.org/wiki/Albertine_Simonet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle famille aristocratique domine le roman ?",
+         "choices": [
+          "Les Guermantes",
+          "Les Verdurin",
+          "Les Swann",
+          "Les Rougon"
+         ],
+         "answer": 0,
+         "explain": "Les Verdurin sont des bourgeois snobs.",
+         "source": {
+          "label": "Wikipédia : Famille de Guermantes",
+          "url": "https://fr.wikipedia.org/wiki/Famille_de_Guermantes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quoi étaient tapissés les murs de la chambre de Proust ?",
+         "choices": [
+          "De liège",
+          "De velours",
+          "De soie",
+          "De papier journal"
+         ],
+         "answer": 0,
+         "explain": "Pour s'isoler du bruit.",
+         "source": {
+          "label": "Wikipédia : Marcel Proust",
+          "url": "https://fr.wikipedia.org/wiki/Marcel_Proust"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année meurt Proust ?",
+         "answer": 1922,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Marcel Proust",
+          "url": "https://fr.wikipedia.org/wiki/Marcel_Proust"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le dernier volume de la Recherche ?",
+         "choices": [
+          "Le Temps retrouvé",
+          "Albertine disparue",
+          "La Prisonnière",
+          "Sodome et Gomorrhe"
+         ],
+         "answer": 0,
+         "explain": "Publié en 1927.",
+         "source": {
+          "label": "Wikipédia : Le Temps retrouvé",
+          "url": "https://fr.wikipedia.org/wiki/Le_Temps_retrouvé"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que découvre le narrateur à la fin du Temps retrouvé ?",
+         "choices": [
+          "Que l'art peut sauver le temps perdu, et il décide d'écrire",
+          "Qu'il était adopté",
+          "Qu'Albertine est vivante",
+          "Qu'il doit devenir peintre"
+         ],
+         "answer": 0,
+         "explain": "La fin du roman rejoint son commencement.",
+         "source": {
+          "label": "Wikipédia : Le Temps retrouvé",
+          "url": "https://fr.wikipedia.org/wiki/Le_Temps_retrouvé"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "baudelaire",
+     "title": "Charles Baudelaire",
+     "emoji": "🥀",
+     "bonus": 20,
+     "description": "Les Fleurs du mal, Le Spleen de Paris et l'invention de la modernité.",
+     "lessons": [
+      {
+       "id": "bau-1",
+       "title": "Les Fleurs du mal (1857)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Charles Baudelaire</b> (1821-1867) publie en <b>1857</b> son unique recueil de vers, <b>Les Fleurs du mal</b>. Son titre dit son projet : tirer de la beauté du mal, de la laideur et de l'ennui. Le recueil s'ouvre sur « Au lecteur », qui interpelle l'« hypocrite lecteur », son « semblable », son « frère ».<p>Le recueil est organisé en sections, dont la plus longue, « <b>Spleen et Idéal</b> », oppose l'élan vers la beauté et le <b>spleen</b>, un ennui mélancolique et angoissé. On y trouve « <b>L'Albatros</b> », où le poète est comparé à cet oiseau magnifique en vol mais ridicule sur le pont d'un navire, « <b>Correspondances</b> », qui fonde l'idée de liens entre les sens (les <b>synesthésies</b>), et « L'Invitation au voyage ».</p><p>Comme <i>Madame Bovary</i> la même année, le livre est poursuivi pour outrage à la morale publique. Baudelaire est condamné à une amende et <b>six poèmes</b> doivent être retirés ; cette condamnation ne sera annulée qu'en <b>1949</b>. Victor Hugo lui écrit qu'il a créé « un frisson nouveau ».</p><p class=\"key\">Les Fleurs du mal (1857), unique recueil en vers. « Au lecteur » : « hypocrite lecteur ». Section « Spleen et Idéal ». « L'Albatros » (le poète maladroit sur terre), « Correspondances » (synesthésies), « L'Invitation au voyage ». Procès en 1857 : amende, six poèmes retirés, réhabilitation en 1949. Hugo : « un frisson nouveau ».</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Les Fleurs du mal",
+         "url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraissent Les Fleurs du mal ?",
+         "answer": 1857,
+         "tolerance": 0,
+         "explain": "La même année que Madame Bovary.",
+         "source": {
+          "label": "Wikipédia : Les Fleurs du mal",
+          "url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel mot désigne chez Baudelaire un ennui mélancolique et angoissé ?",
+         "choices": [
+          "Le spleen",
+          "Le blues",
+          "La saudade",
+          "Le mal du siècle"
+         ],
+         "answer": 0,
+         "explain": "Le « mal du siècle » est celui des romantiques.",
+         "source": {
+          "label": "Wikipédia : Spleen",
+          "url": "https://fr.wikipedia.org/wiki/Spleen"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la plus longue section des Fleurs du mal ?",
+         "choices": [
+          "Spleen et Idéal",
+          "Tableaux parisiens",
+          "Le Vin",
+          "La Mort"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Fleurs du mal",
+          "url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quoi le poète est-il comparé dans « L'Albatros » ?",
+         "choices": [
+          "Un oiseau magnifique en vol mais maladroit sur le pont",
+          "Un aigle qui domine le monde",
+          "Un corbeau de malheur",
+          "Un cygne dans un lac"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Albatros",
+          "url": "https://fr.wikipedia.org/wiki/L'Albatros"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle idée le poème « Correspondances » met-il en avant ?",
+         "choices": [
+          "Les liens entre les sens et entre le visible et l'invisible",
+          "La correspondance amoureuse",
+          "Le courrier entre poètes",
+          "Les voyages en train"
+         ],
+         "answer": 0,
+         "explain": "Les parfums, les couleurs et les sons se répondent.",
+         "source": {
+          "label": "Wikipédia : Correspondances (poème)",
+          "url": "https://fr.wikipedia.org/wiki/Correspondances_(poème)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de poèmes doivent être retirés après le procès de 1857 ?",
+         "choices": [
+          "Six",
+          "Un",
+          "Douze",
+          "Tous"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Fleurs du mal",
+          "url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année la condamnation des Fleurs du mal est-elle annulée ?",
+         "answer": 1949,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Fleurs du mal",
+          "url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Baudelaire désigne-t-il le lecteur dans le poème d'ouverture ?",
+         "choices": [
+          "« Hypocrite lecteur »",
+          "« Cher lecteur »",
+          "« Lecteur innocent »",
+          "« Ô mon ami »"
+         ],
+         "answer": 0,
+         "explain": "« Mon semblable, mon frère ! »",
+         "source": {
+          "label": "Wikipédia : Au lecteur",
+          "url": "https://fr.wikipedia.org/wiki/Au_lecteur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que résume le titre Les Fleurs du mal ?",
+         "choices": [
+          "Le projet de tirer la beauté du mal et de la laideur",
+          "Un recueil de botanique",
+          "Une dénonciation des jardiniers",
+          "Un éloge de la vertu"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Fleurs du mal",
+          "url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal"
+         }
+        }
+       ]
+      },
+      {
+       "id": "bau-2",
+       "title": "Le Spleen de Paris et la modernité",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Baudelaire invente le <b>poème en prose</b> moderne avec <b>Le Spleen de Paris</b>, aussi appelé <i>Petits poèmes en prose</i>, publié après sa mort en <b>1869</b>. Il y peint Paris, la foule, les pauvres et les passants, et s'inspire du <i>Gaspard de la nuit</i> d'Aloysius Bertrand.</p><p>Il est aussi un grand <b>critique d'art</b> : il rend compte des <b>Salons</b> de peinture, admire <b>Delacroix</b> et, dans <b>Le Peintre de la vie moderne</b> (1863), consacré au dessinateur Constantin Guys, il définit la <b>modernité</b> comme la moitié de l'art qui est transitoire, fugitive, contingente, l'autre moitié étant éternelle. Il popularise aussi la figure du <b>flâneur</b>.</p><p>Il traduit en français les contes d'<b>Edgar Allan Poe</b>, qu'il fait connaître en France. Sa vie est marquée par les dettes, sa liaison avec <b>Jeanne Duval</b>, sa « Vénus noire », et un conseil judiciaire imposé par sa famille. Frappé d'aphasie en 1866, il meurt en <b>1867</b>.</p><p class=\"key\">Le Spleen de Paris (Petits poèmes en prose, 1869, posthume) : poème en prose, Paris et la foule. Critique d'art : Salons, Delacroix, Le Peintre de la vie moderne (1863) : la modernité, le transitoire ; le flâneur. Traducteur d'Edgar Poe. Jeanne Duval. Mort en 1867.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Le Spleen de Paris",
+         "url": "https://fr.wikipedia.org/wiki/Le_Spleen_de_Paris"
+        },
+        {
+         "label": "Wikipédia : Charles Baudelaire",
+         "url": "https://fr.wikipedia.org/wiki/Charles_Baudelaire"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle forme poétique Baudelaire développe-t-il dans Le Spleen de Paris ?",
+         "choices": [
+          "Le poème en prose",
+          "Le sonnet",
+          "L'alexandrin",
+          "Le haïku"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Spleen de Paris",
+          "url": "https://fr.wikipedia.org/wiki/Le_Spleen_de_Paris"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît Le Spleen de Paris ?",
+         "answer": 1869,
+         "tolerance": 0,
+         "explain": "Deux ans après sa mort.",
+         "source": {
+          "label": "Wikipédia : Le Spleen de Paris",
+          "url": "https://fr.wikipedia.org/wiki/Le_Spleen_de_Paris"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel écrivain américain Baudelaire traduit-il ?",
+         "choices": [
+          "Edgar Allan Poe",
+          "Herman Melville",
+          "Walt Whitman",
+          "Mark Twain"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Charles Baudelaire",
+          "url": "https://fr.wikipedia.org/wiki/Charles_Baudelaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel peintre Baudelaire admire-t-il particulièrement ?",
+         "choices": [
+          "Delacroix",
+          "Ingres",
+          "David",
+          "Courbet"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Charles Baudelaire",
+          "url": "https://fr.wikipedia.org/wiki/Charles_Baudelaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel essai Baudelaire définit-il la modernité ?",
+         "choices": [
+          "Le Peintre de la vie moderne",
+          "Les Paradis artificiels",
+          "L'Art romantique",
+          "Salon de 1846"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Peintre de la vie moderne",
+          "url": "https://fr.wikipedia.org/wiki/Le_Peintre_de_la_vie_moderne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Baudelaire définit-il la modernité ?",
+         "choices": [
+          "Le transitoire, le fugitif, le contingent",
+          "Le progrès technique",
+          "L'imitation des Anciens",
+          "Le rejet de la ville"
+         ],
+         "answer": 0,
+         "explain": "L'autre moitié de l'art est éternelle et immuable.",
+         "source": {
+          "label": "Wikipédia : Le Peintre de la vie moderne",
+          "url": "https://fr.wikipedia.org/wiki/Le_Peintre_de_la_vie_moderne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle figure urbaine Baudelaire popularise-t-il ?",
+         "choices": [
+          "Le flâneur",
+          "Le dandy-boxeur",
+          "Le bohème rural",
+          "Le chiffonnier-roi"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Flâneur",
+          "url": "https://fr.wikipedia.org/wiki/Flâneur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est Jeanne Duval ?",
+         "choices": [
+          "La compagne et muse de Baudelaire",
+          "Sa mère",
+          "Son éditrice",
+          "Une actrice de Molière"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jeanne Duval",
+          "url": "https://fr.wikipedia.org/wiki/Jeanne_Duval"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année meurt Baudelaire ?",
+         "answer": 1867,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Charles Baudelaire",
+          "url": "https://fr.wikipedia.org/wiki/Charles_Baudelaire"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "racine",
+     "title": "Jean Racine",
+     "emoji": "👑",
+     "bonus": 20,
+     "description": "Andromaque, Britannicus, Bérénice et Phèdre.",
+     "lessons": [
+      {
+       "id": "rac-1",
+       "title": "Andromaque, Britannicus et Bérénice",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Jean Racine</b> (1639-1699), élevé par les <b>jansénistes</b> de Port-Royal, triomphe avec <b>Andromaque</b> (1667). La pièce repose sur une chaîne d'amours non partagés : <b>Oreste</b> aime <b>Hermione</b>, qui aime <b>Pyrrhus</b>, qui aime <b>Andromaque</b>, qui reste fidèle à son mari mort, <b>Hector</b>. Hermione pousse Oreste à tuer Pyrrhus, puis le maudit ; Oreste sombre dans la folie.<b>Britannicus</b> (1669) montre la naissance d'un monstre : le jeune empereur <b>Néron</b> échappe à l'emprise de sa mère <b>Agrippine</b> et fait empoisonner son demi-frère <b>Britannicus</b>, son rival en amour auprès de Junie.<b>Bérénice</b> (1670) est une tragédie sans mort : l'empereur <b>Titus</b> aime la reine de Palestine Bérénice, mais Rome refuse une reine étrangère. Il la renvoie « malgré lui et malgré elle », selon la formule de l'historien Suétone. Racine prouve ainsi qu'une tragédie peut naître d'une simple tristesse majestueuse. Corneille fait jouer au même moment une pièce sur le même sujet, et c'est Racine qui l'emporte.<p class=\"key\">Racine (1639-1699), élève de Port-Royal (jansénisme). Andromaque (1667) : Oreste aime Hermione qui aime Pyrrhus qui aime Andromaque, fidèle à Hector. Britannicus (1669) : Néron, Agrippine, empoisonnement de Britannicus. Bérénice (1670) : Titus renvoie Bérénice « malgré lui et malgré elle », rivalité avec Corneille.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Andromaque (Racine)",
+         "url": "https://fr.wikipedia.org/wiki/Andromaque_(Racine)"
+        },
+        {
+         "label": "Wikipédia : Bérénice (Racine)",
+         "url": "https://fr.wikipedia.org/wiki/Bérénice_(Racine)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Par qui Racine a-t-il été éduqué ?",
+         "choices": [
+          "Les jansénistes de Port-Royal",
+          "Les jésuites",
+          "Les bénédictins",
+          "Les protestants de Genève"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jean Racine",
+          "url": "https://fr.wikipedia.org/wiki/Jean_Racine"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Racine triomphe-t-il avec Andromaque ?",
+         "answer": 1667,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Andromaque (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Andromaque_(Racine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans Andromaque, qui aime Hermione ?",
+         "choices": [
+          "Oreste",
+          "Pyrrhus",
+          "Hector",
+          "Néron"
+         ],
+         "answer": 0,
+         "explain": "Hermione, elle, aime Pyrrhus.",
+         "source": {
+          "label": "Wikipédia : Andromaque (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Andromaque_(Racine)"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Reconstitue la chaîne amoureuse d'Andromaque, de celui qui aime au dernier aimé.",
+         "items": [
+          "Oreste",
+          "Hermione",
+          "Pyrrhus",
+          "Andromaque",
+          "Hector"
+         ],
+         "explain": "Chacun aime quelqu'un qui en aime un autre.",
+         "source": {
+          "label": "Wikipédia : Andromaque (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Andromaque_(Racine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel empereur fait empoisonner Britannicus ?",
+         "choices": [
+          "Néron",
+          "Titus",
+          "Auguste",
+          "Caligula"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Britannicus (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Britannicus_(Racine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle mère domine Néron au début de Britannicus ?",
+         "choices": [
+          "Agrippine",
+          "Livie",
+          "Messaline",
+          "Poppée"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Britannicus (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Britannicus_(Racine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi Titus renvoie-t-il Bérénice ?",
+         "choices": [
+          "Rome refuse une reine étrangère",
+          "Elle l'a trahi",
+          "Il en aime une autre",
+          "Elle veut rentrer chez elle"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bérénice (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Bérénice_(Racine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : en quoi Bérénice est-elle une tragédie originale ?",
+         "choices": [
+          "Personne n'y meurt : la tragédie naît de la séparation",
+          "Elle se finit par un mariage heureux",
+          "Elle est écrite en prose",
+          "Elle n'a qu'un personnage"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bérénice (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Bérénice_(Racine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel dramaturge rival écrit au même moment une pièce sur Titus et Bérénice ?",
+         "choices": [
+          "Corneille",
+          "Molière",
+          "Marivaux",
+          "Quinault"
+         ],
+         "answer": 0,
+         "explain": "Tite et Bérénice, moins applaudie.",
+         "source": {
+          "label": "Wikipédia : Tite et Bérénice",
+          "url": "https://fr.wikipedia.org/wiki/Tite_et_Bérénice"
+         }
+        }
+       ]
+      },
+      {
+       "id": "rac-2",
+       "title": "Phèdre (1677) et les pièces sacrées",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Phèdre</b> (1677) est souvent jugée le chef-d'œuvre de Racine. <b>Phèdre</b>, épouse du roi d'Athènes <b>Thésée</b>, brûle d'un amour coupable pour son beau-fils <b>Hippolyte</b>. Elle se sent victime de Vénus, qui poursuit sa famille. Croyant Thésée mort, elle avoue son amour ; Hippolyte la repousse, lui qui aime la jeune Aricie.<p>Au retour de Thésée, la nourrice <b>Œnone</b> accuse Hippolyte d'avoir voulu séduire Phèdre. Thésée maudit son fils et demande à Neptune de le punir : un <b>monstre</b> surgi de la mer effraie ses chevaux et Hippolyte meurt, ce que raconte le célèbre <b>récit de Théramène</b>. Phèdre s'empoisonne après avoir avoué la vérité.</p><p>Une cabale fait d'abord échouer la pièce au profit d'une <i>Phèdre</i> concurrente de Pradon. Racine renonce alors au théâtre profane : il devient <b>historiographe du roi</b> avec son ami <b>Boileau</b>. À la demande de Mme de Maintenon, il écrit encore deux tragédies bibliques pour les jeunes filles de la maison de <b>Saint-Cyr</b> : <b>Esther</b> (1689) et <b>Athalie</b> (1691).</p><p class=\"key\">Phèdre (1677) : Phèdre aime Hippolyte, fils de Thésée. Œnone accuse Hippolyte, Thésée invoque Neptune, monstre marin, récit de Théramène, Phèdre s'empoisonne. Cabale (Pradon). Racine historiographe du roi avec Boileau. Esther (1689) et Athalie (1691) pour Saint-Cyr.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Phèdre (Racine)",
+         "url": "https://fr.wikipedia.org/wiki/Phèdre_(Racine)"
+        },
+        {
+         "label": "Wikipédia : Jean Racine",
+         "url": "https://fr.wikipedia.org/wiki/Jean_Racine"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année Racine crée-t-il Phèdre ?",
+         "answer": 1677,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Phèdre (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Phèdre_(Racine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De qui Phèdre est-elle amoureuse ?",
+         "choices": [
+          "De son beau-fils Hippolyte",
+          "De Thésée",
+          "De Neptune",
+          "De Théramène"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Phèdre (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Phèdre_(Racine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle divinité Phèdre accuse-t-elle de poursuivre sa famille ?",
+         "choices": [
+          "Vénus",
+          "Junon",
+          "Minerve",
+          "Diane"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Phèdre (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Phèdre_(Racine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui accuse faussement Hippolyte auprès de Thésée ?",
+         "choices": [
+          "La nourrice Œnone",
+          "Aricie",
+          "Théramène",
+          "Phèdre elle-même, en premier"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Phèdre (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Phèdre_(Racine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment meurt Hippolyte ?",
+         "choices": [
+          "Ses chevaux sont effrayés par un monstre surgi de la mer",
+          "Thésée le tue en duel",
+          "Il s'empoisonne",
+          "Il se noie en fuyant"
+         ],
+         "answer": 0,
+         "explain": "Raconté dans le récit de Théramène.",
+         "source": {
+          "label": "Wikipédia : Phèdre (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Phèdre_(Racine)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle fonction Racine occupe-t-il après Phèdre ?",
+         "choices": [
+          "Historiographe du roi",
+          "Ministre de la Culture",
+          "Évêque",
+          "Directeur de la Comédie-Française"
+         ],
+         "answer": 0,
+         "explain": "Avec son ami Boileau.",
+         "source": {
+          "label": "Wikipédia : Jean Racine",
+          "url": "https://fr.wikipedia.org/wiki/Jean_Racine"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pour quelle institution Racine écrit-il Esther et Athalie ?",
+         "choices": [
+          "La maison de Saint-Cyr",
+          "La Comédie-Française",
+          "L'Opéra",
+          "Port-Royal"
+         ],
+         "answer": 0,
+         "explain": "À la demande de Mme de Maintenon.",
+         "source": {
+          "label": "Wikipédia : Maison royale de Saint-Louis",
+          "url": "https://fr.wikipedia.org/wiki/Maison_royale_de_Saint-Louis"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Phèdre est-elle souvent vue comme une héroïne janséniste ?",
+         "choices": [
+          "Elle sait sa passion coupable mais ne peut y résister, comme privée de la grâce",
+          "Elle se convertit à la fin",
+          "Elle combat les jésuites",
+          "Elle refuse tout amour"
+         ],
+         "answer": 0,
+         "explain": "Une lecture classique, liée à l'éducation de Racine.",
+         "source": {
+          "label": "Wikipédia : Phèdre (Racine)",
+          "url": "https://fr.wikipedia.org/wiki/Phèdre_(Racine)"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "dumas",
+     "title": "Alexandre Dumas",
+     "emoji": "⚔️",
+     "bonus": 20,
+     "description": "Les Trois Mousquetaires et Le Comte de Monte-Cristo.",
+     "lessons": [
+      {
+       "id": "dum-1",
+       "title": "Les Trois Mousquetaires (1844)",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Alexandre Dumas</b> (1802-1870) est le fils du général <b>Thomas Alexandre Dumas</b>, né à Saint-Domingue d'une mère esclave, premier général d'origine afro-antillaise de l'armée française. Après des succès au théâtre, il devient le roi du <b>roman-feuilleton</b>, souvent avec son collaborateur <b>Auguste Maquet</b>.<b>Les Trois Mousquetaires</b> paraît en feuilleton en <b>1844</b>. Sous Louis XIII, le jeune Gascon <b>d'Artagnan</b> monte à Paris pour entrer chez les mousquetaires du roi. Le jour même, il provoque en duel <b>Athos</b>, <b>Porthos</b> et <b>Aramis</b>, qui deviennent ses amis. Leur devise : « <b>Tous pour un, un pour tous !</b> ».<p>Ils affrontent le <b>cardinal de Richelieu</b> et son espionne, la redoutable <b>Milady de Winter</b>, notamment pour récupérer les <b>ferrets</b> de diamants que la reine <b>Anne d'Autriche</b> a offerts au duc de <b>Buckingham</b>. Le roman a deux suites : <b>Vingt ans après</b> (1845) et <b>Le Vicomte de Bragelonne</b>, qui contient l'épisode du masque de fer.</p><p class=\"key\">Dumas (1802-1870), fils du général Thomas Alexandre Dumas (né à Saint-Domingue d'une mère esclave). Roman-feuilleton, collaborateur Auguste Maquet. Les Trois Mousquetaires (1844) : d'Artagnan, Athos, Porthos, Aramis, « Tous pour un, un pour tous ! », Richelieu, Milady, les ferrets de la reine. Suites : Vingt ans après, Le Vicomte de Bragelonne.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Les Trois Mousquetaires",
+         "url": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires"
+        },
+        {
+         "label": "Wikipédia : Alexandre Dumas",
+         "url": "https://fr.wikipedia.org/wiki/Alexandre_Dumas"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraissent Les Trois Mousquetaires ?",
+         "answer": 1844,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Trois Mousquetaires",
+          "url": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quelle région vient d'Artagnan ?",
+         "choices": [
+          "La Gascogne",
+          "La Bretagne",
+          "La Provence",
+          "La Normandie"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Trois Mousquetaires",
+          "url": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Lequel de ces noms n'est PAS l'un des trois mousquetaires ?",
+         "choices": [
+          "D'Artagnan",
+          "Athos",
+          "Porthos",
+          "Aramis"
+         ],
+         "answer": 0,
+         "explain": "D'Artagnan les rejoint : ils sont quatre, mais le titre en compte trois.",
+         "source": {
+          "label": "Wikipédia : Les Trois Mousquetaires",
+          "url": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la devise des mousquetaires ?",
+         "choices": [
+          "« Tous pour un, un pour tous ! »",
+          "« Liberté, égalité, fraternité »",
+          "« Honneur et patrie »",
+          "« Montjoie Saint-Denis ! »"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Trois Mousquetaires",
+          "url": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le grand adversaire des mousquetaires ?",
+         "choices": [
+          "Le cardinal de Richelieu",
+          "Le cardinal Mazarin",
+          "Louis XIV",
+          "Colbert"
+         ],
+         "answer": 0,
+         "explain": "Mazarin est l'adversaire de Vingt ans après.",
+         "source": {
+          "label": "Wikipédia : Les Trois Mousquetaires",
+          "url": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels bijoux de la reine les mousquetaires doivent-ils récupérer ?",
+         "choices": [
+          "Les ferrets de diamants",
+          "Un collier de perles",
+          "Une bague",
+          "Une couronne"
+         ],
+         "answer": 0,
+         "explain": "Offerts au duc de Buckingham.",
+         "source": {
+          "label": "Wikipédia : Les Trois Mousquetaires",
+          "url": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle l'espionne de Richelieu ?",
+         "choices": [
+          "Milady de Winter",
+          "Constance Bonacieux",
+          "La Mole",
+          "Anne d'Autriche"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Milady de Winter",
+          "url": "https://fr.wikipedia.org/wiki/Milady_de_Winter"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel collaborateur a aidé Dumas à écrire ses romans ?",
+         "choices": [
+          "Auguste Maquet",
+          "Eugène Sue",
+          "Théophile Gautier",
+          "Gérard de Nerval"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Auguste Maquet",
+          "url": "https://fr.wikipedia.org/wiki/Auguste_Maquet"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle suite paraît en 1845 ?",
+         "choices": [
+          "Vingt ans après",
+          "Le Comte de Monte-Cristo",
+          "La Reine Margot",
+          "Le Collier de la reine"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Vingt ans après",
+          "url": "https://fr.wikipedia.org/wiki/Vingt_ans_après"
+         }
+        }
+       ]
+      },
+      {
+       "id": "dum-2",
+       "title": "Le Comte de Monte-Cristo (1844-1846)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>Le Comte de Monte-Cristo</b>, le jeune marin marseillais <b>Edmond Dantès</b> est arrêté le jour de ses fiançailles avec <b>Mercédès</b>, dénoncé par jalousie par <b>Fernand</b> et <b>Danglars</b>. Le substitut du procureur <b>Villefort</b>, pour protéger son propre père, le fait enfermer au <b>château d'If</b>, au large de Marseille.</p><p>Après quatorze ans de cachot, Dantès rencontre un autre prisonnier, l'<b>abbé Faria</b>, qui l'instruit et lui révèle l'existence d'un trésor caché sur l'île de <b>Monte-Cristo</b>. À la mort de Faria, Dantès prend sa place dans le sac mortuaire, est jeté à la mer et s'évade.</p><p>Devenu immensément riche, il réapparaît sous le nom du <b>comte de Monte-Cristo</b> et se venge méthodiquement de ses trois ennemis, devenus puissants. Le roman se termine sur une formule célèbre : « Attendre et espérer ». Dumas se fait construire le <b>château de Monte-Cristo</b> au Port-Marly ; ses cendres entrent au <b>Panthéon</b> en <b>2002</b>.</p><p class=\"key\">Edmond Dantès, fiancé à Mercédès, dénoncé par Fernand et Danglars, enfermé par Villefort au château d'If. Quatorze ans de cachot, l'abbé Faria, le trésor de l'île de Monte-Cristo, évasion dans le sac mortuaire. Vengeance du comte. « Attendre et espérer ». Château de Monte-Cristo (Port-Marly). Dumas au Panthéon (2002).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Le Comte de Monte-Cristo",
+         "url": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le héros du Comte de Monte-Cristo ?",
+         "choices": [
+          "Edmond Dantès",
+          "Fernand Mondego",
+          "Albert de Morcerf",
+          "Gérard de Villefort"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Comte de Monte-Cristo",
+          "url": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où Edmond Dantès est-il emprisonné ?",
+         "choices": [
+          "Au château d'If",
+          "À la Bastille",
+          "Au Mont-Saint-Michel",
+          "À Sainte-Hélène"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Château d'If",
+          "url": "https://fr.wikipedia.org/wiki/Château_d'If"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel prisonnier révèle à Dantès l'existence d'un trésor ?",
+         "choices": [
+          "L'abbé Faria",
+          "Le Masque de fer",
+          "Vautrin",
+          "Caderousse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Comte de Monte-Cristo",
+          "url": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien d'années Dantès passe-t-il en prison ?",
+         "answer": 14,
+         "tolerance": 1,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Comte de Monte-Cristo",
+          "url": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Dantès s'évade-t-il ?",
+         "choices": [
+          "Caché dans le sac mortuaire de Faria, jeté à la mer",
+          "Par un tunnel jusqu'à Marseille",
+          "En soudoyant un gardien",
+          "Lors d'un incendie"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Comte de Monte-Cristo",
+          "url": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est la fiancée d'Edmond Dantès ?",
+         "choices": [
+          "Mercédès",
+          "Haydée",
+          "Valentine",
+          "Constance"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Comte de Monte-Cristo",
+          "url": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Villefort fait-il enfermer Dantès, qu'il sait innocent ?",
+         "choices": [
+          "Pour protéger son propre père, compromis",
+          "Par jalousie amoureuse",
+          "Pour lui voler son trésor",
+          "Sur ordre de Napoléon"
+         ],
+         "answer": 0,
+         "explain": "La lettre portée par Dantès était adressée à Noirtier, le père de Villefort.",
+         "source": {
+          "label": "Wikipédia : Le Comte de Monte-Cristo",
+          "url": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Par quelle formule se termine le roman ?",
+         "choices": [
+          "« Attendre et espérer »",
+          "« Tous pour un, un pour tous »",
+          "« À nous deux maintenant »",
+          "« Il faut cultiver notre jardin »"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Comte de Monte-Cristo",
+          "url": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année les cendres de Dumas entrent-elles au Panthéon ?",
+         "answer": 2002,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Alexandre Dumas",
+          "url": "https://fr.wikipedia.org/wiki/Alexandre_Dumas"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Par auteur"
+    },
+    {
+     "id": "voltaire",
+     "title": "Voltaire",
+     "emoji": "🪶",
+     "bonus": 20,
+     "description": "Candide, l'affaire Calas et le combat pour la tolérance.",
+     "lessons": [
+      {
+       "id": "vol-1",
+       "title": "Candide (1759) et les contes",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Voltaire</b>, de son vrai nom <b>François-Marie Arouet</b> (1694-1778), est l'écrivain le plus célèbre des <b>Lumières</b>. Insolent, il est enfermé deux fois à la <b>Bastille</b>, puis s'exile en <b>Angleterre</b>, dont il admire la liberté dans les <b>Lettres philosophiques</b> (1734), aussitôt condamnées.<p>Dans <b>Candide ou l'Optimisme</b> (1759), le naïf Candide est chassé d'un château de Westphalie pour avoir embrassé Cunégonde. Son précepteur, <b>Pangloss</b>, lui enseigne que tout est pour le mieux dans le meilleur des mondes possibles, une caricature de la philosophie de <b>Leibniz</b>. Candide traverse guerres, naufrages, le <b>tremblement de terre de Lisbonne</b> (1755), l'Inquisition et l'esclavage, et découvre le pays idéal de l'<b>Eldorado</b>.</p><p>À la fin, installés dans une petite métairie, les personnages trouvent une sagesse modeste : « il faut cultiver notre jardin », c'est-à-dire travailler et agir concrètement plutôt que spéculer. Voltaire a écrit d'autres contes philosophiques, comme <b>Zadig</b> (1747) et <b>Micromégas</b> (1752).</p><p class=\"key\">Voltaire (François-Marie Arouet, 1694-1778). Deux fois à la Bastille, exil en Angleterre, Lettres philosophiques (1734). Candide (1759) : Pangloss caricature l'optimisme de Leibniz ; Cunégonde, Lisbonne (1755), l'Eldorado ; « il faut cultiver notre jardin ». Autres contes : Zadig (1747), Micromégas (1752).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Candide",
+         "url": "https://fr.wikipedia.org/wiki/Candide"
+        },
+        {
+         "label": "Wikipédia : Voltaire",
+         "url": "https://fr.wikipedia.org/wiki/Voltaire"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel est le vrai nom de Voltaire ?",
+         "choices": [
+          "François-Marie Arouet",
+          "Jean-Baptiste Poquelin",
+          "Henri Beyle",
+          "Jean-Jacques Rousseau"
+         ],
+         "answer": 0,
+         "explain": "Poquelin est Molière, Beyle est Stendhal.",
+         "source": {
+          "label": "Wikipédia : Voltaire",
+          "url": "https://fr.wikipedia.org/wiki/Voltaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pays Voltaire admire-t-il dans les Lettres philosophiques ?",
+         "choices": [
+          "L'Angleterre",
+          "La Prusse",
+          "La Chine",
+          "L'Espagne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Lettres philosophiques",
+          "url": "https://fr.wikipedia.org/wiki/Lettres_philosophiques"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît Candide ?",
+         "answer": 1759,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Candide",
+          "url": "https://fr.wikipedia.org/wiki/Candide"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle philosophie Voltaire caricature-t-il à travers Pangloss ?",
+         "choices": [
+          "L'optimisme de Leibniz",
+          "Le doute de Descartes",
+          "Le matérialisme de Diderot",
+          "Le pessimisme de Pascal"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Candide",
+          "url": "https://fr.wikipedia.org/wiki/Candide"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle catastrophe de 1755 apparaît dans Candide ?",
+         "choices": [
+          "Le tremblement de terre de Lisbonne",
+          "L'éruption du Vésuve",
+          "La grande peste de Marseille",
+          "L'incendie de Londres"
+         ],
+         "answer": 0,
+         "explain": "La peste de Marseille date de 1720.",
+         "source": {
+          "label": "Wikipédia : Séisme de 1755 à Lisbonne",
+          "url": "https://fr.wikipedia.org/wiki/Séisme_de_1755_à_Lisbonne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pays idéal Candide découvre-t-il ?",
+         "choices": [
+          "L'Eldorado",
+          "L'Utopie",
+          "L'Atlantide",
+          "Le pays de Cocagne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Candide",
+          "url": "https://fr.wikipedia.org/wiki/Candide"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment se termine Candide ?",
+         "choices": [
+          "« Il faut cultiver notre jardin »",
+          "Candide devient roi",
+          "Pangloss a raison",
+          "Candide meurt en Eldorado"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Candide",
+          "url": "https://fr.wikipedia.org/wiki/Candide"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que signifie « cultiver notre jardin » à la fin de Candide ?",
+         "choices": [
+          "Travailler et agir concrètement plutôt que spéculer",
+          "Devenir agriculteur",
+          "Se retirer du monde pour prier",
+          "Planter des fleurs pour être heureux"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Candide",
+          "url": "https://fr.wikipedia.org/wiki/Candide"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Lequel de ces contes est aussi de Voltaire ?",
+         "choices": [
+          "Zadig",
+          "Jacques le Fataliste",
+          "Paul et Virginie",
+          "Les Liaisons dangereuses"
+         ],
+         "answer": 0,
+         "explain": "Jacques le Fataliste est de Diderot.",
+         "source": {
+          "label": "Wikipédia : Zadig",
+          "url": "https://fr.wikipedia.org/wiki/Zadig"
+         }
+        }
+       ]
+      },
+      {
+       "id": "vol-2",
+       "title": "L'affaire Calas et le combat pour la tolérance",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1762</b>, à <b>Toulouse</b>, le commerçant protestant <b>Jean Calas</b> est accusé d'avoir tué son fils pour l'empêcher de se convertir au catholicisme. Malgré l'absence de preuves, il est condamné et exécuté sur la roue. Convaincu de son innocence, Voltaire mène une campagne acharnée et publie le <b>Traité sur la tolérance</b> (1763). Calas est <b>réhabilité</b> en 1765.</p><p>Voltaire s'en prend sans relâche au fanatisme religieux et à l'intolérance, qu'il résume par la formule « <b>Écrasons l'infâme</b> ». Il publie le <b>Dictionnaire philosophique</b> (1764) et défend d'autres victimes, comme le chevalier de La Barre, exécuté en 1766 pour blasphème.</p><p>Après un séjour orageux auprès du roi <b>Frédéric II de Prusse</b>, il s'installe à <b>Ferney</b>, près de la frontière suisse, d'où il peut fuir en cas de menace : on l'appelle le « patriarche de Ferney ». Il revient triomphalement à Paris en 1778, quelques semaines avant sa mort, et entre au <b>Panthéon</b> en <b>1791</b>.</p><p class=\"key\">Affaire Calas (Toulouse, 1762) : protestant accusé à tort, exécuté. Traité sur la tolérance (1763), réhabilitation (1765). « Écrasons l'infâme ». Dictionnaire philosophique (1764). Chevalier de La Barre (1766). Séjour chez Frédéric II, installation à Ferney. Retour triomphal à Paris (1778), Panthéon (1791).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Affaire Calas",
+         "url": "https://fr.wikipedia.org/wiki/Affaire_Calas"
+        },
+        {
+         "label": "Wikipédia : Traité sur la tolérance",
+         "url": "https://fr.wikipedia.org/wiki/Traité_sur_la_tolérance"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "De quoi Jean Calas est-il accusé ?",
+         "choices": [
+          "D'avoir tué son fils pour l'empêcher de se convertir",
+          "D'avoir volé une église",
+          "D'avoir insulté le roi",
+          "D'avoir écrit un livre interdit"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Affaire Calas",
+          "url": "https://fr.wikipedia.org/wiki/Affaire_Calas"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quelle religion est Jean Calas ?",
+         "choices": [
+          "Protestante",
+          "Catholique",
+          "Juive",
+          "Musulmane"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Affaire Calas",
+          "url": "https://fr.wikipedia.org/wiki/Affaire_Calas"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville se déroule l'affaire Calas ?",
+         "choices": [
+          "Toulouse",
+          "Paris",
+          "Lyon",
+          "Bordeaux"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Affaire Calas",
+          "url": "https://fr.wikipedia.org/wiki/Affaire_Calas"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Voltaire publie-t-il le Traité sur la tolérance ?",
+         "answer": 1763,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Traité sur la tolérance",
+          "url": "https://fr.wikipedia.org/wiki/Traité_sur_la_tolérance"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle formule résume le combat de Voltaire contre le fanatisme ?",
+         "choices": [
+          "« Écrasons l'infâme »",
+          "« Sapere aude »",
+          "« Je pense donc je suis »",
+          "« L'homme est né libre »"
+         ],
+         "answer": 0,
+         "explain": "« Sapere aude » est la devise des Lumières selon Kant.",
+         "source": {
+          "label": "Wikipédia : Voltaire",
+          "url": "https://fr.wikipedia.org/wiki/Voltaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Auprès de quel roi Voltaire séjourne-t-il avant de s'installer à Ferney ?",
+         "choices": [
+          "Frédéric II de Prusse",
+          "Louis XV",
+          "Catherine II de Russie",
+          "George III"
+         ],
+         "answer": 0,
+         "explain": "Il correspond aussi avec Catherine II, sans aller la voir.",
+         "source": {
+          "label": "Wikipédia : Voltaire",
+          "url": "https://fr.wikipedia.org/wiki/Voltaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Voltaire s'installe-t-il à Ferney ?",
+         "choices": [
+          "C'est près de la frontière suisse, il peut fuir en cas de menace",
+          "C'est sa ville natale",
+          "Le roi le lui ordonne",
+          "Pour soigner sa santé à la mer"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Ferney-Voltaire",
+          "url": "https://fr.wikipedia.org/wiki/Ferney-Voltaire"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Voltaire entre-t-il au Panthéon ?",
+         "answer": 1791,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Voltaire",
+          "url": "https://fr.wikipedia.org/wiki/Voltaire"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel jeune homme Voltaire défend-il, exécuté en 1766 pour blasphème ?",
+         "choices": [
+          "Le chevalier de La Barre",
+          "Jean Calas",
+          "Pierre-Paul Sirven",
+          "Thomas Lally"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : François-Jean Lefebvre de La Barre",
+          "url": "https://fr.wikipedia.org/wiki/François-Jean_Lefebvre_de_La_Barre"
          }
         }
        ]
@@ -51558,6 +53453,2234 @@
       }
      ],
      "group": "Insolite"
+    }
+   ]
+  },
+  {
+   "id": "sciences-humaines",
+   "title": "Sciences humaines",
+   "emoji": "🧠",
+   "description": "Les grands sociologues et leurs idées, œuvre par œuvre.",
+   "themes": [
+    {
+     "id": "durkheim",
+     "title": "Émile Durkheim",
+     "emoji": "📊",
+     "bonus": 20,
+     "description": "Le fait social, la division du travail, Le Suicide et la religion.",
+     "lessons": [
+      {
+       "id": "dur-1",
+       "title": "Le fait social et la méthode sociologique",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Émile Durkheim</b> (1858-1917), né à Épinal, est considéré comme le fondateur de la <b>sociologie</b> française. Il veut en faire une science à part entière, distincte de la philosophie et de la psychologie. Il fonde en 1898 la revue <b>L'Année sociologique</b> et obtient l'une des premières chaires de sociologie, à Bordeaux puis à la Sorbonne.<p>Dans <b>Les Règles de la méthode sociologique</b> (1895), il définit le <b>fait social</b> : une manière d'agir, de penser ou de sentir <b>extérieure</b> à l'individu et qui exerce sur lui une <b>contrainte</b>. La langue, le droit, la mode ou la morale en sont des exemples. Sa règle la plus célèbre : il faut « considérer les faits sociaux comme des <b>choses</b> », c'est-à-dire les étudier de l'extérieur, sans préjugés, comme un physicien étudie la nature.</p><p>Pour Durkheim, un fait social doit s'expliquer par d'autres faits sociaux, et non par la psychologie des individus. Son neveu <b>Marcel Mauss</b> prolonge son œuvre ; dans l'<b>Essai sur le don</b> (1925), il montre que le don crée une triple obligation : donner, recevoir et rendre.</p><p class=\"key\">Durkheim (1858-1917), fondateur de la sociologie française, revue L'Année sociologique (1898). Les Règles de la méthode sociologique (1895) : le fait social est extérieur et contraignant ; « traiter les faits sociaux comme des choses » ; expliquer le social par le social. Marcel Mauss, son neveu : Essai sur le don (1925), donner, recevoir, rendre.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Émile Durkheim",
+         "url": "https://fr.wikipedia.org/wiki/Émile_Durkheim"
+        },
+        {
+         "label": "Wikipédia : Les Règles de la méthode sociologique",
+         "url": "https://fr.wikipedia.org/wiki/Les_Règles_de_la_méthode_sociologique"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qui est considéré comme le fondateur de la sociologie française ?",
+         "choices": [
+          "Émile Durkheim",
+          "Auguste Comte",
+          "Pierre Bourdieu",
+          "Raymond Aron"
+         ],
+         "answer": 0,
+         "explain": "Comte a inventé le mot « sociologie », Durkheim en a fait une discipline universitaire.",
+         "source": {
+          "label": "Wikipédia : Émile Durkheim",
+          "url": "https://fr.wikipedia.org/wiki/Émile_Durkheim"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles sont les deux caractéristiques du fait social selon Durkheim ?",
+         "choices": [
+          "Il est extérieur à l'individu et contraignant",
+          "Il est individuel et libre",
+          "Il est biologique et héréditaire",
+          "Il est rare et imprévisible"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Fait social",
+          "url": "https://fr.wikipedia.org/wiki/Fait_social"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Selon Durkheim, comment faut-il considérer les faits sociaux ?",
+         "choices": [
+          "Comme des choses",
+          "Comme des rêves",
+          "Comme des choix individuels",
+          "Comme des volontés divines"
+         ],
+         "answer": 0,
+         "explain": "Les étudier de l'extérieur, sans préjugés.",
+         "source": {
+          "label": "Wikipédia : Les Règles de la méthode sociologique",
+          "url": "https://fr.wikipedia.org/wiki/Les_Règles_de_la_méthode_sociologique"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraissent Les Règles de la méthode sociologique ?",
+         "answer": 1895,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Règles de la méthode sociologique",
+          "url": "https://fr.wikipedia.org/wiki/Les_Règles_de_la_méthode_sociologique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle revue Durkheim fonde-t-il en 1898 ?",
+         "choices": [
+          "L'Année sociologique",
+          "Les Temps modernes",
+          "La Revue des Deux Mondes",
+          "Esprit"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Année sociologique",
+          "url": "https://fr.wikipedia.org/wiki/L'Année_sociologique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : lequel de ces exemples est un fait social au sens de Durkheim ?",
+         "choices": [
+          "La langue que l'on parle",
+          "La couleur de ses yeux",
+          "Un rêve fait une nuit",
+          "Une douleur au genou"
+         ],
+         "answer": 0,
+         "explain": "On l'apprend de la société et elle s'impose à nous.",
+         "source": {
+          "label": "Wikipédia : Fait social",
+          "url": "https://fr.wikipedia.org/wiki/Fait_social"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel lien de parenté unit Marcel Mauss à Durkheim ?",
+         "choices": [
+          "Il est son neveu",
+          "Il est son fils",
+          "Il est son frère",
+          "Aucun"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Marcel Mauss",
+          "url": "https://fr.wikipedia.org/wiki/Marcel_Mauss"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle triple obligation Mauss met-il en évidence dans l'Essai sur le don ?",
+         "choices": [
+          "Donner, recevoir, rendre",
+          "Produire, vendre, consommer",
+          "Naître, travailler, mourir",
+          "Prier, combattre, travailler"
+         ],
+         "answer": 0,
+         "explain": "« Prier, combattre, travailler » est la société des trois ordres.",
+         "source": {
+          "label": "Wikipédia : Essai sur le don",
+          "url": "https://fr.wikipedia.org/wiki/Essai_sur_le_don"
+         }
+        }
+       ]
+      },
+      {
+       "id": "dur-2",
+       "title": "De la division du travail social (1893)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans sa thèse, <b>De la division du travail social</b> (1893), Durkheim se demande ce qui fait tenir ensemble une société. Il distingue deux formes de <b>solidarité</b>. Dans les sociétés traditionnelles domine la <b>solidarité mécanique</b> : les individus se ressemblent, partagent les mêmes croyances et la même « conscience collective », très forte.</p><p>Dans les sociétés modernes, le travail se spécialise : chacun fait une tâche différente et dépend des autres. C'est la <b>solidarité organique</b>, comparée aux organes d'un corps, différents mais complémentaires. L'individu y gagne en autonomie.</p><p>Durkheim observe aussi que le droit change : le <b>droit répressif</b> (punir) domine dans la solidarité mécanique, le <b>droit restitutif</b> (réparer, rétablir) dans la solidarité organique. Quand les règles ne suivent pas les changements rapides de la société, apparaît l'<b>anomie</b>, une absence ou un dérèglement des normes.</p><p class=\"key\">De la division du travail social (1893). Solidarité mécanique : ressemblance, conscience collective forte, droit répressif (sociétés traditionnelles). Solidarité organique : spécialisation et complémentarité, droit restitutif (sociétés modernes). Anomie : absence ou dérèglement des normes.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : De la division du travail social",
+         "url": "https://fr.wikipedia.org/wiki/De_la_division_du_travail_social"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraît De la division du travail social ?",
+         "answer": 1893,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : De la division du travail social",
+          "url": "https://fr.wikipedia.org/wiki/De_la_division_du_travail_social"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quoi repose la solidarité mécanique ?",
+         "choices": [
+          "La ressemblance entre les individus",
+          "La complémentarité des métiers",
+          "Le marché",
+          "La technologie"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Solidarité mécanique",
+          "url": "https://fr.wikipedia.org/wiki/Solidarité_mécanique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quoi repose la solidarité organique ?",
+         "choices": [
+          "La complémentarité d'individus spécialisés",
+          "La ressemblance des individus",
+          "La religion commune",
+          "La force militaire"
+         ],
+         "answer": 0,
+         "explain": "Comme les organes d'un corps.",
+         "source": {
+          "label": "Wikipédia : Solidarité organique",
+          "url": "https://fr.wikipedia.org/wiki/Solidarité_organique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel type de solidarité domine dans les sociétés modernes selon Durkheim ?",
+         "choices": [
+          "La solidarité organique",
+          "La solidarité mécanique",
+          "La solidarité familiale",
+          "Aucune"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : De la division du travail social",
+          "url": "https://fr.wikipedia.org/wiki/De_la_division_du_travail_social"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel type de droit domine dans la solidarité mécanique ?",
+         "choices": [
+          "Le droit répressif",
+          "Le droit restitutif",
+          "Le droit commercial",
+          "Le droit international"
+         ],
+         "answer": 0,
+         "explain": "Punir celui qui offense la conscience collective.",
+         "source": {
+          "label": "Wikipédia : De la division du travail social",
+          "url": "https://fr.wikipedia.org/wiki/De_la_division_du_travail_social"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que désigne l'anomie ?",
+         "choices": [
+          "Une absence ou un dérèglement des normes",
+          "Une maladie mentale",
+          "Une forme de religion",
+          "Une crise économique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Anomie",
+          "url": "https://fr.wikipedia.org/wiki/Anomie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : dans une entreprise où chacun occupe un poste très spécialisé, quelle solidarité observe-t-on ?",
+         "choices": [
+          "Organique",
+          "Mécanique",
+          "Aucune",
+          "Religieuse"
+         ],
+         "answer": 0,
+         "explain": "Chacun dépend du travail des autres.",
+         "source": {
+          "label": "Wikipédia : Solidarité organique",
+          "url": "https://fr.wikipedia.org/wiki/Solidarité_organique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon Durkheim, que devient la conscience collective quand la division du travail progresse ?",
+         "choices": [
+          "Elle s'affaiblit et laisse plus de place à l'individu",
+          "Elle se renforce",
+          "Elle disparaît totalement",
+          "Elle devient héréditaire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Conscience collective",
+          "url": "https://fr.wikipedia.org/wiki/Conscience_collective"
+         }
+        }
+       ]
+      },
+      {
+       "id": "dur-3",
+       "title": "Le Suicide (1897) et la religion",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>Le Suicide</b> (1897), Durkheim choisit l'acte qui semble le plus individuel pour montrer la force du social. À partir de <b>statistiques</b>, il constate que les <b>taux de suicide</b> sont stables d'une année sur l'autre et varient selon les groupes : les protestants se suicident alors plus que les catholiques, les célibataires plus que les gens mariés, et le taux baisse en temps de guerre.</p><p>Il en conclut que le suicide dépend de l'<b>intégration</b> de l'individu dans des groupes et de la <b>régulation</b> de ses désirs par des normes. Il distingue le suicide <b>égoïste</b> (trop peu d'intégration), <b>altruiste</b> (trop d'intégration, comme le soldat qui se sacrifie), <b>anomique</b> (trop peu de régulation, par exemple lors de crises économiques) et, dans une note, <b>fataliste</b> (trop de régulation).</p><p>Dans <b>Les Formes élémentaires de la vie religieuse</b> (1912), il étudie le <b>totémisme</b> des Aborigènes d'Australie. La religion repose sur la séparation entre le <b>sacré</b> et le <b>profane</b> ; en adorant le totem, le groupe se célèbre lui-même. Durkheim meurt en 1917, très affecté par la mort de son fils au front.</p><p class=\"key\">Le Suicide (1897) : statistiques, taux stables, variations selon les groupes (protestants plus que catholiques, célibataires plus que mariés). Intégration et régulation. Suicide égoïste, altruiste, anomique, fataliste. Les Formes élémentaires de la vie religieuse (1912) : totémisme australien, sacré et profane.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Le Suicide (Durkheim)",
+         "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+        },
+        {
+         "label": "Wikipédia : Les Formes élémentaires de la vie religieuse",
+         "url": "https://fr.wikipedia.org/wiki/Les_Formes_élémentaires_de_la_vie_religieuse"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraît Le Suicide de Durkheim ?",
+         "answer": 1897,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Suicide (Durkheim)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Durkheim choisit-il d'étudier le suicide ?",
+         "choices": [
+          "C'est l'acte qui semble le plus individuel, ce qui rend la démonstration plus forte",
+          "Parce qu'il était médecin",
+          "Parce que c'était interdit",
+          "Pour défendre la religion"
+         ],
+         "answer": 0,
+         "explain": "S'il montre que même le suicide a des causes sociales, sa méthode est prouvée.",
+         "source": {
+          "label": "Wikipédia : Le Suicide (Durkheim)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui se suicidait le plus selon les données de Durkheim ?",
+         "choices": [
+          "Les protestants",
+          "Les catholiques",
+          "Les juifs",
+          "Aucune différence"
+         ],
+         "answer": 0,
+         "explain": "Il l'explique par une intégration religieuse plus faible.",
+         "source": {
+          "label": "Wikipédia : Le Suicide (Durkheim)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels deux facteurs expliquent le suicide selon Durkheim ?",
+         "choices": [
+          "L'intégration et la régulation",
+          "Le climat et la génétique",
+          "L'âge et le sexe uniquement",
+          "La richesse et la beauté"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Suicide (Durkheim)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel type de suicide naît d'un manque d'intégration ?",
+         "choices": [
+          "Le suicide égoïste",
+          "Le suicide altruiste",
+          "Le suicide anomique",
+          "Le suicide fataliste"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Suicide (Durkheim)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : un soldat qui se sacrifie pour son unité illustre quel type de suicide ?",
+         "choices": [
+          "Altruiste",
+          "Égoïste",
+          "Anomique",
+          "Fataliste"
+         ],
+         "answer": 0,
+         "explain": "Excès d'intégration : le groupe passe avant la vie de l'individu.",
+         "source": {
+          "label": "Wikipédia : Le Suicide (Durkheim)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel type de suicide augmente lors des crises économiques brutales ?",
+         "choices": [
+          "Le suicide anomique",
+          "Le suicide altruiste",
+          "Le suicide fataliste",
+          "Le suicide égoïste"
+         ],
+         "answer": 0,
+         "explain": "Les normes ne règlent plus les désirs.",
+         "source": {
+          "label": "Wikipédia : Le Suicide (Durkheim)",
+          "url": "https://fr.wikipedia.org/wiki/Le_Suicide_(Durkheim)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle religion Durkheim étudie-t-il dans Les Formes élémentaires de la vie religieuse ?",
+         "choices": [
+          "Le totémisme des Aborigènes d'Australie",
+          "Le bouddhisme tibétain",
+          "Le catholicisme romain",
+          "La mythologie grecque"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Formes élémentaires de la vie religieuse",
+          "url": "https://fr.wikipedia.org/wiki/Les_Formes_élémentaires_de_la_vie_religieuse"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quelle distinction repose la religion selon Durkheim ?",
+         "choices": [
+          "Le sacré et le profane",
+          "Le bien et le mal",
+          "Le ciel et l'enfer",
+          "L'âme et le corps"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Formes élémentaires de la vie religieuse",
+          "url": "https://fr.wikipedia.org/wiki/Les_Formes_élémentaires_de_la_vie_religieuse"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Sociologie"
+    },
+    {
+     "id": "weber",
+     "title": "Max Weber",
+     "emoji": "⛪",
+     "bonus": 20,
+     "description": "L'éthique protestante, la domination légitime et la sociologie compréhensive.",
+     "lessons": [
+      {
+       "id": "web-1",
+       "title": "L'Éthique protestante et l'esprit du capitalisme (1905)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>L'Allemand <b>Max Weber</b> (1864-1920) est l'autre grand fondateur de la sociologie. Dans <b>L'Éthique protestante et l'esprit du capitalisme</b> (1904-1905), il se demande pourquoi le capitalisme moderne s'est d'abord développé dans des régions <b>protestantes</b>.</p><p>Sa réponse passe par le <b>calvinisme</b> et sa doctrine de la <b>prédestination</b> : Dieu a choisi d'avance les élus, sans que personne puisse le savoir. Pour apaiser cette angoisse, les fidèles cherchent des signes d'élection dans la réussite de leur <b>travail</b>, vécu comme une vocation (<i>Beruf</i>). Ils mènent une vie austère, une « <b>ascèse</b> » dans le monde : ils travaillent beaucoup, dépensent peu et réinvestissent.</p><p>Ce mode de vie, sans le vouloir, favorise l'accumulation du capital. Weber ne dit pas que le protestantisme a « causé » le capitalisme, mais qu'il existe une <b>affinité</b> entre les deux. Il décrit aussi le « <b>désenchantement du monde</b> » : la magie et le sacré reculent devant le calcul rationnel.</p><p class=\"key\">Max Weber (1864-1920). L'Éthique protestante et l'esprit du capitalisme (1904-1905) : calvinisme, prédestination, travail comme vocation (Beruf), ascèse dans le monde, épargne et réinvestissement. Affinité, pas causalité simple. Désenchantement du monde.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Max Weber",
+         "url": "https://fr.wikipedia.org/wiki/Max_Weber"
+        },
+        {
+         "label": "Wikipédia : L'Éthique protestante et l'esprit du capitalisme",
+         "url": "https://fr.wikipedia.org/wiki/L'Éthique_protestante_et_l'esprit_du_capitalisme"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "De quel pays est Max Weber ?",
+         "choices": [
+          "L'Allemagne",
+          "La France",
+          "L'Autriche",
+          "La Suisse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Max Weber",
+          "url": "https://fr.wikipedia.org/wiki/Max_Weber"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle branche du protestantisme Weber étudie-t-il surtout ?",
+         "choices": [
+          "Le calvinisme",
+          "Le luthéranisme",
+          "L'anglicanisme",
+          "L'orthodoxie"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Éthique protestante et l'esprit du capitalisme",
+          "url": "https://fr.wikipedia.org/wiki/L'Éthique_protestante_et_l'esprit_du_capitalisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que dit la doctrine de la prédestination ?",
+         "choices": [
+          "Dieu a choisi d'avance les élus",
+          "Chacun peut acheter son salut",
+          "Tout le monde est sauvé",
+          "Le salut dépend des bonnes œuvres"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Prédestination",
+          "url": "https://fr.wikipedia.org/wiki/Prédestination"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment les calvinistes cherchent-ils des signes de leur élection ?",
+         "choices": [
+          "Dans la réussite de leur travail",
+          "Dans les rêves",
+          "Dans les miracles",
+          "Dans la richesse dépensée"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Éthique protestante et l'esprit du capitalisme",
+          "url": "https://fr.wikipedia.org/wiki/L'Éthique_protestante_et_l'esprit_du_capitalisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi l'ascèse protestante favorise-t-elle l'accumulation du capital ?",
+         "choices": [
+          "On travaille beaucoup, on dépense peu, donc on réinvestit",
+          "On donne tout aux pauvres",
+          "On refuse de travailler",
+          "On emprunte beaucoup"
+         ],
+         "answer": 0,
+         "explain": "Un effet non voulu de la morale religieuse.",
+         "source": {
+          "label": "Wikipédia : L'Éthique protestante et l'esprit du capitalisme",
+          "url": "https://fr.wikipedia.org/wiki/L'Éthique_protestante_et_l'esprit_du_capitalisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : Weber affirme-t-il que le protestantisme a causé le capitalisme ?",
+         "choices": [
+          "Non, il parle d'une affinité entre les deux",
+          "Oui, c'est sa seule cause",
+          "Non, il dit que c'est l'inverse",
+          "Il ne parle pas du capitalisme"
+         ],
+         "answer": 0,
+         "explain": "Une nuance souvent oubliée.",
+         "source": {
+          "label": "Wikipédia : L'Éthique protestante et l'esprit du capitalisme",
+          "url": "https://fr.wikipedia.org/wiki/L'Éthique_protestante_et_l'esprit_du_capitalisme"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que désigne le « désenchantement du monde » ?",
+         "choices": [
+          "Le recul de la magie et du sacré devant la rationalité",
+          "La fin des contes de fées",
+          "Une crise économique",
+          "La perte de la foi chez Weber"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Désenchantement du monde",
+          "url": "https://fr.wikipedia.org/wiki/Désenchantement_du_monde"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel mot allemand désigne le travail vécu comme une vocation ?",
+         "choices": [
+          "Beruf",
+          "Geist",
+          "Heimat",
+          "Volk"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Éthique protestante et l'esprit du capitalisme",
+          "url": "https://fr.wikipedia.org/wiki/L'Éthique_protestante_et_l'esprit_du_capitalisme"
+         }
+        }
+       ]
+      },
+      {
+       "id": "web-2",
+       "title": "La domination légitime et l'État",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>Économie et société</b>, publié après sa mort (1922), Weber distingue trois types de <b>domination légitime</b>, c'est-à-dire d'autorité acceptée par ceux qui obéissent. La domination <b>traditionnelle</b> repose sur la coutume (un roi héréditaire). La domination <b>charismatique</b> repose sur les qualités exceptionnelles d'un chef (un prophète, un héros). La domination <b>légale-rationnelle</b> repose sur des règles impersonnelles et des procédures (l'administration moderne).</p><p>Cette dernière s'incarne dans la <b>bureaucratie</b> : des fonctionnaires recrutés sur leurs compétences, une hiérarchie, des règles écrites. Weber la juge très efficace, mais craint qu'elle n'enferme l'homme dans une « cage d'acier » de règles.</p><p>Dans la conférence <b>Le Métier et la vocation d'homme politique</b> (1919), il définit l'<b>État</b> comme la communauté qui revendique avec succès le <b>monopole de la violence physique légitime</b> sur un territoire. Il y oppose l'<b>éthique de conviction</b>, qui agit selon ses principes quoi qu'il arrive, à l'<b>éthique de responsabilité</b>, qui tient compte des conséquences de ses actes.</p><p class=\"key\">Économie et société (1922). Trois dominations légitimes : traditionnelle, charismatique, légale-rationnelle. Bureaucratie, « cage d'acier ». L'État : monopole de la violence physique légitime (1919). Éthique de conviction contre éthique de responsabilité.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Max Weber",
+         "url": "https://fr.wikipedia.org/wiki/Max_Weber"
+        },
+        {
+         "label": "Wikipédia : Le Savant et le Politique",
+         "url": "https://fr.wikipedia.org/wiki/Le_Savant_et_le_Politique"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Combien de types de domination légitime Weber distingue-t-il ?",
+         "choices": [
+          "Trois",
+          "Deux",
+          "Quatre",
+          "Cinq"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Domination (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/Domination_(sociologie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quoi repose la domination charismatique ?",
+         "choices": [
+          "Les qualités exceptionnelles d'un chef",
+          "La coutume",
+          "Des règles écrites",
+          "L'argent"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Domination (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/Domination_(sociologie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quoi repose la domination légale-rationnelle ?",
+         "choices": [
+          "Des règles impersonnelles et des procédures",
+          "La tradition",
+          "Le prestige d'un héros",
+          "La force pure"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Domination (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/Domination_(sociologie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : un roi qui règne parce que son père régnait illustre quelle domination ?",
+         "choices": [
+          "Traditionnelle",
+          "Charismatique",
+          "Légale-rationnelle",
+          "Bureaucratique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Domination (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/Domination_(sociologie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Weber définit-il l'État ?",
+         "choices": [
+          "Par le monopole de la violence physique légitime",
+          "Par la possession d'une armée",
+          "Par l'existence d'un roi",
+          "Par la collecte des impôts"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Monopole de la violence légitime",
+          "url": "https://fr.wikipedia.org/wiki/Monopole_de_la_violence_légitime"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle organisation incarne la domination légale-rationnelle ?",
+         "choices": [
+          "La bureaucratie",
+          "La tribu",
+          "L'Église primitive",
+          "La famille"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Bureaucratie",
+          "url": "https://fr.wikipedia.org/wiki/Bureaucratie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle éthique tient compte des conséquences de l'action ?",
+         "choices": [
+          "L'éthique de responsabilité",
+          "L'éthique de conviction",
+          "L'éthique protestante",
+          "L'éthique de la discussion"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Le Savant et le Politique",
+          "url": "https://fr.wikipedia.org/wiki/Le_Savant_et_le_Politique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel ouvrage de Weber est publié après sa mort, en 1922 ?",
+         "choices": [
+          "Économie et société",
+          "L'Éthique protestante",
+          "Le Capital",
+          "Le Suicide"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Économie et société",
+          "url": "https://fr.wikipedia.org/wiki/Économie_et_société"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année meurt Max Weber ?",
+         "answer": 1920,
+         "tolerance": 0,
+         "explain": "Emporté par une pneumonie, sans doute liée à la grippe espagnole.",
+         "source": {
+          "label": "Wikipédia : Max Weber",
+          "url": "https://fr.wikipedia.org/wiki/Max_Weber"
+         }
+        }
+       ]
+      },
+      {
+       "id": "web-3",
+       "title": "La sociologie compréhensive et l'idéal-type",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Contrairement à Durkheim, qui part des faits sociaux, Weber part des <b>individus</b> et du <b>sens</b> qu'ils donnent à leurs actions : c'est la <b>sociologie compréhensive</b>. Le sociologue doit « comprendre » les motivations des acteurs pour expliquer les phénomènes sociaux.</p><p>Il distingue quatre types d'action : <b>rationnelle en finalité</b> (choisir les meilleurs moyens pour un but), <b>rationnelle en valeur</b> (agir selon ses convictions), <b>traditionnelle</b> (par habitude) et <b>affective</b> (sous le coup de l'émotion). Pour analyser la réalité, il construit des <b>idéaux-types</b> : des modèles simplifiés et volontairement exagérés, qui ne se rencontrent jamais purs dans la réalité mais permettent de la comparer.</p><p>Weber défend enfin la <b>neutralité axiologique</b> : le savant doit séparer les <b>jugements de fait</b>, qu'il établit, des <b>jugements de valeur</b>, qui relèvent de ses opinions. Durkheim et Weber, contemporains, ne se citent pratiquement jamais.</p><p class=\"key\">Sociologie compréhensive : partir du sens que les individus donnent à leurs actions. Quatre types d'action : rationnelle en finalité, rationnelle en valeur, traditionnelle, affective. Idéal-type : modèle simplifié et exagéré. Neutralité axiologique : séparer faits et valeurs.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Sociologie compréhensive",
+         "url": "https://fr.wikipedia.org/wiki/Sociologie_compréhensive"
+        },
+        {
+         "label": "Wikipédia : Idéal-type",
+         "url": "https://fr.wikipedia.org/wiki/Idéal-type"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle l'approche de Weber, qui part du sens donné par les acteurs ?",
+         "choices": [
+          "La sociologie compréhensive",
+          "Le holisme",
+          "Le structuralisme",
+          "Le positivisme"
+         ],
+         "answer": 0,
+         "explain": "Le holisme, qui part du tout social, est plutôt associé à Durkheim.",
+         "source": {
+          "label": "Wikipédia : Sociologie compréhensive",
+          "url": "https://fr.wikipedia.org/wiki/Sociologie_compréhensive"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'un idéal-type ?",
+         "choices": [
+          "Un modèle simplifié et exagéré pour analyser la réalité",
+          "Un idéal moral à atteindre",
+          "Un individu parfait",
+          "Une moyenne statistique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Idéal-type",
+          "url": "https://fr.wikipedia.org/wiki/Idéal-type"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que demande la neutralité axiologique ?",
+         "choices": [
+          "Séparer jugements de fait et jugements de valeur",
+          "Ne jamais voter",
+          "Ne pas étudier la religion",
+          "Rester neutre en politique internationale"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Neutralité axiologique",
+          "url": "https://fr.wikipedia.org/wiki/Neutralité_axiologique"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de types d'action sociale Weber distingue-t-il ?",
+         "answer": 4,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Action sociale",
+          "url": "https://fr.wikipedia.org/wiki/Action_sociale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : un étudiant qui choisit sa filière pour maximiser son futur salaire illustre quelle action ?",
+         "choices": [
+          "Rationnelle en finalité",
+          "Rationnelle en valeur",
+          "Traditionnelle",
+          "Affective"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Action sociale",
+          "url": "https://fr.wikipedia.org/wiki/Action_sociale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : quelqu'un qui refuse un pot-de-vin par principe, même à ses dépens, illustre quelle action ?",
+         "choices": [
+          "Rationnelle en valeur",
+          "Rationnelle en finalité",
+          "Traditionnelle",
+          "Affective"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Action sociale",
+          "url": "https://fr.wikipedia.org/wiki/Action_sociale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi dit-on qu'un idéal-type n'existe jamais à l'état pur ?",
+         "choices": [
+          "C'est une construction exagérée qui sert d'outil de comparaison",
+          "Parce qu'il a disparu",
+          "Parce qu'il est interdit",
+          "Parce qu'il est inventé par les romanciers"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Idéal-type",
+          "url": "https://fr.wikipedia.org/wiki/Idéal-type"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle différence de méthode oppose classiquement Weber à Durkheim ?",
+         "choices": [
+          "Weber part des individus, Durkheim des faits sociaux",
+          "Weber utilise des statistiques, Durkheim jamais",
+          "Weber étudie l'Antiquité, Durkheim le présent",
+          "Aucune"
+         ],
+         "answer": 0,
+         "explain": "Une opposition simplificatrice mais classique.",
+         "source": {
+          "label": "Wikipédia : Individualisme méthodologique",
+          "url": "https://fr.wikipedia.org/wiki/Individualisme_méthodologique"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Sociologie"
+    },
+    {
+     "id": "tocqueville",
+     "title": "Alexis de Tocqueville",
+     "emoji": "🗽",
+     "bonus": 20,
+     "description": "De la démocratie en Amérique et L'Ancien Régime et la Révolution.",
+     "lessons": [
+      {
+       "id": "toc-1",
+       "title": "De la démocratie en Amérique (1835-1840)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1831</b>, le jeune magistrat <b>Alexis de Tocqueville</b> (1805-1859) part aux États-Unis avec son ami <b>Gustave de Beaumont</b>, officiellement pour étudier le système <b>pénitentiaire</b>. Il en tire <b>De la démocratie en Amérique</b>, en deux volumes (1835 et 1840), qui le rend célèbre.</p><p>Pour Tocqueville, la démocratie n'est pas seulement un régime politique : c'est un état de la société marqué par l'« <b>égalisation des conditions</b> », un mouvement irrésistible qui fait disparaître les hiérarchies aristocratiques. Il en voit les dangers : la « <b>tyrannie de la majorité</b> », qui écrase les opinions minoritaires, et l'<b>individualisme</b>, qui pousse chacun à se replier sur sa famille et ses amis.</p><p>Il redoute un « <b>despotisme doux</b> » : un pouvoir tutélaire qui s'occuperait de tout et maintiendrait les citoyens dans une enfance perpétuelle. Les remèdes qu'il observe en Amérique sont la vitalité des <b>associations</b>, la liberté de la presse, la décentralisation et la religion.</p><p class=\"key\">Voyage aux États-Unis (1831) avec Gustave de Beaumont, pour étudier les prisons. De la démocratie en Amérique (1835, 1840). Égalisation des conditions. Dangers : tyrannie de la majorité, individualisme, despotisme doux. Remèdes : associations, presse libre, décentralisation.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : De la démocratie en Amérique",
+         "url": "https://fr.wikipedia.org/wiki/De_la_démocratie_en_Amérique"
+        },
+        {
+         "label": "Wikipédia : Alexis de Tocqueville",
+         "url": "https://fr.wikipedia.org/wiki/Alexis_de_Tocqueville"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année Tocqueville part-il aux États-Unis ?",
+         "answer": 1831,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Alexis de Tocqueville",
+          "url": "https://fr.wikipedia.org/wiki/Alexis_de_Tocqueville"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le but officiel du voyage de Tocqueville en Amérique ?",
+         "choices": [
+          "Étudier le système pénitentiaire",
+          "Négocier un traité",
+          "Fuir la police",
+          "Enseigner à Harvard"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Alexis de Tocqueville",
+          "url": "https://fr.wikipedia.org/wiki/Alexis_de_Tocqueville"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec quel ami Tocqueville voyage-t-il ?",
+         "choices": [
+          "Gustave de Beaumont",
+          "Benjamin Constant",
+          "Lamartine",
+          "Guizot"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Gustave de Beaumont",
+          "url": "https://fr.wikipedia.org/wiki/Gustave_de_Beaumont"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui définit d'abord la démocratie pour Tocqueville ?",
+         "choices": [
+          "L'égalisation des conditions",
+          "Le suffrage universel uniquement",
+          "L'existence d'un roi",
+          "La richesse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : De la démocratie en Amérique",
+          "url": "https://fr.wikipedia.org/wiki/De_la_démocratie_en_Amérique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel danger de la démocratie Tocqueville nomme-t-il pour les opinions minoritaires ?",
+         "choices": [
+          "La tyrannie de la majorité",
+          "La dictature du prolétariat",
+          "L'anarchie",
+          "La théocratie"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Tyrannie de la majorité",
+          "url": "https://fr.wikipedia.org/wiki/Tyrannie_de_la_majorité"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que redoute Tocqueville sous le nom de « despotisme doux » ?",
+         "choices": [
+          "Un pouvoir tutélaire qui maintient les citoyens dans l'enfance",
+          "Un tyran sanguinaire",
+          "Une invasion étrangère",
+          "Une révolution violente"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : De la démocratie en Amérique",
+          "url": "https://fr.wikipedia.org/wiki/De_la_démocratie_en_Amérique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel contrepoids Tocqueville admire-t-il en Amérique ?",
+         "choices": [
+          "La vitalité des associations",
+          "La puissance de l'armée",
+          "La monarchie",
+          "L'Église d'État"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : De la démocratie en Amérique",
+          "url": "https://fr.wikipedia.org/wiki/De_la_démocratie_en_Amérique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon Tocqueville, pourquoi l'individualisme est-il un danger pour la démocratie ?",
+         "choices": [
+          "Les citoyens se replient sur leur vie privée et délaissent la chose publique",
+          "Les gens deviennent trop riches",
+          "Les gens votent trop souvent",
+          "Les gens deviennent tous artistes"
+         ],
+         "answer": 0,
+         "explain": "Ce repli laisse le champ libre au despotisme.",
+         "source": {
+          "label": "Wikipédia : De la démocratie en Amérique",
+          "url": "https://fr.wikipedia.org/wiki/De_la_démocratie_en_Amérique"
+         }
+        }
+       ]
+      },
+      {
+       "id": "toc-2",
+       "title": "L'Ancien Régime et la Révolution (1856)",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>L'Ancien Régime et la Révolution</b> (1856), Tocqueville montre que la Révolution française n'a pas fait table rase : elle a <b>prolongé</b> un mouvement commencé sous la monarchie, notamment la <b>centralisation</b> administrative, déjà portée par les intendants du roi.</p><p>Il observe aussi un fait surprenant : la Révolution n'éclate pas au pire moment de la misère, mais dans une période où la situation s'améliore. Quand un mauvais gouvernement commence à se réformer, les maux qui restent paraissent d'autant plus insupportables. On appelle cette idée le « <b>paradoxe de Tocqueville</b> ».</p><p>Tocqueville est aussi un homme politique : député, il devient brièvement <b>ministre des Affaires étrangères</b> en 1849, sous la IIᵉ République. Opposé au coup d'État de Louis-Napoléon Bonaparte en 1851, il se retire de la vie politique. Il était entré à l'<b>Académie française</b> en 1841.</p><p class=\"key\">L'Ancien Régime et la Révolution (1856) : continuité, notamment la centralisation (intendants). Paradoxe de Tocqueville : la révolte naît quand la situation s'améliore. Ministre des Affaires étrangères (1849), opposé au coup d'État de 1851, Académie française (1841).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : L'Ancien Régime et la Révolution",
+         "url": "https://fr.wikipedia.org/wiki/L'Ancien_Régime_et_la_Révolution"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraît L'Ancien Régime et la Révolution ?",
+         "answer": 1856,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Ancien Régime et la Révolution",
+          "url": "https://fr.wikipedia.org/wiki/L'Ancien_Régime_et_la_Révolution"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle continuité Tocqueville souligne-t-il entre Ancien Régime et Révolution ?",
+         "choices": [
+          "La centralisation administrative",
+          "La monarchie absolue",
+          "Le pouvoir de l'Église",
+          "Les privilèges de la noblesse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : L'Ancien Régime et la Révolution",
+          "url": "https://fr.wikipedia.org/wiki/L'Ancien_Régime_et_la_Révolution"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que dit le « paradoxe de Tocqueville » ?",
+         "choices": [
+          "La révolte naît souvent quand la situation s'améliore",
+          "Les pauvres ne se révoltent jamais",
+          "Les révolutions échouent toujours",
+          "Plus on est riche, plus on est révolutionnaire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Paradoxe de Tocqueville",
+          "url": "https://fr.wikipedia.org/wiki/Paradoxe_de_Tocqueville"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi, selon Tocqueville, les maux restants paraissent-ils plus insupportables quand un régime se réforme ?",
+         "choices": [
+          "Parce que l'espoir d'amélioration rend l'attente intolérable",
+          "Parce que les impôts augmentent toujours",
+          "Parce que le roi devient plus cruel",
+          "Parce que les réformes sont secrètes"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Paradoxe de Tocqueville",
+          "url": "https://fr.wikipedia.org/wiki/Paradoxe_de_Tocqueville"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel ministère Tocqueville occupe-t-il en 1849 ?",
+         "choices": [
+          "Les Affaires étrangères",
+          "L'Intérieur",
+          "La Justice",
+          "Les Finances"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Alexis de Tocqueville",
+          "url": "https://fr.wikipedia.org/wiki/Alexis_de_Tocqueville"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels agents du roi incarnent déjà la centralisation sous l'Ancien Régime ?",
+         "choices": [
+          "Les intendants",
+          "Les préfets",
+          "Les maires",
+          "Les sénateurs"
+         ],
+         "answer": 0,
+         "explain": "Les préfets, créés par Bonaparte, en sont les héritiers.",
+         "source": {
+          "label": "Wikipédia : Intendant (Ancien Régime)",
+          "url": "https://fr.wikipedia.org/wiki/Intendant_(Ancien_Régime)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la position de Tocqueville face au coup d'État de 1851 ?",
+         "choices": [
+          "Il s'y oppose et quitte la vie politique",
+          "Il le soutient et devient ministre",
+          "Il le dirige",
+          "Il est exilé à Guernesey"
+         ],
+         "answer": 0,
+         "explain": "Guernesey, c'est Victor Hugo.",
+         "source": {
+          "label": "Wikipédia : Alexis de Tocqueville",
+          "url": "https://fr.wikipedia.org/wiki/Alexis_de_Tocqueville"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année Tocqueville entre-t-il à l'Académie française ?",
+         "answer": 1841,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Alexis de Tocqueville",
+          "url": "https://fr.wikipedia.org/wiki/Alexis_de_Tocqueville"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Sociologie"
+    },
+    {
+     "id": "bourdieu",
+     "title": "Pierre Bourdieu",
+     "emoji": "🎓",
+     "bonus": 20,
+     "description": "La reproduction scolaire, les capitaux, l'habitus et La Distinction.",
+     "lessons": [
+      {
+       "id": "bou-1",
+       "title": "L'école et la reproduction",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Pierre Bourdieu</b> (1930-2002), fils d'un facteur béarnais devenu professeur au <b>Collège de France</b> en 1981, est le sociologue français le plus cité au monde. Avec <b>Jean-Claude Passeron</b>, il publie <b>Les Héritiers</b> (1964) puis <b>La Reproduction</b> (1970), consacrés à l'école.<p>Leur thèse : l'école, qui se veut neutre et méritocratique, contribue à <b>reproduire</b> les inégalités sociales. Les enfants des milieux favorisés arrivent avec un <b>capital culturel</b> hérité de leur famille (langage, goût pour la lecture, aisance avec la culture légitime) que l'école valorise comme s'il s'agissait de « dons » naturels.</p><p>Bourdieu distingue plusieurs formes de capital : <b>économique</b> (patrimoine, revenus), <b>culturel</b> (diplômes, savoirs, biens culturels), <b>social</b> (réseau de relations) et <b>symbolique</b> (prestige, reconnaissance). L'école transforme ainsi un héritage social en mérite scolaire : c'est une forme de <b>violence symbolique</b>, une domination qui n'est pas perçue comme telle.</p><p class=\"key\">Bourdieu (1930-2002), Collège de France (1981). Avec Passeron : Les Héritiers (1964), La Reproduction (1970). L'école reproduit les inégalités en valorisant le capital culturel hérité comme un « don ». Capitaux : économique, culturel, social, symbolique. Violence symbolique.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Pierre Bourdieu",
+         "url": "https://fr.wikipedia.org/wiki/Pierre_Bourdieu"
+        },
+        {
+         "label": "Wikipédia : Les Héritiers (essai)",
+         "url": "https://fr.wikipedia.org/wiki/Les_Héritiers_(essai)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Avec qui Bourdieu écrit-il Les Héritiers et La Reproduction ?",
+         "choices": [
+          "Jean-Claude Passeron",
+          "Raymond Aron",
+          "Alain Touraine",
+          "Michel Foucault"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jean-Claude Passeron",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Claude_Passeron"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît Les Héritiers ?",
+         "answer": 1964,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Les Héritiers (essai)",
+          "url": "https://fr.wikipedia.org/wiki/Les_Héritiers_(essai)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la thèse centrale des Héritiers et de La Reproduction ?",
+         "choices": [
+          "L'école contribue à reproduire les inégalités sociales",
+          "L'école supprime toutes les inégalités",
+          "Les inégalités sont génétiques",
+          "L'école n'a aucun effet"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Reproduction",
+          "url": "https://fr.wikipedia.org/wiki/La_Reproduction"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel capital désigne le réseau de relations d'une personne ?",
+         "choices": [
+          "Le capital social",
+          "Le capital culturel",
+          "Le capital économique",
+          "Le capital symbolique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Capital social (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/Capital_social_(sociologie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel capital comprend les diplômes et le goût pour la culture légitime ?",
+         "choices": [
+          "Le capital culturel",
+          "Le capital social",
+          "Le capital économique",
+          "Le capital symbolique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Capital culturel",
+          "url": "https://fr.wikipedia.org/wiki/Capital_culturel"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que la violence symbolique ?",
+         "choices": [
+          "Une domination qui n'est pas perçue comme telle par ceux qui la subissent",
+          "Une violence physique",
+          "Une guerre de symboles religieux",
+          "Une agression verbale"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Violence symbolique",
+          "url": "https://fr.wikipedia.org/wiki/Violence_symbolique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi, selon Bourdieu, parler de « dons » scolaires est-il trompeur ?",
+         "choices": [
+          "Ces « dons » sont souvent un capital culturel hérité de la famille",
+          "Parce que personne n'a de talent",
+          "Parce que les notes sont tirées au sort",
+          "Parce que l'école est payante"
+         ],
+         "answer": 0,
+         "explain": "L'héritage social est transformé en mérite apparent.",
+         "source": {
+          "label": "Wikipédia : Les Héritiers (essai)",
+          "url": "https://fr.wikipedia.org/wiki/Les_Héritiers_(essai)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle institution Bourdieu est-il élu en 1981 ?",
+         "choices": [
+          "Le Collège de France",
+          "L'Académie française",
+          "Le Sénat",
+          "L'Institut Pasteur"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Pierre Bourdieu",
+          "url": "https://fr.wikipedia.org/wiki/Pierre_Bourdieu"
+         }
+        }
+       ]
+      },
+      {
+       "id": "bou-2",
+       "title": "La Distinction et l'habitus",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>La Distinction</b> (1979), Bourdieu étudie les <b>goûts</b> des Français : musique, cuisine, sport, décoration, photographie. Il montre, à partir de vastes enquêtes, que les goûts qui semblent les plus personnels sont <b>socialement situés</b> et servent à se <b>distinguer</b> des autres groupes.</p><p>Il résume cela par l'idée que le goût « classe » celui qui juge : les classes dominantes valorisent la forme, la distance et la culture « légitime » ; les classes populaires privilégient le fonctionnel et le substantiel. L'espace social se lit selon le <b>volume</b> et la <b>structure</b> des capitaux : un professeur et un chef d'entreprise sont tous deux en haut, mais l'un a surtout du capital culturel, l'autre du capital économique.</p><p>Pour expliquer ces régularités, Bourdieu utilise la notion d'<b>habitus</b> : un ensemble de dispositions durables, acquises par la socialisation, qui orientent nos manières de penser, de sentir et d'agir sans que nous en ayons conscience. Il analyse aussi la société comme un ensemble de <b>champs</b> (artistique, politique, scientifique...) où les agents luttent pour des enjeux propres.</p><p class=\"key\">La Distinction (1979) : les goûts sont socialement situés et servent à se distinguer. Espace social : volume et structure des capitaux (professeur contre chef d'entreprise). Habitus : dispositions durables acquises par la socialisation. Champs : espaces de lutte (artistique, politique, scientifique).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : La Distinction",
+         "url": "https://fr.wikipedia.org/wiki/La_Distinction"
+        },
+        {
+         "label": "Wikipédia : Habitus",
+         "url": "https://fr.wikipedia.org/wiki/Habitus"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraît La Distinction ?",
+         "answer": 1979,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Distinction",
+          "url": "https://fr.wikipedia.org/wiki/La_Distinction"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est l'objet principal de La Distinction ?",
+         "choices": [
+          "Les goûts et les pratiques culturelles",
+          "L'école",
+          "Le suicide",
+          "Les religions"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Distinction",
+          "url": "https://fr.wikipedia.org/wiki/La_Distinction"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que l'habitus ?",
+         "choices": [
+          "Des dispositions durables acquises par la socialisation",
+          "Un vêtement religieux",
+          "Un lieu d'habitation",
+          "Une habitude alimentaire précise"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Habitus",
+          "url": "https://fr.wikipedia.org/wiki/Habitus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Bourdieu appelle-t-il les espaces sociaux comme l'art, la politique ou la science ?",
+         "choices": [
+          "Des champs",
+          "Des classes",
+          "Des castes",
+          "Des marchés"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Champ (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/Champ_(sociologie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : selon Bourdieu, qu'est-ce qui distingue un professeur d'un chef d'entreprise dans l'espace social ?",
+         "choices": [
+          "La structure de leurs capitaux : plutôt culturel pour l'un, économique pour l'autre",
+          "Rien du tout",
+          "Seulement leur âge",
+          "Leur région de naissance"
+         ],
+         "answer": 0,
+         "explain": "Tous deux ont un volume de capital élevé.",
+         "source": {
+          "label": "Wikipédia : La Distinction",
+          "url": "https://fr.wikipedia.org/wiki/La_Distinction"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : que veut dire Bourdieu en affirmant que les goûts « classent » ?",
+         "choices": [
+          "Nos goûts révèlent et marquent notre position sociale",
+          "Les goûts sont tous égaux",
+          "Les goûts sont innés",
+          "Les goûts sont imposés par l'État"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Distinction",
+          "url": "https://fr.wikipedia.org/wiki/La_Distinction"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Par quel processus acquiert-on l'habitus ?",
+         "choices": [
+          "La socialisation",
+          "L'hérédité génétique",
+          "Le hasard",
+          "La lecture de manuels"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Habitus",
+          "url": "https://fr.wikipedia.org/wiki/Habitus"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel ouvrage de Bourdieu de 1998 porte sur les rapports entre hommes et femmes ?",
+         "choices": [
+          "La Domination masculine",
+          "La Misère du monde",
+          "Sur la télévision",
+          "Le Sens pratique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Domination masculine",
+          "url": "https://fr.wikipedia.org/wiki/La_Domination_masculine"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Sociologie"
+    },
+    {
+     "id": "goffman",
+     "title": "Erving Goffman",
+     "emoji": "🎭",
+     "bonus": 20,
+     "description": "La mise en scène de la vie quotidienne, les institutions totales et le stigmate.",
+     "lessons": [
+      {
+       "id": "gof-1",
+       "title": "La mise en scène de la vie quotidienne",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le Canadien <b>Erving Goffman</b> (1922-1982) étudie les interactions de face-à-face de la vie ordinaire. Dans <b>La Mise en scène de la vie quotidienne</b> (1956, traduit en 1973), il utilise une <b>métaphore théâtrale</b> : dans chaque interaction, nous jouons un <b>rôle</b> devant un public, pour donner une certaine impression de nous-mêmes.</p><p>Il distingue la <b>scène</b>, où l'on se présente aux autres (le serveur face aux clients), et les <b>coulisses</b>, où l'on relâche son rôle (le même serveur en cuisine). Les participants coopèrent généralement pour que la représentation ne s'effondre pas.</p><p>Dans <b>Les Rites d'interaction</b> (1967), il analyse la <b>face</b> : la valeur sociale qu'une personne revendique dans une interaction. Chacun cherche à préserver sa face et celle des autres, par la politesse, le tact ou les excuses. Perdre la face provoque la gêne, que tout le monde cherche à éviter.</p><p class=\"key\">Erving Goffman (1922-1982), Canadien. La Mise en scène de la vie quotidienne (1956) : métaphore théâtrale, rôle, scène et coulisses, impression donnée aux autres. Les Rites d'interaction (1967) : la face, la politesse, perdre la face.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Erving Goffman",
+         "url": "https://fr.wikipedia.org/wiki/Erving_Goffman"
+        },
+        {
+         "label": "Wikipédia : La Mise en scène de la vie quotidienne",
+         "url": "https://fr.wikipedia.org/wiki/La_Mise_en_scène_de_la_vie_quotidienne"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "De quelle nationalité est Erving Goffman ?",
+         "choices": [
+          "Canadienne",
+          "Française",
+          "Allemande",
+          "Britannique"
+         ],
+         "answer": 0,
+         "explain": "Il fait carrière aux États-Unis.",
+         "source": {
+          "label": "Wikipédia : Erving Goffman",
+          "url": "https://fr.wikipedia.org/wiki/Erving_Goffman"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle métaphore Goffman utilise-t-il pour analyser les interactions ?",
+         "choices": [
+          "Le théâtre",
+          "La guerre",
+          "Le marché",
+          "La machine"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Mise en scène de la vie quotidienne",
+          "url": "https://fr.wikipedia.org/wiki/La_Mise_en_scène_de_la_vie_quotidienne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Goffman appelle-t-il l'espace où l'on relâche son rôle ?",
+         "choices": [
+          "Les coulisses",
+          "La scène",
+          "Le parterre",
+          "Le décor"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Mise en scène de la vie quotidienne",
+          "url": "https://fr.wikipedia.org/wiki/La_Mise_en_scène_de_la_vie_quotidienne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : un serveur souriant en salle, qui se plaint des clients en cuisine, illustre quelle distinction ?",
+         "choices": [
+          "La scène et les coulisses",
+          "Le sacré et le profane",
+          "La solidarité mécanique et organique",
+          "Le capital culturel et économique"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Mise en scène de la vie quotidienne",
+          "url": "https://fr.wikipedia.org/wiki/La_Mise_en_scène_de_la_vie_quotidienne"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que désigne la « face » chez Goffman ?",
+         "choices": [
+          "La valeur sociale qu'une personne revendique dans une interaction",
+          "Le visage physique",
+          "Un masque de théâtre",
+          "La réputation en ligne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Face (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/Face_(sociologie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel ouvrage Goffman analyse-t-il la face ?",
+         "choices": [
+          "Les Rites d'interaction",
+          "Asiles",
+          "Stigmate",
+          "Outsiders"
+         ],
+         "answer": 0,
+         "explain": "Outsiders est d'Howard Becker.",
+         "source": {
+          "label": "Wikipédia : Erving Goffman",
+          "url": "https://fr.wikipedia.org/wiki/Erving_Goffman"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi s'excuse-t-on après avoir bousculé quelqu'un, selon Goffman ?",
+         "choices": [
+          "Pour réparer l'interaction et préserver la face de chacun",
+          "Par peur de la police",
+          "Par obligation religieuse",
+          "Pour obtenir un service"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Face (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/Face_(sociologie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel type d'interactions Goffman étudie-t-il surtout ?",
+         "choices": [
+          "Les interactions de face-à-face de la vie ordinaire",
+          "Les guerres mondiales",
+          "Les marchés financiers",
+          "Les grandes religions"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Erving Goffman",
+          "url": "https://fr.wikipedia.org/wiki/Erving_Goffman"
+         }
+        }
+       ]
+      },
+      {
+       "id": "gof-2",
+       "title": "Asiles et Stigmate",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Pour écrire <b>Asiles</b> (1961), Goffman passe un an dans un grand hôpital psychiatrique de Washington, en se faisant passer pour un assistant. Il y définit l'<b>institution totale</b> : un lieu où des personnes, coupées du monde extérieur, vivent ensemble selon des règles imposées et un emploi du temps strict. Prisons, casernes, internats, monastères et hôpitaux psychiatriques en sont des exemples.</p><p>À l'entrée, l'institution totale dépouille le nouveau venu de son identité antérieure (vêtements, nom, objets personnels) : Goffman parle de « mortification ». Les reclus développent alors des « <b>adaptations secondaires</b> », des petites ruses pour préserver un peu d'autonomie.</p><p>Dans <b>Stigmate</b> (1963), il étudie les personnes porteuses d'un attribut qui les disqualifie aux yeux des autres : handicap, maladie, casier judiciaire, appartenance à un groupe méprisé. Il montre comment elles gèrent l'information sur ce <b>stigmate</b>, en le cachant ou en le révélant selon les situations.</p><p class=\"key\">Asiles (1961) : enquête dans un hôpital psychiatrique de Washington ; institution totale (prison, caserne, internat, monastère, hôpital) ; mortification ; adaptations secondaires. Stigmate (1963) : attribut qui disqualifie, gestion de l'information sur le stigmate.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Asiles (livre)",
+         "url": "https://fr.wikipedia.org/wiki/Asiles_(livre)"
+        },
+        {
+         "label": "Wikipédia : Stigmate (livre)",
+         "url": "https://fr.wikipedia.org/wiki/Stigmate_(livre)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraît Asiles ?",
+         "answer": 1961,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Asiles (livre)",
+          "url": "https://fr.wikipedia.org/wiki/Asiles_(livre)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où Goffman mène-t-il son enquête pour Asiles ?",
+         "choices": [
+          "Dans un hôpital psychiatrique",
+          "Dans une prison",
+          "Dans une usine",
+          "Dans une école"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Asiles (livre)",
+          "url": "https://fr.wikipedia.org/wiki/Asiles_(livre)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'une institution totale ?",
+         "choices": [
+          "Un lieu fermé où des reclus vivent selon des règles imposées",
+          "Un État totalitaire",
+          "Une grande entreprise",
+          "Une organisation internationale"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Institution totale",
+          "url": "https://fr.wikipedia.org/wiki/Institution_totale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Lequel de ces lieux n'est PAS une institution totale au sens de Goffman ?",
+         "choices": [
+          "Un supermarché",
+          "Une prison",
+          "Une caserne",
+          "Un monastère"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Institution totale",
+          "url": "https://fr.wikipedia.org/wiki/Institution_totale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Goffman appelle-t-il les petites ruses des reclus pour garder de l'autonomie ?",
+         "choices": [
+          "Les adaptations secondaires",
+          "Les rites de passage",
+          "Les stratégies de distinction",
+          "Les coulisses"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Asiles (livre)",
+          "url": "https://fr.wikipedia.org/wiki/Asiles_(livre)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'un stigmate pour Goffman ?",
+         "choices": [
+          "Un attribut qui disqualifie une personne aux yeux des autres",
+          "Une blessure religieuse",
+          "Un tatouage",
+          "Une maladie contagieuse uniquement"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Stigmate (livre)",
+          "url": "https://fr.wikipedia.org/wiki/Stigmate_(livre)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi l'institution totale retire-t-elle vêtements et objets personnels à l'entrée ?",
+         "choices": [
+          "Pour dépouiller le nouveau venu de son identité antérieure",
+          "Par hygiène uniquement",
+          "Pour les revendre",
+          "Par manque de place"
+         ],
+         "answer": 0,
+         "explain": "Goffman parle de « mortification ».",
+         "source": {
+          "label": "Wikipédia : Asiles (livre)",
+          "url": "https://fr.wikipedia.org/wiki/Asiles_(livre)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît Stigmate ?",
+         "answer": 1963,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Stigmate (livre)",
+          "url": "https://fr.wikipedia.org/wiki/Stigmate_(livre)"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Sociologie"
+    },
+    {
+     "id": "becker",
+     "title": "Howard Becker",
+     "emoji": "🎹",
+     "bonus": 20,
+     "description": "Outsiders : la déviance comme étiquette.",
+     "lessons": [
+      {
+       "id": "bec-1",
+       "title": "Outsiders et la déviance",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>L'Américain <b>Howard Becker</b> (1928-2023), sociologue de l'école de Chicago et pianiste de jazz, publie <b>Outsiders</b> en <b>1963</b>. Il y étudie deux groupes : les <b>musiciens de jazz</b> de danse, qu'il connaît de l'intérieur, et les <b>fumeurs de marijuana</b>.</p><p>Sa thèse renverse la question de la <b>déviance</b> : un acte n'est pas déviant en soi. Il le devient quand un groupe crée une norme et l'applique à quelqu'un en lui collant l'<b>étiquette</b> de déviant. C'est la <b>théorie de l'étiquetage</b>. Becker s'intéresse donc autant à ceux qui font les règles, qu'il appelle les « <b>entrepreneurs de morale</b> », qu'à ceux qui les enfreignent.</p><p>Il décrit aussi la <b>carrière déviante</b> : on ne devient pas fumeur de marijuana d'un coup, mais par étapes, en apprenant d'autres fumeurs à percevoir et apprécier les effets. Une fois étiqueté, l'individu peut finir par adopter l'identité qu'on lui attribue.</p><p class=\"key\">Howard Becker (1928-2023), école de Chicago, pianiste de jazz. Outsiders (1963) : musiciens de jazz et fumeurs de marijuana. Déviance = résultat d'un étiquetage, pas une qualité de l'acte. Entrepreneurs de morale. Carrière déviante par étapes.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Howard Becker",
+         "url": "https://fr.wikipedia.org/wiki/Howard_Becker"
+        },
+        {
+         "label": "Wikipédia : Théorie de l'étiquetage",
+         "url": "https://fr.wikipedia.org/wiki/Théorie_de_l'étiquetage"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année paraît Outsiders ?",
+         "answer": 1963,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Howard Becker",
+          "url": "https://fr.wikipedia.org/wiki/Howard_Becker"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quels deux groupes Becker étudie-t-il dans Outsiders ?",
+         "choices": [
+          "Les musiciens de jazz et les fumeurs de marijuana",
+          "Les ouvriers et les patrons",
+          "Les prêtres et les moines",
+          "Les soldats et les policiers"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Howard Becker",
+          "url": "https://fr.wikipedia.org/wiki/Howard_Becker"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel instrument Howard Becker jouait-il ?",
+         "choices": [
+          "Le piano",
+          "La trompette",
+          "Le saxophone",
+          "La batterie"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Howard Becker",
+          "url": "https://fr.wikipedia.org/wiki/Howard_Becker"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle la théorie de Becker sur la déviance ?",
+         "choices": [
+          "La théorie de l'étiquetage",
+          "La théorie de l'anomie",
+          "La théorie du choix rationnel",
+          "La théorie des jeux"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Théorie de l'étiquetage",
+          "url": "https://fr.wikipedia.org/wiki/Théorie_de_l'étiquetage"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Selon Becker, quand un acte devient-il déviant ?",
+         "choices": [
+          "Quand un groupe lui applique l'étiquette de déviant",
+          "Toujours, par nature",
+          "Seulement s'il est violent",
+          "Quand il est commis la nuit"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Théorie de l'étiquetage",
+          "url": "https://fr.wikipedia.org/wiki/Théorie_de_l'étiquetage"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Becker appelle-t-il ceux qui créent et font appliquer les normes ?",
+         "choices": [
+          "Les entrepreneurs de morale",
+          "Les gardiens du temple",
+          "Les législateurs naturels",
+          "Les héritiers"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Entrepreneur de morale",
+          "url": "https://fr.wikipedia.org/wiki/Entrepreneur_de_morale"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi Becker parle-t-il de « carrière » déviante ?",
+         "choices": [
+          "On devient déviant par étapes, en apprenant au contact d'autres",
+          "C'est un métier rémunéré",
+          "On y entre par concours",
+          "C'est un choix fait à la naissance"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Howard Becker",
+          "url": "https://fr.wikipedia.org/wiki/Howard_Becker"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quelle école de sociologie américaine Becker est-il rattaché ?",
+         "choices": [
+          "L'école de Chicago",
+          "L'école de Francfort",
+          "L'école des Annales",
+          "L'école de Vienne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : École de Chicago (sociologie)",
+          "url": "https://fr.wikipedia.org/wiki/École_de_Chicago_(sociologie)"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Sociologie"
+    },
+    {
+     "id": "elias",
+     "title": "Norbert Elias",
+     "emoji": "🍴",
+     "bonus": 20,
+     "description": "La civilisation des mœurs et la société de cour.",
+     "lessons": [
+      {
+       "id": "eli-1",
+       "title": "Le processus de civilisation",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Norbert Elias</b> (1897-1990), sociologue juif allemand né à Breslau, fuit le nazisme en 1933 ; sa mère mourra à Auschwitz. Il publie en <b>1939</b>, dans l'indifférence générale, <b>Sur le processus de civilisation</b>, connu en français en deux tomes : <b>La Civilisation des mœurs</b> et <b>La Dynamique de l'Occident</b>. L'œuvre n'est reconnue que dans les années 1970.<p>Elias étudie les <b>manuels de savoir-vivre</b> depuis le Moyen Âge, comme celui d'<b>Érasme</b> (1530). Il montre que les règles sur la façon de manger, de se moucher, de cracher ou de dormir deviennent de plus en plus strictes. Le seuil de la <b>pudeur</b> et du <b>dégoût</b> s'élève : l'usage de la <b>fourchette</b> se répand, on cache les fonctions corporelles.</p><p>Surtout, les contraintes extérieures se transforment en <b>autocontraintes</b> : les individus apprennent à maîtriser eux-mêmes leurs pulsions et leur violence. Elias relie ce processus à la formation de l'<b>État</b>, qui conquiert le <b>monopole de la violence</b> et de l'impôt : pacifiés, les individus dépendent de plus en plus les uns des autres et doivent contrôler leurs émotions.</p><p class=\"key\">Norbert Elias (1897-1990), exilé en 1933. Sur le processus de civilisation (1939) : La Civilisation des mœurs et La Dynamique de l'Occident, reconnu tardivement. Manuels de savoir-vivre (Érasme, 1530), fourchette, seuil de pudeur. Contraintes extérieures devenues autocontraintes. Lien avec le monopole étatique de la violence et de l'impôt.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Norbert Elias",
+         "url": "https://fr.wikipedia.org/wiki/Norbert_Elias"
+        },
+        {
+         "label": "Wikipédia : La Civilisation des mœurs",
+         "url": "https://fr.wikipedia.org/wiki/La_Civilisation_des_mœurs"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année Elias publie-t-il Sur le processus de civilisation ?",
+         "answer": 1939,
+         "tolerance": 0,
+         "explain": "Reconnu seulement dans les années 1970.",
+         "source": {
+          "label": "Wikipédia : Norbert Elias",
+          "url": "https://fr.wikipedia.org/wiki/Norbert_Elias"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles sources Elias étudie-t-il pour décrire l'évolution des mœurs ?",
+         "choices": [
+          "Les manuels de savoir-vivre",
+          "Les archives de police",
+          "Les registres paroissiaux",
+          "Les journaux intimes de rois"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Civilisation des mœurs",
+          "url": "https://fr.wikipedia.org/wiki/La_Civilisation_des_mœurs"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel humaniste écrit en 1530 un manuel de civilité étudié par Elias ?",
+         "choices": [
+          "Érasme",
+          "Rabelais",
+          "Montaigne",
+          "Machiavel"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Civilisation des mœurs",
+          "url": "https://fr.wikipedia.org/wiki/La_Civilisation_des_mœurs"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel ustensile de table devient un symbole de la civilisation des mœurs ?",
+         "choices": [
+          "La fourchette",
+          "La cuillère",
+          "Le couteau",
+          "La serviette"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Civilisation des mœurs",
+          "url": "https://fr.wikipedia.org/wiki/La_Civilisation_des_mœurs"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que deviennent les contraintes extérieures au fil du processus de civilisation ?",
+         "choices": [
+          "Des autocontraintes",
+          "Des lois écrites uniquement",
+          "Des punitions corporelles",
+          "Elles disparaissent"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Norbert Elias",
+          "url": "https://fr.wikipedia.org/wiki/Norbert_Elias"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quel processus politique Elias relie-t-il la civilisation des mœurs ?",
+         "choices": [
+          "La monopolisation de la violence et de l'impôt par l'État",
+          "La démocratisation",
+          "La colonisation",
+          "La révolution industrielle"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Dynamique de l'Occident",
+          "url": "https://fr.wikipedia.org/wiki/La_Dynamique_de_l'Occident"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi trouvons-nous aujourd'hui choquant de cracher à table, contrairement aux gens du Moyen Âge ?",
+         "choices": [
+          "Le seuil de pudeur et de dégoût s'est élevé au fil des siècles",
+          "Les microbes sont plus nombreux",
+          "C'est interdit par la loi",
+          "Les tables sont plus chères"
+         ],
+         "answer": 0,
+         "explain": "Ce que nous croyons naturel est le produit d'une histoire.",
+         "source": {
+          "label": "Wikipédia : La Civilisation des mœurs",
+          "url": "https://fr.wikipedia.org/wiki/La_Civilisation_des_mœurs"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi Elias quitte-t-il l'Allemagne en 1933 ?",
+         "choices": [
+          "Il fuit le nazisme",
+          "Pour enseigner à Harvard",
+          "Pour une raison de santé",
+          "Il est expulsé pour espionnage"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Norbert Elias",
+          "url": "https://fr.wikipedia.org/wiki/Norbert_Elias"
+         }
+        }
+       ]
+      },
+      {
+       "id": "eli-2",
+       "title": "La Société de cour",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Dans <b>La Société de cour</b> (thèse écrite dans les années 1930, publiée en 1969), Elias analyse la cour de <b>Louis XIV</b> à <b>Versailles</b>. L'<b>étiquette</b>, qui règle minutieusement chaque geste autour du roi (le lever, le coucher, le droit d'être assis ou non), n'est pas une futilité : c'est un instrument de <b>pouvoir</b>.</p><p>En distribuant faveurs et rangs, le roi tient la noblesse sous sa dépendance. Les anciens guerriers deviennent des courtisans qui rivalisent par la conversation, l'élégance et la maîtrise d'eux-mêmes : Elias parle de « <b>curialisation des guerriers</b> ». Le courtisan doit observer les autres et contrôler ses émotions, préfigurant l'autocontrainte moderne.</p><p>Elias propose aussi la notion de <b>configuration</b> : la société n'est ni une somme d'individus ni une entité au-dessus d'eux, mais un réseau d'<b>interdépendances</b>, comparable à une danse ou à une partie d'échecs. Avec Eric Dunning, il applique ensuite ses idées au <b>sport</b>, qu'il voit comme une violence contrôlée et ritualisée.</p><p class=\"key\">La Société de cour (publiée en 1969) : Versailles, l'étiquette comme instrument de pouvoir, la noblesse dépendante du roi. Curialisation des guerriers. Configuration : réseau d'interdépendances (danse, échecs). Sport et civilisation (avec Eric Dunning) : violence contrôlée.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : La Société de cour",
+         "url": "https://fr.wikipedia.org/wiki/La_Société_de_cour"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle cour Elias étudie-t-il dans La Société de cour ?",
+         "choices": [
+          "Celle de Louis XIV à Versailles",
+          "Celle de Charlemagne",
+          "Celle des Médicis à Florence",
+          "Celle de la reine Victoria"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Société de cour",
+          "url": "https://fr.wikipedia.org/wiki/La_Société_de_cour"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année paraît La Société de cour ?",
+         "answer": 1969,
+         "tolerance": 0,
+         "explain": "Une thèse écrite dans les années 1930.",
+         "source": {
+          "label": "Wikipédia : La Société de cour",
+          "url": "https://fr.wikipedia.org/wiki/La_Société_de_cour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle fonction Elias attribue-t-il à l'étiquette de cour ?",
+         "choices": [
+          "Un instrument de pouvoir du roi sur la noblesse",
+          "Un simple divertissement",
+          "Une règle religieuse",
+          "Une mode venue d'Espagne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Société de cour",
+          "url": "https://fr.wikipedia.org/wiki/La_Société_de_cour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que désigne la « curialisation des guerriers » ?",
+         "choices": [
+          "La transformation des nobles guerriers en courtisans",
+          "L'enrôlement des paysans",
+          "La création des armées de métier",
+          "La fin des croisades"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : La Société de cour",
+          "url": "https://fr.wikipedia.org/wiki/La_Société_de_cour"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle notion d'Elias désigne un réseau d'interdépendances entre individus ?",
+         "choices": [
+          "La configuration",
+          "L'habitus",
+          "Le champ",
+          "L'anomie"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Norbert Elias",
+          "url": "https://fr.wikipedia.org/wiki/Norbert_Elias"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelles images Elias utilise-t-il pour illustrer la configuration ?",
+         "choices": [
+          "Une danse ou une partie d'échecs",
+          "Une ruche ou une fourmilière",
+          "Une machine ou une horloge",
+          "Un arbre ou une forêt"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Norbert Elias",
+          "url": "https://fr.wikipedia.org/wiki/Norbert_Elias"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment Elias voit-il le sport moderne ?",
+         "choices": [
+          "Comme une violence contrôlée et ritualisée",
+          "Comme un pur loisir sans enjeu",
+          "Comme une religion",
+          "Comme une préparation militaire"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Norbert Elias",
+          "url": "https://fr.wikipedia.org/wiki/Norbert_Elias"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi le courtisan doit-il maîtriser ses émotions ?",
+         "choices": [
+          "Sa position dépend du regard des autres et de la faveur du roi",
+          "Pour éviter les duels interdits",
+          "Par timidité naturelle",
+          "Pour obéir à l'Église"
+         ],
+         "answer": 0,
+         "explain": "Une préfiguration de l'autocontrainte moderne.",
+         "source": {
+          "label": "Wikipédia : La Société de cour",
+          "url": "https://fr.wikipedia.org/wiki/La_Société_de_cour"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Sociologie"
     }
    ]
   },

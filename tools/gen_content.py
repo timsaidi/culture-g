@@ -25,6 +25,8 @@ from packs_anecdotes import d14, d39, leg, ins, ANEC_IMG
 from packs_auteurs1 import hugo, moliere, zola, flaubert, AUT1_IMG
 from packs_auteurs2 import maupassant, verne, camus, shakespeare, AUT2_IMG
 from packs_difficile import apply_hard, sept, SEPT_IMG
+from packs_socio import durkheim, weber, tocqueville, bourdieu, goffman, becker, elias, SOCIO_IMG
+from packs_auteurs3 import balzac, proust, baudelaire, racine, dumas, voltaire, AUT3_IMG
 from packs_cinema4 import sco, tar, nol, miy, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
@@ -281,13 +283,13 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG, GUERRES_IMG, HIST3_IMG, POL_IMG, ANEC_IMG, AUT1_IMG, AUT2_IMG, SEPT_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf+gb1+fp1+gb2+pac+gre+rin+inst+dg+pom+vge+mit+chi+sar+hol+mac+d14+d39+leg+ins+hugo+moliere+zola+flaubert+maupassant+verne+camus+shakespeare+sept:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG, GUERRES_IMG, HIST3_IMG, POL_IMG, ANEC_IMG, AUT1_IMG, AUT2_IMG, SEPT_IMG, SOCIO_IMG, AUT3_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf+gb1+fp1+gb2+pac+gre+rin+inst+dg+pom+vge+mit+chi+sar+hol+mac+d14+d39+leg+ins+hugo+moliere+zola+flaubert+maupassant+verne+camus+shakespeare+sept+durkheim+weber+tocqueville+bourdieu+goffman+becker+elias+balzac+proust+baudelaire+racine+dumas+voltaire:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 apply_hard(rev+ww+gm)
 content = {
- "version": 16,
+ "version": 17,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
   {"id":"histoire","title":"Histoire","emoji":"📜","description":"De l'Égypte des pharaons à la révolution industrielle, jusqu'en 1914.","themes":[
@@ -331,6 +333,12 @@ content = {
     {"id":"jules-verne","title":"Jules Verne","emoji":"🚀","bonus":20,"description":"Voyage au centre de la Terre, Vingt mille lieues sous les mers, Le Tour du monde en 80 jours.","lessons":verne,"group":"Par auteur"},
     {"id":"camus","title":"Albert Camus","emoji":"☀️","bonus":20,"description":"L'Étranger, Le Mythe de Sisyphe, La Peste et le Nobel.","lessons":camus,"group":"Par auteur"},
     {"id":"shakespeare","title":"William Shakespeare","emoji":"💀","bonus":20,"description":"Roméo et Juliette, Hamlet, Macbeth, Othello et La Tempête.","lessons":shakespeare,"group":"Par auteur"},
+    {"id":"balzac","title":"Honoré de Balzac","emoji":"☕","bonus":20,"description":"La Comédie humaine : Le Père Goriot, Eugénie Grandet, La Peau de chagrin, Illusions perdues.","lessons":balzac,"group":"Par auteur"},
+    {"id":"proust","title":"Marcel Proust","emoji":"🧁","bonus":20,"description":"À la recherche du temps perdu, de la madeleine au Temps retrouvé.","lessons":proust,"group":"Par auteur"},
+    {"id":"baudelaire","title":"Charles Baudelaire","emoji":"🥀","bonus":20,"description":"Les Fleurs du mal, Le Spleen de Paris et l'invention de la modernité.","lessons":baudelaire,"group":"Par auteur"},
+    {"id":"racine","title":"Jean Racine","emoji":"👑","bonus":20,"description":"Andromaque, Britannicus, Bérénice et Phèdre.","lessons":racine,"group":"Par auteur"},
+    {"id":"dumas","title":"Alexandre Dumas","emoji":"⚔️","bonus":20,"description":"Les Trois Mousquetaires et Le Comte de Monte-Cristo.","lessons":dumas,"group":"Par auteur"},
+    {"id":"voltaire","title":"Voltaire","emoji":"🪶","bonus":20,"description":"Candide, l'affaire Calas et le combat pour la tolérance.","lessons":voltaire,"group":"Par auteur"},
     {"id":"mythologie","title":"La mythologie grecque","emoji":"🏛️","bonus":20,"description":"Dieux, héros et épopées d'Homère : les histoires qui irriguent encore notre langue.","lessons":myth,"group":"Vues d\'ensemble"},
     {"id":"theatre-classique","title":"Molière et le théâtre classique","emoji":"🎭","bonus":20,"description":"Molière, Corneille, Racine et les règles du Grand Siècle.","lessons":tc,"group":"Vues d\'ensemble"},
     {"id":"ecrivains-xixe","title":"Les grands écrivains du XIXᵉ siècle","emoji":"🖋️","bonus":20,"description":"Hugo, Balzac, Flaubert, Baudelaire, Zola : le siècle d'or du roman français.","lessons":lit,"group":"Vues d\'ensemble"},
@@ -387,6 +395,14 @@ content = {
     {"id":"destins-39-45","title":"Destins incroyables de 39-45","emoji":"🕵️","bonus":20,"description":"L'agent double Garbo, Pilecki à Auschwitz, Onoda dans la jungle et l'ours Wojtek.","lessons":d39,"group":"Destins incroyables"},
     {"id":"legendes-demelees","title":"Légendes démêlées","emoji":"🔍","bonus":20,"description":"Napoléon petit, Néron et sa lyre, les casques à cornes : le vrai et le faux.","lessons":leg,"group":"Vrai ou faux ?"},
     {"id":"histoires-insolites","title":"Histoires insolites","emoji":"🦤","bonus":20,"description":"La guerre la plus courte, la guerre des émeus, le vol de La Joconde.","lessons":ins,"group":"Insolite"}]},
+  {"id":"sciences-humaines","title":"Sciences humaines","emoji":"🧠","description":"Les grands sociologues et leurs idées, œuvre par œuvre.","themes":[
+    {"id":"durkheim","title":"Émile Durkheim","emoji":"📊","bonus":20,"description":"Le fait social, la division du travail, Le Suicide et la religion.","lessons":durkheim,"group":"Sociologie"},
+    {"id":"weber","title":"Max Weber","emoji":"⛪","bonus":20,"description":"L'éthique protestante, la domination légitime et la sociologie compréhensive.","lessons":weber,"group":"Sociologie"},
+    {"id":"tocqueville","title":"Alexis de Tocqueville","emoji":"🗽","bonus":20,"description":"De la démocratie en Amérique et L'Ancien Régime et la Révolution.","lessons":tocqueville,"group":"Sociologie"},
+    {"id":"bourdieu","title":"Pierre Bourdieu","emoji":"🎓","bonus":20,"description":"La reproduction scolaire, les capitaux, l'habitus et La Distinction.","lessons":bourdieu,"group":"Sociologie"},
+    {"id":"goffman","title":"Erving Goffman","emoji":"🎭","bonus":20,"description":"La mise en scène de la vie quotidienne, les institutions totales et le stigmate.","lessons":goffman,"group":"Sociologie"},
+    {"id":"becker","title":"Howard Becker","emoji":"🎹","bonus":20,"description":"Outsiders : la déviance comme étiquette.","lessons":becker,"group":"Sociologie"},
+    {"id":"elias","title":"Norbert Elias","emoji":"🍴","bonus":20,"description":"La civilisation des mœurs et la société de cour.","lessons":elias,"group":"Sociologie"}]},
   {"id":"economie","title":"Économie","emoji":"📈","description":"Comprendre l'inflation, le chômage, la monnaie, les crises et la mondialisation.","themes":[
     {"id":"notions-economie","title":"Les notions de base","emoji":"⚖️","bonus":20,"description":"Offre et demande, PIB, inflation, chômage, impôts et dette.","lessons":ecn},
     {"id":"economistes","title":"Les grands économistes","emoji":"🧐","bonus":20,"description":"Smith, Marx, Keynes, Hayek et Friedman : les idées qui ont façonné le monde.","lessons":ecm},
