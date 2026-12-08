@@ -113,41 +113,66 @@ const R = () => M.run;
 
 /* ---------- carte de la salle ---------- */
 const LAYERS = 9; // couches 0..8, puis le boss
-function genMap() {
+function genMapOnce() {
+  // 1) la forme : couches 0..8, liens sans croisement, la plupart des lieux offrent deux sorties
   const layers = [];
   for (let L = 0; L < LAYERS; L++) {
     const n = L === 0 ? 3 : L === LAYERS - 1 ? 2 : 3 + rnd(2);
-    const nodes = [];
-    for (let i = 0; i < n; i++) {
-      let type;
-      if (L === 0) type = 'combat';
-      else if (L === LAYERS - 1) type = 'repos';
-      else if (L === 4) type = pick(['bouquiniste', 'combat', 'event', 'repos']);
-      else {
-        const r = Math.random();
-        type = L >= 3 && r < 0.16 ? 'elite' : r < 0.55 ? 'combat' : r < 0.78 ? 'event' : r < 0.89 ? 'bouquiniste' : 'repos';
-      }
-      nodes.push({ type, next: [] });
-    }
-    layers.push(nodes);
+    layers.push([...Array(n)].map(() => ({ type: null, next: [] })));
   }
-  // liens : chaque nœud va vers le nœud « en face » et parfois un voisin ; chaque nœud a au moins une entrée
   for (let L = 0; L < LAYERS - 1; L++) {
     const a = layers[L], b = layers[L + 1];
+    const base = a.map((_, i) => Math.round(i * (b.length - 1) / Math.max(1, a.length - 1)));
     a.forEach((node, i) => {
-      const j = Math.round(i * (b.length - 1) / Math.max(1, a.length - 1));
-      node.next.push(j);
-      const k = j + (Math.random() < 0.5 ? -1 : 1);
-      if (k >= 0 && k < b.length && Math.random() < 0.45) node.next.push(k);
+      const j = base[i]; node.next = [j];
+      const lo = i > 0 ? Math.max(...a[i - 1].next) : 0, hi = i < a.length - 1 ? base[i + 1] : b.length - 1;
+      const opts = [j - 1, j + 1].filter(k => k >= lo && k <= hi && k >= 0 && k < b.length);
+      if (opts.length && Math.random() < 0.9) node.next.push(pick(opts));
+      node.next.sort((x, y) => x - y);
     });
-    b.forEach((_, j) => { if (!a.some(n => n.next.includes(j))) a[Math.min(a.length - 1, Math.round(j * (a.length - 1) / Math.max(1, b.length - 1)))].next.push(j); });
-    a.forEach(n => n.next = [...new Set(n.next)].sort());
+    b.forEach((_, j) => { if (!a.some(n => n.next.includes(j))) {
+      const i = a.findIndex((n, k) => Math.max(...n.next) < j && (k === a.length - 1 || Math.min(...a[k + 1].next) > j));
+      (a[i] || a[a.length - 1]).next.push(j); } });
   }
-  // pas deux élites de suite sur un même chemin : on adoucit
-  for (let L = 1; L < LAYERS; L++) layers[L].forEach((n, j) => {
-    if (n.type === 'elite' && layers[L - 1].some(p => p.type === 'elite' && p.next.includes(j))) n.type = 'combat';
+  // 2) les types, couche par couche, avec des règles locales
+  const parents = (L, j) => L ? layers[L - 1].filter(n => n.next.includes(j)) : [];
+  const W = { combat: 46, event: 24, bouquiniste: 12, repos: 9, elite: 16 };
+  for (let L = 0; L < LAYERS; L++) layers[L].forEach((node, j) => {
+    if (L === 0) { node.type = 'combat'; return; }
+    if (L === LAYERS - 1) { node.type = 'repos'; return; }
+    const ps = parents(L, j).map(p => p.type);
+    const ok = Object.keys(W).filter(t => {
+      if (t === 'elite' && (L < 3 || ps.includes('elite'))) return false;
+      if ((t === 'repos' || t === 'bouquiniste') && (L < 2 || ps.includes(t))) return false;
+      if (t === 'repos' && L === LAYERS - 2) return false; // la dernière couche est déjà une salle de lecture
+      return true;
+    });
+    const tot = ok.reduce((s, t) => s + W[t], 0); let x = Math.random() * tot;
+    node.type = ok.find(t => (x -= W[t]) < 0) || 'combat';
   });
+  // jamais forcé vers une élite : si toutes les sorties d'un lieu sont des élites, l'une devient un combat
+  for (let L = 0; L < LAYERS - 1; L++) for (const n of layers[L])
+    if (n.next.every(j => layers[L + 1][j].type === 'elite')) layers[L + 1][n.next[0]].type = 'combat';
   return layers;
+}
+// Vérifie chaque chemin possible : des chemins différents, mais aucun aberrant
+function mapOk(layers) {
+  const paths = [];
+  const walk = (L, i, acc) => { const acc2 = acc.concat(layers[L][i].type);
+    if (L === LAYERS - 1) { paths.push(acc2); return; }
+    for (const j of layers[L][i].next) walk(L + 1, j, acc2); };
+  layers[0].forEach((_, i) => walk(0, i, []));
+  for (const p of paths) {
+    const elites = p.filter(t => t === 'elite').length, fights = p.filter(t => t === 'combat' || t === 'elite').length;
+    if (elites > 2 || fights < 4 || fights > 7) return false;
+  }
+  const all = layers.flat().map(n => n.type), ne = all.filter(t => t === 'elite').length;
+  return all.includes('bouquiniste') && ne >= 1 && ne <= 4;
+}
+function genMap() {
+  let m;
+  for (let t = 0; t < 500; t++) { m = genMapOnce(); if (mapOk(m)) return m; }
+  return m;
 }
 const NODE = { combat: ['⚔️', 'Combat'], elite: ['💀', 'Élite'], event: ['❓', 'Événement'], bouquiniste: ['📚', 'Bouquiniste'],
   repos: ['🕯️', 'Salle de lecture'], boss: ['⌛', "L'Anachronisme"] };
@@ -463,20 +488,26 @@ function startTurnAfterRevive() { const c = R().combat; c.discard.push(...c.hand
 function giveUp() { M.run = null; inRun = false; save(); render(); }
 
 function rollCards(n, rare) {
-  // cartes d'Histoire débloquées : poids fort ; ébauches et cartes génériques : poids faible
+  // Poids : carte d'Histoire débloquée 3, Ébauche 1,3, carte générique 1,3 ; rares moins fréquentes hors élites.
+  // Anti-répétition : une carte déjà proposée dans la partie, ou déjà dans le deck, revient beaucoup moins.
+  const r = R(), seen = r.seen || (r.seen = {});
+  const owned = {}; r.deck.forEach(c => owned[c.id] = (owned[c.id] || 0) + 1);
   const pool = [];
   for (const def of CARDS) {
     if (def.r === 'base' || def.r === 'curse') continue;
     const t = tierOf(def);
-    let w = def.l ? (t === 0 ? 1.2 : 4) : 1.6;
+    let w = def.l ? (t === 0 ? 1.3 : 3) : 1.3;
     if (def.r === 'r') w *= rare ? 1.6 : 0.5;
+    w /= (1 + 1.5 * (seen[def.id] || 0)) * (1 + 2 * (owned[def.id] || 0));
     pool.push([def.id, w]);
   }
   const out = [];
-  while (out.length < n) {
+  while (out.length < n && pool.length) {
     const tot = pool.reduce((s, [, w]) => s + w, 0); let x = Math.random() * tot;
-    const k = pool.findIndex(([, w]) => (x -= w) < 0); out.push(pool[k][0]); pool.splice(k, 1);
+    let k = pool.findIndex(([, w]) => (x -= w) < 0); if (k < 0) k = pool.length - 1;
+    out.push(pool[k][0]); pool.splice(k, 1);
   }
+  out.forEach(id => seen[id] = (seen[id] || 0) + 1);
   return out;
 }
 function viewReward() {
