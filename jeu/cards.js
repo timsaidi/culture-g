@@ -158,7 +158,19 @@ const ENEMIES = {
     moves: [{ b: 12, s: 1 }, { a: 7, v: 2 }, { a: 18 }] },
   // boss
   anachronisme: { n: "L'Anachronisme", hp: [150, 150], col: '#3a1d4a', pat: 'cycle', boss: 1,
-    moves: [{ a: 8, h: 2 }, { inv: 1, b: 15 }, { a: 22 }, { s: 3, k: 2 }] },
+    moves: [{ a: 8, h: 2 }, { inv: 1, b: 15 }, { a: 22 }, { s: 3, k: 2 }],
+    moves9: [{ a: 8, h: 2, inv: 1 }, { inv: 1, b: 18 }, { a: 24 }, { s: 3, k: 2, inv: 1 }] },
+
+  // ---- Galerie des Œuvres (deuxième salle, Siècle 6 et plus) ----
+  faussaire: { n: 'Le Faussaire', hp: [52, 56], col: '#6b4a2a', pat: 'cycle', moves: [{ a: 9 }, { b: 10, s: 1 }, { a: 6, h: 2 }] },
+  critique: { n: 'La Critique acerbe', hp: [48, 52], col: '#3d3d55', pat: 'cycle', moves: [{ w: 2, tax: 1, a: 5 }, { a: 12 }, { v: 2, a: 6 }] },
+  vernis: { n: 'Vernis craquelé', hp: [60, 64], col: '#8a6a1c', pat: 'cycle', moves: [{ b: 16 }, { a: 14 }, { b: 10, a: 6 }] },
+  choeur: { n: 'Chœur dissonant', hp: [20, 24], col: '#4d2a5e', pat: 'rand', moves: [{ a: 5 }, { a: 3, h: 2 }, { s: 1, b: 4 }] },
+  censeur: { n: 'Le Censeur', hp: [108, 112], col: '#1f1f1f', pat: 'cycle', elite: 1, moves: [{ cen: 1, a: 8 }, { a: 18 }, { a: 7, h: 2, v: 1 }] },
+  iconoclaste: { n: "L'Iconoclaste", hp: [118, 122], col: '#5a1a12', pat: 'cycle', elite: 1, moves: [{ burn: 2, a: 10 }, { s: 2, b: 10 }, { a: 24 }] },
+  silence: { n: 'Le Grand Silence', hp: [220, 220], col: '#15161f', pat: 'cycle', boss: 1, p2: 5,
+    moves: [{ a: 12, h: 2 }, { sil: 3, b: 20 }, { a: 30 }, { s: 3, k: 2 }, { cen: 1, a: 16 }],
+    moves9: [{ a: 12, h: 2, sil: 3 }, { sil: 3, b: 24 }, { a: 32 }, { s: 3, k: 2, sil: 3 }, { cen: 1, a: 18 }] },
 };
 
 const ENCOUNTERS = {
@@ -166,4 +178,10 @@ const ENCOUNTERS = {
   hard: [['copiste'], ['pilleur'], ['rongeur', 'ver'], ['ver', 'ver', 'ver'], ['tache', 'rongeur']],
   elite: [['revisionniste'], ['gardien']],
   boss: [['anachronisme']],
+};
+const ENCOUNTERS2 = {
+  easy: [['faussaire'], ['critique'], ['vernis'], ['choeur', 'choeur']],
+  hard: [['choeur', 'choeur', 'choeur'], ['critique', 'choeur'], ['faussaire', 'choeur'], ['vernis', 'critique']],
+  elite: [['censeur'], ['iconoclaste']],
+  boss: [['silence']],
 };

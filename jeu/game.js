@@ -5,7 +5,31 @@
 
 const QUIZ_KEY = 'cg-state-v1';
 const SAVE_KEY = 'cg-jeu-v1';
-const MAX_SIECLE = 5;
+const MAX_SIECLE = 10;
+/* Ce que change chaque Siècle (cumulatif). */
+function SI(s) {
+  return {
+    hpMult: s <= 5 ? 1 + 0.08 * s : 1.4 + 0.12 * (s - 5),
+    dmg: Math.floor(s / 2) + Math.ceil(Math.max(0, s - 5) / 2), // + dégâts par coup ennemi
+    armor: 2 * Math.floor(s / 2) + 2 * Math.ceil(Math.max(0, s - 5) / 2), // + armure quand un ennemi se protège
+    ratures: s >= 10 ? 2 : s >= 3 ? 1 : 0,
+    rooms: s >= 6 ? 2 : 1,
+    rest: s >= 7 ? 0.2 : 0.3,
+    eliteShell: s >= 7 ? 4 : 0,  // les élites gagnent de l'armure à chaque tour
+    herOff: s >= 8,              // un Héritage éteint au hasard
+    bossPhase: s >= 9,           // les boss ont une phase de plus
+    hpMinus: s >= 10 ? 10 : 0,
+  };
+}
+const SIECLE_TXT = [
+  [1, 'Ennemis +8 % de PV par Siècle ; tous les deux Siècles, +1 dégât par coup et +2 armure.'],
+  [3, 'Une Rature dans ton deck de départ.'],
+  [6, 'Deuxième salle : la Galerie des Œuvres et son boss, le Grand Silence. Au-delà du Siècle 5, les ennemis gagnent 12 % de PV par Siècle, et leurs coups et leur armure montent deux fois plus vite.'],
+  [7, 'La salle de lecture ne soigne que 20 %. Les élites gagnent 4 armure à chaque tour.'],
+  [8, 'Un de tes Héritages est éteint au hasard pour la partie.'],
+  [9, 'Les boss ont une phase de plus : l\'Anachronisme inverse la Frise bien plus souvent, le Grand Silence ne te laisse jouer que 2 cartes.'],
+  [10, '10 PV maximum en moins et deux Ratures au départ.'],
+];
 const MULTS = [1, 1, 1.5, 2, 3]; // multiplicateur selon la longueur de la chaîne (1re carte ×1, 2e ×1,5, 3e ×2, 4e et + ×3)
 
 const $ = id => document.getElementById(id);
@@ -14,7 +38,7 @@ const rnd = n => Math.floor(Math.random() * n);
 const pick = a => a[rnd(a.length)];
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = rnd(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const CARD = Object.fromEntries(CARDS.map(c => [c.id, c]));
-const HIST = CARDS.filter(c => c.l);
+const HIST = CARDS.filter(c => c.l && !c.sec);
 
 /* ---------- progression des quiz (lecture seule) ---------- */
 function readQuiz() {
@@ -74,23 +98,43 @@ function cardText(card) {
   if (e.heal) p.push(`Soigne ${e.heal}`);
   if (e.self) p.push(`Tu perds ${e.self} PV`);
   if (def.x) p.push('<i>Épuisée</i>');
-  return p.join('. ') + '.';
+  const kw = { lit: '<b>Chapitre</b>', mus: '<b>Crescendo</b>', art: "<b>Chef-d'œuvre</b>" }[def.sec];
+  return p.join('. ') + '.' + (kw ? ' ' + kw + '.' : '');
 }
+const KW_HELP = {
+  lit: "Chapitre : chaque carte de Littérature jouée ajoute un chapitre ; la 3ᵉ déclenche le Dénouement, qui double ses effets (puis le compte repart à zéro).",
+  mus: 'Crescendo : +2 dégâts (par coup) et +2 armure pour chaque carte déjà jouée ce tour.',
+  art: "Chef-d'œuvre : la prochaine carte jouée ce tour a ses dégâts et son armure ×1,5.",
+};
 const costOf = card => CARD[card.id].c;
+function costNow(card) { // coût réel en combat : Agora (Héritage), taxe de la Critique
+  const r = R(), c = r.combat, def = CARD[card.id];
+  let cost = def.c;
+  if (c && c.played === 0 && r.her.includes('grece-antique')) cost = 0;
+  if (c && c.played === 0 && c.tax) cost += c.tax;
+  return cost;
+}
+const SECTIONS = {
+  hist: { n: 'Histoire', col: '#7a2e22' }, geo: { n: 'Géopolitique', col: '#2f4a6b' }, lit: { n: 'Littérature', col: '#2f5d3a' },
+  mus: { n: 'Musique', col: '#5b2a7a' }, art: { n: 'Beaux-arts', col: '#9a6a12' }, base: { n: 'Outils', col: '#5d5040' },
+};
+const secOf = def => def.sec || (def.l ? 'hist' : 'base');
 
 /* rendu d'une carte ; opts : {playable, onclick, small, price}. La date n'est jamais montrée : elle se révèle sur la Frise. */
 function cardHtml(card, o = {}) {
-  const def = CARD[card.id], t = tierOf(def);
-  const cls = ['gcard', def.r === 'curse' ? 'curse' : def.l ? 'hist' : 'base', t === 0 ? 'ebauche' : t === 2 ? 'gold' : '',
-    o.playable === false ? 'off' : '', o.small ? 'small' : '', card.up ? 'up' : ''].join(' ');
+  const def = CARD[card.id], t = tierOf(def), sec = def.r === 'curse' ? 'curse' : secOf(def);
+  const cls = ['gcard', 'sec-' + sec, t === 0 ? 'ebauche' : t === 2 ? 'gold' : '', o.playable === false ? 'off' : '',
+    o.small ? 'small' : '', card.up ? 'up' : '', def.n.length > 30 ? 'long' : ''].join(' ');
   const showDate = def.y == null ? 'hors du temps' : '????';
   const tierLbl = def.l ? (t === 0 ? 'Ébauche' : t === 2 ? 'Sans-faute ⭐' : '') : '';
-  return `<div class="${cls}" ${o.onclick ? `onclick="${o.onclick}"` : ''} ${o.key ? `data-key="${o.key}"` : ''}>
-    ${def.c >= 0 ? `<div class="cost"><span>${def.c}</span></div>` : ''}
+  const cost = o.cost ?? def.c;
+  const help = [def.th ? `Thème : ${def.th}` : '', KW_HELP[def.sec] || '', def.l && t === 0 ? "Ébauche : réussis la leçon dans l'app pour la carte complète." : ''].filter(Boolean).join('\n');
+  return `<div class="${cls}" ${o.onclick ? `onclick="${o.onclick}"` : ''} ${o.key ? `data-key="${o.key}"` : ''} ${help ? `title="${esc(help)}"` : ''}>
+    ${def.c >= 0 ? `<div class="cost ${cost !== def.c ? (cost > def.c ? 'more' : 'less') : ''}"><span>${cost}</span></div>` : ''}
     <div class="cname">${esc(def.n)}${card.up ? ' +' : ''}</div>
-    <div class="cart">${def.em}</div>
-    <div class="ctype">${esc(def.t)}${tierLbl ? ` · ${tierLbl}` : ''}</div>
-    <div class="ctext">${cardText(card)}</div>
+    <div class="cart"><span>${def.em}</span></div>
+    <div class="ctype">${[sec === 'curse' ? 'Malédiction' : SECTIONS[sec].n, def.t && def.t !== SECTIONS[sec]?.n ? def.t : '', tierLbl].filter(Boolean).map(esc).join(' · ')}</div>
+    <div class="ctext"><span>${cardText(card)}</span></div>
     ${def.l || def.y === null ? `<div class="cdate ${def.y == null ? 'none' : ''}">${esc(showDate)}</div>` : ''}
     ${o.price ? `<div class="price">${o.price} 📄</div>` : ''}
   </div>`;
@@ -101,11 +145,13 @@ let uidSeq = 1;
 const mk = (id, up = false) => ({ uid: uidSeq++, id, up });
 function newRun(siecle) {
   Q = readQuiz(); syncInspirations();
-  const her = heritages();
-  const maxHp = 70 + (her.includes('egypte') ? 8 : 0);
+  const si = SI(siecle);
+  let her = heritages(), herOff = null;
+  if (si.herOff && her.length) { herOff = pick(her); her = her.filter(h => h !== herOff); }
+  const maxHp = 70 + (her.includes('egypte') ? 8 : 0) - si.hpMinus;
   const deck = [...Array(5)].map(() => mk('plume')).concat([...Array(4)].map(() => mk('reliure')), [mk('index')]);
-  if (siecle >= 3) deck.push(mk('rature'));
-  M.run = { siecle, hp: maxHp, maxHp, gold: 60, deck, her, map: genMap(), pos: null, layer: -1, screen: 'map',
+  for (let i = 0; i < si.ratures; i++) deck.push(mk('rature'));
+  M.run = { siecle, hp: maxHp, maxHp, gold: 60, deck, her, herOff, room: 1, map: genMap(), pos: null, layer: -1, screen: 'map',
     combat: null, reward: null, floor: 0 };
   M.runs++; inRun = true; save(); render();
 }
@@ -113,6 +159,11 @@ const R = () => M.run;
 
 /* ---------- carte de la salle ---------- */
 const LAYERS = 9; // couches 0..8, puis le boss
+const ROOMS = {
+  1: { n: 'Salle des Annales', sub: "L'Histoire, de l'Égypte à 1914", boss: 'anachronisme', enc: ENCOUNTERS },
+  2: { n: 'Galerie des Œuvres', sub: 'Géopolitique, Littérature, Musique et Beaux-arts', boss: 'silence', enc: ENCOUNTERS2 },
+};
+const room = () => ROOMS[R().room || 1];
 function genMapOnce() {
   // 1) la forme : couches 0..8, liens sans croisement, la plupart des lieux offrent deux sorties
   const layers = [];
@@ -184,51 +235,57 @@ function reachable(L, i) {
   return r.map[r.layer][r.pos].next.includes(i);
 }
 function viewMap() {
-  const r = R(), W = 1100, H = 460, colW = W / (LAYERS + 1);
-  const pos = (L, i, n) => [colW * (L + 0.5), H * (i + 1) / (n + 1)];
+  const r = R(), W = 1160, H = 480, colW = (W - 120) / LAYERS, rm = room(), boss = ENEMIES[rm.boss];
+  const jit = (L, i, k) => ((L * 37 + i * 91 + k * 13 + (r.room || 1) * 7) % 23) - 11; // petit décalage stable
+  const pos = (L, i, n) => [40 + colW * (L + 0.5) + jit(L, i, 1), H * (i + 1) / (n + 1) + jit(L, i, 2)];
+  const bx = W - 70, by = H / 2;
+  const curve = (x, y, x2, y2, live) => `<path d="M${x},${y} C${(x + x2) / 2},${y} ${(x + x2) / 2},${y2} ${x2},${y2}" class="${live ? 'live' : ''}"/>`;
   let lines = '', nodes = '';
   r.map.forEach((layer, L) => layer.forEach((node, i) => {
-    const [x, y] = pos(L, i, layer.length);
-    if (L < LAYERS - 1) node.next.forEach(j => { const [x2, y2] = pos(L + 1, j, r.map[L + 1].length);
-      lines += `<line x1="${x}" y1="${y}" x2="${x2}" y2="${y2}" class="${L === r.layer && i === r.pos ? 'live' : ''}"/>`; });
-    else { const [x2, y2] = [colW * (LAYERS + 0.5), H / 2]; lines += `<line x1="${x}" y1="${y}" x2="${x2}" y2="${y2}" class="${L === r.layer && i === r.pos ? 'live' : ''}"/>`; }
-    const done = L < r.layer || (L === r.layer && i === r.pos), ok = reachable(L, i);
-    nodes += `<div class="node ${node.type} ${ok ? 'ok' : ''} ${L === r.layer && i === r.pos ? 'here' : ''} ${done && !(L === r.layer && i === r.pos) ? 'past' : ''}"
-      style="left:${x}px;top:${y}px" ${ok ? `onclick="enter(${L},${i})"` : ''} title="${NODE[node.type][1]}">${NODE[node.type][0]}</div>`;
+    const [x, y] = pos(L, i, layer.length), here = L === r.layer && i === r.pos;
+    if (L < LAYERS - 1) node.next.forEach(j => { const [x2, y2] = pos(L + 1, j, r.map[L + 1].length); lines += curve(x, y, x2, y2, here); });
+    else lines += curve(x, y, bx, by, here);
+    const ok = reachable(L, i), past = L < r.layer;
+    nodes += `<div class="node ${node.type} ${ok ? 'ok' : ''} ${here ? 'here' : ''} ${past ? 'past' : ''}"
+      style="left:${x}px;top:${y}px" ${ok ? `onclick="enter(${L},${i})"` : ''}><span>${NODE[node.type][0]}</span><label>${NODE[node.type][1]}</label></div>`;
   }));
   const bossOk = r.layer === LAYERS - 1;
-  nodes += `<div class="node boss ${bossOk ? 'ok' : ''}" style="left:${colW * (LAYERS + 0.5)}px;top:${H / 2}px" ${bossOk ? 'onclick="enterBoss()"' : ''} title="Boss">⌛</div>`;
+  nodes += `<div class="node bossnode ${bossOk ? 'ok' : ''}" style="left:${bx}px;top:${by}px" ${bossOk ? 'onclick="enterBoss()"' : ''}>
+    ${enemyArt(rm.boss, boss.col)}<label>${esc(boss.n)}</label></div>`;
+  const nRooms = SI(r.siecle).rooms;
   $('app').innerHTML = `${topbar()}
-    <div class="panel"><h2>Salle des Annales</h2><p class="muted">Choisis ta route de gauche à droite. Le boss t'attend au bout.</p>
+    <div class="panel mappanel"><div class="maphead"><h2>${esc(rm.n)}</h2><span class="muted">${esc(rm.sub)}${nRooms > 1 ? ` · salle ${r.room || 1} sur ${nRooms}` : ''}</span></div>
+    <p class="muted">Choisis ta route de gauche à droite. Le boss t'attend au bout.</p>
     <div class="map" style="width:${W}px;height:${H}px"><svg width="${W}" height="${H}">${lines}</svg>${nodes}</div>
-    <div class="legend">${Object.entries(NODE).map(([, [e, n]]) => `<span>${e} ${n}</span>`).join('')}</div></div>`;
+    <div class="legend">${Object.entries(NODE).filter(([k]) => k !== 'boss').map(([, [e, n]]) => `<span>${e} ${n}</span>`).join('')}</div></div>`;
 }
 function enter(L, i) {
   const r = R(); r.layer = L; r.pos = i; r.floor++;
   const t = r.map[L][i].type;
-  if (t === 'combat') startCombat(pick(L < 3 ? ENCOUNTERS.easy : ENCOUNTERS.hard), 'combat');
-  else if (t === 'elite') startCombat(pick(ENCOUNTERS.elite), 'elite');
+  if (t === 'combat') startCombat(pick(L < 3 ? room().enc.easy : room().enc.hard), 'combat');
+  else if (t === 'elite') startCombat(pick(room().enc.elite), 'elite');
   else if (t === 'event') startEvent();
   else if (t === 'bouquiniste') startShop();
   else if (t === 'repos') { r.screen = 'repos'; save(); render(); }
 }
-function enterBoss() { R().floor++; startCombat(ENCOUNTERS.boss[0], 'boss'); }
+function enterBoss() { R().floor++; startCombat(room().enc.boss[0], 'boss'); }
 
 /* ---------- combat ---------- */
 function mkEnemy(key, i) {
   const d = ENEMIES[key], s = R().siecle;
-  const hp = Math.round((d.hp[0] + rnd(d.hp[1] - d.hp[0] + 1)) * (1 + 0.08 * s));
+  const hp = Math.round((d.hp[0] + rnd(d.hp[1] - d.hp[0] + 1)) * SI(s).hpMult);
   const e = { key, hp, max: hp, block: 0, weak: 0, vuln: 0, elan: 0, step: rnd(d.moves.length), uid: i };
   if (d.pat === 'cycle') e.step = d.boss ? 0 : rnd(d.moves.length);
-  e.intent = d.moves[e.step];
+  e.intent = movesOf(e)[e.step];
   return e;
 }
+function movesOf(e) { const d = ENEMIES[e.key]; return SI(R().siecle).bossPhase && d.moves9 ? d.moves9 : d.moves; }
 function startCombat(keys, kind) {
   const r = R();
   const draw = shuffle(r.deck.map(c => ({ ...c })));
   r.combat = { kind, enemies: keys.map(mkEnemy), draw, hand: [], discard: [], exhaust: [], ink: 0, block: 0,
     weak: 0, vuln: 0, elan: 0, turn: 0, frise: [], chain: 0, lastY: null, inverted: false, pendingInv: false,
-    cap: false, pendingCap: false, nextInk: 0, revision: null, target: 0, played: 0, firstAtk: true, msg: '' };
+    cap: false, pendingCap: false, nextInk: 0, chap: 0, inspire: 0, tax: 0, pendingTax: 0, ban: null, pendingBan: null, limit: 0, pendingLimit: 0, revision: null, target: 0, played: 0, firstAtk: true, msg: '' };
   const c = r.combat;
   if (r.her.includes('rome')) c.block = 6;
   if (r.her.includes('moyen-age')) c.elan = 1;
@@ -250,6 +307,7 @@ function startTurn() {
   c.ink = 3 + c.nextInk + (c.turn === 1 && r.her.includes('revolution-industrielle') ? 1 : 0); c.nextInk = 0;
   c.frise = []; c.chain = 0; c.lastY = null;
   c.inverted = c.pendingInv; c.pendingInv = false; c.cap = c.pendingCap; c.pendingCap = false;
+  c.tax = c.pendingTax; c.pendingTax = 0; c.ban = c.pendingBan; c.pendingBan = null; c.limit = c.pendingLimit; c.pendingLimit = 0; c.inspire = 0;
   drawCards(5 + (c.turn === 1 && r.her.includes('renaissance-decouvertes') ? 2 : 0));
   save(); render();
 }
@@ -260,13 +318,24 @@ function playCard(handIdx) {
   const r = R(), c = r.combat; if (!c || c.over) return;
   const card = c.hand[handIdx]; if (!card) return;
   const def = CARD[card.id];
-  let cost = def.c;
-  if (cost < 0) { flash('Une Rature ne se joue pas.'); return; }
-  if (c.played === 0 && r.her.includes('grece-antique')) cost = 0;
+  let note2 = '';
+  if (def.c < 0) { flash('Une Rature ne se joue pas.'); return; }
+  if (c.ban && secOf(def) === c.ban) { flash(`${SECTIONS[c.ban].n} est censurée ce tour.`); return; }
+  if (c.limit && c.played >= c.limit) { flash(`Le Silence : ${c.limit} cartes au plus ce tour.`); return; }
+  const cost = costNow(card);
   if (cost > c.ink) { flash("Pas assez d'Encre."); return; }
   c.ink -= cost; c.played++;
   c.hand.splice(handIdx, 1);
   const e = eff(card);
+  // mécaniques de section : Chapitres (Littérature), Crescendo (Musique), Chef-d'œuvre (Beaux-arts reçu)
+  const sec = secOf(def);
+  let factor = 1, plus = 0;
+  if (sec === 'lit') { c.chap++; if (c.chap >= 3) { c.chap = 0; factor = 2; note2 = 'Dénouement : effet doublé !'; } }
+  if (sec === 'mus') plus = 2 * (c.played - 1);
+  if (c.inspire) { factor *= 1.5; c.inspire = 0; }
+  if (factor !== 1 || plus) for (const k of ['dmg', 'block']) if (e[k]) e[k] = Math.floor(e[k] * factor) + plus;
+  if (factor === 2) { if (e.weak) e.weak *= 2; if (e.vuln) e.vuln *= 2; if (e.draw) e.draw *= 2; }
+  if (sec === 'art') c.inspire = 1;
   // la Frise
   let m = 1, note = '';
   if (def.y != null) {
@@ -300,7 +369,7 @@ function playCard(handIdx) {
   if (e.heal) r.hp = Math.min(r.maxHp, r.hp + e.heal);
   (def.x ? c.exhaust : c.discard).push(card);
   if (e.draw) drawCards(e.draw);
-  if (note === 'broken') flash('Chaîne cassée !');
+  if (note === 'broken') flash('Chaîne cassée !'); else if (note2) flash(note2);
   checkEnd(); save(); render();
 }
 function hitEnemy(t, d) {
@@ -322,16 +391,16 @@ function endTurn() {
   const r = R(), c = r.combat; if (!c || c.over) return;
   c.discard.push(...c.hand); c.hand = [];
   if (c.weak) c.weak--; if (c.vuln) c.vuln--;
-  const bonus = Math.floor(r.siecle / 2);
+  const si = SI(r.siecle);
   for (const e of alive()) {
     const d = ENEMIES[e.key], mv = e.intent;
-    e.block = 0;
-    if (mv.b) e.block += mv.b + bonus * 2;
+    e.block = d.elite ? si.eliteShell : 0;
+    if (mv.b) e.block += mv.b + si.armor;
     if (mv.s) e.elan += mv.s;
     if (mv.a) {
-      const phase2 = d.boss && e.hp <= e.max / 2 ? 4 : 0;
+      const phase2 = d.boss && e.hp <= e.max / 2 ? (d.p2 || 4) : 0;
       for (let h = 0; h < (mv.h || 1); h++) {
-        let dmg = Math.floor((mv.a + bonus + phase2 + e.elan) * (e.weak ? 0.75 : 1));
+        let dmg = Math.floor((mv.a + si.dmg + phase2 + e.elan) * (e.weak ? 0.75 : 1));
         if (c.vuln) dmg = Math.floor(dmg * 1.5);
         hurtPlayer(dmg);
       }
@@ -341,9 +410,14 @@ function endTurn() {
     if (mv.k) for (let i = 0; i < mv.k; i++) c.discard.push(mk('rature'));
     if (mv.inv) c.pendingInv = true;
     if (mv.cap) c.pendingCap = true;
+    if (mv.tax) c.pendingTax = mv.tax;
+    if (mv.sil) c.pendingLimit = si.bossPhase ? Math.min(mv.sil, 2) : mv.sil;
+    if (mv.cen) { const secs = [...new Set(r.deck.map(x => secOf(CARD[x.id])).filter(x => x !== 'base'))]; if (secs.length) c.pendingBan = pick(secs); }
+    if (mv.burn) for (let i = 0; i < mv.burn && c.discard.length; i++) c.exhaust.push(c.discard.splice(rnd(c.discard.length), 1)[0]);
     if (e.weak) e.weak--; if (e.vuln) e.vuln--;
-    e.step = d.pat === 'cycle' ? (e.step + 1) % d.moves.length : rnd(d.moves.length);
-    e.intent = d.moves[e.step];
+    const mvs = movesOf(e);
+    e.step = d.pat === 'cycle' ? (e.step + 1) % mvs.length : rnd(mvs.length);
+    e.intent = mvs[e.step];
     if (r.hp <= 0) break;
   }
   c.played = 0;
@@ -351,16 +425,20 @@ function endTurn() {
   startTurn();
 }
 function intentHtml(e) {
-  const mv = e.intent, bonus = Math.floor(R().siecle / 2), d = ENEMIES[e.key], p = [];
-  const phase2 = d.boss && e.hp <= e.max / 2 ? 4 : 0;
-  if (mv.a) { let x = Math.floor((mv.a + bonus + phase2 + e.elan) * (e.weak ? 0.75 : 1)); if (R().combat.vuln) x = Math.floor(x * 1.5);
+  const mv = e.intent, si = SI(R().siecle), d = ENEMIES[e.key], p = [];
+  const phase2 = d.boss && e.hp <= e.max / 2 ? (d.p2 || 4) : 0;
+  if (mv.a) { let x = Math.floor((mv.a + si.dmg + phase2 + e.elan) * (e.weak ? 0.75 : 1)); if (R().combat.vuln) x = Math.floor(x * 1.5);
     p.push(`<span class="i-atk">🗡️ ${x}${mv.h ? `×${mv.h}` : ''}</span>`); }
-  if (mv.b) p.push(`<span title="Armure">🛡️ ${mv.b + bonus * 2}</span>`);
+  if (mv.b) p.push(`<span title="Armure">🛡️ ${mv.b + si.armor}</span>`);
   if (mv.s) p.push(`<span title="Gagne de l'Élan">💪 +${mv.s}</span>`);
   if (mv.w) p.push(`<span title="T'affaiblit">🌫️ Affaibli ${mv.w}</span>`);
   if (mv.v) p.push(`<span title="T'ébranle">💢 Ébranlé ${mv.v}</span>`);
   if (mv.k) p.push(`<span title="Ajoute des Ratures à ta défausse">✖️ Rature ×${mv.k}</span>`);
   if (mv.inv) p.push(`<span class="i-spec" title="Pendant ton prochain tour, la Frise se lit à l'envers : il faudra jouer du plus récent au plus ancien">🔄 Inversion</span>`);
+  if (mv.tax) p.push(`<span class="i-spec" title="Critique : ta première carte du prochain tour coûte ${mv.tax} Encre de plus">💸 Critique</span>`);
+  if (mv.cen) p.push(`<span class="i-spec" title="Censure : au prochain tour, les cartes d'une de tes sections (au hasard) ne pourront pas être jouées">⛔ Censure</span>`);
+  if (mv.sil) p.push(`<span class="i-spec" title="Silence : au prochain tour, tu ne pourras jouer que ${SI(R().siecle).bossPhase ? Math.min(mv.sil, 2) : mv.sil} cartes">🤫 Silence</span>`);
+  if (mv.burn) p.push(`<span class="i-spec" title="Autodafé : ${mv.burn} carte(s) de ta défausse brûlée(s) pour le reste du combat">🔥 Autodafé ${mv.burn}</span>`);
   if (mv.cap) p.push(`<span class="i-spec" title="Pendant ton prochain tour, le multiplicateur de la Frise ne dépasse pas ×1,5">✂️ Réécriture</span>`);
   return p.join(' ');
 }
@@ -381,7 +459,7 @@ function viewCombat() {
     const d = ENEMIES[e.key];
     if (e.hp <= 0) return `<div class="enemy dead"><div class="ename">${esc(d.n)}</div><div class="gone">Effacé</div></div>`;
     return `<div class="enemy ${i === c.target ? 'target' : ''} ${d.boss ? 'boss' : ''}" onclick="setTarget(${i})" data-uid="${e.uid}">
-      <div class="intent">${intentHtml(e)}</div>${blob(e.key + i, d.col)}
+      <div class="intent">${intentHtml(e)}</div>${enemyArt(e.key, d.col)}
       <div class="ename">${esc(d.n)}</div>
       <div class="hpbar"><div style="width:${100 * e.hp / e.max}%"></div><span>${e.hp}/${e.max}${e.block ? ` · 🛡️${e.block}` : ''}</span></div>
       <div class="status">${e.weak ? `<span title="Affaibli : inflige 25 % de dégâts en moins">🌫️${e.weak}</span>` : ''}${e.vuln ? `<span title="Ébranlé : subit 50 % de dégâts en plus">💢${e.vuln}</span>` : ''}${e.elan ? `<span title="Élan : + dégâts par coup">💪${e.elan}</span>` : ''}</div></div>`;
@@ -390,8 +468,9 @@ function viewCombat() {
       <b>${esc(CARD[f.id].n)}</b><span>${esc(f.d)}</span>${f.y != null ? `<i>×${String(f.m).replace('.', ',')}</i>` : ''}</div>`).join('<div class="farrow">→</div>');
   const nextM = mult(c.chain + 1);
   const hand = c.hand.map((card, i) => {
-    const def = CARD[card.id]; let cost = def.c; if (c.played === 0 && r.her.includes('grece-antique')) cost = Math.min(cost, 0);
-    return cardHtml(card, { playable: cost >= 0 && cost <= c.ink, onclick: `playCard(${i})`, key: i + 1 });
+    const def = CARD[card.id], cost = costNow(card);
+    const ok = def.c >= 0 && cost <= c.ink && !(c.ban && secOf(def) === c.ban) && !(c.limit && c.played >= c.limit);
+    return cardHtml(card, { playable: ok, cost, onclick: `playCard(${i})`, key: i + 1 });
   }).join('');
   const rev = c.revision;
   $('app').innerHTML = `${topbar()}
@@ -411,6 +490,12 @@ function viewCombat() {
         ${c.weak ? `<div title="Affaibli : tu infliges 25 % de dégâts en moins">🌫️ ${c.weak}</div>` : ''}
         ${c.vuln ? `<div title="Ébranlé : tu subis 50 % de dégâts en plus">💢 ${c.vuln}</div>` : ''}
         ${c.nextInk ? `<div>Encre au prochain tour : +${c.nextInk}</div>` : ''}
+        ${c.chap ? `<div class="tag-lit" title="${esc(KW_HELP.lit)}">📖 Chapitre ${c.chap}/3</div>` : ''}
+        ${c.inspire ? `<div class="tag-art" title="${esc(KW_HELP.art)}">🎨 Chef-d'œuvre : prochaine carte ×1,5</div>` : ''}
+        ${c.played && c.hand.some(h => CARD[h.id].sec === 'mus') ? `<div class="tag-mus" title="${esc(KW_HELP.mus)}">🎵 Crescendo +${2 * c.played}</div>` : ''}
+        ${c.tax ? `<div class="tag-bad" title="La Critique : ta première carte de ce tour coûte plus cher">💸 1re carte +${c.tax}</div>` : ''}
+        ${c.ban ? `<div class="tag-bad" title="Le Censeur : ces cartes ne peuvent pas être jouées ce tour">⛔ ${SECTIONS[c.ban].n} censurée</div>` : ''}
+        ${c.limit ? `<div class="tag-bad" title="Le Grand Silence : nombre de cartes limité ce tour">🤫 ${c.played}/${c.limit} cartes</div>` : ''}
       </div>
       <div class="pbtns">
         <button class="btn secondary" onclick="openRevision()" ${rev || !hasRevision() ? 'disabled' : ''} title="${hasRevision() ? 'Une question tirée de tes leçons réussies. Bonne réponse : +1 Encre et tu pioches 1 carte. Mauvaise réponse : rien. Une seule par combat.' : 'Réussis des leçons dans l\'app pour débloquer la révision'}">📖 ${rev ? (rev.ok ? 'Révision réussie' : 'Révision faite') : 'Révision : +1 Encre, +1 carte'}</button>
@@ -427,7 +512,7 @@ let flashT;
 function flash(t) { const el = $('flash'); if (!el) return; el.textContent = t; el.classList.add('show'); clearTimeout(flashT); flashT = setTimeout(() => el.classList.remove('show'), 1400); }
 function pop(uid, d, a) {
   setTimeout(() => { const el = document.querySelector(`.enemy[data-uid="${uid}"]`); if (!el) return;
-    const p = document.createElement('div'); p.className = 'dmgpop'; p.textContent = d ? `-${d}` : `🛡️-${a}`; el.appendChild(p);
+    el.classList.remove('hit'); void el.offsetWidth; el.classList.add('hit'); const p = document.createElement('div'); p.className = 'dmgpop'; p.textContent = d ? `-${d}` : `🛡️-${a}`; el.appendChild(p);
     setTimeout(() => p.remove(), 900); }, 30);
 }
 function showPile(which) {
@@ -470,6 +555,12 @@ function answerRevision(k) {
 function winCombat() {
   const r = R(), c = r.combat; if (!c) return;
   if (r.her.includes('revolution')) r.hp = Math.min(r.maxHp, r.hp + 4);
+  if (c.kind === 'boss' && (r.room || 1) < SI(r.siecle).rooms) {
+    r.room = 2; r.map = genMap(); r.layer = -1; r.pos = null; r.hp = Math.min(r.maxHp, r.hp + Math.ceil(r.maxHp * 0.25));
+    const gold = 60; r.gold += gold;
+    r.reward = { gold, cards: rollCards(3, true), rerolled: false, next: 'Galerie des Œuvres' };
+    r.combat = null; r.screen = 'reward'; save(); render(); return;
+  }
   if (c.kind === 'boss') { M.wins++; if (r.siecle === M.maxSiecle && M.maxSiecle < MAX_SIECLE) M.maxSiecle++;
     M.best = Math.max(M.best, r.siecle); r.screen = 'victory'; r.combat = null; save(); render(); return; }
   const gold = c.kind === 'elite' ? 35 + rnd(10) : 14 + rnd(8);
@@ -495,8 +586,10 @@ function rollCards(n, rare) {
   const pool = [];
   for (const def of CARDS) {
     if (def.r === 'base' || def.r === 'curse') continue;
+    if ((r.room || 1) === 1 && def.sec) continue;
     const t = tierOf(def);
     let w = def.l ? (t === 0 ? 1.3 : 3) : 1.3;
+    if ((r.room || 1) === 2 && secOf(def) === 'hist') w *= 0.4;
     if (def.r === 'r') w *= rare ? 1.6 : 0.5;
     w /= (1 + 1.5 * (seen[def.id] || 0)) * (1 + 2 * (owned[def.id] || 0));
     pool.push([def.id, w]);
@@ -512,7 +605,8 @@ function rollCards(n, rare) {
 }
 function viewReward() {
   const r = R(), rw = r.reward;
-  $('app').innerHTML = `${topbar()}<div class="panel center"><h2>Victoire</h2><p>+${rw.gold} feuillets 📄</p>
+  $('app').innerHTML = `${topbar()}<div class="panel center"><h2>${rw.next ? "L'Anachronisme est vaincu !" : 'Victoire'}</h2><p>+${rw.gold} feuillets 📄</p>
+    ${rw.next ? `<p><b>En route vers la ${esc(rw.next)}</b> (soigné de 25 % de tes PV). Les cartes de Géopolitique, Littérature, Musique et Beaux-arts peuvent maintenant être proposées.</p>` : ''}
     <p class="muted">Choisis une carte à ajouter à ton deck, ou passe.</p>
     <div class="choices">${rw.cards.map((id, i) => cardHtml({ id }, { onclick: `takeCard(${i})` })).join('')}</div>
     <button class="btn secondary" onclick="takeCard(-1)">Passer</button>
@@ -594,12 +688,12 @@ function shopHeal() { const r = R(); if (r.gold < 30) return; r.gold -= 30; r.hp
 
 /* ---------- salle de lecture ---------- */
 function viewRepos() {
-  const r = R(), heal = Math.ceil(r.maxHp * 0.3);
+  const r = R(), heal = Math.ceil(r.maxHp * SI(r.siecle).rest);
   $('app').innerHTML = `${topbar()}<div class="panel center narrow"><h2>🕯️ Salle de lecture</h2><p>Un instant de calme entre les rayonnages.</p>
     <button class="btn" onclick="restHeal()">Se reposer (soigne ${heal} PV)</button><br>
     <button class="btn" onclick="deckPicker('Annoter quelle carte ? (elle devient plus forte)','upgradeCard', true)">Annoter une carte (l'améliorer)</button></div>`;
 }
-function restHeal() { const r = R(); r.hp = Math.min(r.maxHp, r.hp + Math.ceil(r.maxHp * 0.3)); toMap(); }
+function restHeal() { const r = R(); r.hp = Math.min(r.maxHp, r.hp + Math.ceil(r.maxHp * SI(r.siecle).rest)); toMap(); }
 function upgradeCard(uid) { const c = R().deck.find(x => x.uid === uid); if (c) c.up = true; closeModal(); toMap(); }
 
 /* ---------- écrans divers ---------- */
@@ -624,6 +718,7 @@ function topbar() {
   const r = R();
   return `<div class="topbar"><b class="logo">Les Gardiens de la Mémoire</b>
     <span>❤️ ${r.hp}/${r.maxHp}</span><span>📄 ${r.gold}</span><span>Siècle ${r.siecle}</span><span>✨ ${M.insp}</span>
+    ${r.herOff ? `<span class="off-her" title="Siècle 8 et plus : cet Héritage est éteint pour la partie">${HERITAGES[r.herOff].em}̸</span>` : ''}
     ${r.her.length ? `<span title="${r.her.map(h => HERITAGES[h].n + ' : ' + HERITAGES[h].txt).join('\n')}">${r.her.map(h => HERITAGES[h].em).join('')}</span>` : ''}
     <button class="link" onclick="showDeck()">Deck (${r.deck.length})</button>
     <button class="link" onclick="showHelp()">Règles</button>
@@ -633,7 +728,7 @@ function confirmQuit() { return window.confirm('Abandonner cette partie ?'); }
 function showHelp() {
   modal(`<h3>Règles des Gardiens de la Mémoire</h3>
   <h4>Le but</h4>
-  <p>Traverser la Salle des Annales de gauche à droite, puis vaincre le boss, l'Anachronisme. Si tes PV tombent à 0, la partie est perdue et tout recommence (sauf ce que tu as débloqué grâce aux quiz). Tes PV ne remontent pas tout seuls entre deux combats.</p>
+  <p>Traverser la Salle des Annales de gauche à droite, puis vaincre son boss, l'Anachronisme. À partir du Siècle 6, une deuxième salle suit : la Galerie des Œuvres, gardée par le Grand Silence (tu y arrives soigné de 25 %). Si tes PV tombent à 0, la partie est perdue et tout recommence (sauf ce que tu as débloqué grâce aux quiz). Tes PV ne remontent pas tout seuls entre deux combats.</p>
   <h4>La carte de la salle</h4>
   <p>⚔️ <b>Combat</b> : un ou plusieurs ennemis ; une victoire rapporte des feuillets 📄 et le choix d'une carte parmi trois (tu peux passer). 💀 <b>Élite</b> : ennemi bien plus dur, meilleure récompense (plus de feuillets, plus de cartes rares). ❓ <b>Événement</b> : une rencontre avec un choix. 📚 <b>Bouquiniste</b> : acheter des cartes, effacer une carte de ton deck, se soigner, avec tes feuillets. 🕯️ <b>Salle de lecture</b> : te soigner de 30 % de tes PV max, ou annoter une carte. ⌛ <b>Boss</b>.</p>
   <h4>Un tour de combat</h4>
@@ -645,9 +740,21 @@ function showHelp() {
   <p>Les cartes d'Histoire sont datées. Chaque carte datée que tu joues se pose sur la Frise de ce tour, et sa date s'y affiche. Si chaque carte est <b>plus récente</b> que la précédente, la chaîne monte et multiplie <b>les dégâts et l'armure</b> de la carte jouée : 1re carte ×1, 2e ×1,5, 3e ×2, 4e et suivantes ×3. Une carte <b>plus ancienne</b> que la précédente casse la chaîne : elle repart à ×1. Une carte de <b>même date</b> ne fait ni monter ni casser la chaîne. La Frise se vide à chaque nouveau tour.</p>
   <p><b>Les dates ne sont jamais affichées sur les cartes</b> en main, au deck ou à la boutique (« ???? ») : à toi de t'en souvenir. Elles se révèlent sur la Frise quand tu joues la carte.</p>
   <p><b>Hors du temps</b> : quelques cartes d'Histoire n'ont pas de date (une idée, un rite). Elles se posent sur la Frise sans compter ni casser la chaîne, et ne sont pas multipliées. Les cartes de base (Plume, Reliure…) ne vont pas sur la Frise.</p>
+  <h4>Les autres sections (deuxième salle)</h4>
+  <p>Dans la Galerie des Œuvres, on te propose aussi des cartes des autres sections (une par leçon). Chaque section a sa couleur et sa mécanique :</p>
+  <ul><li><b>Géopolitique</b> (bleu) : des événements de 1914 à nos jours, datés : ils vont sur la Frise comme l'Histoire et prolongent la chaîne après 1914.</li>
+  <li><b>Littérature</b> (vert), <b>Chapitre</b> : chaque carte de Littérature jouée ajoute un chapitre (le compteur dure tout le combat). La 3ᵉ déclenche le <b>Dénouement</b> : ses dégâts, son armure, ses états et sa pioche sont doublés, puis le compte repart à zéro.</li>
+  <li><b>Musique</b> (violet), <b>Crescendo</b> : la carte gagne +2 dégâts par coup et +2 armure pour chaque carte déjà jouée ce tour. Joue-la en dernier.</li>
+  <li><b>Beaux-arts</b> (ocre), <b>Chef-d'œuvre</b> : la carte suivante jouée ce tour a ses dégâts et son armure ×1,5.</li></ul>
+  <p>Ces trois sections sont hors du temps : elles ne comptent pas sur la Frise et ne la cassent pas.</p>
   <h4>Les effets spéciaux des ennemis</h4>
   <p>🔄 <b>Inversion</b> (l'Anachronisme) : pendant ton tour suivant, la Frise se lit à l'envers. Il faut jouer du plus <b>récent</b> au plus <b>ancien</b> pour faire monter la chaîne ; jouer dans l'ordre habituel la casse. La Frise devient violette tant que l'inversion dure.</p>
   <p>✂️ <b>Réécriture</b> (le Révisionniste) : pendant ton tour suivant, le multiplicateur de la Frise ne dépasse pas ×1,5.</p>
+  <p>💸 <b>Critique</b> (la Critique acerbe) : la première carte de ton tour suivant coûte 1 Encre de plus.</p>
+  <p>⛔ <b>Censure</b> (le Censeur, le Grand Silence) : au tour suivant, les cartes d'une de tes sections, tirée au hasard, ne peuvent pas être jouées.</p>
+  <p>🤫 <b>Silence</b> (le Grand Silence) : au tour suivant, tu ne peux jouer que 3 cartes (2 au Siècle 9 et plus).</p>
+  <p>🔥 <b>Autodafé</b> (l'Iconoclaste) : des cartes de ta défausse sont brûlées pour le reste du combat.</p>
+  <p>🛡️ <b>Carapace</b> (Siècle 7 et plus) : les élites gagnent 4 armure à chaque tour.</p>
   <p>✖️ <b>Rature</b> : l'ennemi glisse des cartes Rature dans ta défausse. Une Rature ne se joue pas : elle prend une place dans ta main quand tu la pioches, jusqu'à la fin du combat. Les Ratures disparaissent après le combat. Au Siècle 3 et plus, tu commences avec une Rature dans ton deck (efface-la chez le Bouquiniste ou avec le grattoir).</p>
   <h4>Les états</h4>
   <p>🌫️ <b>Affaibli</b> : inflige 25 % de dégâts en moins. 💢 <b>Ébranlé</b> : subit 50 % de dégâts en plus. 💪 <b>Élan</b> : ajoute ce nombre aux dégâts de chaque coup, jusqu'à la fin du combat. Le chiffre d'Affaibli et d'Ébranlé est un nombre de tours : il baisse de 1 à la fin de chaque tour de celui qui le porte.</p>
@@ -660,18 +767,18 @@ function showHelp() {
   <p><b>Inspirations</b> ✨ : chaque défi du jour réussi (4/5) dans l'app t'en donne une, 3 au plus. Une Inspiration sert à relancer les trois cartes proposées après un combat, ou à revenir d'une défaite avec 30 % de tes PV.</p>
   <p><b>Révision</b> 📖 : une fois par combat, le bouton Révision te pose une question tirée de tes leçons réussies (toutes sections). <b>Bonne réponse : +1 Encre tout de suite et tu pioches 1 carte.</b> Mauvaise réponse : rien, mais la bonne réponse et son explication s'affichent. Le Bibliothécaire (événement) pose aussi une question : bonne réponse = 25 feuillets et une carte annotée.</p>
   <h4>Les Siècles (difficulté)</h4>
-  <p>Gagner au Siècle le plus haut débloque le suivant (jusqu'au Siècle 5). Chaque Siècle donne 8 % de PV en plus aux ennemis ; tous les deux Siècles, leurs attaques font +1 et leur armure +2. Dès le Siècle 3, une Rature dans ton deck de départ.</p>`);
+  <p>Gagner au Siècle le plus haut débloque le suivant, jusqu'au Siècle 10. Les effets s'additionnent :</p>
+  <ul>${SIECLE_TXT.map(([n, t]) => `<li><b>Siècle ${n}${n === 1 ? ' et plus' : ''}</b> : ${esc(t)}</li>`).join('')}</ul>`);
 }
 function viewEnd(win) {
   const r = R();
   $('app').innerHTML = `<div class="panel center narrow end"><h1>${win ? '⌛ L\'Anachronisme est vaincu' : 'L\'Oubli t\'a rattrapé'}</h1>
-    <p>${win ? `La Salle des Annales est sauvée. ${r.siecle === M.maxSiecle - 1 ? `Le Siècle ${M.maxSiecle} est débloqué.` : ''}` : `Tu es tombé au ${r.floor}ᵉ lieu de la salle.`}</p>
+    <p>${win ? `La mémoire du monde est sauvée, pour cette fois. ${r.siecle === M.maxSiecle - 1 ? `Le Siècle ${M.maxSiecle} est débloqué.` : ''}` : `Tu es tombé au ${r.floor}ᵉ lieu de la salle.`}</p>
     ${!win && M.insp > 0 ? `<button class="btn" onclick="revive()">✨ Utiliser une Inspiration (revenir avec 30 % de PV)</button><br>` : ''}
     <button class="btn ${!win && M.insp > 0 ? 'secondary' : ''}" onclick="giveUp()">Retour à l'accueil</button></div>`;
 }
 function viewHome() {
   Q = readQuiz(); syncInspirations();
-  const passed = HIST.filter(d => tierOf(d) >= 1).length, gold = HIST.filter(d => tierOf(d) === 2).length;
   const her = heritages();
   const sie = [...Array(M.maxSiecle + 1).keys()];
   $('app').innerHTML = `<div class="home">
@@ -680,9 +787,13 @@ function viewHome() {
     ${M.run ? `<div class="panel"><h2>Partie en cours</h2><p>Siècle ${M.run.siecle} · ${M.run.hp}/${M.run.maxHp} PV · ${M.run.deck.length} cartes</p>
       <button class="btn" onclick="resume()">Reprendre</button> <button class="btn secondary" onclick="if(confirmQuit())giveUp()">Abandonner</button></div>`
     : `<div class="panel"><h2>Nouvelle partie</h2><p class="muted">Les Siècles rendent le jeu plus dur. Gagne au Siècle le plus haut pour débloquer le suivant.</p>
-      ${sie.map(s => `<button class="btn ${s === M.maxSiecle ? '' : 'secondary'}" onclick="newRun(${s})">Siècle ${s}</button>`).join(' ')}</div>`}
+      ${sie.map(s => `<button class="btn ${s === M.maxSiecle ? '' : 'secondary'}" onclick="newRun(${s})">Siècle ${s}</button>`).join(' ')}
+      <details class="siecles"><summary>Ce que change chaque Siècle</summary><ul>${SIECLE_TXT.map(([n, t]) => `<li class="${n <= M.maxSiecle ? '' : 'muted'}"><b>Siècle ${n}${n === 1 ? ' et plus' : ''}</b> : ${esc(t)}</li>`).join('')}</ul></details></div>`}
     <div class="panel"><h2>Ce que tes quiz t'apportent</h2>
-      <p>🃏 Cartes d'Histoire complètes : <b>${passed}</b> / ${HIST.length} · dorées : <b>${gold}</b> · les autres restent des Ébauches.</p>
+      <p>🃏 Cartes complètes (leçon réussie), dorées (sans-faute) et total par section ; les autres restent des Ébauches :</p>
+      <ul class="secstats">${['hist', 'geo', 'lit', 'mus', 'art'].map(k => { const all = CARDS.filter(d => d.l && secOf(d) === k);
+        return `<li><span class="dot" style="background:${SECTIONS[k].col}"></span>${SECTIONS[k].n} : <b>${all.filter(d => tierOf(d) >= 1).length}</b> · ⭐ ${all.filter(d => tierOf(d) === 2).length} / ${all.length}</li>`; }).join('')}</ul>
+      <p class="muted small">Les cartes de Géopolitique, Littérature, Musique et Beaux-arts apparaissent dans la deuxième salle (Siècle 6 et plus).</p>
       <p>👑 Héritages : ${her.length ? her.map(h => `<b>${HERITAGES[h].em} ${HERITAGES[h].n}</b> (${HERITAGES[h].txt})`).join(', ') : 'aucun pour l\'instant. Fais un sans-faute à toutes les leçons d\'un thème d\'Histoire pour en gagner un.'}</p>
       <p>✨ Inspirations : <b>${M.insp}</b> / 3 (une par défi du jour réussi).</p>
       <p>📖 Révision en combat : ${revisionPool().length ? `<b>${revisionPool().length}</b> questions disponibles.` : CONTENT ? 'réussis des leçons pour la débloquer.' : 'chargement…'}</p>
