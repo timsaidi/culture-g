@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "settings": {
   "passRatio": 0.8,
   "retryDelayMinutes": 1
@@ -42971,6 +42971,2516 @@
       }
      ],
      "group": "Chanson française"
+    }
+   ]
+  },
+  {
+   "id": "politique-francaise",
+   "title": "Politique française",
+   "emoji": "🇫🇷",
+   "description": "La Vᵉ République, ses institutions et ses présidents, de De Gaulle à Macron.",
+   "themes": [
+    {
+     "id": "institutions-ve",
+     "title": "Les institutions de la Vᵉ République",
+     "emoji": "🏛️",
+     "bonus": 20,
+     "description": "Constitution de 1958, pouvoirs du président, Parlement, gouvernement et cohabitations.",
+     "lessons": [
+      {
+       "id": "ve-1",
+       "title": "La Constitution de 1958 et le président",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>La <b>Vᵉ République</b> naît de la crise algérienne. Rappelé au pouvoir en 1958, le général <b>de Gaulle</b> fait rédiger une nouvelle Constitution, notamment par <b>Michel Debré</b>. Elle est approuvée par <b>référendum</b> le 28 septembre 1958 et promulguée le <b>4 octobre 1958</b>. Elle veut en finir avec l'instabilité de la IVᵉ République, où les gouvernements tombaient sans cesse.</p><p>Le <b>président de la République</b> en est la clé de voûte. Il nomme le Premier ministre, peut <b>dissoudre</b> l'Assemblée nationale (article 12), soumettre un texte au <b>référendum</b>, et dispose en cas de crise grave de pouvoirs exceptionnels (<b>article 16</b>). Il est chef des armées.</p><p>D'abord élu par un collège d'environ 80 000 grands électeurs, il est élu au <b>suffrage universel direct</b> depuis le référendum de <b>1962</b> ; la première élection de ce type a lieu en <b>1965</b>. Son mandat passe de <b>sept ans</b> (septennat) à <b>cinq ans</b> (quinquennat) après le référendum de <b>2000</b>, appliqué pour la première fois en 2002. Depuis 2008, il ne peut faire plus de <b>deux mandats consécutifs</b>.</p><p class=\"key\">Constitution du 4 octobre 1958 (de Gaulle, Michel Debré), approuvée par référendum. Président : nomme le Premier ministre, dissolution (art. 12), référendum, pouvoirs exceptionnels (art. 16), chef des armées. Suffrage universel direct depuis 1962 (première élection en 1965). Quinquennat depuis le référendum de 2000. Deux mandats consécutifs au plus depuis 2008.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Constitution française du 4 octobre 1958",
+         "url": "https://fr.wikipedia.org/wiki/Constitution_française_du_4_octobre_1958"
+        },
+        {
+         "label": "Wikipédia : Président de la République française",
+         "url": "https://fr.wikipedia.org/wiki/Président_de_la_République_française"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année est adoptée la Constitution de la Vᵉ République ?",
+         "answer": 1958,
+         "tolerance": 0,
+         "explain": "Promulguée le 4 octobre.",
+         "source": {
+          "label": "Wikipédia : Constitution française du 4 octobre 1958",
+          "url": "https://fr.wikipedia.org/wiki/Constitution_française_du_4_octobre_1958"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel juriste et proche de De Gaulle est le principal rédacteur de la Constitution ?",
+         "choices": [
+          "Michel Debré",
+          "Georges Pompidou",
+          "René Cassin",
+          "Jean Moulin"
+         ],
+         "answer": 0,
+         "explain": "Il devient le premier Premier ministre de la Vᵉ.",
+         "source": {
+          "label": "Wikipédia : Michel Debré",
+          "url": "https://fr.wikipedia.org/wiki/Michel_Debré"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel défaut de la IVᵉ République la Constitution de 1958 veut-elle corriger ?",
+         "choices": [
+          "L'instabilité des gouvernements",
+          "La trop grande puissance du président",
+          "L'absence de Parlement",
+          "Le vote des femmes"
+         ],
+         "answer": 0,
+         "explain": "Une vingtaine de gouvernements en douze ans.",
+         "source": {
+          "label": "Wikipédia : Quatrième République (France)",
+          "url": "https://fr.wikipedia.org/wiki/Quatrième_République_(France)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel article donne au président des pouvoirs exceptionnels en cas de crise grave ?",
+         "choices": [
+          "L'article 16",
+          "L'article 49",
+          "L'article 1",
+          "L'article 89"
+         ],
+         "answer": 0,
+         "explain": "De Gaulle l'utilise en 1961, après le putsch d'Alger.",
+         "source": {
+          "label": "Wikipédia : Article 16 de la Constitution de la Cinquième République française",
+          "url": "https://fr.wikipedia.org/wiki/Article_16_de_la_Constitution_de_la_Cinquième_République_française"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pouvoir l'article 12 donne-t-il au président ?",
+         "choices": [
+          "Dissoudre l'Assemblée nationale",
+          "Nommer les juges",
+          "Voter les lois",
+          "Fixer les impôts"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Dissolution de l'Assemblée nationale (France)",
+          "url": "https://fr.wikipedia.org/wiki/Dissolution_de_l'Assemblée_nationale_(France)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Depuis quel référendum le président est-il élu au suffrage universel direct ?",
+         "answer": 1962,
+         "tolerance": 0,
+         "explain": "Première élection de ce type en 1965.",
+         "source": {
+          "label": "Wikipédia : Référendum français sur l'élection au suffrage universel du président de la République",
+          "url": "https://fr.wikipedia.org/wiki/Référendum_français_sur_l'élection_au_suffrage_universel_du_président_de_la_République"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel référendum réduit le mandat présidentiel à cinq ans ?",
+         "choices": [
+          "Celui de 2000",
+          "Celui de 1962",
+          "Celui de 1969",
+          "Celui de 2005"
+         ],
+         "answer": 0,
+         "explain": "Le quinquennat s'applique dès 2002.",
+         "source": {
+          "label": "Wikipédia : Référendum constitutionnel français de 2000",
+          "url": "https://fr.wikipedia.org/wiki/Référendum_constitutionnel_français_de_2000"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de mandats consécutifs un président peut-il faire depuis 2008 ?",
+         "choices": [
+          "Deux",
+          "Un",
+          "Trois",
+          "Sans limite"
+         ],
+         "answer": 0,
+         "explain": "Réforme constitutionnelle de 2008.",
+         "source": {
+          "label": "Wikipédia : Président de la République française",
+          "url": "https://fr.wikipedia.org/wiki/Président_de_la_République_française"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : Emmanuel Macron, élu en 2017 et réélu en 2022, peut-il se présenter en 2027 ?",
+         "choices": [
+          "Non, il aura fait deux mandats consécutifs",
+          "Oui, sans condition",
+          "Oui, s'il obtient l'accord du Sénat",
+          "Oui, mais seulement pour deux ans"
+         ],
+         "answer": 0,
+         "explain": "La règle de 2008 l'en empêche.",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 2027",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_2027"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Palais_Bourbon%2C_Paris_7e%2C_NW_View_140402_1.jpg?width=960",
+         "caption": "Le Palais Bourbon, siège de l'Assemblée nationale, à Paris.",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon%2C_Paris_7e%2C_NW_View_140402_1.jpg"
+        }
+       ]
+      },
+      {
+       "id": "ve-2",
+       "title": "Gouvernement, Parlement et cohabitation",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>Premier ministre</b> dirige le gouvernement, qui « détermine et conduit la politique de la Nation ». Il siège à l'hôtel de <b>Matignon</b>, tandis que le président réside à l'<b>Élysée</b>. Le gouvernement est responsable devant l'<b>Assemblée nationale</b>, qui peut le renverser par une <b>motion de censure</b>.</p><p>Le <b>Parlement</b> comprend deux chambres : l'<b>Assemblée nationale</b>, <b>577 députés</b> élus au suffrage universel direct pour cinq ans, qui siège au palais Bourbon, et le <b>Sénat</b>, <b>348 sénateurs</b> élus au suffrage indirect, qui siège au palais du Luxembourg. L'<b>article 49.3</b> permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure est votée.</p><p>Quand le président et la majorité de l'Assemblée sont de camps opposés, le président doit nommer un Premier ministre de l'autre bord : c'est la <b>cohabitation</b>. Il y en a eu trois : <b>Mitterrand-Chirac</b> (1986-1988), <b>Mitterrand-Balladur</b> (1993-1995) et <b>Chirac-Jospin</b> (1997-2002). Le <b>Conseil constitutionnel</b>, neuf membres nommés pour neuf ans, vérifie que les lois respectent la Constitution.</p><p class=\"key\">Premier ministre à Matignon, président à l'Élysée. Gouvernement responsable devant l'Assemblée (motion de censure). Assemblée : 577 députés, palais Bourbon. Sénat : 348 sénateurs, palais du Luxembourg. Article 49.3. Trois cohabitations : Mitterrand-Chirac (1986), Mitterrand-Balladur (1993), Chirac-Jospin (1997-2002). Conseil constitutionnel : 9 membres, 9 ans.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Cinquième République (France)",
+         "url": "https://fr.wikipedia.org/wiki/Cinquième_République_(France)"
+        },
+        {
+         "label": "Wikipédia : Cohabitation (politique)",
+         "url": "https://fr.wikipedia.org/wiki/Cohabitation_(politique)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Où siège le Premier ministre ?",
+         "choices": [
+          "À l'hôtel de Matignon",
+          "À l'Élysée",
+          "Au palais Bourbon",
+          "Au palais du Luxembourg"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Hôtel de Matignon",
+          "url": "https://fr.wikipedia.org/wiki/Hôtel_de_Matignon"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de députés compte l'Assemblée nationale ?",
+         "answer": 577,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Assemblée nationale (France)",
+          "url": "https://fr.wikipedia.org/wiki/Assemblée_nationale_(France)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de sénateurs compte le Sénat ?",
+         "answer": 348,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Sénat (France)",
+          "url": "https://fr.wikipedia.org/wiki/Sénat_(France)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où siège l'Assemblée nationale ?",
+         "choices": [
+          "Au palais Bourbon",
+          "Au palais du Luxembourg",
+          "À Versailles",
+          "À Matignon"
+         ],
+         "answer": 0,
+         "explain": "Le Sénat siège au palais du Luxembourg.",
+         "source": {
+          "label": "Wikipédia : Palais Bourbon",
+          "url": "https://fr.wikipedia.org/wiki/Palais_Bourbon"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que permet l'article 49.3 ?",
+         "choices": [
+          "Faire adopter un texte sans vote, sauf motion de censure",
+          "Dissoudre le Sénat",
+          "Organiser un référendum",
+          "Destituer le président"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Article 49 de la Constitution de la Cinquième République française",
+          "url": "https://fr.wikipedia.org/wiki/Article_49_de_la_Constitution_de_la_Cinquième_République_française"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qu'une cohabitation ?",
+         "choices": [
+          "Un président et un Premier ministre de camps opposés",
+          "Deux présidents en même temps",
+          "Un gouvernement sans ministres",
+          "Une alliance avec un pays voisin"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Cohabitation (politique)",
+          "url": "https://fr.wikipedia.org/wiki/Cohabitation_(politique)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Laquelle de ces paires n'a jamais été une cohabitation ?",
+         "choices": [
+          "Chirac-Juppé",
+          "Mitterrand-Chirac",
+          "Mitterrand-Balladur",
+          "Chirac-Jospin"
+         ],
+         "answer": 0,
+         "explain": "Alain Juppé est un Premier ministre de la même famille que Chirac (1995-1997).",
+         "source": {
+          "label": "Wikipédia : Cohabitation (politique)",
+          "url": "https://fr.wikipedia.org/wiki/Cohabitation_(politique)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : en 1997, Chirac dissout l'Assemblée et la gauche gagne les législatives. Qui doit-il nommer à Matignon ?",
+         "choices": [
+          "Un Premier ministre issu de la nouvelle majorité de gauche",
+          "Qui il veut, sans tenir compte des élections",
+          "Un membre de son propre parti obligatoirement",
+          "Personne : il gouverne seul"
+         ],
+         "answer": 0,
+         "explain": "Ce sera Lionel Jospin, pour cinq ans.",
+         "source": {
+          "label": "Wikipédia : Cohabitation (politique)",
+          "url": "https://fr.wikipedia.org/wiki/Cohabitation_(politique)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien de membres nommés compte le Conseil constitutionnel ?",
+         "answer": 9,
+         "tolerance": 0,
+         "explain": "Nommés pour neuf ans ; les anciens présidents en sont membres de droit s'ils le souhaitent.",
+         "source": {
+          "label": "Wikipédia : Conseil constitutionnel (France)",
+          "url": "https://fr.wikipedia.org/wiki/Conseil_constitutionnel_(France)"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Institutions"
+    },
+    {
+     "id": "de-gaulle",
+     "title": "Charles de Gaulle (1959-1969)",
+     "emoji": "🎖️",
+     "bonus": 20,
+     "description": "Le fondateur de la Vᵉ République, de l'Algérie à Mai 68.",
+     "lessons": [
+      {
+       "id": "dg-1",
+       "title": "1958-1962 : le retour et l'Algérie",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>13 mai 1958</b>, à <b>Alger</b>, des partisans de l'Algérie française et des militaires se soulèvent. La IVᵉ République, paralysée, fait appel au général <b>de Gaulle</b>, retiré à <b>Colombey-les-Deux-Églises</b> depuis 1946. Investi président du Conseil le 1ᵉʳ juin, il lance à Alger, le 4 juin, une formule volontairement ambiguë : « <b>Je vous ai compris !</b> ». En décembre 1958, il est élu président de la Vᵉ République.</p><p>Constatant l'impasse de la guerre, il évolue vers l'<b>autodétermination</b> de l'Algérie. En avril <b>1961</b>, quatre généraux tentent un coup d'État à Alger, le « <b>putsch des généraux</b> », qui échoue. L'<b>OAS</b>, organisation armée clandestine, multiplie les attentats. Les <b>accords d'Évian</b> sont signés le <b>18 mars 1962</b>, et l'Algérie devient indépendante le <b>5 juillet 1962</b>.</p><p>Le <b>22 août 1962</b>, au <b>Petit-Clamart</b>, De Gaulle échappe de peu à un attentat de l'OAS contre sa voiture. Il en tire argument pour faire élire le président au suffrage universel direct, approuvé par référendum en octobre 1962.</p><p class=\"key\">13 mai 1958 à Alger. De Gaulle rappelé de Colombey ; « Je vous ai compris ! » (4 juin 1958). Élu président en décembre 1958. Putsch des généraux (avril 1961), OAS. Accords d'Évian (18 mars 1962), indépendance (5 juillet 1962). Attentat du Petit-Clamart (22 août 1962), puis référendum sur l'élection du président au suffrage universel.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Charles de Gaulle",
+         "url": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
+        },
+        {
+         "label": "Wikipédia : Crise de mai 1958",
+         "url": "https://fr.wikipedia.org/wiki/Crise_de_mai_1958"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Dans quelle ville éclate la crise du 13 mai 1958 ?",
+         "choices": [
+          "Alger",
+          "Paris",
+          "Oran",
+          "Marseille"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Crise de mai 1958",
+          "url": "https://fr.wikipedia.org/wiki/Crise_de_mai_1958"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel village De Gaulle s'était-il retiré ?",
+         "choices": [
+          "Colombey-les-Deux-Églises",
+          "Domrémy",
+          "Chamonix",
+          "Saint-Tropez"
+         ],
+         "answer": 0,
+         "explain": "En Haute-Marne.",
+         "source": {
+          "label": "Wikipédia : Colombey-les-Deux-Églises",
+          "url": "https://fr.wikipedia.org/wiki/Colombey-les-Deux-Églises"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle formule ambiguë De Gaulle lance-t-il à Alger le 4 juin 1958 ?",
+         "choices": [
+          "« Je vous ai compris ! »",
+          "« Vive l'Algérie française ! »",
+          "« La France a perdu une bataille »",
+          "« Vive le Québec libre ! »"
+         ],
+         "answer": 0,
+         "explain": "Chacun pouvait y entendre ce qu'il voulait.",
+         "source": {
+          "label": "Wikipédia : Je vous ai compris",
+          "url": "https://fr.wikipedia.org/wiki/Je_vous_ai_compris"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce que le putsch des généraux d'avril 1961 ?",
+         "choices": [
+          "Une tentative de coup d'État militaire à Alger",
+          "Une victoire militaire en Algérie",
+          "Une grève des officiers",
+          "Une élection truquée"
+         ],
+         "answer": 0,
+         "explain": "Il échoue en quelques jours.",
+         "source": {
+          "label": "Wikipédia : Putsch des généraux",
+          "url": "https://fr.wikipedia.org/wiki/Putsch_des_généraux"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle organisation clandestine multiplie les attentats pour garder l'Algérie française ?",
+         "choices": [
+          "L'OAS",
+          "Le FLN",
+          "Le CNR",
+          "Le SDECE"
+         ],
+         "answer": 0,
+         "explain": "Le FLN est le mouvement indépendantiste algérien.",
+         "source": {
+          "label": "Wikipédia : Organisation armée secrète",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_armée_secrète"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quand sont signés les accords d'Évian ?",
+         "choices": [
+          "Le 18 mars 1962",
+          "Le 13 mai 1958",
+          "Le 5 juillet 1962",
+          "Le 1ᵉʳ novembre 1954"
+         ],
+         "answer": 0,
+         "explain": "Le 1ᵉʳ novembre 1954 marque le début de la guerre.",
+         "source": {
+          "label": "Wikipédia : Accords d'Évian",
+          "url": "https://fr.wikipedia.org/wiki/Accords_d'Évian"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la date de l'indépendance de l'Algérie ?",
+         "choices": [
+          "Le 5 juillet 1962",
+          "Le 18 mars 1962",
+          "Le 14 juillet 1962",
+          "Le 1ᵉʳ janvier 1960"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Guerre d'Algérie",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Algérie"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où De Gaulle échappe-t-il à un attentat le 22 août 1962 ?",
+         "choices": [
+          "Au Petit-Clamart",
+          "À Colombey",
+          "À Alger",
+          "À l'Élysée"
+         ],
+         "answer": 0,
+         "explain": "Sa voiture est criblée de balles.",
+         "source": {
+          "label": "Wikipédia : Attentat du Petit-Clamart",
+          "url": "https://fr.wikipedia.org/wiki/Attentat_du_Petit-Clamart"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : quelle réforme De Gaulle tire-t-il de l'attentat du Petit-Clamart ?",
+         "choices": [
+          "L'élection du président au suffrage universel direct, pour que son successeur ait sa propre légitimité",
+          "Le rétablissement de la monarchie",
+          "La suppression du Sénat",
+          "Le vote à 18 ans"
+         ],
+         "answer": 0,
+         "explain": "Adoptée par référendum en octobre 1962.",
+         "source": {
+          "label": "Wikipédia : Attentat du Petit-Clamart",
+          "url": "https://fr.wikipedia.org/wiki/Attentat_du_Petit-Clamart"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_de_Gaulle_1961_%28crop%29.jpg?width=960",
+         "caption": "Charles de Gaulle en 1961, lors d'une visite en Allemagne.",
+         "credit": "Egon Steiner, Bundesarchiv, CC BY-SA 3.0 de, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Charles_de_Gaulle_1961_%28crop%29.jpg"
+        }
+       ]
+      },
+      {
+       "id": "dg-2",
+       "title": "Une politique de grandeur",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>De Gaulle veut une France <b>indépendante</b> des deux blocs. Le <b>13 février 1960</b>, la France fait exploser sa première <b>bombe atomique</b> dans le Sahara algérien (essai <b>Gerboise bleue</b>). La force de dissuasion nucléaire est créée. En <b>1966</b>, il retire la France du <b>commandement intégré de l'OTAN</b>, tout en restant dans l'Alliance.</p><p>Il signe avec le chancelier <b>Adenauer</b> le <b>traité de l'Élysée</b> (<b>1963</b>), acte de réconciliation franco-allemande. En 1964, la France reconnaît la <b>Chine populaire</b>. Il refuse à deux reprises l'entrée du <b>Royaume-Uni</b> dans la CEE (1963 et 1967), le jugeant trop proche des États-Unis. En <b>1967</b>, à Montréal, il lance : « <b>Vive le Québec libre !</b> », provoquant une crise avec le Canada.</p><p>À l'intérieur, le <b>nouveau franc</b> (1960) vaut cent anciens francs. En <b>1965</b>, lors de la première élection présidentielle au suffrage universel, il est mis en <b>ballottage</b> par <b>François Mitterrand</b> avant d'être réélu au second tour.</p><p class=\"key\">Bombe A (Gerboise bleue, 13 février 1960). Sortie du commandement intégré de l'OTAN (1966). Traité de l'Élysée avec Adenauer (1963). Reconnaissance de la Chine populaire (1964). Double veto à l'entrée du Royaume-Uni dans la CEE. « Vive le Québec libre ! » (1967). Nouveau franc (1960). Ballottage face à Mitterrand en 1965, puis réélu.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Charles de Gaulle",
+         "url": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le premier essai nucléaire français, en 1960 ?",
+         "choices": [
+          "Gerboise bleue",
+          "Trinity",
+          "Canopus",
+          "Mururoa I"
+         ],
+         "answer": 0,
+         "explain": "Dans le Sahara algérien.",
+         "source": {
+          "label": "Wikipédia : Gerboise bleue",
+          "url": "https://fr.wikipedia.org/wiki/Gerboise_bleue"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année la France quitte-t-elle le commandement intégré de l'OTAN ?",
+         "answer": 1966,
+         "tolerance": 0,
+         "explain": "Elle y reviendra en 2009, sous Sarkozy.",
+         "source": {
+          "label": "Wikipédia : Relations entre la France et l'OTAN",
+          "url": "https://fr.wikipedia.org/wiki/Relations_entre_la_France_et_l'OTAN"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec quel chancelier allemand De Gaulle signe-t-il le traité de l'Élysée ?",
+         "choices": [
+          "Konrad Adenauer",
+          "Willy Brandt",
+          "Helmut Kohl",
+          "Helmut Schmidt"
+         ],
+         "answer": 0,
+         "explain": "En 1963.",
+         "source": {
+          "label": "Wikipédia : Traité de l'Élysée",
+          "url": "https://fr.wikipedia.org/wiki/Traité_de_l'Élysée"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel pays communiste la France reconnaît-elle en 1964 ?",
+         "choices": [
+          "La Chine populaire",
+          "L'URSS",
+          "Cuba",
+          "La Corée du Nord"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Charles de Gaulle",
+          "url": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quel pays De Gaulle refuse-t-il deux fois l'entrée dans la CEE ?",
+         "choices": [
+          "Le Royaume-Uni",
+          "L'Espagne",
+          "Le Danemark",
+          "L'Irlande"
+         ],
+         "answer": 0,
+         "explain": "Il le juge trop lié aux États-Unis.",
+         "source": {
+          "label": "Wikipédia : Procédure d'adhésion du Royaume-Uni aux Communautés européennes",
+          "url": "https://fr.wikipedia.org/wiki/Procédure_d'adhésion_du_Royaume-Uni_aux_Communautés_européennes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle phrase de De Gaulle crée une crise avec le Canada en 1967 ?",
+         "choices": [
+          "« Vive le Québec libre ! »",
+          "« Je vous ai compris ! »",
+          "« L'Europe de l'Atlantique à l'Oural »",
+          "« Paris libéré ! »"
+         ],
+         "answer": 0,
+         "explain": "À Montréal.",
+         "source": {
+          "label": "Wikipédia : Vive le Québec libre",
+          "url": "https://fr.wikipedia.org/wiki/Vive_le_Québec_libre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien d'anciens francs vaut un nouveau franc en 1960 ?",
+         "choices": [
+          "Cent",
+          "Dix",
+          "Mille",
+          "Deux"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Nouveau franc",
+          "url": "https://fr.wikipedia.org/wiki/Nouveau_franc"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui met De Gaulle en ballottage à l'élection de 1965 ?",
+         "choices": [
+          "François Mitterrand",
+          "Georges Pompidou",
+          "Valéry Giscard d'Estaing",
+          "Alain Poher"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 1965",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_1965"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi De Gaulle quitte-t-il le commandement intégré de l'OTAN sans quitter l'Alliance ?",
+         "choices": [
+          "Pour garder des alliés tout en décidant seul de l'emploi de ses forces",
+          "Pour rejoindre le pacte de Varsovie",
+          "Parce que l'OTAN est dissoute",
+          "Pour faire des économies uniquement"
+         ],
+         "answer": 0,
+         "explain": "L'indépendance nationale, sans neutralité.",
+         "source": {
+          "label": "Wikipédia : Relations entre la France et l'OTAN",
+          "url": "https://fr.wikipedia.org/wiki/Relations_entre_la_France_et_l'OTAN"
+         }
+        }
+       ]
+      },
+      {
+       "id": "dg-3",
+       "title": "Mai 68 et le départ",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>mai 1968</b>, une révolte étudiante partie de l'université de <b>Nanterre</b> gagne la <b>Sorbonne</b> et le Quartier latin : barricades, slogans (« Il est interdit d'interdire »). Elle se double de la plus grande <b>grève générale</b> de l'histoire de France, avec des millions de grévistes.</p><p>Le Premier ministre <b>Georges Pompidou</b> négocie les <b>accords de Grenelle</b> : le salaire minimum (SMIG) augmente d'environ <b>35 %</b>. Le 29 mai, De Gaulle disparaît quelques heures : il s'est rendu à <b>Baden-Baden</b>, auprès du général Massu. De retour, il <b>dissout</b> l'Assemblée. Aux élections de juin 1968, les gaullistes remportent une victoire écrasante.</p><p>Mais De Gaulle veut un nouveau soutien populaire. Il met son mandat en jeu sur un <b>référendum</b> sur la régionalisation et la réforme du Sénat. Le « non » l'emporte le <b>27 avril 1969</b> ; il <b>démissionne</b> le lendemain. Il meurt à Colombey le <b>9 novembre 1970</b>. Pompidou annonce : « La France est veuve. »</p><p class=\"key\">Mai 68 : Nanterre, Sorbonne, barricades ; plus grande grève générale de l'histoire de France. Accords de Grenelle (Pompidou) : SMIG + 35 %. Voyage secret à Baden-Baden (29 mai). Dissolution, triomphe gaulliste en juin. Référendum perdu le 27 avril 1969, démission. Mort le 9 novembre 1970 à Colombey.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Mai 68",
+         "url": "https://fr.wikipedia.org/wiki/Mai_68"
+        },
+        {
+         "label": "Wikipédia : Charles de Gaulle",
+         "url": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "De quelle université part la révolte étudiante de 1968 ?",
+         "choices": [
+          "Nanterre",
+          "La Sorbonne",
+          "Lyon",
+          "Strasbourg"
+         ],
+         "answer": 0,
+         "explain": "Elle gagne ensuite la Sorbonne.",
+         "source": {
+          "label": "Wikipédia : Mai 68",
+          "url": "https://fr.wikipedia.org/wiki/Mai_68"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel slogan est associé à Mai 68 ?",
+         "choices": [
+          "« Il est interdit d'interdire »",
+          "« Travail, Famille, Patrie »",
+          "« Liberté, égalité, fraternité »",
+          "« Yes we can »"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Slogans de Mai 68",
+          "url": "https://fr.wikipedia.org/wiki/Slogans_de_Mai_68"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui négocie les accords de Grenelle ?",
+         "choices": [
+          "Georges Pompidou",
+          "Charles de Gaulle",
+          "Michel Debré",
+          "Jacques Chirac seul"
+         ],
+         "answer": 0,
+         "explain": "Le jeune Chirac y participe comme secrétaire d'État.",
+         "source": {
+          "label": "Wikipédia : Accords de Grenelle",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Grenelle"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De combien le salaire minimum augmente-t-il avec les accords de Grenelle ?",
+         "choices": [
+          "Environ 35 %",
+          "Environ 3 %",
+          "Environ 100 %",
+          "Il baisse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Accords de Grenelle",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Grenelle"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Où De Gaulle se rend-il secrètement le 29 mai 1968 ?",
+         "choices": [
+          "À Baden-Baden",
+          "À Colombey",
+          "À Londres",
+          "À Alger"
+         ],
+         "answer": 0,
+         "explain": "Auprès du général Massu.",
+         "source": {
+          "label": "Wikipédia : Mai 68",
+          "url": "https://fr.wikipedia.org/wiki/Mai_68"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel est le résultat des législatives de juin 1968 ?",
+         "choices": [
+          "Une victoire écrasante des gaullistes",
+          "Une victoire de la gauche",
+          "Une égalité parfaite",
+          "Elles sont annulées"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élections législatives françaises de 1968",
+          "url": "https://fr.wikipedia.org/wiki/Élections_législatives_françaises_de_1968"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quoi porte le référendum de 1969 perdu par De Gaulle ?",
+         "choices": [
+          "La régionalisation et la réforme du Sénat",
+          "L'Algérie",
+          "L'Europe",
+          "Le quinquennat"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Référendum constitutionnel français de 1969",
+          "url": "https://fr.wikipedia.org/wiki/Référendum_constitutionnel_français_de_1969"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année meurt Charles de Gaulle ?",
+         "answer": 1970,
+         "tolerance": 0,
+         "explain": "Le 9 novembre, à Colombey.",
+         "source": {
+          "label": "Wikipédia : Charles de Gaulle",
+          "url": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : De Gaulle aurait pu rester au pouvoir après le « non » de 1969. Pourquoi démissionne-t-il ?",
+         "choices": [
+          "Il avait lié son maintien à la confiance du peuple exprimée par référendum",
+          "La Constitution l'y obligeait",
+          "Il était malade",
+          "Le Sénat l'a destitué"
+         ],
+         "answer": 0,
+         "explain": "Une conception très personnelle du lien entre le chef et le peuple.",
+         "source": {
+          "label": "Wikipédia : Référendum constitutionnel français de 1969",
+          "url": "https://fr.wikipedia.org/wiki/Référendum_constitutionnel_français_de_1969"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Les présidents"
+    },
+    {
+     "id": "pompidou",
+     "title": "Georges Pompidou (1969-1974)",
+     "emoji": "🏗️",
+     "bonus": 20,
+     "description": "La modernisation industrielle et les Trente Glorieuses finissantes.",
+     "lessons": [
+      {
+       "id": "pom-1",
+       "title": "Georges Pompidou, de Matignon à l'Élysée",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Georges Pompidou</b>, né en 1911 dans le Cantal, est un ancien élève de l'<b>École normale supérieure</b> et un agrégé de lettres. Il a été banquier chez <b>Rothschild</b>. Collaborateur fidèle de De Gaulle, il devient <b>Premier ministre</b> de 1962 à 1968, plus de six ans : un record sous la Vᵉ République.<p>Après le départ de De Gaulle, il est élu président en <b>juin 1969</b>, face au président du Sénat <b>Alain Poher</b>, qui assurait l'intérim. Son Premier ministre, <b>Jacques Chaban-Delmas</b>, propose une « <b>nouvelle société</b> » plus ouverte. Pompidou accepte l'entrée du <b>Royaume-Uni</b> dans la CEE, approuvée par référendum en 1972 et effective en <b>1973</b>.</p><p>Pompidou veut moderniser le pays : <b>autoroutes</b>, programme nucléaire, lancement du <b>TGV</b>, coopération européenne pour l'avion <b>Airbus</b> (1970), soutien au <b>Concorde</b>. Amateur d'art contemporain, il lance un grand centre culturel sur le plateau Beaubourg, le futur <b>Centre Pompidou</b>, inauguré en 1977. Atteint d'une maladie rare qu'il cache, il <b>meurt en fonction</b> le <b>2 avril 1974</b>, le seul président de la Vᵉ dans ce cas.</p><p class=\"key\">Normalien, banquier chez Rothschild. Premier ministre de 1962 à 1968 (record). Élu en 1969 face à Alain Poher. « Nouvelle société » de Chaban-Delmas. Entrée du Royaume-Uni dans la CEE (1973). Modernisation : autoroutes, TGV, Airbus, Concorde. Centre Pompidou (1977). Meurt en fonction le 2 avril 1974.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Georges Pompidou",
+         "url": "https://fr.wikipedia.org/wiki/Georges_Pompidou"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quelle grande école Pompidou a-t-il fréquentée ?",
+         "choices": [
+          "L'École normale supérieure",
+          "L'ENA",
+          "Polytechnique",
+          "Saint-Cyr"
+         ],
+         "answer": 0,
+         "explain": "L'ENA n'est créée qu'en 1945.",
+         "source": {
+          "label": "Wikipédia : Georges Pompidou",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Pompidou"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quelle banque Pompidou a-t-il travaillé, comme plus tard Macron ?",
+         "choices": [
+          "Rothschild",
+          "Lazard",
+          "BNP",
+          "Crédit lyonnais"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Georges Pompidou",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Pompidou"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de temps Pompidou est-il Premier ministre ?",
+         "choices": [
+          "Plus de six ans, un record",
+          "Six mois",
+          "Un an",
+          "Dix ans"
+         ],
+         "answer": 0,
+         "explain": "De 1962 à 1968.",
+         "source": {
+          "label": "Wikipédia : Georges Pompidou",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Pompidou"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui Pompidou bat-il à l'élection de 1969 ?",
+         "choices": [
+          "Alain Poher",
+          "François Mitterrand",
+          "Valéry Giscard d'Estaing",
+          "Jacques Duclos"
+         ],
+         "answer": 0,
+         "explain": "Le président du Sénat, qui assurait l'intérim.",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 1969",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_1969"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel programme porte son Premier ministre Chaban-Delmas ?",
+         "choices": [
+          "La « nouvelle société »",
+          "Le « changer la vie »",
+          "La « fracture sociale »",
+          "La « rupture »"
+         ],
+         "answer": 0,
+         "explain": "« Changer la vie » est un slogan de Mitterrand, la « fracture sociale » de Chirac, la « rupture » de Sarkozy.",
+         "source": {
+          "label": "Wikipédia : Jacques Chaban-Delmas",
+          "url": "https://fr.wikipedia.org/wiki/Jacques_Chaban-Delmas"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année le Royaume-Uni entre-t-il dans la CEE ?",
+         "answer": 1973,
+         "tolerance": 0,
+         "explain": "Avec l'Irlande et le Danemark.",
+         "source": {
+          "label": "Wikipédia : Premier élargissement des Communautés européennes",
+          "url": "https://fr.wikipedia.org/wiki/Premier_élargissement_des_Communautés_européennes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel bâtiment parisien porte le nom de Pompidou ?",
+         "choices": [
+          "Le centre d'art de Beaubourg",
+          "La Bibliothèque nationale",
+          "L'Opéra Bastille",
+          "La Grande Arche"
+         ],
+         "answer": 0,
+         "explain": "Inauguré en 1977.",
+         "source": {
+          "label": "Wikipédia : Centre Pompidou",
+          "url": "https://fr.wikipedia.org/wiki/Centre_Pompidou"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle particularité a la fin de la présidence Pompidou ?",
+         "choices": [
+          "Il meurt en fonction",
+          "Il démissionne",
+          "Il est battu",
+          "Il est destitué"
+         ],
+         "answer": 0,
+         "explain": "Le 2 avril 1974, le seul cas sous la Vᵉ.",
+         "source": {
+          "label": "Wikipédia : Georges Pompidou",
+          "url": "https://fr.wikipedia.org/wiki/Georges_Pompidou"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : en 1969 comme en 1974, qui assure l'intérim de la présidence ?",
+         "choices": [
+          "Le président du Sénat",
+          "Le Premier ministre",
+          "Le président de l'Assemblée",
+          "Le plus âgé des ministres"
+         ],
+         "answer": 0,
+         "explain": "Alain Poher l'a fait deux fois.",
+         "source": {
+          "label": "Wikipédia : Alain Poher",
+          "url": "https://fr.wikipedia.org/wiki/Alain_Poher"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Pompidou%2C_May_1973.jpg?width=960",
+         "caption": "Georges Pompidou en mai 1973 (photo de la Maison-Blanche).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:George_Pompidou%2C_May_1973.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Les présidents"
+    },
+    {
+     "id": "giscard",
+     "title": "Valéry Giscard d'Estaing (1974-1981)",
+     "emoji": "📺",
+     "bonus": 20,
+     "description": "Les réformes de société et le choc pétrolier.",
+     "lessons": [
+      {
+       "id": "vge-1",
+       "title": "Giscard : la « société libérale avancée »",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Valéry Giscard d'Estaing</b>, ancien ministre des Finances, est élu en <b>mai 1974</b> face à <b>François Mitterrand</b>, avec environ <b>50,8 %</b> des voix, l'élection la plus serrée de la Vᵉ. À <b>48 ans</b>, il est alors le plus jeune président de la Vᵉ République. Il veut un style moderne : il remonte les Champs-Élysées à pied, joue de l'accordéon, s'invite à dîner chez des Français.<p>Son début de septennat est marqué par des réformes de société. La <b>majorité</b> passe de 21 à <b>18 ans</b> (1974). La loi défendue par la ministre de la Santé <b>Simone Veil</b> dépénalise l'<b>interruption volontaire de grossesse</b> (IVG) en <b>1975</b>, après des débats très durs à l'Assemblée. Le <b>divorce par consentement mutuel</b> est créé, ainsi que le <b>collège unique</b>. Désormais, 60 députés ou sénateurs peuvent saisir le <b>Conseil constitutionnel</b>.</p><p>Mais le <b>choc pétrolier</b> fait monter le chômage et l'inflation. Son Premier ministre <b>Jacques Chirac</b> démissionne avec fracas en 1976 ; <b>Raymond Barre</b> le remplace. Sur la scène internationale, Giscard réunit à <b>Rambouillet</b> en 1975 les dirigeants des grandes puissances, ancêtre du <b>G7</b>, et crée avec le chancelier <b>Helmut Schmidt</b> le système monétaire européen. Affaibli par l'affaire des <b>diamants de Bokassa</b>, il est battu en <b>1981</b>. Il meurt en 2020.</p><p class=\"key\">Élu en 1974 face à Mitterrand (environ 50,8 %), à 48 ans. Majorité à 18 ans (1974). Loi Veil sur l'IVG (1975). Divorce par consentement mutuel. Collège unique. Saisine du Conseil constitutionnel par 60 parlementaires. Choc pétrolier ; Chirac démissionne (1976), Barre lui succède. Rambouillet (1975), ancêtre du G7. Diamants de Bokassa. Battu en 1981.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Valéry Giscard d'Estaing",
+         "url": "https://fr.wikipedia.org/wiki/Valéry_Giscard_d'Estaing"
+        },
+        {
+         "label": "Wikipédia : Loi Veil",
+         "url": "https://fr.wikipedia.org/wiki/Loi_Veil"
+        }
+       ],
+       "questions": [
+        {
+         "type": "number",
+         "q": "En quelle année Giscard est-il élu président ?",
+         "answer": 1974,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Valéry Giscard d'Estaing",
+          "url": "https://fr.wikipedia.org/wiki/Valéry_Giscard_d'Estaing"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui Giscard bat-il de justesse en 1974 ?",
+         "choices": [
+          "François Mitterrand",
+          "Jacques Chirac",
+          "Jacques Chaban-Delmas",
+          "Georges Marchais"
+         ],
+         "answer": 0,
+         "explain": "Avec environ 50,8 % des voix.",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 1974",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_1974"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quel âge passe la majorité en 1974 ?",
+         "choices": [
+          "18 ans",
+          "16 ans",
+          "20 ans",
+          "21 ans"
+         ],
+         "answer": 0,
+         "explain": "Elle était à 21 ans.",
+         "source": {
+          "label": "Wikipédia : Majorité civile en France",
+          "url": "https://fr.wikipedia.org/wiki/Majorité_civile_en_France"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ministre défend la loi sur l'IVG en 1975 ?",
+         "choices": [
+          "Simone Veil",
+          "Françoise Giroud",
+          "Édith Cresson",
+          "Gisèle Halimi"
+         ],
+         "answer": 0,
+         "explain": "Gisèle Halimi est une avocate militante.",
+         "source": {
+          "label": "Wikipédia : Loi Veil",
+          "url": "https://fr.wikipedia.org/wiki/Loi_Veil"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle forme de divorce est créée en 1975 ?",
+         "choices": [
+          "Le divorce par consentement mutuel",
+          "Le divorce pour faute",
+          "Le divorce religieux",
+          "Le divorce par tirage au sort"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Valéry Giscard d'Estaing",
+          "url": "https://fr.wikipedia.org/wiki/Valéry_Giscard_d'Estaing"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel Premier ministre démissionne en 1976 ?",
+         "choices": [
+          "Jacques Chirac",
+          "Raymond Barre",
+          "Pierre Messmer",
+          "Michel Rocard"
+         ],
+         "answer": 0,
+         "explain": "Remplacé par Raymond Barre.",
+         "source": {
+          "label": "Wikipédia : Raymond Barre",
+          "url": "https://fr.wikipedia.org/wiki/Raymond_Barre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "De quel groupe le sommet de Rambouillet (1975) est-il l'ancêtre ?",
+         "choices": [
+          "Le G7",
+          "L'OTAN",
+          "L'ONU",
+          "L'OMC"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Groupe des sept (économie)",
+          "url": "https://fr.wikipedia.org/wiki/Groupe_des_sept_(économie)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle affaire affaiblit Giscard à la fin de son mandat ?",
+         "choices": [
+          "L'affaire des diamants de Bokassa",
+          "L'affaire Dreyfus",
+          "Le Watergate",
+          "L'affaire Clearstream"
+         ],
+         "answer": 0,
+         "explain": "Des diamants offerts par l'empereur de Centrafrique.",
+         "source": {
+          "label": "Wikipédia : Affaire des diamants",
+          "url": "https://fr.wikipedia.org/wiki/Affaire_des_diamants"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : avant 1974, seuls quatre hauts responsables pouvaient saisir le Conseil constitutionnel. Que change l'ouverture à 60 parlementaires ?",
+         "choices": [
+          "L'opposition peut désormais contester une loi",
+          "Le président ne peut plus saisir le Conseil",
+          "Les citoyens peuvent saisir directement le Conseil",
+          "Le Conseil est supprimé"
+         ],
+         "answer": 0,
+         "explain": "Une réforme qui renforce le contrôle des lois. Les citoyens n'y accéderont qu'en 2010 avec la QPC.",
+         "source": {
+          "label": "Wikipédia : Conseil constitutionnel (France)",
+          "url": "https://fr.wikipedia.org/wiki/Conseil_constitutionnel_(France)"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Val%C3%A9ry_Giscard_d%E2%80%99Estaing_1978.jpg?width=960",
+         "caption": "Valéry Giscard d'Estaing en 1978 (photo de la Maison-Blanche).",
+         "credit": "Domaine public, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Val%C3%A9ry_Giscard_d%E2%80%99Estaing_1978.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Les présidents"
+    },
+    {
+     "id": "mitterrand",
+     "title": "François Mitterrand (1981-1995)",
+     "emoji": "🌹",
+     "bonus": 20,
+     "description": "L'alternance de 1981, le tournant de la rigueur et deux cohabitations.",
+     "lessons": [
+      {
+       "id": "mit-1",
+       "title": "1981 : la gauche au pouvoir",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>10 mai 1981</b>, <b>François Mitterrand</b> bat Giscard avec environ <b>51,8 %</b> des voix. C'est le premier président de gauche de la Vᵉ République. Sa victoire est fêtée place de la Bastille ; le 21 mai, il se rend seul au <b>Panthéon</b>, une rose à la main.</p><p>Les premières années sont riches en réformes. Défendue par le garde des Sceaux <b>Robert Badinter</b>, la loi d'<b>abolition de la peine de mort</b> est adoptée en <b>1981</b>. Viennent ensuite la <b>retraite à 60 ans</b>, la <b>cinquième semaine</b> de congés payés et les <b>39 heures</b> (1982), de grandes <b>nationalisations</b>, la fin du monopole d'État sur la radio (<b>radios libres</b>), et les <b>lois de décentralisation</b> de Gaston Defferre (1982). Le ministre de la Culture <b>Jack Lang</b> crée la <b>Fête de la musique</b> en 1982.</p><p>Mais la relance creuse les déficits et l'inflation. En <b>1983</b>, le gouvernement opère le « <b>tournant de la rigueur</b> » pour rester dans le système monétaire européen. En 1984, le jeune <b>Laurent Fabius</b> devient, à 37 ans, Premier ministre.</p><p class=\"key\">10 mai 1981 : Mitterrand élu (environ 51,8 %), premier président de gauche de la Vᵉ. Rose au Panthéon. Abolition de la peine de mort (1981, Badinter). Retraite à 60 ans, 5ᵉ semaine de congés, 39 heures, nationalisations, radios libres, décentralisation (Defferre). Fête de la musique (Jack Lang, 1982). Tournant de la rigueur (1983).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : François Mitterrand",
+         "url": "https://fr.wikipedia.org/wiki/François_Mitterrand"
+        },
+        {
+         "label": "Wikipédia : Abolition de la peine de mort en France",
+         "url": "https://fr.wikipedia.org/wiki/Abolition_de_la_peine_de_mort_en_France"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel jour Mitterrand est-il élu ?",
+         "choices": [
+          "Le 10 mai 1981",
+          "Le 14 juillet 1981",
+          "Le 1ᵉʳ mai 1981",
+          "Le 10 mai 1988"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 1981",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_1981"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui Mitterrand bat-il en 1981 ?",
+         "choices": [
+          "Valéry Giscard d'Estaing",
+          "Jacques Chirac",
+          "Raymond Barre",
+          "Georges Pompidou"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 1981",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_1981"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel ministre défend l'abolition de la peine de mort ?",
+         "choices": [
+          "Robert Badinter",
+          "Jack Lang",
+          "Laurent Fabius",
+          "Pierre Mauroy"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Robert Badinter",
+          "url": "https://fr.wikipedia.org/wiki/Robert_Badinter"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année la peine de mort est-elle abolie en France ?",
+         "answer": 1981,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Abolition de la peine de mort en France",
+          "url": "https://fr.wikipedia.org/wiki/Abolition_de_la_peine_de_mort_en_France"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "À quel âge la retraite est-elle fixée en 1982 ?",
+         "choices": [
+          "60 ans",
+          "65 ans",
+          "55 ans",
+          "62 ans"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : François Mitterrand",
+          "url": "https://fr.wikipedia.org/wiki/François_Mitterrand"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle fête crée Jack Lang en 1982 ?",
+         "choices": [
+          "La Fête de la musique",
+          "Les Journées du patrimoine",
+          "La Nuit blanche",
+          "Le Printemps des poètes"
+         ],
+         "answer": 0,
+         "explain": "Le 21 juin.",
+         "source": {
+          "label": "Wikipédia : Fête de la musique",
+          "url": "https://fr.wikipedia.org/wiki/Fête_de_la_musique"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Comment appelle-t-on le changement de politique économique de 1983 ?",
+         "choices": [
+          "Le tournant de la rigueur",
+          "La nouvelle société",
+          "La fracture sociale",
+          "La relance keynésienne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Tournant de la rigueur",
+          "url": "https://fr.wikipedia.org/wiki/Tournant_de_la_rigueur"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel ministre porte les lois de décentralisation de 1982 ?",
+         "choices": [
+          "Gaston Defferre",
+          "Michel Rocard",
+          "Pierre Bérégovoy",
+          "Lionel Jospin"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Lois Defferre",
+          "url": "https://fr.wikipedia.org/wiki/Lois_Defferre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : en 1981-1982, la France relance sa consommation alors que ses voisins pratiquent la rigueur. Que risque-t-il de se passer ?",
+         "choices": [
+          "Les Français achètent beaucoup de produits importés : le déficit commercial se creuse",
+          "Les exportations françaises explosent",
+          "Le franc s'apprécie fortement",
+          "L'inflation disparaît"
+         ],
+         "answer": 0,
+         "explain": "C'est ce qui se produit, d'où les dévaluations et le tournant de 1983.",
+         "source": {
+          "label": "Wikipédia : Tournant de la rigueur",
+          "url": "https://fr.wikipedia.org/wiki/Tournant_de_la_rigueur"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois_Mitterrand%2C_1984.jpg?width=960",
+         "caption": "François Mitterrand en 1984.",
+         "credit": "Gino Zamboni, Communautés européennes, CC BY 4.0, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Mitterrand%2C_1984.jpg"
+        }
+       ]
+      },
+      {
+       "id": "mit-2",
+       "title": "Deux septennats, cohabitations et grands travaux",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>1986</b>, la droite gagne les législatives : c'est la première <b>cohabitation</b>, avec <b>Jacques Chirac</b> à Matignon. Mitterrand est pourtant <b>réélu en 1988</b> face à Chirac. Son gouvernement Rocard crée le <b>RMI</b> (revenu minimum d'insertion). En <b>1991</b>, <b>Édith Cresson</b> devient la première femme Première ministre. En <b>1992</b>, le traité de <b>Maastricht</b> est approuvé de justesse par référendum (environ 51 %). Une seconde cohabitation suit avec <b>Édouard Balladur</b> (1993-1995).</p><p>Mitterrand laisse une marque dans Paris avec ses « <b>grands travaux</b> » : la <b>pyramide du Louvre</b> de l'architecte <b>Ieoh Ming Pei</b> (1989), la <b>Grande Arche</b> de la Défense, l'<b>Opéra Bastille</b>, l'Institut du monde arabe et la <b>Bibliothèque nationale de France</b>, qui porte son nom.</p><p>La fin de sa présidence est assombrie : il révèle l'existence de sa fille cachée, <b>Mazarine</b>, son passé à <b>Vichy</b> (il avait reçu la francisque avant de rejoindre la Résistance) fait polémique, et l'on apprend qu'il cachait un <b>cancer</b> depuis 1981. Il est resté <b>quatorze ans</b> au pouvoir, le plus long mandat de la Vᵉ République. Il meurt le <b>8 janvier 1996</b>.</p><p class=\"key\">Première cohabitation (1986, Chirac). Réélu en 1988 face à Chirac. RMI (1988). Édith Cresson, première femme Première ministre (1991). Maastricht approuvé de justesse (1992). Cohabitation Balladur (1993-1995). Grands travaux : pyramide du Louvre (Pei, 1989), Grande Arche, Opéra Bastille, BnF. Mazarine, passé vichyste, cancer caché. 14 ans au pouvoir. Mort en 1996.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : François Mitterrand",
+         "url": "https://fr.wikipedia.org/wiki/François_Mitterrand"
+        },
+        {
+         "label": "Wikipédia : Grands travaux de François Mitterrand",
+         "url": "https://fr.wikipedia.org/wiki/Grands_travaux_de_François_Mitterrand"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qui est Premier ministre de la première cohabitation, en 1986 ?",
+         "choices": [
+          "Jacques Chirac",
+          "Édouard Balladur",
+          "Lionel Jospin",
+          "Michel Rocard"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Cohabitation (politique)",
+          "url": "https://fr.wikipedia.org/wiki/Cohabitation_(politique)"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui Mitterrand bat-il en 1988 ?",
+         "choices": [
+          "Jacques Chirac",
+          "Raymond Barre",
+          "Valéry Giscard d'Estaing",
+          "Jean-Marie Le Pen"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 1988",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_1988"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel dispositif crée le gouvernement Rocard en 1988 ?",
+         "choices": [
+          "Le RMI",
+          "Le RSA",
+          "La CSG seule",
+          "Les 35 heures"
+         ],
+         "answer": 0,
+         "explain": "Le RSA le remplacera en 2009.",
+         "source": {
+          "label": "Wikipédia : Revenu minimum d'insertion",
+          "url": "https://fr.wikipedia.org/wiki/Revenu_minimum_d'insertion"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est la première femme Première ministre en France ?",
+         "choices": [
+          "Édith Cresson",
+          "Élisabeth Borne",
+          "Simone Veil",
+          "Ségolène Royal"
+         ],
+         "answer": 0,
+         "explain": "En 1991. Élisabeth Borne sera la deuxième, en 2022.",
+         "source": {
+          "label": "Wikipédia : Édith Cresson",
+          "url": "https://fr.wikipedia.org/wiki/Édith_Cresson"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec quel score le traité de Maastricht est-il approuvé en 1992 ?",
+         "choices": [
+          "Environ 51 %",
+          "Environ 80 %",
+          "Environ 65 %",
+          "Il est rejeté"
+         ],
+         "answer": 0,
+         "explain": "Une victoire de justesse.",
+         "source": {
+          "label": "Wikipédia : Référendum français sur le traité de Maastricht",
+          "url": "https://fr.wikipedia.org/wiki/Référendum_français_sur_le_traité_de_Maastricht"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel architecte conçoit la pyramide du Louvre ?",
+         "choices": [
+          "Ieoh Ming Pei",
+          "Renzo Piano",
+          "Jean Nouvel",
+          "Frank Gehry"
+         ],
+         "answer": 0,
+         "explain": "Inaugurée en 1989.",
+         "source": {
+          "label": "Wikipédia : Pyramide du Louvre",
+          "url": "https://fr.wikipedia.org/wiki/Pyramide_du_Louvre"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Laquelle de ces constructions fait partie des grands travaux de Mitterrand ?",
+         "choices": [
+          "La Grande Arche de la Défense",
+          "La tour Montparnasse",
+          "Le Centre Pompidou",
+          "La tour Eiffel"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Grands travaux de François Mitterrand",
+          "url": "https://fr.wikipedia.org/wiki/Grands_travaux_de_François_Mitterrand"
+         }
+        },
+        {
+         "type": "number",
+         "q": "Combien d'années Mitterrand est-il resté président ?",
+         "answer": 14,
+         "tolerance": 0,
+         "explain": "Le plus long mandat de la Vᵉ.",
+         "source": {
+          "label": "Wikipédia : François Mitterrand",
+          "url": "https://fr.wikipedia.org/wiki/François_Mitterrand"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle maladie Mitterrand a-t-il cachée pendant presque toute sa présidence ?",
+         "choices": [
+          "Un cancer",
+          "Le diabète",
+          "La maladie de Parkinson",
+          "Une tuberculose"
+         ],
+         "answer": 0,
+         "explain": "Diagnostiqué dès 1981.",
+         "source": {
+          "label": "Wikipédia : François Mitterrand",
+          "url": "https://fr.wikipedia.org/wiki/François_Mitterrand"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Les présidents"
+    },
+    {
+     "id": "chirac",
+     "title": "Jacques Chirac (1995-2007)",
+     "emoji": "🍎",
+     "bonus": 20,
+     "description": "La dissolution de 1997, le quinquennat, 2002 et le non à l'Irak.",
+     "lessons": [
+      {
+       "id": "chi-1",
+       "title": "Chirac, de la mairie de Paris à l'Élysée",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>Jacques Chirac</b> a fait toute sa carrière en politique : Premier ministre de Giscard (1974-1976), puis de la cohabitation (1986-1988), <b>maire de Paris</b> de 1977 à 1995. Après deux échecs, il est élu président en <b>1995</b> face à <b>Lionel Jospin</b>, en promettant de réduire la « <b>fracture sociale</b> ».<p>Dès 1995, il reprend les <b>essais nucléaires</b> en Polynésie, ce qui provoque des protestations dans le monde entier. Le <b>16 juillet 1995</b>, il reconnaît, lors de la commémoration de la rafle du <b>Vél' d'Hiv</b>, la responsabilité de l'État français dans la déportation des Juifs, ce qu'aucun président n'avait fait. En 1996, il annonce la fin du <b>service militaire</b> obligatoire.</p><p>En <b>1997</b>, il <b>dissout</b> l'Assemblée par calcul, mais la gauche gagne : il doit cohabiter cinq ans avec <b>Lionel Jospin</b>. Ce gouvernement instaure les <b>35 heures</b>, le <b>PACS</b> (1999) et la couverture maladie universelle. En 2000, le référendum sur le <b>quinquennat</b> réduit le mandat présidentiel à cinq ans.</p><p class=\"key\">Premier ministre (1974-1976, 1986-1988), maire de Paris (1977-1995). Élu en 1995 face à Jospin (« fracture sociale »). Reprise des essais nucléaires (1995). Discours du Vél' d'Hiv (16 juillet 1995). Fin du service militaire (annoncée en 1996). Dissolution ratée (1997) : cohabitation Jospin : 35 heures, PACS (1999), CMU. Quinquennat (2000).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Jacques Chirac",
+         "url": "https://fr.wikipedia.org/wiki/Jacques_Chirac"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "De quelle ville Chirac est-il maire de 1977 à 1995 ?",
+         "choices": [
+          "Paris",
+          "Lyon",
+          "Bordeaux",
+          "Marseille"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Jacques Chirac",
+          "url": "https://fr.wikipedia.org/wiki/Jacques_Chirac"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Sur quel thème Chirac fait-il campagne en 1995 ?",
+         "choices": [
+          "La fracture sociale",
+          "La rupture",
+          "Le changement, c'est maintenant",
+          "La nouvelle société"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 1995",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_1995"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui Chirac bat-il au second tour de 1995 ?",
+         "choices": [
+          "Lionel Jospin",
+          "Édouard Balladur",
+          "Jean-Marie Le Pen",
+          "Ségolène Royal"
+         ],
+         "answer": 0,
+         "explain": "Balladur est éliminé au premier tour.",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 1995",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_1995"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que reconnaît Chirac dans son discours du 16 juillet 1995 ?",
+         "choices": [
+          "La responsabilité de l'État français dans la déportation des Juifs",
+          "La victoire de 1945",
+          "L'indépendance de l'Algérie",
+          "La fin de la guerre froide"
+         ],
+         "answer": 0,
+         "explain": "Lors de la commémoration de la rafle du Vél' d'Hiv.",
+         "source": {
+          "label": "Wikipédia : Discours de Jacques Chirac du 16 juillet 1995 au Vélodrome d'Hiver",
+          "url": "https://fr.wikipedia.org/wiki/Discours_de_Jacques_Chirac_du_16_juillet_1995_au_Vélodrome_d'Hiver"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle décision de 1995 provoque des protestations internationales ?",
+         "choices": [
+          "La reprise des essais nucléaires",
+          "La sortie de l'OTAN",
+          "La fin de l'euro",
+          "La fermeture des frontières"
+         ],
+         "answer": 0,
+         "explain": "En Polynésie française.",
+         "source": {
+          "label": "Wikipédia : Jacques Chirac",
+          "url": "https://fr.wikipedia.org/wiki/Jacques_Chirac"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle obligation Chirac supprime-t-il ?",
+         "choices": [
+          "Le service militaire",
+          "Le vote",
+          "L'école jusqu'à 16 ans",
+          "Le permis de conduire"
+         ],
+         "answer": 0,
+         "explain": "Annoncé en 1996.",
+         "source": {
+          "label": "Wikipédia : Service national en France",
+          "url": "https://fr.wikipedia.org/wiki/Service_national_en_France"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel accord de vie commune est créé en 1999 sous Jospin ?",
+         "choices": [
+          "Le PACS",
+          "Le mariage pour tous",
+          "Le divorce par consentement mutuel",
+          "Le concubinage légal"
+         ],
+         "answer": 0,
+         "explain": "Pacte civil de solidarité.",
+         "source": {
+          "label": "Wikipédia : Pacte civil de solidarité",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_civil_de_solidarité"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle durée du travail le gouvernement Jospin instaure-t-il ?",
+         "choices": [
+          "35 heures",
+          "39 heures",
+          "40 heures",
+          "32 heures"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Réforme des 35 heures en France",
+          "url": "https://fr.wikipedia.org/wiki/Réforme_des_35_heures_en_France"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : en 1997, Chirac dissout l'Assemblée alors qu'il y a une majorité. Que lui coûte ce pari perdu ?",
+         "choices": [
+          "Cinq ans de cohabitation avec la gauche",
+          "Sa démission immédiate",
+          "Un référendum",
+          "Rien du tout"
+         ],
+         "answer": 0,
+         "explain": "Un exemple célèbre de dissolution qui se retourne contre son auteur.",
+         "source": {
+          "label": "Wikipédia : Élections législatives françaises de 1997",
+          "url": "https://fr.wikipedia.org/wiki/Élections_législatives_françaises_de_1997"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques_Chirac_%281997%29_%28cropped%29.jpg?width=960",
+         "caption": "Jacques Chirac en 1997.",
+         "credit": "Christian Lambiotte, Communautés européennes, CC BY 4.0, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Jacques_Chirac_%281997%29_%28cropped%29.jpg"
+        }
+       ]
+      },
+      {
+       "id": "chi-2",
+       "title": "2002, l'Irak et le « non » de 2005",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Le <b>21 avril 2002</b>, coup de tonnerre : le candidat d'extrême droite <b>Jean-Marie Le Pen</b> élimine Lionel Jospin au premier tour. Des manifestations massives ont lieu, et Chirac est réélu avec environ <b>82 %</b> des voix, un score inédit. C'est le premier mandat de <b>cinq ans</b>.</p><p>En <b>2003</b>, Chirac refuse de suivre les États-Unis dans la <b>guerre d'Irak</b>. Le <b>14 février 2003</b>, son ministre des Affaires étrangères, <b>Dominique de Villepin</b>, prononce à l'ONU un discours contre la guerre, applaudi dans la salle, ce qui est rare.</p><p>En <b>2005</b>, les Français rejettent par <b>référendum</b> le traité établissant une <b>Constitution européenne</b>, avec environ <b>55 %</b> de « non ». Après sa présidence, Chirac est condamné en <b>2011</b> pour une affaire d'emplois fictifs à la mairie de Paris : c'est le premier ancien président de la Vᵉ condamné par la justice. Très populaire dans ses dernières années, il meurt le <b>26 septembre 2019</b>.</p><p class=\"key\">21 avril 2002 : Le Pen élimine Jospin au premier tour ; Chirac réélu avec environ 82 %. Refus de la guerre d'Irak (2003) ; discours de Villepin à l'ONU (14 février 2003). Référendum de 2005 : « non » à la Constitution européenne (environ 55 %). Condamné en 2011 (emplois fictifs), premier ancien président condamné. Mort en 2019.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Jacques Chirac",
+         "url": "https://fr.wikipedia.org/wiki/Jacques_Chirac"
+        },
+        {
+         "label": "Wikipédia : Élection présidentielle française de 2002",
+         "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_2002"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qui affronte Chirac au second tour de 2002 ?",
+         "choices": [
+          "Jean-Marie Le Pen",
+          "Lionel Jospin",
+          "Marine Le Pen",
+          "François Bayrou"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 2002",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_2002"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Pourquoi le 21 avril 2002 est-il resté dans les mémoires ?",
+         "choices": [
+          "L'extrême droite élimine le Premier ministre socialiste au premier tour",
+          "Chirac perd l'élection",
+          "L'euro entre en circulation",
+          "La France gagne la Coupe du monde"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 2002",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_2002"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avec quel score environ Chirac est-il réélu en 2002 ?",
+         "choices": [
+          "82 %",
+          "52 %",
+          "65 %",
+          "99 %"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 2002",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_2002"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle guerre Chirac refuse-t-il de soutenir en 2003 ?",
+         "choices": [
+          "La guerre d'Irak",
+          "La guerre d'Afghanistan",
+          "La guerre du Kosovo",
+          "La guerre du Golfe de 1991"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Opposition à la guerre d'Irak",
+          "url": "https://fr.wikipedia.org/wiki/Opposition_à_la_guerre_d'Irak"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui prononce le discours français contre la guerre à l'ONU le 14 février 2003 ?",
+         "choices": [
+          "Dominique de Villepin",
+          "Alain Juppé",
+          "Jean-Pierre Raffarin",
+          "Nicolas Sarkozy"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Dominique de Villepin",
+          "url": "https://fr.wikipedia.org/wiki/Dominique_de_Villepin"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année les Français rejettent-ils la Constitution européenne ?",
+         "answer": 2005,
+         "tolerance": 0,
+         "explain": "Avec environ 55 % de « non ».",
+         "source": {
+          "label": "Wikipédia : Référendum français sur le traité établissant une constitution pour l'Europe",
+          "url": "https://fr.wikipedia.org/wiki/Référendum_français_sur_le_traité_établissant_une_constitution_pour_l'Europe"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la particularité de la condamnation de Chirac en 2011 ?",
+         "choices": [
+          "C'est le premier ancien président de la Vᵉ condamné",
+          "Il est condamné à la prison ferme",
+          "Il est condamné par contumace",
+          "Il est condamné à l'étranger"
+         ],
+         "answer": 0,
+         "explain": "Pour des emplois fictifs à la mairie de Paris ; peine avec sursis.",
+         "source": {
+          "label": "Wikipédia : Jacques Chirac",
+          "url": "https://fr.wikipedia.org/wiki/Jacques_Chirac"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : en 2002, Jospin obtient environ 16,2 % et Le Pen environ 16,9 % au premier tour, avec 16 candidats en lice. Quelle leçon les politologues en tirent-ils souvent ?",
+         "choices": [
+          "La dispersion des candidatures d'un même camp peut éliminer son favori",
+          "Le premier tour ne compte pas",
+          "Les sondages sont toujours exacts",
+          "Le président sortant est toujours éliminé"
+         ],
+         "answer": 0,
+         "explain": "Plusieurs candidats de gauche s'étaient présentés.",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 2002",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_2002"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Les présidents"
+    },
+    {
+     "id": "sarkozy",
+     "title": "Nicolas Sarkozy (2007-2012)",
+     "emoji": "⚡",
+     "bonus": 20,
+     "description": "L'hyperprésident face à la crise de 2008.",
+     "lessons": [
+      {
+       "id": "sar-1",
+       "title": "Nicolas Sarkozy, l'« hyperprésident »",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Ancien ministre de l'Intérieur, <b>Nicolas Sarkozy</b> est élu en <b>2007</b> face à la socialiste <b>Ségolène Royal</b>, première femme qualifiée au second tour. Il promet la « <b>rupture</b> » et le « travailler plus pour gagner plus ». Très présent sur tous les sujets, il est surnommé l'« <b>hyperprésident</b> ». En 2008, il épouse la chanteuse <b>Carla Bruni</b> : c'est la première fois qu'un président se marie pendant son mandat.</p><p>La <b>crise financière de 2008</b> domine son quinquennat. La <b>réforme constitutionnelle de 2008</b> limite le président à deux mandats consécutifs et crée la <b>question prioritaire de constitutionnalité</b> (QPC), qui permet à tout justiciable de contester une loi. En 2009, la France réintègre le <b>commandement intégré de l'OTAN</b>. En 2010, l'âge légal de départ à la retraite passe de 60 à <b>62 ans</b>. En 2011, la France intervient en <b>Libye</b> contre le régime de Kadhafi.</p><p>Il est battu en <b>2012</b> par François Hollande. Après son mandat, il est rattrapé par plusieurs affaires judiciaires : condamné définitivement en <b>2024</b> dans l'affaire dite « des écoutes », il porte un <b>bracelet électronique</b> début 2025, une première pour un ancien président. En septembre 2025, il est condamné en première instance à cinq ans de prison dans l'affaire du financement libyen et passe une vingtaine de jours en détention avant d'être remis en liberté dans l'attente de son procès en appel. Le <b>30 novembre 2026</b>, la cour d'appel de Paris le condamne à son tour à cinq ans de prison ferme, sans le renvoyer immédiatement en détention.</p><p class=\"key\">Élu en 2007 face à Ségolène Royal. « Rupture », « travailler plus pour gagner plus », « hyperprésident ». Mariage avec Carla Bruni (2008). Crise de 2008. Réforme constitutionnelle (2008) : deux mandats max, QPC. Retour dans le commandement intégré de l'OTAN (2009). Retraite à 62 ans (2010). Libye (2011). Battu en 2012. Condamnations : bracelet électronique (2025), affaire libyenne : cinq ans de prison en première instance (2025), peine confirmée en appel (30 nov. 2026).</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Nicolas Sarkozy",
+         "url": "https://fr.wikipedia.org/wiki/Nicolas_Sarkozy"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Qui Sarkozy bat-il en 2007 ?",
+         "choices": [
+          "Ségolène Royal",
+          "François Hollande",
+          "Lionel Jospin",
+          "François Bayrou"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 2007",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_2007"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel slogan est associé à la campagne de Sarkozy en 2007 ?",
+         "choices": [
+          "« Travailler plus pour gagner plus »",
+          "« Le changement, c'est maintenant »",
+          "« La France forte » seulement en 2012",
+          "« Changer la vie »"
+         ],
+         "answer": 0,
+         "explain": "« Le changement, c'est maintenant » est celui de Hollande en 2012.",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 2007",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_2007"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel surnom désigne le style de Sarkozy ?",
+         "choices": [
+          "L'hyperprésident",
+          "Le président normal",
+          "Le Sphinx",
+          "Le Tigre"
+         ],
+         "answer": 0,
+         "explain": "Le « président normal » est Hollande ; le Sphinx, Mitterrand.",
+         "source": {
+          "label": "Wikipédia : Nicolas Sarkozy",
+          "url": "https://fr.wikipedia.org/wiki/Nicolas_Sarkozy"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui Sarkozy épouse-t-il en 2008 ?",
+         "choices": [
+          "Carla Bruni",
+          "Cécilia Attias",
+          "Valérie Trierweiler",
+          "Rachida Dati"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Carla Bruni",
+          "url": "https://fr.wikipedia.org/wiki/Carla_Bruni"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Que crée la réforme constitutionnelle de 2008 ?",
+         "choices": [
+          "La question prioritaire de constitutionnalité (QPC)",
+          "Le quinquennat",
+          "L'élection du président au suffrage universel",
+          "Le 49.3"
+         ],
+         "answer": 0,
+         "explain": "Elle limite aussi le président à deux mandats consécutifs.",
+         "source": {
+          "label": "Wikipédia : Question prioritaire de constitutionnalité",
+          "url": "https://fr.wikipedia.org/wiki/Question_prioritaire_de_constitutionnalité"
+         }
+        },
+        {
+         "type": "number",
+         "q": "À quel âge la réforme de 2010 porte-t-elle l'âge légal de la retraite ?",
+         "answer": 62,
+         "tolerance": 0,
+         "explain": "Il était de 60 ans.",
+         "source": {
+          "label": "Wikipédia : Réforme des retraites en France en 2010",
+          "url": "https://fr.wikipedia.org/wiki/Réforme_des_retraites_en_France_en_2010"
+         },
+         "unit": "ans"
+        },
+        {
+         "type": "number",
+         "q": "En quelle année la France réintègre-t-elle le commandement intégré de l'OTAN ?",
+         "answer": 2009,
+         "tolerance": 0,
+         "explain": "De Gaulle l'avait quitté en 1966.",
+         "source": {
+          "label": "Wikipédia : Relations entre la France et l'OTAN",
+          "url": "https://fr.wikipedia.org/wiki/Relations_entre_la_France_et_l'OTAN"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui bat Sarkozy en 2012 ?",
+         "choices": [
+          "François Hollande",
+          "Ségolène Royal",
+          "Marine Le Pen",
+          "Emmanuel Macron"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 2012",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_2012"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle première judiciaire concerne Sarkozy en 2025 ?",
+         "choices": [
+          "Premier ancien président à porter un bracelet électronique",
+          "Premier président destitué",
+          "Premier président jugé à l'étranger",
+          "Premier président à se défendre seul"
+         ],
+         "answer": 0,
+         "explain": "Après sa condamnation définitive dans l'affaire des écoutes.",
+         "source": {
+          "label": "Wikipédia : Nicolas Sarkozy",
+          "url": "https://fr.wikipedia.org/wiki/Nicolas_Sarkozy"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas_Sarkozy_in_2010.jpg?width=960",
+         "caption": "Nicolas Sarkozy en 2010.",
+         "credit": "European People's Party, CC BY 2.0, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Sarkozy_in_2010.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Les présidents"
+    },
+    {
+     "id": "hollande",
+     "title": "François Hollande (2012-2017)",
+     "emoji": "🛵",
+     "bonus": 20,
+     "description": "Mariage pour tous, attentats et renoncement.",
+     "lessons": [
+      {
+       "id": "hol-1",
+       "title": "François Hollande, le « président normal »",
+       "points": 20,
+       "pick": 5,
+       "html": "<b>François Hollande</b>, ancien premier secrétaire du Parti socialiste, est élu en <b>2012</b> face à Nicolas Sarkozy, avec le slogan « <b>Le changement, c'est maintenant</b> ». Il se veut un « <b>président normal</b> ». En <b>2013</b>, la loi portée par la ministre de la Justice <b>Christiane Taubira</b> ouvre le <b>mariage aux couples de même sexe</b>, après des mois de manifestations. La même année, il envoie l'armée au <b>Mali</b> contre des groupes djihadistes (opération <b>Serval</b>).<b>2015</b> est l'année des <b>attentats</b>. Le 7 janvier, la rédaction de <b>Charlie Hebdo</b> est décimée ; le 11 janvier, une immense <b>marche républicaine</b> réunit des millions de personnes. Le <b>13 novembre</b>, des attaques au <b>Stade de France</b>, sur des terrasses et au <b>Bataclan</b> font <b>130 morts</b> : l'<b>état d'urgence</b> est déclaré. En décembre 2015, Paris accueille la <b>COP21</b>, qui aboutit à l'<b>accord de Paris</b> sur le climat.<p>La <b>loi Travail</b> (2016) provoque de longues manifestations. Très impopulaire, Hollande annonce le <b>1ᵉʳ décembre 2016</b> qu'il ne se représentera pas : c'est le premier président de la Vᵉ à renoncer à briguer un second mandat.</p><p class=\"key\">Élu en 2012 face à Sarkozy : « Le changement, c'est maintenant », « président normal ». Mariage pour tous (loi Taubira, 2013). Mali, opération Serval (2013). 2015 : Charlie Hebdo (7 janvier), marche républicaine (11 janvier), 13 novembre (130 morts), état d'urgence. COP21 et accord de Paris (décembre 2015). Loi Travail (2016). Renonce à se représenter (1ᵉʳ décembre 2016), une première.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : François Hollande",
+         "url": "https://fr.wikipedia.org/wiki/François_Hollande"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Quel slogan porte Hollande en 2012 ?",
+         "choices": [
+          "« Le changement, c'est maintenant »",
+          "« La France forte »",
+          "« En marche ! »",
+          "« Changer la vie »"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 2012",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_2012"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle ministre porte la loi sur le mariage pour tous ?",
+         "choices": [
+          "Christiane Taubira",
+          "Najat Vallaud-Belkacem",
+          "Ségolène Royal",
+          "Marisol Touraine"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Loi ouvrant le mariage aux couples de personnes de même sexe",
+          "url": "https://fr.wikipedia.org/wiki/Loi_ouvrant_le_mariage_aux_couples_de_personnes_de_même_sexe"
+         }
+        },
+        {
+         "type": "number",
+         "q": "En quelle année le mariage pour tous est-il adopté ?",
+         "answer": 2013,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Loi ouvrant le mariage aux couples de personnes de même sexe",
+          "url": "https://fr.wikipedia.org/wiki/Loi_ouvrant_le_mariage_aux_couples_de_personnes_de_même_sexe"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Dans quel pays la France intervient-elle en 2013 avec l'opération Serval ?",
+         "choices": [
+          "Le Mali",
+          "La Libye",
+          "La Syrie",
+          "L'Afghanistan"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Opération Serval",
+          "url": "https://fr.wikipedia.org/wiki/Opération_Serval"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel journal est visé par l'attentat du 7 janvier 2015 ?",
+         "choices": [
+          "Charlie Hebdo",
+          "Le Monde",
+          "Libération",
+          "Le Canard enchaîné"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Attentat contre Charlie Hebdo",
+          "url": "https://fr.wikipedia.org/wiki/Attentat_contre_Charlie_Hebdo"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Combien de morts font les attentats du 13 novembre 2015 ?",
+         "choices": [
+          "130",
+          "13",
+          "1 300",
+          "30"
+         ],
+         "answer": 0,
+         "explain": "Au Stade de France, sur des terrasses et au Bataclan.",
+         "source": {
+          "label": "Wikipédia : Attentats du 13 novembre 2015 en France",
+          "url": "https://fr.wikipedia.org/wiki/Attentats_du_13_novembre_2015_en_France"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel accord est conclu à la COP21 en décembre 2015 ?",
+         "choices": [
+          "L'accord de Paris sur le climat",
+          "Le protocole de Kyoto",
+          "Le traité de Lisbonne",
+          "L'accord de Schengen"
+         ],
+         "answer": 0,
+         "explain": "Le protocole de Kyoto date de 1997.",
+         "source": {
+          "label": "Wikipédia : Accord de Paris sur le climat",
+          "url": "https://fr.wikipedia.org/wiki/Accord_de_Paris_sur_le_climat"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle est la particularité de la fin du mandat de Hollande ?",
+         "choices": [
+          "Il est le premier président de la Vᵉ à renoncer à se représenter",
+          "Il démissionne",
+          "Il est battu au premier tour",
+          "Il meurt en fonction"
+         ],
+         "answer": 0,
+         "explain": "Annonce du 1ᵉʳ décembre 2016.",
+         "source": {
+          "label": "Wikipédia : François Hollande",
+          "url": "https://fr.wikipedia.org/wiki/François_Hollande"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi l'état d'urgence, déclaré après le 13 novembre, suscite-t-il des débats ?",
+         "choices": [
+          "Il renforce les pouvoirs de la police au détriment de certaines libertés",
+          "Il suspend les élections",
+          "Il supprime le Parlement",
+          "Il interdit les manifestations sportives seulement"
+         ],
+         "answer": 0,
+         "explain": "Perquisitions et assignations à résidence sans juge, prolongé jusqu'en 2017.",
+         "source": {
+          "label": "Wikipédia : État d'urgence en France",
+          "url": "https://fr.wikipedia.org/wiki/État_d'urgence_en_France"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois_Hollande_-_Janvier_2012.jpg?width=960",
+         "caption": "François Hollande en janvier 2012, pendant sa campagne.",
+         "credit": "Matthieu Riegler, CC BY 3.0, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_-_Janvier_2012.jpg"
+        }
+       ]
+      }
+     ],
+     "group": "Les présidents"
+    },
+    {
+     "id": "macron",
+     "title": "Emmanuel Macron (depuis 2017)",
+     "emoji": "🚀",
+     "bonus": 20,
+     "description": "Gilets jaunes, Covid, retraites et dissolution de 2024.",
+     "lessons": [
+      {
+       "id": "mac-1",
+       "title": "Macron : 2017-2022",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>Ancien banquier et ministre de l'Économie de Hollande, <b>Emmanuel Macron</b> fonde en 2016 son mouvement, <b>En marche</b>, qu'il dit « ni de droite ni de gauche ». Élu en <b>2017</b> face à <b>Marine Le Pen</b>, il devient à <b>39 ans</b> le plus jeune président de l'histoire de France. Ses premiers Premiers ministres sont <b>Édouard Philippe</b> puis <b>Jean Castex</b>.</p><p>À partir de <b>novembre 2018</b>, le mouvement des <b>Gilets jaunes</b>, né d'une hausse des taxes sur les carburants, bloque des ronds-points tous les samedis pendant des mois. Macron répond par des mesures sociales et un « <b>grand débat national</b> ». En 2019, l'incendie de <b>Notre-Dame de Paris</b> bouleverse le pays.</p><p>En <b>mars 2020</b>, face à la pandémie de <b>Covid-19</b>, il annonce un <b>confinement</b> général de la population, à partir du 17 mars. L'État finance massivement le chômage partiel, selon la formule du « <b>quoi qu'il en coûte</b> ».</p><p class=\"key\">En marche (2016). Élu en 2017 face à Marine Le Pen, à 39 ans : plus jeune président. Premiers ministres : Philippe, Castex. Gilets jaunes (novembre 2018), grand débat. Incendie de Notre-Dame (2019). Covid : confinement le 17 mars 2020, « quoi qu'il en coûte ».</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Emmanuel Macron",
+         "url": "https://fr.wikipedia.org/wiki/Emmanuel_Macron"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Comment s'appelle le mouvement fondé par Macron en 2016 ?",
+         "choices": [
+          "En marche",
+          "Les Républicains",
+          "La France insoumise",
+          "Renaissance dès 2016"
+         ],
+         "answer": 0,
+         "explain": "Il deviendra Renaissance en 2022.",
+         "source": {
+          "label": "Wikipédia : Renaissance (parti)",
+          "url": "https://fr.wikipedia.org/wiki/Renaissance_(parti)"
+         }
+        },
+        {
+         "type": "number",
+         "q": "À quel âge Macron est-il élu en 2017 ?",
+         "answer": 39,
+         "tolerance": 0,
+         "explain": "Le plus jeune président de l'histoire de France.",
+         "source": {
+          "label": "Wikipédia : Emmanuel Macron",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel_Macron"
+         },
+         "unit": "ans"
+        },
+        {
+         "type": "qcm",
+         "q": "Qui Macron affronte-t-il au second tour en 2017 ?",
+         "choices": [
+          "Marine Le Pen",
+          "François Fillon",
+          "Jean-Luc Mélenchon",
+          "Benoît Hamon"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 2017",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_2017"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est le premier Premier ministre de Macron ?",
+         "choices": [
+          "Édouard Philippe",
+          "Jean Castex",
+          "Élisabeth Borne",
+          "Gabriel Attal"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Édouard Philippe",
+          "url": "https://fr.wikipedia.org/wiki/Édouard_Philippe"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qu'est-ce qui déclenche le mouvement des Gilets jaunes ?",
+         "choices": [
+          "Une hausse des taxes sur les carburants",
+          "La réforme des retraites",
+          "Le mariage pour tous",
+          "Le confinement"
+         ],
+         "answer": 0,
+         "explain": "En novembre 2018.",
+         "source": {
+          "label": "Wikipédia : Mouvement des Gilets jaunes",
+          "url": "https://fr.wikipedia.org/wiki/Mouvement_des_Gilets_jaunes"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quelle réponse Macron organise-t-il face aux Gilets jaunes ?",
+         "choices": [
+          "Un grand débat national",
+          "Une dissolution",
+          "Un référendum",
+          "Une démission"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Grand débat national",
+          "url": "https://fr.wikipedia.org/wiki/Grand_débat_national"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel monument brûle en avril 2019 ?",
+         "choices": [
+          "Notre-Dame de Paris",
+          "La tour Eiffel",
+          "Le Louvre",
+          "L'Arc de triomphe"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Incendie de Notre-Dame de Paris",
+          "url": "https://fr.wikipedia.org/wiki/Incendie_de_Notre-Dame_de_Paris"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quand commence le premier confinement ?",
+         "choices": [
+          "Le 17 mars 2020",
+          "Le 1ᵉʳ janvier 2020",
+          "Le 14 juillet 2020",
+          "Le 11 mai 2020"
+         ],
+         "answer": 0,
+         "explain": "Le 11 mai 2020 est la date du déconfinement.",
+         "source": {
+          "label": "Wikipédia : Confinement de 2020 en France",
+          "url": "https://fr.wikipedia.org/wiki/Confinement_de_2020_en_France"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : pourquoi l'État paie-t-il massivement le chômage partiel pendant le confinement ?",
+         "choices": [
+          "Pour éviter les licenciements et garder les salariés liés à leur entreprise",
+          "Pour augmenter les impôts",
+          "Pour faire baisser la dette",
+          "Parce que les entreprises l'exigent légalement"
+         ],
+         "answer": 0,
+         "explain": "Au prix d'une forte hausse de la dette publique.",
+         "source": {
+          "label": "Wikipédia : Chômage partiel",
+          "url": "https://fr.wikipedia.org/wiki/Chômage_partiel"
+         }
+        }
+       ],
+       "images": [
+        {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Emmanuel_Macron_June_2023.jpg?width=960",
+         "caption": "Emmanuel Macron en juin 2023.",
+         "credit": "Palácio do Planalto, CC BY 2.0, Wikimedia Commons",
+         "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_June_2023.jpg"
+        }
+       ]
+      },
+      {
+       "id": "mac-2",
+       "title": "Macron : le second mandat",
+       "points": 20,
+       "pick": 5,
+       "html": "<p>En <b>2022</b>, Macron est réélu face à Marine Le Pen avec environ <b>58,5 %</b> des voix : c'est le premier président réélu hors cohabitation depuis l'instauration du suffrage universel direct. Aux législatives, il n'obtient qu'une majorité relative. <b>Élisabeth Borne</b>, deuxième femme Première ministre, fait adopter en <b>2023</b>, grâce au <b>49.3</b>, la <b>réforme des retraites</b> qui porte l'âge légal à <b>64 ans</b>, malgré des mois de manifestations. En 2024, <b>Gabriel Attal</b> devient, à 34 ans, le plus jeune Premier ministre de la Vᵉ.</p><p>Le <b>9 juin 2024</b>, au soir des élections européennes remportées par le Rassemblement national, Macron <b>dissout</b> l'Assemblée nationale. Les législatives donnent une Assemblée sans majorité, divisée en trois blocs. L'été, Paris accueille les <b>Jeux olympiques</b> ; en décembre, <b>Notre-Dame</b> rouvre ses portes.</p><p>Commence une période d'instabilité. <b>Michel Barnier</b> est renversé par une <b>motion de censure</b> le 4 décembre 2024, une première depuis 1962. <b>François Bayrou</b> tombe en septembre 2025 sur un vote de confiance. <b>Sébastien Lecornu</b> est nommé le 9 septembre 2025, démissionne le 6 octobre, puis est reconduit quatre jours plus tard. Le mandat de Macron s'achève en 2027 ; il ne peut pas se représenter.</p><p class=\"key\">Réélu en 2022 face à Le Pen (environ 58,5 %). Majorité relative. Élisabeth Borne : retraite à 64 ans par 49.3 (2023). Gabriel Attal, 34 ans, plus jeune Premier ministre (2024). Dissolution du 9 juin 2024, Assemblée sans majorité. JO de Paris, réouverture de Notre-Dame. Barnier censuré (4 décembre 2024, une première depuis 1962), Bayrou (2025), Lecornu (nommé le 9 septembre 2025, reconduit en octobre). Fin du mandat en 2027.</p>",
+       "sources": [
+        {
+         "label": "Wikipédia : Emmanuel Macron",
+         "url": "https://fr.wikipedia.org/wiki/Emmanuel_Macron"
+        },
+        {
+         "label": "Wikipédia : Dissolution de l'Assemblée nationale française de 2024",
+         "url": "https://fr.wikipedia.org/wiki/Dissolution_de_l'Assemblée_nationale_française_de_2024"
+        }
+       ],
+       "questions": [
+        {
+         "type": "qcm",
+         "q": "Face à qui Macron est-il réélu en 2022 ?",
+         "choices": [
+          "Marine Le Pen",
+          "Éric Zemmour",
+          "Jean-Luc Mélenchon",
+          "Valérie Pécresse"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Élection présidentielle française de 2022",
+          "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_2022"
+         }
+        },
+        {
+         "type": "number",
+         "q": "À quel âge la réforme de 2023 porte-t-elle l'âge légal de la retraite ?",
+         "answer": 64,
+         "tolerance": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Réforme des retraites en France en 2023",
+          "url": "https://fr.wikipedia.org/wiki/Réforme_des_retraites_en_France_en_2023"
+         },
+         "unit": "ans"
+        },
+        {
+         "type": "qcm",
+         "q": "Grâce à quel article la réforme des retraites de 2023 est-elle adoptée ?",
+         "choices": [
+          "Le 49.3",
+          "L'article 16",
+          "L'article 12",
+          "L'article 89"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Réforme des retraites en France en 2023",
+          "url": "https://fr.wikipedia.org/wiki/Réforme_des_retraites_en_France_en_2023"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui devient en 2024 le plus jeune Premier ministre de la Vᵉ République ?",
+         "choices": [
+          "Gabriel Attal",
+          "Laurent Fabius",
+          "Jacques Chirac",
+          "Sébastien Lecornu"
+         ],
+         "answer": 0,
+         "explain": "À 34 ans ; Fabius l'était à 37 ans en 1984.",
+         "source": {
+          "label": "Wikipédia : Gabriel Attal",
+          "url": "https://fr.wikipedia.org/wiki/Gabriel_Attal"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel événement suit immédiatement les élections européennes du 9 juin 2024 ?",
+         "choices": [
+          "La dissolution de l'Assemblée nationale",
+          "La démission du président",
+          "Un référendum",
+          "Un remaniement du Sénat"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Dissolution de l'Assemblée nationale française de 2024",
+          "url": "https://fr.wikipedia.org/wiki/Dissolution_de_l'Assemblée_nationale_française_de_2024"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Quel Premier ministre est renversé par une motion de censure le 4 décembre 2024 ?",
+         "choices": [
+          "Michel Barnier",
+          "François Bayrou",
+          "Gabriel Attal",
+          "Élisabeth Borne"
+         ],
+         "answer": 0,
+         "explain": "",
+         "source": {
+          "label": "Wikipédia : Michel Barnier",
+          "url": "https://fr.wikipedia.org/wiki/Michel_Barnier"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Avant décembre 2024, à quand remontait la dernière motion de censure adoptée ?",
+         "choices": [
+          "1962",
+          "1986",
+          "2005",
+          "1995"
+         ],
+         "answer": 0,
+         "explain": "Contre le gouvernement Pompidou, à propos de l'élection du président au suffrage universel.",
+         "source": {
+          "label": "Wikipédia : Motion de censure",
+          "url": "https://fr.wikipedia.org/wiki/Motion_de_censure"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Qui est nommé Premier ministre le 9 septembre 2025 ?",
+         "choices": [
+          "Sébastien Lecornu",
+          "François Bayrou",
+          "Bruno Le Maire",
+          "Gérald Darmanin"
+         ],
+         "answer": 0,
+         "explain": "Il démissionne le 6 octobre et est reconduit quatre jours plus tard.",
+         "source": {
+          "label": "Wikipédia : Sébastien Lecornu",
+          "url": "https://fr.wikipedia.org/wiki/Sébastien_Lecornu"
+         }
+        },
+        {
+         "type": "qcm",
+         "q": "Raisonnement : après la dissolution de 2024, aucun bloc n'a la majorité à l'Assemblée. Quelle conséquence est la plus probable ?",
+         "choices": [
+          "Des gouvernements fragiles, à la merci d'une motion de censure",
+          "Une majorité absolue pour le président",
+          "La suppression de l'Assemblée",
+          "Le retour du septennat"
+         ],
+         "answer": 0,
+         "explain": "Trois Premiers ministres se succèdent en un an.",
+         "source": {
+          "label": "Wikipédia : Motion de censure",
+          "url": "https://fr.wikipedia.org/wiki/Motion_de_censure"
+         }
+        },
+        {
+         "type": "order",
+         "q": "Range ces Premiers ministres de Macron dans l'ordre.",
+         "items": [
+          "Édouard Philippe",
+          "Jean Castex",
+          "Élisabeth Borne",
+          "Gabriel Attal",
+          "Michel Barnier",
+          "François Bayrou"
+         ],
+         "explain": "2017, 2020, 2022, janvier 2024, septembre 2024, décembre 2024.",
+         "source": {
+          "label": "Wikipédia : Premier ministre français",
+          "url": "https://fr.wikipedia.org/wiki/Premier_ministre_français"
+         }
+        }
+       ]
+      }
+     ],
+     "group": "Les présidents"
     }
    ]
   },

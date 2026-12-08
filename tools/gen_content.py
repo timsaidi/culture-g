@@ -20,6 +20,7 @@ from packs_musique4 import piaf, brel, brassens, gainsbourg, MUS4_IMG
 from packs_eco import ecn, ecm, ecc, ecb, ecw, ecf, ECO_IMG
 from packs_guerres import gb1, fp1, gb2, pac, GUERRES_IMG
 from packs_hist3 import gre, rin, HIST3_IMG
+from packs_politique import inst, dg, pom, vge, mit, chi, sar, hol, mac, POL_IMG
 from packs_cinema4 import sco, tar, nol, miy, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG
 
 # ===================== HISTOIRE : RÉVOLUTION FRANÇAISE =====================
@@ -276,12 +277,12 @@ IMAGES.update({
  "sol-4":[IMG("Aldrin Apollo 11.jpg","Buzz Aldrin sur la Lune, photographié par Neil Armstrong, mission Apollo 11, juillet 1969."),
           IMG("Lspn comet halley.jpg","La comète de Halley lors de son passage de 1986.")],
 })
-IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG, GUERRES_IMG, HIST3_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
-for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf+gb1+fp1+gb2+pac+gre+rin:
+IMAGES.update(NAP_IMG); [IMAGES.update(d) for d in (DEB_IMG, NV_IMG, HIT_IMG, KUB_IMG, SPI_IMG, CHA_IMG, KUR_IMG, COP_IMG, SCO_IMG, TAR_IMG, NOL_IMG, MIY_IMG, ROME_IMG, MA_IMG, REN_IMG, GM_IMG, GF_IMG, DEC_IMG, UE_IMG, INV_IMG, TP_IMG, DAR_IMG, DINO_IMG, CM_IMG, FM_IMG, REG_IMG, TC_IMG, ROM_IMG, POE_IMG, RI_IMG, PIC_IMG, MUS1_IMG, MUS2_IMG, MUS3_IMG, MUS4_IMG, ECO_IMG, GUERRES_IMG, HIST3_IMG, POL_IMG)]; IMAGES.update(WW_IMG); IMAGES.update(EG_IMG); IMAGES.update(HB_IMG); IMAGES.update(LIT_IMG); IMAGES.update(MYTH_IMG); IMAGES.update(GEO_IMG)
+for le in rev+imp+sol+nap+myth+geo+ww+eg+hb+lit+debuts+nv+hit+kub+spi+cha+kur+cop+sco+tar+nol+miy+rome+ma+ren+gm+gf+dec+ue+inv+tp+dar+dino+cm+fm+reg+tc+rom+poe+ri+pic+bach+moz+bee+viv+cho+tch+deb+ope+roc+btl+stn+que+pfl+mj+piaf+brel+brassens+gainsbourg+ecn+ecm+ecc+ecb+ecw+ecf+gb1+fp1+gb2+pac+gre+rin+inst+dg+pom+vge+mit+chi+sar+hol+mac:
     if le["id"] in IMAGES: le["images"]=IMAGES[le["id"]]
 
 content = {
- "version": 12,
+ "version": 13,
  "settings": {"passRatio": 0.8, "retryDelayMinutes": 1},
  "chapters": [
   {"id":"histoire","title":"Histoire","emoji":"📜","description":"De l'Égypte des pharaons à la révolution industrielle, jusqu'en 1914.","themes":[
@@ -357,6 +358,16 @@ content = {
     {"id":"brel","title":"Jacques Brel","emoji":"⛵","bonus":20,"description":"Le Grand Jacques, de Bruxelles aux Marquises.","lessons":brel,"group":"Chanson française"},
     {"id":"brassens","title":"Georges Brassens","emoji":"🎶","bonus":20,"description":"Le poète à la pipe et à la guitare.","lessons":brassens,"group":"Chanson française"},
     {"id":"gainsbourg","title":"Serge Gainsbourg","emoji":"🚬","bonus":20,"description":"Du Poinçonneur des Lilas à Gainsbarre.","lessons":gainsbourg,"group":"Chanson française"}]},
+  {"id":"politique-francaise","title":"Politique française","emoji":"🇫🇷","description":"La Vᵉ République, ses institutions et ses présidents, de De Gaulle à Macron.","themes":[
+    {"id":"institutions-ve","title":"Les institutions de la Vᵉ République","emoji":"🏛️","bonus":20,"description":"Constitution de 1958, pouvoirs du président, Parlement, gouvernement et cohabitations.","lessons":inst,"group":"Institutions"},
+    {"id":"de-gaulle","title":"Charles de Gaulle (1959-1969)","emoji":"🎖️","bonus":20,"description":"Le fondateur de la Vᵉ République, de l'Algérie à Mai 68.","lessons":dg,"group":"Les présidents"},
+    {"id":"pompidou","title":"Georges Pompidou (1969-1974)","emoji":"🏗️","bonus":20,"description":"La modernisation industrielle et les Trente Glorieuses finissantes.","lessons":pom,"group":"Les présidents"},
+    {"id":"giscard","title":"Valéry Giscard d'Estaing (1974-1981)","emoji":"📺","bonus":20,"description":"Les réformes de société et le choc pétrolier.","lessons":vge,"group":"Les présidents"},
+    {"id":"mitterrand","title":"François Mitterrand (1981-1995)","emoji":"🌹","bonus":20,"description":"L'alternance de 1981, le tournant de la rigueur et deux cohabitations.","lessons":mit,"group":"Les présidents"},
+    {"id":"chirac","title":"Jacques Chirac (1995-2007)","emoji":"🍎","bonus":20,"description":"La dissolution de 1997, le quinquennat, 2002 et le non à l'Irak.","lessons":chi,"group":"Les présidents"},
+    {"id":"sarkozy","title":"Nicolas Sarkozy (2007-2012)","emoji":"⚡","bonus":20,"description":"L'hyperprésident face à la crise de 2008.","lessons":sar,"group":"Les présidents"},
+    {"id":"hollande","title":"François Hollande (2012-2017)","emoji":"🛵","bonus":20,"description":"Mariage pour tous, attentats et renoncement.","lessons":hol,"group":"Les présidents"},
+    {"id":"macron","title":"Emmanuel Macron (depuis 2017)","emoji":"🚀","bonus":20,"description":"Gilets jaunes, Covid, retraites et dissolution de 2024.","lessons":mac,"group":"Les présidents"}]},
   {"id":"economie","title":"Économie","emoji":"📈","description":"Comprendre l'inflation, le chômage, la monnaie, les crises et la mondialisation.","themes":[
     {"id":"notions-economie","title":"Les notions de base","emoji":"⚖️","bonus":20,"description":"Offre et demande, PIB, inflation, chômage, impôts et dette.","lessons":ecn},
     {"id":"economistes","title":"Les grands économistes","emoji":"🧐","bonus":20,"description":"Smith, Marx, Keynes, Hayek et Friedman : les idées qui ont façonné le monde.","lessons":ecm},
