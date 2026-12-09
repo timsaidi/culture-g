@@ -112,7 +112,7 @@ const costOf = card => CARD[card.id].c;
 function costNow(card) { // coût réel en combat : Agora (Héritage), taxe de la Critique
   const r = R(), c = r.combat, def = CARD[card.id];
   let cost = def.c;
-  if (c && c.played === 0 && r.her.includes('grece-antique')) cost = 0;
+  if (c && c.played === 0 && !c.agoraUsed && r.her.includes('grece-antique')) cost = 0;
   if (c && c.played === 0 && c.tax) cost += c.tax;
   return cost;
 }
@@ -127,17 +127,17 @@ function cardHtml(card, o = {}) {
   const def = CARD[card.id], t = tierOf(def), sec = def.r === 'curse' ? 'curse' : secOf(def);
   const cls = ['gcard', 'sec-' + sec, t === 0 ? 'ebauche' : t === 2 ? 'gold' : '', o.playable === false ? 'off' : '',
     o.small ? 'small' : '', card.up ? 'up' : '', def.n.length > 30 ? 'long' : ''].join(' ');
-  const showDate = def.y == null ? 'hors du temps' : '????';
   const tierLbl = def.l ? (t === 0 ? 'Ébauche' : t === 2 ? 'Sans-faute ⭐' : '') : '';
   const cost = o.cost ?? def.c;
   const help = [def.th ? `Thème : ${def.th}` : '', KW_HELP[def.sec] || '', def.l && t === 0 ? "Ébauche : réussis la leçon dans l'app pour la carte complète." : ''].filter(Boolean).join('\n');
   return `<div class="${cls}" ${o.onclick ? `onclick="${o.onclick}"` : ''} ${o.key ? `data-key="${o.key}"` : ''} ${help ? `title="${esc(help)}"` : ''}>
     ${def.c >= 0 ? `<div class="cost ${cost !== def.c ? (cost > def.c ? 'more' : 'less') : ''}"><span>${cost}</span></div>` : ''}
+    ${def.c >= 0 && cost !== def.c ? `<div class="cost-base" title="Coût normal de la carte : ${def.c} Encre">coût normal ${def.c}</div>` : ''}
     <div class="cname">${esc(def.n)}${card.up ? ' +' : ''}</div>
     <div class="cart"><span>${def.em}</span></div>
     <div class="ctype">${[sec === 'curse' ? 'Malédiction' : SECTIONS[sec].n, def.t && def.t !== SECTIONS[sec]?.n ? def.t : '', tierLbl].filter(Boolean).map(esc).join(' · ')}</div>
     <div class="ctext"><span>${cardText(card)}</span></div>
-    ${def.l || def.y === null ? `<div class="cdate ${def.y == null ? 'none' : ''}">${esc(showDate)}</div>` : ''}
+    ${def.y === null ? `<div class="cdate none">hors du temps</div>` : ''}
     ${o.price ? `<div class="price">${o.price} 📄</div>` : ''}
   </div>`;
 }
@@ -151,11 +151,18 @@ function newRun(siecle) {
   let her = heritages(), herOff = null;
   if (si.herOff && her.length) { herOff = pick(her); her = her.filter(h => h !== herOff); }
   const maxHp = 70 + (her.includes('egypte') ? 8 : 0) - si.hpMinus;
-  const deck = [...Array(5)].map(() => mk('plume')).concat([...Array(4)].map(() => mk('reliure')), [mk('index')]);
+  // Deck de départ : 3 Plume, 3 Reliure, 1 Index et 4 événements d'Histoire tirés au hasard à chaque partie
+  // (de préférence parmi les leçons réussies), pour que la Frise serve dès le premier combat.
+  const deck = [...Array(3)].map(() => mk('plume')).concat([...Array(3)].map(() => mk('reliure')), [mk('index')], starterEvents(4).map(id => mk(id)));
   for (let i = 0; i < si.ratures; i++) deck.push(mk('rature'));
   M.run = { siecle, hp: maxHp, maxHp, gold: 60, deck, her, herOff, room: 1, map: genMap(), pos: null, layer: -1, screen: 'map',
     combat: null, reward: null, floor: 0 };
   M.runs++; inRun = true; save(); render();
+}
+function starterEvents(n) {
+  const hist = CARDS.filter(d => d.l && d.r === 'c' && d.y != null);
+  const done = shuffle(hist.filter(d => tierOf(d) > 0)), rest = shuffle(hist.filter(d => tierOf(d) === 0));
+  return done.concat(rest).slice(0, n).map(d => d.id);
 }
 const R = () => M.run;
 
@@ -326,6 +333,7 @@ function playCard(handIdx) {
   if (c.limit && c.played >= c.limit) { flash(`Le Silence : ${c.limit} cartes au plus ce tour.`); return; }
   const cost = costNow(card);
   if (cost > c.ink) { flash("Pas assez d'Encre."); return; }
+  if (c.played === 0 && r.her.includes('grece-antique')) c.agoraUsed = true;
   c.ink -= cost; c.played++;
   c.hand.splice(handIdx, 1);
   const e = eff(card);
@@ -740,7 +748,7 @@ function showHelp() {
   <p><b>Intention</b> : au-dessus de chaque ennemi s'affiche ce qu'il fera à la fin de ton tour : 🗡️ attaque (dégâts déjà calculés, ×2 = deux coups), 🛡️ armure, 💪 il gagne de l'Élan, et les effets spéciaux ci-dessous. Passe la souris dessus pour le détail.</p>
   <h4>La Frise (le cœur du jeu)</h4>
   <p>Les cartes d'Histoire sont datées. Chaque carte datée que tu joues se pose sur la Frise de ce tour, et sa date s'y affiche. Si chaque carte est <b>plus récente</b> que la précédente, la chaîne monte et multiplie <b>les dégâts et l'armure</b> de la carte jouée : 1re carte ×1, 2e ×1,5, 3e ×2, 4e et suivantes ×3. Une carte <b>plus ancienne</b> que la précédente casse la chaîne : elle repart à ×1. Une carte de <b>même date</b> ne fait ni monter ni casser la chaîne. La Frise se vide à chaque nouveau tour.</p>
-  <p><b>Les dates ne sont jamais affichées sur les cartes</b> en main, au deck ou à la boutique (« ???? ») : à toi de t'en souvenir. Elles se révèlent sur la Frise quand tu joues la carte.</p>
+  <p><b>Les dates ne sont jamais affichées sur les cartes</b> en main, au deck ou à la boutique : à toi de t'en souvenir. Elles se révèlent sur la Frise quand tu joues la carte.</p>
   <p><b>Hors du temps</b> : quelques cartes d'Histoire n'ont pas de date (une idée, un rite). Elles se posent sur la Frise sans compter ni casser la chaîne, et ne sont pas multipliées. Les cartes de base (Plume, Reliure…) ne vont pas sur la Frise.</p>
   <h4>Les autres sections (deuxième salle)</h4>
   <p>Dans la Galerie des Œuvres, on te propose aussi des cartes des autres sections (une par leçon). Chaque section a sa couleur et sa mécanique :</p>
