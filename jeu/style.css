@@ -86,9 +86,6 @@ a { color: var(--hist); }
 .cost.less { background: radial-gradient(circle at 40% 35%, #5c9a5a, #2f5d3a); }
 .gcard.gold { border-color: #c69a2e; background: linear-gradient(160deg, #fdf3d2, #f0d78f); }
 .gcard.gold .cname { background: linear-gradient(90deg, #9a6a12, #d9a93a, #9a6a12); color: #2b2118; }
-.gcard.gold::before { content: ""; position: absolute; inset: 0; border-radius: 8px; pointer-events: none;
-  background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.55) 45%, transparent 60%); background-size: 250% 100%; animation: sheen 3.5s infinite; }
-@keyframes sheen { from { background-position: 150% 0; } to { background-position: -100% 0; } }
 .gcard.ebauche { border-style: dashed; background: #ece3cb; color: #5e5040; }
 .gcard.ebauche .cname { background: color-mix(in srgb, var(--sc) 55%, #b8a888); }
 .gcard.ebauche .cart { filter: grayscale(.85); opacity: .65; }
@@ -199,3 +196,4 @@ a { color: var(--hist); }
 .siecles summary { cursor: pointer; color: var(--hist); margin-top: 10px; }
 .siecles li { margin: 4px 0; }
 .cost-base { position: absolute; top: -9px; right: -6px; z-index: 2; font-size: 10px; background: var(--paper, #f4ecd8); border: 1px solid #8a7a5a; border-radius: 6px; padding: 0 4px; color: #4a3d2a; white-space: nowrap; }
+.node.fog span { color: #8a7a5a; font-weight: 700; } .node.fog { filter: grayscale(1); opacity: .75; }
