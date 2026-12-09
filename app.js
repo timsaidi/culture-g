@@ -326,6 +326,7 @@ function viewQuiz() {
     body = `<p class="muted">${esc(q.hint || 'Du plus ancien (en haut) au plus récent (en bas).')}</p><div id="order">${orderHtml(q)}</div>`;
   }
   $app.innerHTML = `<p class="muted">${quiz.daily ? '📅 Défi du jour · ' : quiz.practice ? 'Entraînement · ' : ''}Question ${quiz.i + 1}/${quiz.qs.length}
+    ${quiz.practice && !quiz.daily ? `<button class="btn secondary small-btn" onclick="startQuiz('${quiz.id}')" title="Nouvelle tentative avec un nouveau tirage de questions">🔄 Refaire une tentative</button>` : ''}
     <label class="hide-toggle"><input type="checkbox" ${localStorage.getItem('cg-hide') === '1' ? 'checked' : ''} onchange="toggleHide(this.checked)"> Chercher avant de voir les choix</label></p>
     ${quiz.daily && q.from && idx.lesson[q.from] ? `<p class="muted">Tirée de : <b>${esc(idx.lesson[q.from].title)}</b> (${esc(idx.themeOfLesson[q.from].title)})</p>` : ''}
     <div class="card"><h3>${esc(q.q)}</h3>${body}<div id="fb"></div>
@@ -439,6 +440,7 @@ function finishQuiz() {
   renderRank();
   $app.innerHTML = `<div class="card"><h1>${passed ? 'Bravo' : 'Pas encore'}</h1>${msg}<br>
     ${passed ? `<button class="btn" onclick="state.suggest=null;startPath()">🧭 Leçon suivante du parcours</button>` : ''}
+    ${lessonPassed(le.id) && !perfect ? `<button class="btn secondary" onclick="startQuiz('${le.id}')">🔄 Refaire une tentative</button>` : ''}
     <button class="btn ${passed ? 'secondary' : ''}" onclick="go('#/theme/${th.id}')">Retour au thème</button>
     <button class="btn secondary" onclick="go('#/lesson/${le.id}')">Relire la leçon</button></div>`;
 }
