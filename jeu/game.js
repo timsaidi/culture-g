@@ -18,6 +18,7 @@ function SI(s) {
     eliteShell: s >= 7 ? 4 : 0,  // les élites gagnent de l'armure à chaque tour
     herOff: s >= 8,              // un Héritage éteint au hasard
     bossPhase: s >= 9,           // les boss ont une phase de plus
+    fog: s >= 9,                 // brouillard : les lieux restent cachés tant qu'on ne peut pas y aller
     hpMinus: s >= 10 ? 10 : 0,
   };
 }
@@ -27,7 +28,7 @@ const SIECLE_TXT = [
   [6, 'Deuxième salle : la Galerie des Œuvres et son boss, le Grand Silence. Au-delà du Siècle 5, les ennemis gagnent 12 % de PV par Siècle, et leurs coups et leur armure montent deux fois plus vite.'],
   [7, 'La salle de lecture ne soigne que 20 %. Les élites gagnent 4 armure à chaque tour.'],
   [8, 'Un de tes Héritages est éteint au hasard pour la partie.'],
-  [9, 'Les boss ont une phase de plus : l\'Anachronisme inverse la Frise bien plus souvent, le Grand Silence ne te laisse jouer que 2 cartes.'],
+  [9, 'Les boss ont une phase de plus : l\'Anachronisme inverse la Frise bien plus souvent, le Grand Silence ne te laisse jouer que 2 cartes. Brouillard : sur la carte, un lieu ne se révèle que quand tu peux t\'y rendre.'],
   [10, '10 PV maximum en moins et deux Ratures au départ.'],
 ];
 const MULTS = [1, 1, 1.5, 2, 3]; // multiplicateur selon la longueur de la chaîne (1re carte ×1, 2e ×1,5, 3e ×2, 4e et + ×3)
@@ -254,9 +255,9 @@ function viewMap() {
     const [x, y] = pos(L, i, layer.length), here = L === r.layer && i === r.pos;
     if (L < LAYERS - 1) node.next.forEach(j => { const [x2, y2] = pos(L + 1, j, r.map[L + 1].length); lines += curve(x, y, x2, y2, here); });
     else lines += curve(x, y, bx, by, here);
-    const ok = reachable(L, i), past = L < r.layer;
-    nodes += `<div class="node ${node.type} ${ok ? 'ok' : ''} ${here ? 'here' : ''} ${past ? 'past' : ''}"
-      style="left:${x}px;top:${y}px" ${ok ? `onclick="enter(${L},${i})"` : ''}><span>${NODE[node.type][0]}</span><label>${NODE[node.type][1]}</label></div>`;
+    const ok = reachable(L, i), past = L < r.layer, fog = SI(r.siecle).fog && !ok && !past && !here;
+    nodes += `<div class="node ${fog ? 'fog' : node.type} ${ok ? 'ok' : ''} ${here ? 'here' : ''} ${past ? 'past' : ''}"
+      style="left:${x}px;top:${y}px" ${ok ? `onclick="enter(${L},${i})"` : ''}><span>${fog ? '🌫️' : NODE[node.type][0]}</span><label>${fog ? 'Brouillard' : NODE[node.type][1]}</label></div>`;
   }));
   const bossOk = r.layer === LAYERS - 1;
   nodes += `<div class="node bossnode ${bossOk ? 'ok' : ''}" style="left:${bx}px;top:${by}px" ${bossOk ? 'onclick="enterBoss()"' : ''}>
