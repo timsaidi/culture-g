@@ -135,6 +135,7 @@ let G = null;
 function solidChar(c) { return c === undefined || c === ' ' || c === '#' || c === 'k' || c === 'T' || c === 't' || c === 'w' || c === 'm'; }
 const roundObst = c => c === 'o' || c === 'F'; // obstacles ronds : piliers, puits, barils, braseros
 function solid(tx, ty, forLos) {
+  if (G.lock.has(tx + ty * G.w)) return true; // salle scellée
   const c = G.map[ty]?.[tx];
   if (c === 'D') return G.gateClosed;
   if (roundObst(c)) return !!forLos;
@@ -154,7 +155,7 @@ function startLevel(li) {
     lanterns: [], steles: [], notes: [], torches: [], braziers: [], exit: null, gates: [], gateRow: 0, gateClosed: false, fires: [], bombs: [], nature: L.region === 'nature', region: L.region || 'geole', outdoor: (L.region || 'geole') !== 'geole', arena: null, hpMul: L.hpMul || 1, dmgMul: L.dmgMul || 1,
     cam: { x: 0, y: 0 }, shake: 0, hitstop: 0, slow: 0, flow: null, flowT: 0,
     deaths: 0, startTime: performance.now(), introT: 4.5, banner: null, bonusFlasks: 0, asked: new Set(),
-    boss: null, bossOn: false, sealed: new Set(), noteShown: null, won: false,
+    boss: null, bossOn: false, sealed: new Set(), noteShown: null, won: false, lock: new Set(), rooms: [],
   };
   let noteIdx = 0, start = null;
   map.forEach((row, y) => row.forEach((c, x) => {
@@ -178,6 +179,7 @@ function startLevel(li) {
   G.check = { x: start.x, y: start.y };
   G.seen = new Uint8Array(w * map.length);
   if (L.boss) G.arena = arenaTiles();
+  G.rooms = (L.rooms || []).map(([x0, y0, x1, y1]) => ({ x0, y0, x1, y1, gates: roomGates(x0, y0, x1, y1), locked: false }));
   buildBg(); buildMini();
   spawnEnemies();
   G.cam.x = G.p.x; G.cam.y = G.p.y;
@@ -199,6 +201,39 @@ function arenaTiles() {
   return set;
 }
 
+// Les passages d'une salle : les cases franchissables juste autour de son rectangle.
+function roomGates(x0, y0, x1, y1) {
+  const out = [];
+  for (let y = y0 - 1; y <= y1 + 1; y++) for (let x = x0 - 1; x <= x1 + 1; x++) {
+    if (x >= x0 && x <= x1 && y >= y0 && y <= y1) continue;
+    if ((x < x0 || x > x1) && (y < y0 || y > y1)) continue; // coins : jamais un passage
+    const c = G.map[y]?.[x];
+    if (c === undefined || solidChar(c) || roundObst(c) || c === 'X' || c === 'D') continue;
+    out.push(x + y * G.w);
+  }
+  return out;
+}
+const inRoom = (r, x, y) => { const tx = Math.floor(x / T), ty = Math.floor(y / T); return tx >= r.x0 && tx <= r.x1 && ty >= r.y0 && ty <= r.y1; };
+// Ennemis vivants d'une salle que le joueur peut atteindre (un ennemi coincé hors d'atteinte ne bloque jamais la salle).
+const roomFoes = r => G.enemies.filter(e => !e.dead && inRoom(r, e.x, e.y) && G.flow && G.flow[Math.floor(e.x / T) + Math.floor(e.y / T) * G.w] >= 0);
+function updRooms() {
+  const p = G.p;
+  for (const r of G.rooms) {
+    if (!r.locked) {
+      if (!p.alive || !inRoom(r, p.x, p.y)) continue;
+      const foes = roomFoes(r); if (!foes.length) continue;
+      r.locked = true; for (const g of r.gates) G.lock.add(g);
+      for (const e of foes) e.aggro = true;
+      updFlow(); shake(5);
+      banner('La salle se scelle', 'Abats ses gardiens pour rouvrir les passages', 2);
+    } else if (!roomFoes(r).length) {
+      r.locked = false; for (const g of r.gates) G.lock.delete(g);
+      updFlow();
+      banner('La salle se rouvre', '', 1.6);
+    }
+  }
+}
+
 function spawnEnemies() {
   G.enemies = []; G.projs = []; G.zones = []; G.fires = []; G.bombs = []; G.boss = null;
   for (const s of G.spawns) {
@@ -210,6 +245,7 @@ function spawnEnemies() {
     G.enemies.push(e);
   }
   G.bossOn = false; G.gateClosed = false; G.sealed = new Set();
+  G.lock = new Set(); for (const r of G.rooms) r.locked = false;
 }
 
 /* ---------- décor statique (dessiné une seule fois par niveau) ---------- */
@@ -1297,11 +1333,12 @@ function rest(l) {
 }
 function stele(s) {
   askQuestion({
-    head: 'Stèle du Souvenir', sub: 'Une bonne réponse remplit tes fioles et en ajoute une pour ce niveau. Une erreur, et la stèle se brise.',
+    head: 'Stèle du Souvenir', sub: 'Une bonne réponse remplit tes fioles et en ajoute une pour ce niveau. Une erreur, et la stèle se brise jusqu\'à ta prochaine mort.',
     done(ok) {
       s.used = true; const p = G.p;
-      if (ok) { G.bonusFlasks++; p.maxFlasks++; p.flasks = p.maxFlasks; burst(s.x, s.y, '#6fd6ff', 30, 160, .9); banner('Souvenir ravivé', `Fioles remplies : ${p.flasks}/${p.maxFlasks}`, 2.2); }
-      else { burst(s.x, s.y, '#9a9486', 30, 160, .9); banner('La stèle se brise', 'Le savoir qu\'elle gardait reste dans l\'explication.', 2.2); }
+      if (ok && !s.granted) { s.granted = true; G.bonusFlasks++; p.maxFlasks++; }
+      if (ok) { p.flasks = p.maxFlasks; burst(s.x, s.y, '#6fd6ff', 30, 160, .9); banner('Souvenir ravivé', `Fioles remplies : ${p.flasks}/${p.maxFlasks}`, 2.2); }
+      else { burst(s.x, s.y, '#9a9486', 30, 160, .9); banner('La stèle se brise', 'Elle se relèvera si tu tombes : tu pourras retenter ta chance.', 2.2); }
     },
   });
 }
@@ -1309,6 +1346,7 @@ function respawn() {
   const p = G.p;
   Object.assign(p, { x: G.check.x, y: G.check.y, hp: p.maxHp, alive: true, flasks: p.maxFlasks, st: p.maxSt, mem: 30, atk: null, roll: 0, drink: 0, iframe: 1, fresque: 0, interets: 0, regen: 0, buf: null });
   collide(p);
+  for (const s of G.steles) s.used = false; // les stèles se relèvent : on peut retenter sa chance
   spawnEnemies();
   G.slow = 0; G.rings = [];
   UI.close();
@@ -1349,6 +1387,7 @@ function update(dt) {
     if (p.alive && p.roll <= 0) { const dx = p.x - a.x, dy = p.y - a.y, d = Math.hypot(dx, dy), m = a.r + p.r; if (d < m && d > 0) { p.x += dx / d * (m - d); p.y += dy / d * (m - d); collide(p); } }
   }
   G.enemies = G.enemies.filter(e => !e.dead);
+  updRooms();
   updProjs(dt);
   updFire(dt);
   for (const q of G.parts) { q.x += q.vx * dt; q.y += q.vy * dt; if (!q.amb) { q.vx *= .92; q.vy *= .92; } q.life -= dt; }
@@ -1417,6 +1456,20 @@ function render() {
     }
     ctx.strokeStyle = G.gateClosed ? '#8fa3c0' : 'rgba(143,163,192,.25)'; ctx.lineWidth = 3;
     for (let i = 0; i < 5; i++) { const x = g.x - T / 2 + 6 + i * 9; ctx.beginPath(); ctx.moveTo(x, g.y - T / 2 + (G.gateClosed ? 0 : 34)); ctx.lineTo(x, g.y + T / 2 - (G.gateClosed ? 0 : 4)); ctx.stroke(); }
+  }
+  // passages des salles scellées
+  if (G.lock.size) {
+    const col = { nature: '#9be36b', decharge: '#ff9a4a', capitale: '#ffd36a', geole: '#8fd0ff' }[G.region];
+    ctx.save(); ctx.strokeStyle = col; ctx.shadowColor = col; ctx.shadowBlur = 12; ctx.lineWidth = 2;
+    ctx.globalAlpha = .55 + .25 * Math.sin(t * 6);
+    for (const i of G.lock) {
+      const gx = (i % G.w) * T, gy = Math.floor(i / G.w) * T;
+      ctx.fillStyle = col + '22'; ctx.fillRect(gx + 2, gy + 2, T - 4, T - 4);
+      ctx.beginPath();
+      for (let k = 0; k < 4; k++) { const o = 6 + k * 12; ctx.moveTo(gx + o, gy + 2); ctx.lineTo(gx + T - 2, gy + T - o); ctx.moveTo(gx + 2, gy + o); ctx.lineTo(gx + T - o, gy + T - 2); }
+      ctx.stroke(); ctx.strokeRect(gx + 2, gy + 2, T - 4, T - 4);
+    }
+    ctx.restore();
   }
   // sortie scellée par l'élite
   if (G.exit && exitSealed()) {

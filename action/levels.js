@@ -12,6 +12,7 @@
 
 const LEVELS = [
   {
+    rooms: [[14, 1, 27, 4], [17, 8, 23, 10], [4, 14, 19, 17]], // salles qui se ferment tant que leurs ennemis vivent
     name: 'Les Cachots', region: 'geole',
     sub: 'Niveau 1 · La Geôle de l\'Oubli',
     intro: "Tu te réveilles dans une cellule. Ton crime : avoir gardé un livre d'histoire. Le Régime du Présent Éternel interdit de se souvenir. Tes chaînes ont cédé pendant la nuit.",
@@ -48,6 +49,7 @@ const LEVELS = [
     ],
   },
   {
+    rooms: [[9, 1, 23, 6], [25, 1, 29, 5], [1, 10, 29, 12], [18, 16, 27, 18]], // salles qui se ferment tant que leurs ennemis vivent
     name: 'Les Archives calcinées', region: 'geole',
     sub: 'Niveau 2 · La Geôle de l\'Oubli',
     intro: "Ici, le Régime a brûlé des siècles de registres. Les Censeurs veillent sur les cendres et lancent leur encre noire sur quiconque ose fouiller.",
@@ -81,6 +83,7 @@ const LEVELS = [
     ],
   },
   {
+    rooms: [[7, 1, 21, 5], [1, 9, 23, 11], [8, 15, 17, 19]], // salles qui se ferment tant que leurs ennemis vivent
     name: 'La Crypte des Noms effacés', region: 'geole',
     sub: 'Niveau 3 · La Geôle de l\'Oubli',
     intro: "Sous la prison, une crypte où l'on a gratté chaque nom, chaque date. Les Effaceurs y glissent sans bruit. On murmure qu'un Inquisiteur garde le passage vers le Tribunal.",
@@ -147,6 +150,7 @@ const LEVELS = [
     ],
   },
   {
+    rooms: [[6, 1, 16, 6], [1, 10, 16, 16], [20, 1, 33, 7], [20, 9, 33, 16]], // salles qui se ferment tant que leurs ennemis vivent
     name: 'La Lisière', region: 'nature',
     sub: 'Niveau 5 · Les Prairies et les Forêts',
     intro: "Tu sors de la Geôle à l'air libre. Le soleil, l'herbe, le vent. Mais le Régime a lâché ses limiers dans les prairies, et ses arpenteurs effacent les vieux chemins des cartes.",
@@ -178,6 +182,7 @@ const LEVELS = [
     ],
   },
   {
+    rooms: [[4, 2, 18, 5], [20, 1, 36, 7], [20, 9, 36, 13], [9, 10, 18, 13], [5, 15, 36, 15]], // salles qui se ferment tant que leurs ennemis vivent
     name: 'Les Champs en jachère', region: 'nature',
     sub: 'Niveau 6 · Les Prairies et les Forêts',
     intro: "Les champs ne sont plus cultivés : le Régime a interdit les semences anciennes, « trop chargées d'histoire ». Des brûleurs mettent le feu à ce qui repousse.",
@@ -207,6 +212,7 @@ const LEVELS = [
     ],
   },
   {
+    rooms: [[7, 1, 13, 3], [18, 1, 23, 3], [26, 1, 31, 3], [14, 5, 21, 7], [1, 10, 6, 14], [18, 10, 25, 13], [26, 9, 31, 15]], // salles qui se ferment tant que leurs ennemis vivent
     name: 'La Forêt des Murmures', region: 'nature',
     sub: 'Niveau 7 · Les Prairies et les Forêts',
     intro: "Une forêt si vieille que le Régime n'a pas réussi à la raser. Sous les branches, la lumière baisse ; on dit que les arbres murmurent encore les noms oubliés.",
@@ -236,6 +242,7 @@ const LEVELS = [
     ],
   },
   {
+    rooms: [[16, 2, 20, 4], [32, 1, 34, 4], [4, 4, 11, 5], [24, 4, 34, 8], [10, 10, 25, 12], [26, 9, 34, 12], [24, 14, 34, 14]], // salles qui se ferment tant que leurs ennemis vivent
     name: 'Le Village sans mémoire', region: 'nature',
     sub: 'Niveau 8 · Les Prairies et les Forêts',
     intro: "Un village dont on a effacé le nom. Les habitants ont fui ; les agents du Régime fouillent les maisons à la recherche du moindre almanach.",
@@ -374,7 +381,9 @@ function genMap(o) {
       g[y][x] = pickW(mix); t++;
     }
   });
-  return g.map(r => r.join(''));
+  const out = g.map(r => r.join(''));
+  out.rooms = rooms.filter((r, i) => i > 0 && !(o.boss && i === n - 1)).map(r => [r.x, r.y, r.x + r.w - 1, r.y + r.h - 1]);
+  return out;
 }
 
 /* Arsenal : chaque section terminée (au moins un thème entier) débloque une arme ou un pouvoir. */
@@ -519,3 +528,4 @@ LEVELS.push(
 );
 LEVELS[3].outro = "Derrière le trône du Tribunal, un escalier remonte vers la surface. Dans la poche du juge, une liste : les noms de tous ceux que le Régime a enfermés pour s'être souvenus. Tu pousses une dernière porte… et la lumière du jour t'aveugle.";
 LEVELS[8].outro = "Le cor du Grand Veneur se tait. Derrière les collines, une muraille de rouille encercle une ville d'or : la Décharge, puis la Capitale du Régime, où l'on dit que les dernières archives du monde attendent d'être brûlées.";
+for (const L of LEVELS) if (!L.rooms && L.map.rooms) L.rooms = L.map.rooms;
