@@ -90,6 +90,7 @@ function viewHome() {
     <button class="btn secondary" onclick="state.news=[];saveState();viewHome()">OK</button></div>`;
   h += pathCard() + dailyCard();
   h += `<a class="tile" href="jeu/" style="text-decoration:none"><span>🃏 <b>Les Gardiens de la Mémoire</b><small>Le jeu de cartes nourri par tes leçons d'Histoire (bêta, sur ordinateur)</small></span><span class="tag">Jouer</span></a>`;
+  h += `<a class="tile" href="action/" style="text-decoration:none"><span>⚔️ <b>Mémoire interdite</b><small>Le hack'n'slash : tes thèmes terminés deviennent armes et pouvoirs (bêta, sur ordinateur)</small></span><span class="tag">Jouer</span></a>`;
   h += `<h2>Les sections</h2><div class="sections">`;
   for (const ch of content.chapters) {
     if (!ch.themes.length) continue; // section sans pack pour l'instant
