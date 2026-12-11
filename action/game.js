@@ -101,6 +101,7 @@ const axis = () => {
 const EDEF = {
   r: { name: 'Rongeur d\'archives', hp: 14, r: 9, speed: 160, aggro: 260, armor: false, mass: .5 },
   g: { name: 'Geôlier', hp: 90, r: 19, speed: 76, aggro: 300, armor: true, mass: 3 },
+  G: { name: 'Geôlier-gardien', hp: 150, r: 21, speed: 80, aggro: 320, armor: true, mass: 3.5, guard: true, ai: 'g', dmg: 1.15 },
   c: { name: 'Censeur', hp: 42, r: 14, speed: 92, aggro: 400, armor: false, mass: 1 },
   e: { name: 'Effaceur', hp: 36, r: 13, speed: 118, aggro: 340, armor: false, mass: .8 },
   i: { name: 'Inquisiteur', hp: 320, r: 22, speed: 92, aggro: 330, armor: true, mass: 4, elite: true },
@@ -433,6 +434,7 @@ function killEnemy(e) {
   burst(e.x, e.y, '#b78cff', e.d.boss ? 80 : 22, e.d.boss ? 380 : 220, e.d.boss ? 1.6 : .7, 3);
   burst(e.x, e.y, '#e9e4d6', 10, 120, .8, 2);
   if (e.d.elite) banner('Inquisiteur vaincu', 'Le passage vers le Tribunal est libre.', 2.5);
+  if (e.d.guard) banner('Gardien vaincu', 'La sortie n\'est plus scellée.', 2.5);
   if (e.d.boss) {
     G.won = true; G.enemies.forEach(o => { if (!o.dead) killEnemy(o); }); G.projs = []; G.zones = [];
     shake(20); banner('Le Grand Effaceur est tombé', 'Ses archives volées s\'éparpillent comme des feuilles mortes.', 5);
@@ -517,7 +519,7 @@ const AI = {
   g(e, dt, d) {
     // un coup lourd, parfois suivi d'un second plus rapide
     if (e.st === 'rec' && e.double && e.combo === 0) { e.t -= dt; if (e.t <= 0) { e.combo = 1; windup(e, .38, { type: 'arc', range: 74, arc: 2.1 }); } return; }
-    if (melee(e, dt, { range: 74, arc: 2.1, dmg: e.combo ? 22 : 24, act: .14, rec: e.double && e.combo === 0 ? .15 : .9, lunge: 60, cd: .7 })) return;
+    if (melee(e, dt, { range: 74, arc: 2.1, dmg: (e.combo ? 22 : 24) * (e.d.dmg || 1), act: .14, rec: e.double && e.combo === 0 ? .15 : .9, lunge: 60, cd: .7 })) return;
     chase(e, dt);
     if (d < e.r + 13 + 58 && e.cd <= 0) { e.combo = 0; e.double = Math.random() < .4; windup(e, .7, { type: 'arc', range: 74, arc: 2.1 }); }
   },
@@ -593,7 +595,7 @@ function updEnemy(e, dt) {
   }
   if (!p.alive) return;
   e.bumped = false;
-  AI[e.k](e, dt, d);
+  AI[e.d.ai || e.k](e, dt, d);
 }
 
 /* ---------- le boss : le Grand Effaceur ---------- */
@@ -817,13 +819,13 @@ function update(dt) {
   // sortie
   G.sealMsg -= dt;
   if (G.exit && p.alive && Math.hypot(p.x - G.exit.x, p.y - G.exit.y) < 22 && !G.paused) {
-    if (exitSealed()) { if (!(G.sealMsg > 0)) { G.sealMsg = 2; floatText(G.exit.x, G.exit.y - 30, 'Scellé tant que l\'Inquisiteur veille', '#ff6b81', 14); } }
+    if (exitSealed()) { if (!(G.sealMsg > 0)) { G.sealMsg = 2; floatText(G.exit.x, G.exit.y - 30, G.enemies.some(e => e.d.elite && !e.dead) ? 'Scellé tant que l\'Inquisiteur veille' : 'Scellé tant que le gardien veille', '#ff6b81', 14); } }
     else levelDone();
   }
   if (!p.alive && p.deadT > 1.4 && !UI.mode) openDeath();
 }
 
-const exitSealed = () => G.enemies.some(e => e.d.elite && !e.dead);
+const exitSealed = () => G.enemies.some(e => (e.d.elite || e.d.guard) && !e.dead);
 
 /* ---------- rendu ---------- */
 function render() {
@@ -1024,14 +1026,15 @@ function drawEnemy(e, t) {
   const hit = e.flash > 0;
   if (e.stun > 0) { ctx.strokeStyle = '#ffd36a'; ctx.lineWidth = 1.5; for (let k = 0; k < 3; k++) { const aa = t * 5 + k * 2.1; ctx.beginPath(); ctx.arc(Math.cos(aa) * e.r * .8, -e.r - 6 + Math.sin(aa) * 3, 2, 0, TAU); ctx.stroke(); } }
   ctx.rotate(a);
-  const fn = { r: drawRat, g: drawJailer, c: drawCenseur, e: drawEraser, i: drawInquisitor, B: drawBoss }[e.k];
+  const fn = { r: drawRat, g: drawJailer, G: drawJailer, c: drawCenseur, e: drawEraser, i: drawInquisitor, B: drawBoss }[e.k];
+  if (e.d.guard) ctx.scale(1.15, 1.15);
   fn(e, t, hit);
   ctx.restore();
   // barre de vie (sauf boss : barre en bas de l'écran)
   if (!e.d.boss && e.hp < e.max) {
     const w = Math.max(24, e.r * 2.2);
     ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.fillRect(e.x - w / 2, e.y - e.r - 12, w, 4);
-    ctx.fillStyle = e.d.elite ? '#ffd36a' : '#ff4d5e'; ctx.fillRect(e.x - w / 2, e.y - e.r - 12, w * e.hp / e.max, 4);
+    ctx.fillStyle = e.d.elite || e.d.guard ? '#ffd36a' : '#ff4d5e'; ctx.fillRect(e.x - w / 2, e.y - e.r - 12, w * e.hp / e.max, 4);
   }
 }
 const H_ = (hit, c) => hit ? '#ffffff' : c;

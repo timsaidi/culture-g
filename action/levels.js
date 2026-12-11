@@ -5,7 +5,7 @@
    .  sol          P  départ                      L  lanterne (point de repos)
    S  stèle du Souvenir (question)                ?  inscription (texte de lore / tutoriel)
    X  sortie       D  grille qui se ferme derrière toi dans l'arène du boss
-   r  rongeur      g  geôlier    c  censeur    e  effaceur    i  inquisiteur (élite)    B  le Grand Effaceur
+   r  rongeur      g  geôlier    c  censeur    e  effaceur    G  geôlier-gardien (scelle la sortie)    i  inquisiteur (élite)    B  le Grand Effaceur
    (espace) : vide hors de la carte */
 
 const LEVELS = [
@@ -32,7 +32,7 @@ const LEVELS = [
       '   #...........?.....#       ',
       '   #..c...o.....o....#       ',
       '   #.........e.......#       ',
-      '   #.....g...........#       ',
+      '   #.....G...........#       ',
       '   ##########.########       ',
       '            #X#              ',
       '            ###              ',
@@ -69,7 +69,7 @@ const LEVELS = [
       '        #.S.#    ####.#######  ',
       '        #...#    #..........#  ',
       '        #####    #.e..o..e..#  ',
-      '                 #..........#  ',
+      '                 #....G.....#  ',
       '                 #####X######  ',
       '                     ###       ',
     ],
