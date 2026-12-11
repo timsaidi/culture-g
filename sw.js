@@ -1,6 +1,6 @@
 // Service worker : met l'app en cache pour qu'elle marche hors ligne.
 // Changer VERSION à chaque mise à jour du contenu ou du code.
-const VERSION = 'cg-v31';
+const VERSION = 'cg-v32';
 const FILES = [
   './', 'index.html', 'styles.css', 'app.js', 'manifest.json',
   'data/content.json', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'

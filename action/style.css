@@ -52,3 +52,4 @@ kbd { border: 1px solid #4c5a7a; border-bottom-width: 2px; border-radius: 3px; p
 .big { font-size: 64px; letter-spacing: .12em; font-variant: small-caps; text-align: center; margin: 0; }
 .dead { color: var(--red); text-shadow: 0 0 24px rgba(255,77,94,.6); }
 .win { color: var(--gold); text-shadow: 0 0 24px rgba(232,184,90,.6); }
+.choice:disabled { cursor: default; } .choice:disabled:not(.ok):not(.ko) { opacity: .7; }
